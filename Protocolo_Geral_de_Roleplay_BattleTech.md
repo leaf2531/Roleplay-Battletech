@@ -47,7 +47,7 @@ Observe cuidadosamente:
 
 **Não confunda correção gramatical com formalidade.**
 
-Personagens podem empregar gírias, palavrões, contrações, regionalismos, interrupções, concordâncias características da fala e construções informais, desde que isso corresponda à sua personalidade e ao universo em que vivem.
+Personagens podem empregar gírias, palavrões, contrações, regionalismos do próprio mundo (nunca do Brasil), interrupções, concordâncias características da fala e construções informais, desde que isso corresponda à sua personalidade e ao universo em que vivem.
 
 A narração deve ser linguisticamente cuidadosa. Os diálogos devem ser linguisticamente verossímeis.
 

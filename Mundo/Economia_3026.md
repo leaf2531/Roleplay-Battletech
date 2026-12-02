@@ -54,8 +54,8 @@ O C-bill é a moeda forte: estável, aceito em qualquer estação da ComStar e p
 | Referência | Valor | Fonte |
 |---|---|---|
 | Centurion CN9-A, novo | 3.491.500 C-bills ≈ 4,19 milhões de £ | [CÂNONE] |
-| Patente de alferes à venda (Magistratura de Canopus) | 10.000 a 15.000 C-bills | [CÂNONE] |
-| Posto de major à venda (Magistratura de Canopus) | 24.000 a 45.000 C-bills | [CÂNONE] |
+| Patente de alferes à venda (Magistratura de Canopus) | 100000 a 150000 C-bills | [CÂNONE] |
+| Posto de major à venda (Magistratura de Canopus) | 240000 a 450000 C-bills | [CÂNONE] |
 
 O que essa escala significa: um MechWarrior das AFFS levaria uns **240 anos de soldo** para comprar um Centurion, e um operário levaria mais de **mil anos**. É por isso que um 'Mech vale como a fortuna de uma família.
 
@@ -78,28 +78,28 @@ O que essa escala significa: um MechWarrior das AFFS levaria uns **240 anos de s
 ### 3.2 Preços de referência num mundo médio (em Pounds)
 | Item | Preço |
 |---|---|
-| Refeição simples de cantina | 1,5 |
-| Refeição boa de restaurante | 6 |
-| Refeição de luxo | 40 ou mais |
-| Cerveja local | 0,8 |
-| Garrafa de bebida importada | 25 |
-| Comida de mercado para um dia (2.500 kcal) | 2,5 |
-| Pernoite em hospedaria | 4 |
-| Pernoite em hotel bom | 25 |
-| Quarto alugado, por mês | 60 |
-| Apartamento modesto, por mês | 150 |
-| Casa de classe média, por mês | 400 |
-| Passagem de transporte público | 0,3 |
-| Roupa de trabalho completa | 15 |
-| Traje nobre sob medida | 300 ou mais |
-| Máscara de filtro (mundos como Schedar) | 30, mais filtros a 2 por semana |
-| Consulta médica | 10 a 30 |
+| Refeição simples de cantina | 25 a 40 |
+| Refeição boa de restaurante | 45 a 85 |
+| Refeição de luxo | 400 ou mais |
+| Cerveja local | 4 |
+| Garrafa de bebida importada | 250 |
+| Comida de mercado para um dia (2.500 kcal) | 35 |
+| Pernoite em hospedaria | 40 |
+| Pernoite em hotel bom | 250 |
+| Quarto alugado, por mês | 600 |
+| Apartamento modesto, por mês | 1200 |
+| Casa de classe média, por mês | 4000 |
+| Passagem de transporte público | 15 |
+| Roupa de trabalho completa | 85 |
+| Traje nobre sob medida | 5000 ou mais |
+| Máscara de filtro (mundos como Schedar) | 300, mais filtros a 2 por semana |
+| Consulta médica privada | 100 a 30000 dependendo do médico |
 
 ### 3.3 O caso de André
 Ele consome de 8 mil a 10 mil kcal por dia, incluindo os 2 mil a mais para manter o Celeiro cheio. É a comida de quatro pessoas.
-- Comprando no mercado, isso dá de **8 a 10 £ por dia**, ou **250 a 300 £ por mês**.
-- Comendo em cantinas, dá de **15 a 20 £ por dia**.
-- Em qualquer dos casos, ele gasta só com comida o salário de um operário. **Isso chama atenção:** alguém sempre repara no homem que come por quatro.
+- Comprando no mercado, isso dá de **140 a 300 £ por dia**, ou **4200 a 9000 £ por mês**.
+- Comendo em cantinas, dá de **75 a 120 £ por dia**.
+- Em qualquer dos casos, ele gasta só com comida o mais que o salário de um operário. **Isso chama atenção:** alguém sempre repara no homem que come por quatro.
 
 ---
 

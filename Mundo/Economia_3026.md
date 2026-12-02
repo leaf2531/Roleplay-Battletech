@@ -108,24 +108,24 @@ Ele consome de 8 mil a 10 mil kcal por dia, incluindo os 2 mil a mais para mante
 ### 4.1 Civis, por mês, num mundo médio (em Pounds) [INVENÇÃO]
 | Ocupação | Salário |
 |---|---|
-| Trabalhador braçal ou rural | 150 a 220 |
-| Balconista | 180 a 260 |
-| Mineiro | 220 a 320 |
-| Operário industrial | 250 a 350 |
-| Policial | 300 a 450 |
-| Funcionário público médio | 350 a 600 |
-| Professor | 350 a 500 |
-| Enfermeiro | 400 a 550 |
-| Técnico qualificado (mecânico, eletricista) | 400 a 600 |
-| Técnico de 'Mech em oficina civil | 700 a 1.100 |
-| Engenheiro | 800 a 1.600 |
-| Advogado | 700 a 3.000 |
-| Gerente de empresa média | 1.000 a 2.500 |
-| Médico | 1.200 a 2.500 |
-| Tripulante de JumpShip | 600 a 1.200 |
-| Piloto civil de DropShip | 1.800 a 3.500 |
-| Navegador ou técnico de propulsor K-F | 2.500 a 5.000 (são raros) |
-| Renda de terras de um nobre menor (baronete, barão) | 3.000 a 30.000 |
+| Trabalhador braçal ou rural | 1500 a 2200 |
+| Balconista | 1800 a 2600 |
+| Mineiro | 2200 a 3200 |
+| Operário industrial | 2500 a 3500 |
+| Policial | 3000 a 4500 |
+| Funcionário público médio | 3500 a 6000 |
+| Professor | 3500 a 5000 |
+| Enfermeiro | 4000 a 5500 |
+| Técnico qualificado (mecânico, eletricista) | 4000 a 6000 |
+| Técnico de 'Mech em oficina civil | 7000 a 11000 |
+| Engenheiro | 8000 a 16000 |
+| Advogado | 7000 a 30000 |
+| Gerente de empresa média | 10000 a 25000 |
+| Médico | 12000 a 25000 |
+| Tripulante de JumpShip | 4000 a 10000 |
+| Piloto civil de DropShip | 10000 a 20000 |
+| Navegador ou técnico de propulsor K-F | 25000 a 50000 (são raros) |
+| Renda de terras de um nobre menor (baronete, barão) | 30000 a 300000 |
 
 Para outros mundos, aplica-se o multiplicador da seção 3.1.
 
@@ -134,19 +134,19 @@ As patentes são cânone; os valores são invenção [INVENÇÃO]. O soldo é pa
 
 | Patente | Soldo base mensal (£) |
 |---|---|
-| Private [CÂNONE] | 140 |
-| Sergeant [CÂNONE] | 280 |
-| Subaltern, cadete ainda não comissionado [CÂNONE] | 320 |
-| Leftenant [CÂNONE] | 520 |
-| Captain, comanda companhia [CÂNONE] | 820 |
-| Major, comanda batalhão [CÂNONE] | 1.200 |
-| Leftenant Colonel [CÂNONE] | 1.600 |
-| Colonel [CÂNONE] | 2.200 |
-| Leftenant General [CÂNONE] | 3.400 |
-| Major General, imediato ou comandante de Milícia de Marca [CÂNONE] | 4.200 |
-| General [CÂNONE] | 5.500 |
-| Marshal [CÂNONE] | 7.500 |
-| Field Marshal, a patente mais alta [CÂNONE] | 10.000 |
+| Soldado [CÂNONE] | 2000 |
+| Sergeant [CÂNONE] | 3800 |
+| Subaltern, cadete ainda não comissionado [CÂNONE] | 4200 |
+| Leftenant [CÂNONE] | 6200 |
+| Captain, comanda companhia [CÂNONE] | 8200 |
+| Major, comanda batalhão [CÂNONE] | 12000 |
+| Leftenant Colonel [CÂNONE] | 16000 |
+| Coronel [CÂNONE] | 22000 |
+| Leftenant General [CÂNONE] | 34000 |
+| Major General, imediato ou comandante de Milícia de Marca [CÂNONE] | 42000 |
+| General [CÂNONE] | 55000 |
+| Marshal [CÂNONE] | 75000 |
+| Field Marshal, a patente mais alta [CÂNONE] | 100000 |
 
 Acima de todas, o Supreme Marshal é o próprio Primeiro Príncipe [CÂNONE].
 
@@ -180,18 +180,18 @@ O pagamento é em C-bills, garantido pelo vínculo com a ComStar.
 
 | Função | Regular |
 |---|---|
-| Infantaria | 450 |
-| Tanquista | 650 |
-| Técnico | 700 |
-| Tripulante de DropShip da unidade | 800 a 1.500 |
-| Médico | 1.100 |
-| Piloto aeroespacial | 1.300 |
-| MechWarrior sem 'Mech próprio | 1.400 |
-| MechWarrior com 'Mech próprio | 1.400, mais uma parte do contrato pelo uso da máquina |
+| Infantaria | 4500 |
+| Tanquista | 6500 |
+| Técnico | 7000 |
+| Tripulante de DropShip da unidade | 8000 a 12000 |
+| Médico | 16000 |
+| Piloto aeroespacial | 17000 |
+| MechWarrior sem 'Mech próprio | 14000 |
+| MechWarrior com 'Mech próprio | 14000, mais uma parte do contrato pelo uso da máquina, e todos os reparos por conta da Companhia Mercenária |
 
 - **Experiência:** Verde ×0,7 · Regular ×1,0 · Veterano ×1,4 · Elite ×2,0.
 - **Comando:** lança +25% · companhia +60% · batalhão +120%.
-- O mercenário ganha mais que o soldado da Casa, mas não tem pensão, alojamento garantido nem quem o resgate.
+- O mercenário ganha mais que o soldado da Casa, mas não tem pensão, alojamento garantido nem quem o resgate (A depender da Companhia).
 
 ### 4.4 Piratas [INVENÇÃO, sobre base CÂNONE]
 **Quem são em 3026:** os Domínios de Tortuga, um reino bandido na Periferia, com capital em Tortuga Prime, ativo em 3025 [CÂNONE]. Atacam a fronteira da Federação.
@@ -214,21 +214,21 @@ O pagamento é em C-bills, garantido pelo vínculo com a ComStar.
 Renda mensal, em Pounds:
 | Posição | Renda |
 |---|---|
-| Associado | 200 a 400 |
-| Soldado | 400 a 900 |
-| Contador ou responsável por lavagem | 1.500 a 5.000 |
-| Capitão de território | 2.000 a 8.000 |
+| Associado | 2000 a 4000 |
+| Soldado | 4000 a 9000 |
+| Contador ou responsável por lavagem | 15000 a 50000 |
+| Capitão de território | 20000 a 80000 |
 | Chefe de família | dezenas de milhares |
 
 **Preços de serviços ilegais:**
 | Serviço | Preço |
 |---|---|
-| Documento simples de trabalhador | 1.500 a 4.000 £ |
+| Documento simples de trabalhador | 3000 a 4.000 £ |
 | Identidade com histórico que resiste a uma checagem | 15.000 a 40.000 £ |
 | Identidade nobre com registro acadêmico | acima de 150.000 £, e quase ninguém consegue fazer |
 | Contrabando de mercadoria | 20% a 60% do valor |
 | Lavagem de dinheiro | 15% a 30% |
-| Passagem fora do manifesto, por salto | 2.000 a 10.000 C-bills |
+| Passagem fora do manifesto, por salto | 20.000 a 50.000 C-bills |
 
 > O "André Silverseal" está na última categoria de identidade. Só alguém com acesso aos canais da Damócles consegue isso, e esse é o tamanho do que ele fez.
 
@@ -272,11 +272,11 @@ Renda mensal, em Pounds:
 
 | Item | Preço por salto |
 |---|---|
-| Passagem civil no porão | 400 C-bills |
-| Passagem civil em cabine | 1.500 C-bills |
-| Passagem de luxo | 5.000 C-bills ou mais |
-| Carga, por tonelada | 80 a 200 C-bills |
-| DropShip acoplado a uma JumpShip | 50.000 a 150.000 C-bills, conforme o porte |
+| Passagem civil no porão | 4000 C-bills |
+| Passagem civil em cabine | 8000 a 20000 C-bills |
+| Passagem de luxo | 18000 a 50000 C-bills ou mais |
+| Carga, por tonelada | 800 a 10000 C-bills |
+| DropShip acoplado a uma JumpShip | 50000 a 250000 C-bills, conforme o porte |
 | Passagem fora do manifesto | 2.000 a 10.000 C-bills (ver seção 4.5) |
 
 Os tempos de viagem, a recarga das JumpShips, a espera por conexão e os custos extras estão em **Viagem_e_Logistica_Espacial_3026.md**.
@@ -301,13 +301,14 @@ Os tempos de viagem, a recarga das JumpShips, a espera por conexão e os custos 
 | Reconhecimento | 1,8 |
 | Raide | 2,2 |
 | Ataque planetário | 2,8 |
+| Outros contratos | 1,1 a 8,5 |
 
 - **Cláusulas negociáveis** [INVENÇÃO, inspiradas nas regras de campanha]:
   - **Comando:** independente, com oficial de ligação, integrado ou sob comando da Casa.
-  - **Salvamento:** nenhum, parcial (25% a 50%), integral ou troca.
+  - **Salvage:** nenhum, parcial (25% a 50%), integral ou troca.
   - **Suporte:** transporte (de 0% a 100% pago), munição, reparos e compensação por perdas em combate.
-  - **Duração:** de 3 a 24 meses.
-  - **Adiantamento:** de 10% a 30%.
+  - **Duração:** de 3 a 24 meses, ou missão unica/multiplas missões.
+  - **Adiantamento:** de 10% a 50%.
 
 ---
 

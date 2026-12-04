@@ -602,11 +602,11 @@ Mestre de logística das operações do Júnior e chefe de Alana. Tem cinquenta 
 ### 11.6 O capitão Kroll
 Capitão da *Mako*. Masca raiz de alcaçuz, olha o corpo de Alana sem disfarçar e manda fazer os macacões dela apertados [CAP. 2]. Foi a voz preguiçosa que mandou Dusty acompanhar Azami pelo rádio [CAP. 2]. Para Azami, é o dono da cela [INVENÇÃO].
 
-### 11.7 Dusty
-Piloto do Enforcer. Vinte e poucos anos, voz jovem e entediada. Pela leitura de André, fica com os pés no painel quando a prisioneira não está numa cabine, porque aí não tem o que vigiar [CAP. 2]. É a coleira dela: sempre que ela está num 'Mech, ele está de prontidão com o AC/10 apontado [CAP. 2]. Ela conhece o tempo dele de cor [INVENÇÃO]. Sabe que, se um dia precisar passar por ele, vai ter de ser mais rápida que o tédio dele.
+### 11.7 Dustin Pryce, "Dusty" (Dreadbot)
+Ver a ficha dele: [Dustin_Pryce.md](Dustin_Pryce.md). Piloto do Enforcer. Vinte e poucos anos, voz jovem e entediada. Pela leitura de André, fica com os pés no painel quando a prisioneira não está numa cabine, porque aí não tem o que vigiar [CAP. 2]. É a coleira dela: sempre que ela está num 'Mech, ele está de prontidão com o AC/10 apontado [CAP. 2]. Ela conhece o tempo dele de cor [INVENÇÃO]. Sabe que, se um dia precisar passar por ele, vai ter de ser mais rápida que o tédio dele.
 
-### 11.8 Os pilotos do Wolverine e do Shadow Hawk
-"Dois rapazes" que o Júnior comprou de uma companhia mercenária falida em Kentares [CAP. 2]. Nomes e caráter **[a definir]**. Relação com Azami [INVENÇÃO]: ressentem-se de que a prisioneira pilote melhor que os dois juntos, e ela não lhes dá nem isso.
+### 11.8 Joel Rourke (Bezerker) e Morris Hawke (Mohawke)
+Ver as fichas: [Joel_Rourke.md](Joel_Rourke.md) e [Morris_Hawke.md](Morris_Hawke.md). "Dois rapazes" que o Júnior comprou de uma companhia mercenária falida em Kentares [CAP. 2]. Relação com Azami até a véspera da batalha [INVENÇÃO]: ressentem-se de que a prisioneira pilote melhor que os dois juntos, e ela não lhes dá nem isso. Hawke a chama de "gatinha", e ela ameaçou entrar no enlace do Shadow Hawk e desligar o suporte de vida dele [JOGADOR; INVENÇÃO quanto à ameaça]; quando a coisa é séria, ele a chama de "Matsuda" [CAP. 4]. No dia da batalha, ela é a segunda da lança e comanda o Grupo Oeste, com os dois [CAP. 4].
 
 ### 11.9 Desmond Vane
 O homem do terno cinza, que cuida das operações do Júnior "das que precisam de alguém que use terno" [CAP. 2]. Azami o vê pouco. Um homem de terno cinza com uma pasta: ela não gosta dele antes de saber por quê [INVENÇÃO, ligado ao dia da ISF].

@@ -557,16 +557,16 @@ A sede. Um forte de guarnição da Federação de antes da Segunda Guerra de Suc
 |---|---|---|
 | Fretes dos transportadores | 800.000 | Uns vinte transportadores. Arthur ganharia o dobro no contrato exclusivo [CAP. 2]. |
 | Perdas e apreensões | 350.000 | Média. Subiu desde que a Sentinela apareceu. |
-| Folha da Rocha | 290.000 | Uns 210 soldados a 600 em média; 15 sargentos e oficiais a 1.500; três pilotos pagos a 3.000; os técnicos, a tripulação da *Mako*, os lavradores, o laboratório; Vane, Kroll, Haddix e Brandt. Azami não recebe. |
+| Folha da Rocha | 283.000 | Uns 210 soldados a 600 em média; 15 sargentos e oficiais a 1.500; Pryce, Rourke e Hawke a 600 cada, o salário de um soldado raso [CAP. 4 quanto a Rourke; INVENÇÃO quanto aos outros dois]; os técnicos, a tripulação da *Mako*, os lavradores, o laboratório; Vane, Kroll, Haddix e Brandt. Azami não recebe. |
 | Lavagem | 280.000 | Uns vinte por cento de 1,4 milhão lavado por mês |
 | Gastos pessoais do Júnior | 250.000 | Uísque de Terra, festas, mulheres, ternos, relógios, a comida de Lazarus |
 | Naves e colares | 220.000 | Combustível, manutenção e acoplamentos da *Mako*; a nave do vigia |
 | Propinas (os informantes) | 180.000 | Umas sessenta pessoas em seis mundos |
 | Água, comida, peças e combustível da Rocha | 150.000 | |
 | Manutenção de 'Mechs e veículos | 130.000 | Uns 0,3% do valor por mês, em paz [`Economia_3026.md`] |
-| **Total** | **2.650.000** | **31.800.000 por ano** |
+| **Total** | **2.643.000** | **31.716.000 por ano** |
 
-**Lucro líquido:** cerca de 2.400.000 C-bills por mês, 28.800.000 por ano.
+**Lucro líquido:** cerca de 2.400.000 C-bills por mês, uns 28.900.000 por ano.
 
 ### 8.6 Em escala
 - Um chefe de família da Máfia ganha "dezenas de milhares" de pounds por mês [`Economia_3026.md`]. O Júnior ganha uns três milhões de pounds por mês, cem vezes mais. Não é um chefe de bairro; é o dono de uma rota da Marca.
@@ -754,11 +754,11 @@ Uns cinquenta anos, baixo, largo, cabelo grisalho raspado, cicatriz de queimadur
 
 [INVENÇÃO] Comanda a guarnição. A lealdade dele ao Júnior rachou no tanque de areia. Não vai trair por isso, mas vai lembrar.
 
-### 13.5 Dusty
-O piloto do Enforcer: vinte e poucos anos, entediado, pés no painel, lendo revista [CAP. 2]. O Enforcer aponta o braço armado para as costas de Azami sempre que ela está numa cabine [CAP. 2]. [INVENÇÃO] O Júnior gosta dele como se gosta de um cachorro que obedece.
+### 13.5 Dustin Pryce, "Dusty" (Dreadbot)
+Ver a ficha dele: [Dustin_Pryce.md](Dustin_Pryce.md). O piloto do Enforcer: vinte e poucos anos, entediado, pés no painel, lendo revista [CAP. 2]. O Enforcer aponta o braço armado para as costas de Azami sempre que ela está numa cabine [CAP. 2]. "O Dusty é um bom menino, faz o que mandam." [CAP. 3] Kroll o comprou num porto no fim de 3022, da liquidação de uma companhia mercenária, e o Júnior o pôs no Enforcer [INVENÇÃO]. Ganha 600 por mês [INVENÇÃO]. [INVENÇÃO] O Júnior gosta dele como se gosta de um cachorro que obedece, e nunca leu a ficha da milícia que guarda no cofre.
 
-### 13.6 Os dois rapazes de Kentares
-Os pilotos do Wolverine e do Shadow Hawk, "que eu comprei de uma companhia mercenária falida em Kentares" [CAP. 2]. Nomes e caráter **[a definir]** [ficha de Azami]. Ressentem-se de que a prisioneira pilote melhor do que os dois juntos [ficha de Azami].
+### 13.6 Joel Rourke (Bezerker) e Morris Hawke (Mohawke)
+Ver as fichas: [Joel_Rourke.md](Joel_Rourke.md) e [Morris_Hawke.md](Morris_Hawke.md). Os pilotos do Wolverine e do Shadow Hawk, "que eu comprei de uma companhia mercenária falida em Kentares" [CAP. 2], com os 'Mechs, no lote da Calder Security, em 3025 [CAP. 3; INVENÇÃO quanto ao nome da firma]. Rourke é de Kentares IV; Hawke é de Sonnia e estava em Mirach quando a Calder comprou o contrato dele [INVENÇÃO]. Rourke deve 42.000 C-bills pelo conserto do Wolverine e ganha 600 por mês [CAP. 4]; Hawke cumpre um contrato de servidão que vence no fim de 3027 [INVENÇÃO]. Os papéis dos três estão no cofre [CAP. 4].
 
 ### 13.7 Azami Matsuda
 Ver a ficha dela. "A japonesinha." Comprada por quarenta mil C-bills e um caminhão de cigarros; quase quebrou o braço dele; mora numa cela; usa o roxo que ele escolheu; pilota o Griffin; pôs o Centurion na *Mako* [CAP. 2; ficha de Azami].

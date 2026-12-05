@@ -16,7 +16,7 @@
 
 | Campo | Dado |
 |---|---|
-| Nome | **Azami Matsuda** [JOGADOR]. À maneira do Combine, sobrenome primeiro: Matsuda Azami. Mechwarrior Callsign: Shockwaive |
+| Nome | **Azami Matsuda** [JOGADOR]. À maneira do Combine, sobrenome primeiro: Matsuda Azami. Mechwarrior Callsign: Shockwave |
 | Escrita | 松田 薊 [INVENÇÃO]. *Matsuda* quer dizer "campo de pinheiros". *Azami* é o cardo, a flor roxa que se defende com espinhos. Ela nunca comenta o próprio nome. |
 | Como a chamam | "Matsuda", os soldados e os oficiais dos Tubarões [CAP. 2]. "A japonesinha", o Júnior [CAP. 2]. "Flor do deserto", Alana, quando chega com comida [CAP. 2]. Na academia, "Matsuda" na frente e "a de Ashio" pelas costas [INVENÇÃO]. |
 | Nascimento | **2999**, em Ashio, sede da Prefeitura de Ashio, Distrito Militar de Dieron, Combine Draconis [CÂNONE quanto ao planeta e à prefeitura; CAP. 2 quanto à origem]. O ano sai da cronologia do Capítulo 2: tinha 17 anos quando a ISF levou os pais e entrou em Sun Zhang nove anos antes de 3026. Dia e mês **[a definir]**; precisam cair depois de março, para que tenha 26 anos em Waycross. |

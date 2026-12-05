@@ -2,7 +2,7 @@
 
 *MechWarrior. Formada em Sun Zhang, desertora do Combine, ex-mercenária da Companhia Halloway, prisioneira dos Tubarões.*
 
-*"A japonesinha", para o Júnior. "Flor do deserto", para Alana. "Matsuda", para todo o resto.*
+*"A japonesinha", para o Júnior. "Flor do deserto", para Alana. "Matsuda", para todo o resto, André prefere á chamar de Shockwave.*
 
 ![Azami Matsuda](imagens/Azami_Matsuda.png)
 

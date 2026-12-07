@@ -1,4 +1,4 @@
-# FICHA TÉCNICA: ISS THARA
+# FICHA TÉCNICA: THARA
 
 *DropShip da classe Union Mk II. Lançada em Galax em 2746 como Constancy, para a Força de Defesa da Liga Estelar. Na AFFS desde a Primeira Guerra de Sucessão, com o nome de Resolute. Tomada por André Silverseal em Waycross, em 1º de abril de 3026. É a primeira base de operações dele.*
 
@@ -18,8 +18,7 @@
 
 | Campo | Dado |
 |---|---|
-| Nome | **ISS Thara** [JOGADOR]. Até as 19:52 de 02/04/3026, a nave "ainda não tem nome" em cena [CAP. 6]. |
-| Prefixo | **ISS** [JOGADOR]. O significado fica **[a definir]**; o registro novo sai em Cartago (ver 17). |
+| Nome | ** Thara** [JOGADOR]. Até as 19:52 de 02/04/3026, a nave "ainda não tem nome" em cena [CAP. 6]. |
 | Nomes anteriores | **Constancy**, na Força de Defesa da Liga Estelar, de 2746 a cerca de 2786 [INVENÇÃO]. **Resolute**, nas AFFS, de cerca de 2786 a 1º/04/3026 [CAP. 4; INVENÇÃO quanto à data da troca]. |
 | Classe | **Union Mk II** [JOGADOR], derivada da Union [CÂNONE quanto à Union] |
 | Tipo | DropShip esferoide de transporte de companhia e de comando, para longa permanência longe de porto [INVENÇÃO sobre o pedido do JOGADOR] |
@@ -758,7 +757,6 @@ A massa de 4.800 t e as dimensões; o motor V300; combustível, blindagem, integ
 O corte de Union que o jogador mandou é arte oficial de BattleTech, de terceiros. O repositório é público, então a imagem não foi copiada para ele; a seção 4.3 e a nota do alto descrevem o que ela mostra.
 
 ### Pendências
-- O significado do prefixo ISS.
 - A pintura e o nome que a nave vai usar nos papéis de Cartago.
 - O inventário de Alana: comida, peças, munição, medicamentos.
 - O preço do hidrogênio e as taxas de porto, que o projeto ainda não fixou.

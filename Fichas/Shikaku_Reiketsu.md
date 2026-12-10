@@ -4,6 +4,11 @@
 
 *"La japonesa", em San Isidro. "A sombra do don", para a guardia rural. "Reiketsu-san", para Matías quando ele está de bom humor. "Shinigami", no canal de uma lança que não existe mais.*
 
+| Hoje, em Cartago | Antes, no Otomo |
+|---|---|
+| ![Shikaku Reiketsu](imagens/Shikaku_Reiketsu.png) | ![Shikaku Reiketsu no Otomo](imagens/Shikaku_Reiketsu_Otomo.png) |
+| A guarda-costas de Matías, de vestido preto [imagem] | A MechWarrior do Otomo, antes de 3024 [imagem] |
+
 > Legenda das categorias: **[CÂNONE]** conferido no Sarna.net ou nos documentos do projeto (fontes no fim) · **[JOGADOR]** definido pelo jogador · **[CAP. 2]** a **[CAP. 8]** estabelecido na narração dos capítulos · **[INVENÇÃO]** criado nesta ficha, e por isso vetável · **[NÃO VERIFICADO]** dado canônico que não consegui confirmar · **[a definir]** fica para o jogador ou para a narrativa.
 >
 > **Alcance:** até as 06:18 de 4 de maio de 3026, quando a *Thara* pousa na pista do Ortega [CAP. 8].
@@ -67,7 +72,12 @@
 | **RP-05 Arsenal Imperial de Luthien Tipo 85 "Taka"** | Rifle de precisão da DCMS, de ferrolho, com luneta de 4 a 12×. Fica na Hacienda e sai quando Matías vai a algum lugar aberto. |
 | **O *daishō* de Sun Zhang** | O par de espadas que todo formando recebe [CÂNONE quanto ao costume]. Guardado numa caixa de laca preta, no quarto. Nunca saiu da caixa em Cartago. |
 
-### 2.4 Como se move [INVENÇÃO]
+### 2.4 As imagens [imagem; leitura INVENÇÃO]
+- **Hoje:** o vestido preto sem mangas, de gola alta e cruzado de quimono, com um damasco escuro quase invisível no tecido; o *obi* largo com os dois punhos de lâmina, de empunhadura trançada em losangos, um de cada lado; a fenda na perna direita com o coldre da Kitsune de supressor e os carregadores; o short preto por baixo; as mãos cruzadas na frente do corpo; a mecha sobre o olho; os olhos cor de mel. Ao fundo, um galpão industrial de passarelas e luz fria.
+- **Antes, no Otomo:** o uniforme de campo do Otomo, todo preto, de gola alta, com placas de proteção nos ombros, nos antebraços e nas coxas, arreios e fivelas cruzados no peito e na cintura, luvas pretas e o dragão do Combine no ombro. Ao fundo, um hangar com um estandarte negro de dragão branco e um 'Mech pesado e escuro com o mesmo dragão. É roupa de hangar e de desfile, sem motor nenhum: na cabine, ela usava colete de refrigeração, como todo MechWarrior [CÂNONE quanto ao colete]. O 'Mech da imagem não foi identificado e continua **[a definir]**.
+- **O cabelo** é o mesmo nas duas: curto, no queixo, com a mecha sobre o olho. Não mudou em cinco anos.
+
+### 2.5 Como se move [INVENÇÃO]
 - Sem barulho. As tábuas da casa grande não rangem debaixo dela.
 - Fica de pé com as mãos cruzadas na frente do corpo, perto da faixa, onde estão as facas.
 - Senta-se de joelhos, à japonesa, mesmo em cadeira; quando senta em cadeira, não encosta.
@@ -440,6 +450,11 @@ O nome Shikaku Reiketsu e os significados; o indicativo Shinigami; japonesa, nas
 
 ### INVENÇÃO desta ficha (vetável)
 A escrita 刺客; a data de nascimento; altura e peso; os detalhes do rosto, a mecha, a cicatriz da clavícula, o *kamon* e onde está; os detalhes do vestido, das botas e do *obi*; a Kitsune, o Taka, o *daishō* guardado; a lenda da ISF com os dois agentes mortos e o cofre; os boatos de San Isidro; o que Matías sabe; a Operação *Kagerō*, *Tsuru*, a agente de Robinson, os relatórios em cotações de café e o ponto morto da catedral; a doutrina, o juramento da lâmina e o sangue do clã; o juramento a Shiro Kurita; o Reiketsu de Minoru; Sōma, Yukino, Jin e Chiyo; o duelo com o irmão; Sun Zhang a partir de 3016, a turma de 3020, o primeiro lugar e a lembrança de Azami; os prisioneiros dos Cadres; o posto de Chu-i; as noites emprestadas à ISF; o teste de Matías; as reuniões com a Alfa; a palavra 主君 e a folha queimada; a avaliação por área; as posses; os exemplos de fala; o capão de árvores no dia 4 de maio.
+
+### Imagens
+- `imagens/Shikaku_Reiketsu.png`: Shikaku hoje, em Cartago [JOGADOR].
+- `imagens/Shikaku_Reiketsu_Otomo.png`: Shikaku como MechWarrior do Otomo, antes da deserção encenada de 3024 [JOGADOR].
+- O uniforme de placas da segunda imagem é lido como uniforme de campo, sem motor, porque o projeto não tem armadura de combate motorizada em 3026 [módulo de BattleTech].
 
 ### Divergências e leituras adotadas
 - **"Takeshi Kurita."** O Coordenador em 3026 é **Takashi Kurita** [CÂNONE]. A ficha usa Takashi.

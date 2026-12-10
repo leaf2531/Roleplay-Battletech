@@ -4,6 +4,11 @@
 
 *"Don Matías", para San Isidro inteira. "Primo", para o Júnior. "Mijo", para o pai, que ainda o chama assim. "Ortega-dono", para Shikaku. "O homem do café", para quem compra armas e não deve saber o nome.*
 
+| Don Matías, o fazendeiro | Matías Ortega, o patrão |
+|---|---|
+| ![Don Matías, o fazendeiro](imagens/Matias_Ortega_fazendeiro.png) | ![Matías Ortega, o patrão, com Shikaku](imagens/Matias_Ortega_patrao.png) |
+| Para o mundo: o dono da cooperativa, de chapéu e roupa de campo [JOGADOR; imagem] | Para quem já sabe: em casa, nos negócios e diante do cartel, de terno branco, com Shikaku ao lado [JOGADOR; imagem] |
+
 > Legenda das categorias: **[CÂNONE]** conferido no Sarna.net ou nos documentos do projeto (fontes no fim) · **[JOGADOR]** definido pelo jogador · **[CAP. 6]** e **[CAP. 8]** estabelecido na narração dos capítulos · **[INVENÇÃO]** criado nesta ficha, e por isso vetável · **[ESTIMATIVA]** número calculado onde o texto não diz · **[NÃO VERIFICADO]** dado canônico que não consegui confirmar · **[a definir]** fica para o jogador ou para a narrativa.
 >
 > **Alcance:** até as 06:18 de 4 de maio de 3026, quando a *Thara* pousa na pista do Ortega e André desce a rampa com a maleta dos dez cadernos [CAP. 8].
@@ -38,18 +43,36 @@
 Magro, de chapéu de abas largas e casaco de couro gasto, de botas sujas de barro até o tornozelo, encostado de braços cruzados na porta do motorista de um caminhão velho, verde-escuro, de pintura descascada nos para-lamas e um farol quebrado, com o motor ligado soltando fumaça azulada. Não se mexe quando a rampa toca o chão. Olha para a nave, para o sol dos Davion no casco e para o homem no alto da rampa com a maleta na mão [CAP. 8].
 
 ### 2.2 Corpo e rosto [INVENÇÃO]
-- **Porte:** 1,78 m, uns 70 kg, magro de trabalho e não de fome. Ombros retos, postura de quem nunca se encosta numa parede se não quiser.
-- **Rosto:** comprido, de maçãs altas, pele morena curtida de sol de altitude, com rugas fundas nos cantos dos olhos, de tanto apertá-los contra a luz branca do sol de Cartago.
-- **Bigode:** preto e grisalho, aparado curto e reto, todo dia, com uma tesoura pequena que ele carrega no bolso do colete.
-- **Cabelo:** preto, cortado curto, grisalho nas têmporas. Por baixo do chapéu, sempre penteado.
+- **Porte:** 1,78 m, uns 72 kg, magro de cintura e largo de ombros, de trabalho e não de academia [CAP. 8 quanto a "magro"; imagem quanto aos ombros]. O terno branco o deixa maior do que é. Postura de quem nunca se encosta numa parede se não quiser, e se encosta no caminhão quando quer parecer à vontade.
+- **Rosto:** comprido, de maçãs altas e queixo forte, pele morena e escura, curtida de sol de altitude, com rugas fundas nos cantos dos olhos, de tanto apertá-los contra a luz branca do sol de Cartago. Sobrancelhas grossas, com uma ruga funda entre elas [imagem].
+- **Bigode:** preto, grosso, de pontas longas que descem pelos cantos da boca, com uma mosca grisalha no queixo [imagem]. Aparado todo dia, com uma tesoura pequena que ele carrega no bolso.
+- **Cabelo:** castanho-escuro, quase preto, penteado para trás, com uma mecha grisalha larga na têmpora direita e grisalho em volta das orelhas [imagem]. Por baixo do chapéu, sempre penteado.
 - **Olhos:** castanho-escuros, quentes. Sorriem antes da boca. Quando ele está decidindo uma coisa ruim, continuam sorrindo, e é isso que assusta quem já viu.
 - **Mãos:** de lavrador, grossas, de unhas curtas e limpas. Uma cicatriz atravessa a palma esquerda, de um facão, aos catorze anos. Aliança de prata lisa.
 - **Óculos de leitura**, no bolso da camisa, que ele põe para ler contratos e tira para olhar as pessoas.
 
-### 2.3 Roupa
-- **No campo, e no dia 4 de maio:** chapéu de feltro marrom de abas largas, manchado de suor; casaco comprido de couro marrom, gasto nos cotovelos; por baixo, uma camisa branca de algodão abotoada até o colarinho, sem gravata, sempre limpa, mesmo quando as botas não estão; calça escura de lã; cinto de couro velho; botas de montaria [CAP. 8 quanto ao chapéu, ao casaco e às botas; INVENÇÃO quanto ao resto].
-- **Na capital e diante do Conde:** terno escuro de corte simples, de alfaiate do Turrialba, nunca da capital; a mesma camisa branca; o mesmo chapéu na mão.
-- **Nunca:** ouro, perfume, relógio caro, arma à vista. O contrário do primo, que usa terno prateado e diamante na boca [ficha do Júnior].
+### 2.3 As duas peles [JOGADOR; imagem]
+Matías tem duas roupas, e cada uma é uma pessoa.
+
+**Don Matías, o fazendeiro.** Em público, na vila, diante do Conde, da milícia, do padre e de quem não sabe, e no dia 4 de maio:
+- chapéu de feltro marrom de abas largas, manchado de suor;
+- casaco comprido de couro marrom, gasto e manchado de barro;
+- camisa branca de algodão, aberta no colarinho, sempre limpa, mesmo quando as botas não estão;
+- calça escura, cinto de couro marrom de fivela simples, botas de montaria sujas de barro até o tornozelo;
+- encostado no caminhão velho, verde-escuro, de pintura descascada e farol quebrado, de braços cruzados [CAP. 8; imagem];
+- nada de ouro, nada de relógio à vista, nenhuma arma.
+
+**Matías Ortega, o patrão.** Na Hacienda Marisol, nos negócios com o cartel e diante de quem já sabe quem ele é:
+- terno de linho branco-creme, de corte largo, feito sob medida;
+- camisa preta, aberta no peito, sem gravata, e lenço preto no bolso do paletó;
+- corrente grossa de ouro no pescoço e relógio de ouro no pulso;
+- cinto de couro marrom com uma fivela de latão trabalhada, com um brasão em relevo;
+- sem chapéu, o cabelo penteado para trás;
+- de braços cruzados, e **Shikaku sempre ao lado**, meio passo atrás, à direita dele [imagem].
+
+**A regra** [INVENÇÃO]: o chapéu é para quem precisa acreditar; o terno branco, para quem já sabe. É a mesma vaidade do primo, com outra cor e outra disciplina: o Júnior usa prata para ser visto por todos [ficha do Júnior]; Matías usa branco para ser visto por poucos. Quem o viu de terno branco sem dever ter visto não contou a ninguém.
+
+**No dia 4 de maio** [INVENÇÃO sobre o CAP. 8], foi receber André de chapéu, embora André saiba quem ele é. Quer ver primeiro qual dos dois o rapaz vai tratar como o verdadeiro.
 
 ### 2.4 Como se move [INVENÇÃO]
 - Devagar, sempre. Não corre, não se apressa, não estala os dedos.
@@ -209,7 +232,7 @@ Em 3012, dois homens dos Moretti, a família que distribui a Ember em Cartago [f
 Matías é um homem paciente que decidiu, aos 21 anos, que a honestidade do pai era um luxo de quem não tem nada a perder. Não se acha mau. Acha-se responsável: por seiscentas famílias, por uma cidade, por um nome. Mata quando a conta manda e dorme bem.
 
 ### 7.2 Gus e Lalo [JOGADOR quanto à mistura; INVENÇÃO quanto à aplicação]
-- **A fachada (Gus):** gentil, educado, sóbrio, impecável. Nunca levanta a voz. Nunca bebe, nunca fuma, nunca usa o que o primo vende. Cuida da imagem como cuida do café: todos os dias, com as próprias mãos. Separa as vidas em gavetas que não se tocam. Quando alguém o humilha, sorri, agradece e espera anos.
+- **A fachada (Gus):** gentil, educado, sóbrio, impecável. Nunca levanta a voz. Nunca bebe, nunca fuma, nunca usa o que o primo vende. Cuida da imagem como cuida do café: todos os dias, com as próprias mãos. Separa as vidas em gavetas que não se tocam. Quando alguém o humilha, sorri, agradece e espera anos. A fachada tem roupa: o chapéu e o casaco de couro. A verdade também: o terno branco (ver 2.3).
 - **O jogo (Lalo):** carisma de verdade, não de teatro. Ri fácil, conta histórias, lembra o nome do filho de cada sitiante e a doença da mãe de cada peão. É curioso: quer ver de perto, quer perguntar, quer entender como as coisas funcionam por dentro, inclusive as pessoas. Gosta do perigo quando ele próprio escolhe o perigo, e por isso foi sozinho, num caminhão velho, receber o homem que tomou duas Unions.
 - **O que é só dele:** a terra. A fé, que é sincera e não o impede de nada. A tia Marisol, que ele amou sem conhecer direito e cuja memória ele usa como bandeira.
 
@@ -324,6 +347,10 @@ Sabe pelo primo que ela existe, que custou quarenta mil e um caminhão de cigarr
 
 ## 11. San Isidro e a Hacienda Marisol
 
+![San Isidro e a pista do Ortega](imagens/San_Isidro.png)
+
+*San Isidro, com a praça e a grande árvore, a igreja, o sobrado da cooperativa, o beneficio e os pátios de café, a cana, o gado, o rio, o lago e, no alto, a pista do Ortega com a* Thara *pousada [imagem].*
+
 ### 11.1 Onde fica
 - **Planeta:** Cartago XIII, o décimo terceiro planeta de uma estrela F3V, sem luas. Gravidade de 1,25 G e atmosfera respirável. Setenta por cento de água, cinco continentes de selva tropical. A capital é Cartago, no continente de mesmo nome. O planeta é governado pelo Conde de Cartago e tem um HPG Classe B. A guarnição de 3025 é a Milícia da Marca Draconis de Clovis [CÂNONE].
 - **Vizinhos:** Kentares, a 10,1 anos-luz; Waycross, a 12,7; Elbar, a 13,3 [CÂNONE]. É exatamente o centro da rede de transportadores do primo.
@@ -361,13 +388,13 @@ Seis mil e oitocentas pessoas na vila e umas nove mil nos sítios em volta. Casa
 
 | Lugar | O quê |
 |---|---|
-| **A praça** | Quadrada, de árvores grandes e bancos de ferro, com coreto. É o centro de tudo. |
+| **A praça** | Redonda, de chão de pedra, com uma árvore enorme no meio, cercada por um banco circular, e a igreja e o sobrado da cooperativa em volta [imagem]. É o centro de tudo. |
 | **A igreja de San Isidro Labrador** | Branca, de torre de sino, o padroeiro dos lavradores na fachada. Matías senta no terceiro banco, nunca no primeiro: "o primeiro é do padre e das viúvas". |
-| **A sede da cooperativa** | Um sobrado na praça, com o escritório, a sala do conselho e o balcão dos sócios |
+| **A sede da cooperativa** | Um sobrado de dois andares na praça, com varanda corrida no segundo [imagem], o escritório, a sala do conselho e o balcão dos sócios |
 | **A caixa de crédito** | No térreo da sede, com cofre de verdade |
 | **A escola** | Escuela Rosa Solano, com o nome da mãe de Matías, dirigida por Elena. Quatrocentos alunos. |
 | **O posto de saúde** | Uma médica, duas enfermeiras, seis leitos |
-| **O beneficio** | O engenho de café, com os pátios de secagem, onde o café é lavado, secado ao sol e descascado. Cheiro de café o ano inteiro. |
+| **O beneficio** | O engenho de café, com a roda-d'água, a chaminé e os pátios de secagem cercados de madeira, onde o café vermelho seca ao sol e é descascado [imagem]. Cheiro de café o ano inteiro. |
 | **O trapiche** | A moenda de cana e a destilaria de guaro |
 | **A subasta** | O curral de leilão de gado, toda quinta-feira |
 | **A pulpería da cooperativa** | Armazém de secos e molhados |
@@ -449,7 +476,8 @@ A oito quilômetros da pista, perto do rio Claro, a cooperativa tem uma planta q
 ---
 
 ## 14. Orientação ao narrador
-- **O oposto do Júnior:** calmo onde o primo é ruidoso, sóbrio onde o primo é bêbado, simples onde o primo é brilhante. E mais perigoso.
+- **O oposto do Júnior:** calmo onde o primo é ruidoso, sóbrio onde o primo é bêbado. Em público, simples onde o primo é brilhante; em casa, de terno branco e ouro, mas só para quem já sabe. E mais perigoso.
+- **As duas peles:** de chapéu e roupa de campo para quem precisa acreditar no fazendeiro; de terno branco, com Shikaku ao lado, na Hacienda, no negócio e diante do cartel. Escolha a pele pela cena.
 - **A fachada não é mentira inteira.** Ele gosta mesmo da vila, do café, do padre e dos sitiantes. Por isso é crível.
 - **O perigo se mostra pouco:** um silêncio a mais, uma pergunta sobre a família, um sorriso que fica quando devia sair.
 - **Lalo no Gus:** curiosidade, humor, gosto pelo risco que ele escolhe. Nunca histeria.
@@ -473,10 +501,11 @@ A oito quilômetros da pista, perto do rio Claro, a cooperativa tem uma planta q
 ---
 
 ## 16. Prompts de aparência
+As imagens do jogador, no topo da ficha e na seção 11, são a referência. Os prompts ficam para gerar variações.
 
 ### 16.1 Matías Ortega
 ```
-Cinematic realistic portrait of a lean Latino rancher in his late forties standing on a red-dirt airstrip at dawn. Weathered sun-darkened skin, long face with high cheekbones, deep crow's feet, neatly trimmed short salt-and-pepper moustache, short black hair greying at the temples, warm dark brown eyes with a calm, unreadable patience. He wears a sweat-stained wide-brimmed brown felt hat, a long worn brown leather coat over a crisp white cotton shirt buttoned to the collar with no tie, dark wool trousers, an old leather belt, and riding boots caked with red mud up to the ankle. Arms crossed, leaning against the driver's door of an old dark-green pickup truck with peeling paint on the fenders and one broken headlight, engine running with thin blue exhaust. Behind him: green highland pastures, wooden fences, a large corrugated-metal hangar, a water tower on four iron legs, an orange windsock, misty blue mountains. Crisp white morning sunlight, slightly retro-futuristic 31st-century frontier colony, film still, 35mm, shallow depth of field, muted earthy palette.
+Cinematic realistic portrait of a lean Latino rancher in his late forties standing on a red-dirt airstrip at dawn. Weathered sun-darkened skin, long face with high cheekbones, deep crow's feet, thick dark eyebrows, a thick black moustache with long ends drooping past the corners of the mouth and a small grey chin tuft, dark brown hair slicked back with a wide grey streak at the right temple, warm dark brown eyes with a calm, unreadable patience. He wears a sweat-stained wide-brimmed brown felt hat, a long worn brown leather coat over a crisp white cotton shirt open at the collar, dark wool trousers, an old leather belt, and riding boots caked with red mud up to the ankle. Arms crossed, leaning against the driver's door of an old dark-green pickup truck with peeling paint on the fenders and one broken headlight, engine running with thin blue exhaust. Behind him: green highland pastures, wooden fences, a large corrugated-metal hangar, a water tower on four iron legs, an orange windsock, misty blue mountains. Crisp white morning sunlight, slightly retro-futuristic 31st-century frontier colony, film still, 35mm, shallow depth of field, muted earthy palette.
 ```
 
 ### 16.2 San Isidro e a pista do Ortega
@@ -519,7 +548,14 @@ O oposto do Júnior: racional, sóbrio, reservado e muito mais perigoso; dono de
 ### INVENÇÃO desta ficha (vetável)
 O sobrenome Solano; data de nascimento e idade; Aurelio como o "velho Ortega"; Rosa Solano, Elena, Sofía e Tomás; as línguas; o rosto, o bigode, a cicatriz, a roupa por baixo do casaco; a infância do Júnior no planalto; 2998 na estrada; a ferrugem de 3002; o afogamento de 3003; a fundação da cooperativa em 3004; o nome da Hacienda Marisol; Vandermeer apresentado por Matías; os Moretti em 3012; a contratação de Shikaku em 3024; a data e o lugar da reunião com a Alfa; o meio da carta do Júnior e a última frase; os mecanismos e o volume da lavagem; a comissão e as regras da corretagem; os contatos com nome (Barrantes, Quesada, Pacheco, Araya, padre Lisandro, Rojas, Mena); o patrimônio; a cooperativa, a vila, a festa de 15 de maio, a guardia, a casa grande, os detalhes escondidos da pista, a planta de adubo e o hidrogênio; os exemplos de fala; os ganchos; Shikaku no capão de árvores.
 
+### Imagens
+- `imagens/Matias_Ortega_fazendeiro.png`: Don Matías, o fazendeiro, de chapéu, ao lado do caminhão, na pista do Ortega [JOGADOR].
+- `imagens/Matias_Ortega_patrao.png`: Matías Ortega, o patrão, de terno branco, com Shikaku [JOGADOR].
+- `imagens/San_Isidro.png`: San Isidro, a pista do Ortega e a *Thara* pousada [JOGADOR].
+
 ### Divergências e leituras adotadas
+- **A placa da imagem de San Isidro** diz "Cooperativa Agrícola São Jorge", em português. A ficha chama a cooperativa de San Isidro e, pela regra de nomes, o nome seria em espanhol. **Leitura adotada:** a placa é detalhe da imagem, e o nome continua San Isidro. **[a definir pelo jogador]** se prefere San Jorge.
+- **"Magro"** [CAP. 8] e os ombros largos da imagem de terno: magro de cintura, largo de ombros.
 - **"O velho Ortega"** [CAP. 8]. **Leitura adotada:** é Aurelio, o pai de Matías. Se o jogador preferir que seja o próprio Matías, a seção 9.2 muda e o resto fica.
 - **"Alfa" ou "Alpha".** Os registros dos capítulos e o título do Capítulo 8 dizem "Alfa"; a ficha segue os capítulos.
 - **A lua de Cartago.** No Capítulo 8, "a lua menor estava pendurada à direita". O cânone diz que Cartago XIII não tem luas. **Sugestão:** trocar por outro planeta do sistema, visto como um disco pequeno.

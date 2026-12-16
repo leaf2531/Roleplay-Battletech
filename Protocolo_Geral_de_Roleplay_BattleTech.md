@@ -516,6 +516,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Fichas/Ivan_Figueiredo.md:** o criador de André, diretor do Projeto Deimos.
 - **Mundo/Estado_do_Universo_Marco_3026.md:** quem governa, tratados, Casas, ComStar, mercenários, o calendário canônico de 3026 a 3030, os segredos do narrador e o registro das divergências.
 - **Mundo/Mapa_Regiao_Schedar.md:** a vizinhança de Schedar, as distâncias e as rotas.
+- **Mundo/Mapa_Regiao_Terra_Robinson.md:** a região de Terra a Robinson, com as zonas de influência das Grandes Casas (marcas, PDZs, distritos, prefeituras, comunalidades e províncias), as capitais e as coordenadas de março de 3026.
 - **Mundo/Viagem_e_Logistica_Espacial_3026.md:** saltos, recargas, tempos de viagem, custos e comunicações.
 - **Mundo/Regras_de_Combate.md:** armas, calor, dano, neuro-capacete, combate pessoal e o registro técnico.
 - **Mundo/Economia_3026.md:** moedas, câmbio, salários, preços e contratos.

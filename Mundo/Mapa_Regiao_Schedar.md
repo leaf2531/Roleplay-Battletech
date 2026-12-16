@@ -137,4 +137,4 @@ Total: cerca de **31 dias**, se a mesma JumpShip fizer os dois saltos. Trocar de
 
 ### Pendências
 - Mapa de superfície de Schedar II, se o jogador quiser.
-- Conferir os quatro donos que faltam.
+- Os donos que faltavam foram conferidos no SUCKit: Elbar, Edwards, Logandale e Mesartim são da Federação em 3025, e New Florence é mundo sem registro. Ver `Mapa_Regiao_Terra_Robinson.md`, que também traz a região inteira em volta.

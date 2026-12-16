@@ -114,7 +114,7 @@ Documentos ligados: `Politica_Leis_e_Nobreza_3026.md` (governo, nobreza e tabule
 | **Kell Hounds** | Ligados à Comunidade de Lyran; Morgan Kell está no exílio. | [CÂNONE] |
 | **Waco Rangers** | Rivais mortais dos Dragoons desde 3008. | [CÂNONE] |
 | **Snord's Irregulars** | Enviados a Zaniah em 3025, pela Comunidade de Lyran. | [CÂNONE] |
-| **Gray Death Legion** | Grayson Death Carlyle, nascido em 3004, já comanda a unidade em 3028, quando ela encontra o Núcleo de Memória em Helm. A situação dela em março de 3026 fica [NÃO VERIFICADO]. | [CÂNONE] |
+| **Gray Death Legion** | Grayson Death Carlyle, nascido em 3004. No cânone, a unidade luta em Verthandi de outubro de 3025 a agosto de 3026, trabalha para a Free Worlds League a partir do fim de 3026 e encontra o Núcleo de Memória em Helm em 3028. **No roleplay, em março de 3026 ela está em Olancha, sob contrato da Alfa** (ver `Arco_da_Alfa_Olancha.md`). | [CÂNONE; RETCON] |
 
 O mercado, os contratos e os salários estão em `Economia_3026.md`, seções 4.3 e 8.
 
@@ -222,8 +222,10 @@ Lembrete da ficha de André: ninguém no Projeto Deimos sabe que os Clãs existe
 ### NÃO VERIFICADO
 - Operação GALAHAD de 3026.
 - Detalhes da Batalha de St. Ives de 3026.
-- Situação da Gray Death Legion em março de 3026.
 - Governantes da Periferia em 3026.
 
 ### Divergências do cânone causadas pelo roleplay
-*Nenhuma até agora.*
+- **Gray Death Legion** [RETCON do jogador]: em agosto de 3025, em Galatea, a Legion aceita o contrato da Alfa, em Olancha, no lugar da campanha de Verthandi. Fica até agosto de 3026, volta a Galatea e retoma o cânone no fim de 3026, com o contrato da Free Worlds League; Sirius V e Helm (março e abril de 3028) seguem nas datas canônicas. Sem a Legion, o destino de Verthandi e a independência de 23/08/3026 ficam **[a definir pelo jogador]**. Fonte da linha canônica: https://cfw.sarna.net/wiki/Trellwan_Lancers . Ver `Arco_da_Alfa_Olancha.md`.
+- **Memory Core de Cartago** (CAP. 10): a biblioteca de campo CF-317-2744 não existe no cânone. O Núcleo de Memória de Helm continua canônico em 3028 [JOGADOR].
+- **DropShips Colossus e Behemoth** [RETCON do jogador]: de 50 a 100 por Grande Casa, usadas só em invasões de grande escala.
+- **Invasão kuritana da Draconis March por Faerum** (CAP. 10): plano do Combine para cerca de maio de 3027, que não existe no cânone. Fica como plano até acontecer ou não; Faerum é invenção do jogador.

@@ -157,11 +157,11 @@ Deu-lhe um problema no dia seguinte: um comprador da Periferia que tinha pago co
 
 ### 4.7 A Alfa
 - [CAP. 6] No livro do Júnior, ela é a Alfa: uma mulher, nobre, com dinheiro e necessidade de armas, muitas. Escreve num inglês de escola cara e paga adiantado o frete, nunca a mercadoria. O Júnior nunca viu o rosto dela nem ouviu a voz. A mercadoria dela era o Centurion do lote 41, vendido por Cipher.
-- [JOGADOR] É nobre independente de um sistema na fronteira entre a Federação e o Combine, e é ambiciosa. Matías não sabe exatamente o que ela planeja.
+- [JOGADOR] É nobre da Federated Suns: Lady Séverine Vauclair, Countess of Olancha, em guerra com o primo, que tomou o mundo industrial do sistema [INVENÇÃO quanto aos nomes]. É ambiciosa. Matías sabe da guerra, mas não dos detalhes. Ver `Mundo/Arco_da_Alfa_Olancha.md`, que substitui a versão anterior (nobre independente de fronteira).
 - [JOGADOR] Quando o Centurion atrasou, ela entrou em contato. Matías lhe explicou o que o Júnior tinha explicado a ele: a máquina estava com um mercenário chamado André Silverseal, e o problema entre Cipher e a Alfa agora era dele [CAP. 6 quanto à frase do Júnior].
 - [JOGADOR] A história de André interessou a ela. Numa reunião, olho no olho, disse que tinha interesse em negociar com André. Ninguém reclama mercadoria ilegal, ela sabe disso melhor do que ninguém; mas pode usar as habilidades de quem a tomou.
 - [INVENÇÃO] A reunião foi na Hacienda Marisol, no fim de abril, depois da carta do Júnior. Shikaku esteve na sala o tempo todo.
-- Nome, mundo, rosto e planos da Alfa: **[a definir]**. Matías sabe o nome e o mundo.
+- Nome e mundo da Alfa: ver `Mundo/Arco_da_Alfa_Olancha.md`. Matías sabe os dois. Rosto: **[a definir]**.
 - Se Matías fala da Alfa no primeiro encontro com André: **[a definir pelo jogador]**.
 
 ### 4.8 A carta do Júnior
@@ -564,7 +564,7 @@ O sobrenome Solano; data de nascimento e idade; Aurelio como o "velho Ortega"; R
 - **Quem cuida dos compradores.** A ficha do Júnior põe Vane à frente dos transportadores e "dos que precisam de alguém que use terno". **Leitura adotada:** Vane cuida dos transportadores e da lavagem por empresas; Matías cuida dos compradores e da lavagem pela terra.
 
 ### Pendências
-- O nome, o mundo, o rosto e os planos da Alfa.
+- O rosto da Alfa (o nome, o mundo e os planos estão em `Mundo/Arco_da_Alfa_Olancha.md`).
 - Se Matías fala da Alfa no primeiro encontro.
 - Como a carta do Júnior chegou a Cartago, se o jogador quiser outro meio.
 - O que Matías vai pedir em troca de tinta, papel e hidrogênio.

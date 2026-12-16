@@ -21,6 +21,7 @@
 | Campo | Dado |
 |---|---|
 | Nome | **Irene Kessler** [JOGADOR] |
+| Indicativo | **Schildmaid** |
 | Nascimento | 14 de agosto de 3002, em Hamburgo, na Europa, em Terra [INVENÇÃO; JOGADOR quanto à idade] |
 | Idade | 24 anos [JOGADOR] |
 | Etnia | Alemã [JOGADOR] |

@@ -17,6 +17,7 @@
 | Designação até os 18 anos | **Projeto Deimos**. Nunca teve nome. |
 | Origem do nome | Escolheu o nome sozinho, depois da fuga, para se registrar. **"André"** veio de Andrew Davion, e ele não sabe dizer por quê. **"Silverseal"** ele não sabe de onde veio. Nenhum dos dois nomes passou por mãos da Damócles, e por isso é impossível rastreá-lo pelo nome. |
 | Nascimento real | 25 de março de 3008, complexo da Damócles em Schedar, Marca Draconis, Federação dos Sóis |
+| Altura e peso | 1.72 metros 92 quilos, pouquissima gordura corporal, sua gordura é armazenada no seu órgão dedicado, massa muscular definida
 | Idade real no início da crônica | 18 anos, completados no dia da fuga |
 | Idade no papel | 23 anos |
 | Identidade no papel | Jovem nobre com mérito no NAIS College of Military Science. Ele montou a identidade inteira depois da fuga; durante os dois anos de preparação, preparou só a estrutura, sem nome. Planeta e casa de origem no papel: **[a definir]** |

@@ -109,6 +109,15 @@ Decisão do jogador, 18/12/2026.
 
 Peso 1,5 t; calor 1; munição a 100 disparos por tonelada, 1.000 C-bills por tonelada; 60.000 C-bills [INVENÇÃO]. Um modo por turno; sem escolha, fica no antimíssil.
 
+**RETCON: o canhão Shuanglian e a postura de escudo.** No cânone, o Ultra AC/5 está extinto na Esfera Interna desde 2915 e só volta em 3035, e o AMS só volta em 3040 [CÂNONE]. No roleplay, a Confederação Capelana fabrica desde 3014 o Shuanglian, uma cópia primitiva do UAC/5 que consegue a cadência dupla com quatro canos rotativos, e o usa num tiro antimíssil manual que protege a formação (decisão do jogador, 18/12/2026). Em 3026, os dois equipam o blindado antiaéreo Tiedun (`Veiculos/Tiedun_TD-2L.md`).
+
+| Regra | Efeito [INVENÇÃO] |
+|---|---|
+| Shuanglian, tiro normal | Como um AC/5 do calibre e do perfil da arma (no Tiedun, 57 mm, perfil rápido); 8 t; munição de AC/5 |
+| Shuanglian, cadência dupla | Gasta dois disparos; uma jogada para acertar; se acertar, um dado: de 1 a 3, um projétil atinge; de 4 a 6, dois. Com 2 ou 3 nos dados da jogada para acertar, o canhão emperra até o fim do combate |
+| Postura de escudo | Declarada no início do turno; os canhões não atacam outros alvos. Cada canhão engaja uma salva de LRM, de SRM ou de foguetes contra o próprio veículo ou contra uma unidade amiga a até 3 hexágonos (90 m) |
+| Postura de escudo, efeito | Tiro normal: gasta um disparo; com 4 a 6 num dado, a salva perde metade dos mísseis que acertariam (arredondado para baixo). Cadência dupla: gasta dois disparos; com 3 a 6, o mesmo efeito; com 1, o canhão emperra. +1 no dado com um operador de radar no posto |
+
 ### 2.5 Calibres e perfis dos autocanhões [RETCON]
 
 Decisão do jogador, 18/12/2026.
@@ -364,6 +373,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).
 - Sistema de defesa de ponto Igel, cópia lyrana primitiva do AMS em serviço desde 2966 (decisão do jogador, 18/12/2026; seção 2.4).
+- Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
 
 ### Pendências
 - Conferir no MUL os 'Mechs que entrarem em cena, um a um, antes de usar.

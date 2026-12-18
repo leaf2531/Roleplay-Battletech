@@ -152,6 +152,12 @@
 *Função e história:* "Strelec" é arqueiro. Apoio de fogo barato para as forças provinciais.
 *Variantes:* **STR-3M-T**, transporte de munição; **STR-3M-S**, com SRM no lugar dos LRM para defesa de cidade.
 
+**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Ceres Metals, Capella · 3017 (SXG-4L em 3008) · 1.180.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 72 km/h em estrada; tripulação de 4; AC/5 de 75 mm (perfil padrão), lançador de foguetes de oito tubos em dois blocos, duas metralhadoras em estações remotas, dois lançadores de fumaça.
+*Aparência:* casco alto e chanfrado sobre quatro unidades de lagarta, uma em cada canto; torre de canhão longo com a caixa de foguetes atrás, à esquerda, e duas estações de metralhadora no teto.
+*Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kit frontal de desminagem; canhão trocável por AC/5 de 50 mm ou por AC/2. Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
+*Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
+
 ---
 ## 4. Tanques leves (até 35 toneladas)
 
@@ -784,7 +790,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
-| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
+| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 

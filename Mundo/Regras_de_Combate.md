@@ -39,16 +39,23 @@ Alcances: curto, médio e longo, em hexágonos e em metros. Custos em C-bills.
 | Laser grande | 8 | 8 | 5 / 10 / 15 | 150 / 300 / 450 | — | 5 t | — | 100.000 | — |
 | PPC | 10 | 10 | 6 / 12 / 18 | 180 / 360 / 540 | 3 hex (90 m) | 7 t | — | 200.000 | — |
 | Autocanhão/2 | ² | 2 | 8 / 16 / 24 | 240 / 480 / 720 | ² | 6 t | 45 | 75.000 | 1.000 |
+| Autocanhão/5 | ² | 5 | 6 / 12 / 18 | 180 / 360 / 540 | ² | 8 t | 20 | 125.000 | 4.500 |
 | Autocanhão/10 | 3 | 10 | 5 / 10 / 15 | 150 / 300 / 450 | — | 12 t | 10 | 200.000 | 6.000 |
 | Autocanhão/20 | 7 ¹ | 20 ¹ | 3 / 6 / 9 | 90 / 180 / 270 | — | 14 t | 5 | 300.000 | 10.000 |
 | LRM-10 | 4 | 1 por míssil (10) | 7 / 14 / 21 | 210 / 420 / 630 | 6 hex (180 m) | 5 t | 12 | 100.000 | 30.000 |
 | SRM-4 | 3 | 2 por míssil | 3 / 6 / 9 | 90 / 180 / 270 | — | 2 t | 25 | 60.000 | 27.000 |
 | SRM-6 | 4 | 2 por míssil | 3 / 6 / 9 | 90 / 180 / 270 | — | 3 t | 15 | ² | ² |
 | Metralhadora | 0 ¹ | 2 ¹ | ² | ² | — | 0,5 t ¹ | ² | ² | ² |
+| Lançador de foguetes 10 ³ | 3 | 1 por foguete (10) | 5 / 11 / 18 | 150 / 330 / 540 | — | 0,5 t | salva única | 15.000 | — |
+| Lançador de foguetes 15 ³ | 4 | 1 por foguete (15) | 4 / 9 / 15 | 120 / 270 / 450 | — | 1 t | salva única | 30.000 | — |
+| Lançador de foguetes 20 ³ | 5 | 1 por foguete (20) | 3 / 7 / 12 | 90 / 210 / 360 | — | 1,5 t | salva única | 45.000 | — |
 
 Tudo [CÂNONE], exceto:
 - ¹ confirmado só em fonte secundária, que cita o *Technical Readout: 3025*: tratar como provável;
-- ² [NÃO VERIFICADO].
+- ² [NÃO VERIFICADO];
+- ³ números [CÂNONE]; a existência em 3026 é [RETCON] (seção 2.4).
+
+Os autocanhões da tabela estão no perfil padrão. Calibres e perfis rápido e pesado: seção 2.5.
 
 **Mísseis.** O LRM da Esfera Interna é disparado em trajetória balística para ganhar alcance, e por isso perde precisão de perto: abaixo de 180 metros, quase não acerta. [CÂNONE] Nem todos os mísseis de uma salva atingem o alvo, e os que atingem se espalham pelo corpo do 'Mech; o SRM funciona como uma espingarda, devastador de perto. [NÃO VERIFICADO quanto à regra exata]
 
@@ -76,6 +83,66 @@ Tudo [CÂNONE], exceto:
 | SRM Streak | Introduzido em 2647; situação em 3026 | [NÃO VERIFICADO] |
 
 Qualquer um desses itens só aparece como lostech: raríssimo, caríssimo, cobiçado e, quase sempre, sem peças de reposição.
+
+### 2.4 Tecnologia do século XXI e lançadores de foguetes [RETCON]
+
+Decisão do jogador, 18/12/2026.
+
+**O princípio.** O que já era simples e reproduzível no século XXI existe em 3026 e não é lostech: foguetes não guiados, morteiros, granadas, miras térmicas, telêmetros a laser, câmeras de baixa luz, rádios de salto de frequência. A Esfera Interna regrediu na indústria de ponta, não na tecnologia de oficina.
+
+**O limite.** Quando o cânone dá a um equipamento de regra uma data posterior a 3026, a data canônica vale, salvo RETCON registrado nesta seção. Exemplos: a contramedida eletrônica Guardian (extinta em 2845, volta em 3045), a munição perfurante de autocanhão (3059) e o computador de mira (3062) [CÂNONE]. Versões simples do século XXI dessas coisas podem aparecer na narrativa, como um bloqueador de rádio comum ou um projétil de núcleo duro, mas sem efeito de regra: contra a blindagem e a eletrônica de BattleTech, não mudam o resultado.
+
+**RETCON: lançadores de foguetes.** No cânone, o lançador de foguetes moderno surge em 3064, na Marian Hegemony, adaptado dos lançadores portáteis de infantaria como substituto simples e rústico de outras armas, e só se espalha pela Esfera Interna por volta de 3067; a antiga Aliança Terrana já fabricava versões rudimentares [CÂNONE]. No roleplay, o lançador existe em 3026: o foguete não guiado nunca deixou de ser fabricado, era só a arma barata que ficava à sombra dos SRMs e dos LRMs. Pode equipar veículos, 'Mechs e aeronaves. Os números estão na tabela da seção 2.1.
+
+- **Salva única.** O lançador dispara todos os foguetes de uma vez e fica vazio [CÂNONE].
+- **Recarga** [INVENÇÃO]: só fora de combate, por dois homens com um guindaste leve, em cerca de 30 minutos. Uma recarga pesa metade do lançador e custa um quinto do preço dele. Um veículo pode levar recargas como carga.
+- **Precisão.** Os foguetes não têm guiagem e são imprecisos [CÂNONE]. O modificador exato de acerto e o uso da tabela de acertos de salva ficam [NÃO VERIFICADO].
+- **Na narrativa** [INVENÇÃO]: ogivas de fragmentação, contra infantaria, ou altamente explosivas, contra estruturas e fortificações. Nas regras, o dano é o mesmo.
+
+### 2.5 Calibres e perfis dos autocanhões [RETCON]
+
+Decisão do jogador, 18/12/2026.
+
+**O que diz o cânone.** As classes AC/2, AC/5, AC/10 e AC/20 agrupam as armas pela capacidade de dano, não pelo calibre. Os calibres vão de 25 a 203 mm, e cada fabricante combina calibre e cadência do seu jeito; a classe AC/20, por exemplo, inclui o Crusher de 150 mm e o ChemJet Gun de 185 mm [CÂNONE].
+
+**Faixas típicas no roleplay.** Toda arma inventada daqui em diante tem calibre em milímetros, dentro da faixa da sua classe. As armas canônicas mantêm o calibre que o cânone der, mesmo fora da faixa.
+
+| Classe | Faixa típica | Rápido | Padrão | Pesado |
+|---|---|---|---|---|
+| AC/2 | 20 a 50 mm | 20 a 29 mm | 30 a 39 mm | 40 a 50 mm |
+| AC/5 | 50 a 90 mm | 50 a 64 mm | 65 a 79 mm | 80 a 90 mm |
+| AC/10 | 80 a 120 mm | 80 a 94 mm | 95 a 109 mm | 110 a 120 mm |
+| AC/20 | 150 a 203 mm | 150 a 167 mm | 168 a 185 mm | 186 a 203 mm |
+
+O calibre é a referência. O desenho da arma pode deslocar o perfil em um passo: cano longo e carga de propelente alta puxam para o rápido; cano curto puxa para o pesado. Entre 80 e 90 mm, as faixas do AC/5 e do AC/10 se sobrepõem; quem decide a classe é o dano que a arma entrega, ou seja, o cano, o propelente e a cadência.
+
+**Os três perfis.**
+- **Rápido:** projétil menor e mais veloz, trajetória mais plana. Um passo a menos de dano, cerca de 20% mais alcance, mais munição por tonelada.
+- **Padrão:** os números canônicos.
+- **Pesado:** projétil maior e mais lento, com mais explosivo e mais massa. Um passo a mais de dano, cerca de 20% menos alcance, menos munição por tonelada.
+
+Peso, calor, alcance mínimo, preço da arma e preço da tonelada de munição são os mesmos do perfil padrão.
+
+| Classe | Perfil | Dano | Alcance (hex) | Alcance (m) | Tiros por tonelada |
+|---|---|---|---|---|---|
+| AC/2 | Rápido | 2 | 9 / 18 / 27 | 270 / 540 / 810 | 54 |
+| AC/2 | Padrão | 2 | 8 / 16 / 24 | 240 / 480 / 720 | 45 |
+| AC/2 | Pesado | 3 | 6 / 12 / 18 | 180 / 360 / 540 | 36 |
+| AC/5 | Rápido | 4 | 7 / 14 / 21 | 210 / 420 / 630 | 24 |
+| AC/5 | Padrão | 5 | 6 / 12 / 18 | 180 / 360 / 540 | 20 |
+| AC/5 | Pesado | 6 | 5 / 10 / 15 | 150 / 300 / 450 | 16 |
+| AC/10 | Rápido | 9 | 6 / 12 / 18 | 180 / 360 / 540 | 12 |
+| AC/10 | Padrão | 10 | 5 / 10 / 15 | 150 / 300 / 450 | 10 |
+| AC/10 | Pesado | 12 | 4 / 8 / 12 | 120 / 240 / 360 | 8 |
+| AC/20 | Rápido | 18 | 4 / 7 / 10 | 120 / 210 / 300 | 6 |
+| AC/20 | Padrão | 20 | 3 / 6 / 9 | 90 / 180 / 270 | 5 |
+| AC/20 | Pesado | 22 | 3 / 5 / 8 | 90 / 150 / 240 | 4 |
+
+[Perfil padrão: CÂNONE. Rápido e pesado: RETCON.]
+
+**Munição** [INVENÇÃO]: na narrativa e na logística, a munição só serve para armas do mesmo calibre. Um AC/20 de 150 mm não dispara cartuchos de 185 mm, mesmo sendo da mesma classe. As munições especiais disponíveis em 3026, flak e traçante, existem em todos os calibres.
+
+**Alcance da regra.** Vale só para os autocanhões padrão; lasers, PPC, mísseis, metralhadoras e lançadores de foguetes não mudam. Vale para 'Mechs, veículos e aeronaves, daqui para a frente: as fichas antigas recebem calibre e perfil quando entrarem em cena. Exemplo: o canhão de 30 mm do Aegis AEG-3M é um AC/2 de perfil padrão.
 
 ---
 
@@ -263,17 +330,28 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Terceira Guerra de Sucessão como guerra de incursões — https://www.sarna.net/wiki/Third_Succession_War
 - Da habilidade de cânone do projeto: UAC/5 (extinta em 2915, volta em 3035), UAC/10 (Esfera Interna só em 3057), motor XL (sem fábricas desde 2865).
 
+### CÂNONE verificado (18/12/2026)
+- Autocanhão/5: dano 5, alcances 6/12/18, 8 t, 20 tiros por tonelada, 125.000 C-bills, munição a 4.500 — https://cfw.sarna.net/wiki/AC-5
+- Classes de autocanhão agrupadas por dano; calibres de 25 a 203 mm conforme o fabricante; AC/20 Crusher de 150 mm e ChemJet Gun de 185 mm — https://www.sarna.net/wiki/AC-2 e https://www.sarna.net/wiki/Autocannon_20
+- Lançador de foguetes moderno: Marian Hegemony, 3064, a partir dos lançadores portáteis; uso amplo na Esfera Interna por volta de 3067; versões rudimentares da Aliança Terrana — https://www.sarna.net/wiki/Rocket_Launcher
+- Lançador de foguetes 10: salva única, calor 3, 1 por foguete, alcances 5/11/18, 0,5 t, 15.000 C-bills — https://www.sarna.net/wiki/Rocket_Launcher_10
+- Lançador de foguetes 15: calor 4, 1 por foguete, alcances 4/9/15, 1 t, 30.000 C-bills — https://www.sarna.net/wiki/Rocket_Launcher-15
+- Lançador de foguetes 20: salva única, calor 5, 1 por foguete, alcances 3/7/12, 1,5 t, 45.000 C-bills — https://cfw.sarna.net/wiki/Rocket_Launcher_20
+- Guardian ECM extinta em 2845 e reintroduzida em 3045; munição perfurante de autocanhão em 3059; computador de mira da Esfera Interna em 3062 — https://cfw.sarna.net/wiki/Guardian_ECM , https://www.sarna.net/wiki/Armor-Piercing e https://cfw.sarna.net/wiki/Targeting_Module
+
 ### Fonte secundária
 - Calor 7 e dano 20 do AC/20; laser pequeno de 0,5 t; metralhadora sem calor, dano 2, 0,5 t — https://gametechnotes.substack.com/p/battletech-3025-weapon-balance
 
 ### NÃO VERIFICADO
-- Turno de 10 segundos; faixas de peso das classes de 'Mech; calor e alcance mínimo do AC/2; custo do SRM-6 e de sua munição; alcance e munição da metralhadora; dissipadores (1 ponto cada, 10 no motor) e dissipadores duplos; situação do ER PPC e do Streak em 3026; seis ferimentos do piloto; limiares de calor com suporte de vida avariado; impedimento médico ao uso do neuro-capacete.
+- Turno de 10 segundos; faixas de peso das classes de 'Mech; calor e alcance mínimo do AC/2; custo do SRM-6 e de sua munição; alcance e munição da metralhadora; dissipadores (1 ponto cada, 10 no motor) e dissipadores duplos; situação do ER PPC e do Streak em 3026; calor e alcance mínimo do AC/5; modificador de acerto dos lançadores de foguetes e uso da tabela de acertos de salva; seis ferimentos do piloto; limiares de calor com suporte de vida avariado; impedimento médico ao uso do neuro-capacete.
 
 ### INVENÇÃO
 - Tradução do dano em cena, tempos de reparo, doutrina, método de resolução, registro técnico e tudo o que se refere ao corpo de André em combate.
 
 ### RETCON
 - Toda arma de infantaria é balística; armas de energia portáteis não existem no roleplay (decisão do jogador, 23/11/2026).
+- Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
+- Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).
 
 ### Pendências
 - Conferir no MUL os 'Mechs que entrarem em cena, um a um, antes de usar.

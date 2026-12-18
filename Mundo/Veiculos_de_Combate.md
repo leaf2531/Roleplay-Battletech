@@ -229,7 +229,7 @@
 
 ---
 
-## 5. Blindados variados (21)
+## 5. Blindados variados (22)
 
 **BV-01 · SRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell (mesmo chassi do LRM Carrier)
 *Motor e armas* [CÂNONE]: o chassi do LRM Carrier: combustão InterComBust 180, 54 km/h, tripulação de 4; lançadores de SRM e quatro toneladas de munição.
@@ -303,6 +303,7 @@
 *Aparência:* caminhão blindado de seis rodas com a torre antiaérea atrás da cabine.
 *Função:* defesa antiaérea capelana. "Fangkong" significa, simplesmente, defesa aérea.
 *Variantes:* **FK-4L-M**, com quatro metralhadoras pesadas, contra VTOLs.
+*Sucessor nas formações de lagartas:* o Tiedun TD-2L (BV-22), de 3018.
 
 **BV-13 · Yari-Sha YRS-3K** [INVENÇÃO] · caça-tanques · 40 t · rodas · Ōmi Jūkōgyō · 2986 · 700.000 C-bills
 *Armas:* AC/20 em casamata.
@@ -357,6 +358,12 @@
 *Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de um lugar com mira panorâmica e seis lançadores de fumígenos de cada lado.
 *Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
 *Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
+
+**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.150.000 C-bills
+*Armas:* dois canhões Shuanglian de 57 mm, cópias capelãs primitivas do UAC/5 com quatro canos rotativos (RETCON), e dois LRM-5 numa caixa de dez tubos; motor de combustão; 54 km/h; tripulação de 3.
+*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa de mísseis no teto e uma cabeça de sensores entre os canhões.
+*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
+*Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
 
 ---
 ## 6. Artilharia (10)
@@ -796,7 +803,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
-| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
+| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 

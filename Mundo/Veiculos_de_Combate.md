@@ -254,7 +254,7 @@
 *Aparência:* seis rodas, laterais com placas de blindagem aparafusadas, torre central.
 *Função:* infantaria motorizada da FWLM. O hóplon era o escudo do hoplita grego.
 *Variantes:* **HPL-2M-A**, antitanque, com o míssil filoguiado Basilisco montado na torre.
-*Sucessor:* o Hypaspist HYP-3M (BV-21), de 3018, mais pesado e mais blindado, nascido das lições da guerra civil de Marik.
+*Sucessor:* o Aegis AEG-3M (BV-21), de 3018, mais pesado e mais blindado, nascido das lições da guerra civil de Marik.
 
 **BV-07 · Outrider OTR-1D** [INVENÇÃO] · carro de reconhecimento · 10 t · rodas · Achernar Heavy Vehicles · 2970 · 190.000 C-bills
 *Armas:* metralhadora; tripulação de 3.
@@ -340,11 +340,11 @@
 *Função:* "Qianli Yan" é o olho que enxerga mil léguas. Escuta, interfere e engana rádios inimigos. A Confederação apresentou um novo equipamento de guerra eletrônica em 3025 [CÂNONE, ver Estado do Universo]; o roleplay o põe num veículo como este [INVENÇÃO].
 *Variantes:* nenhuma conhecida fora da Confederação.
 
-**BV-21 · Hypaspist HYP-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 760.000 C-bills
-*Armas e carga:* um autocanhão de 30 mm da classe AC/2, na torre, e nenhuma outra arma; leva doze soldados; motor de combustão policarburante de 8 km/L.
-*Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de dois lugares com mira panorâmica e seis lançadores de fumígenos de cada lado.
-*Função:* VCI pesado da FWLM, licenciado à Ceres Metals (HYP-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. O nome é o dos hipaspistas, os escudeiros da guarda de Alexandre.
-*Ficha completa:* `Veiculos/Hypaspist_HYP-3M.md`.
+**BV-21 · Aegis AEG-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 760.000 C-bills
+*Armas e carga:* um autocanhão de 30 mm da classe AC/2, na torre, e nenhuma outra arma; leva nove, um oficial e oito soldados, além do motorista e do atirador; só o oficial tem a tela das câmeras externas; motor de combustão policarburante de 8 km/L.
+*Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de um lugar com mira panorâmica e seis lançadores de fumígenos de cada lado.
+*Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
+*Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
 
 ---
 ## 6. Artilharia (10)
@@ -784,8 +784,8 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
-| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Hypaspist HYP-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
-| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Hypaspist (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
+| **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
+| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 
 ---

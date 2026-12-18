@@ -1,12 +1,12 @@
-# Hypaspist HYP-3M — veículo de combate de infantaria sobre rodas
+# Aegis AEG-3M — veículo de combate de infantaria sobre rodas
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no mordel.net nesta sessão; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Hypaspist é uma invenção do roleplay. A arma, a munição, o motor de combustão e a blindagem são do catálogo canônico de 3026; nada nele é lostech.
+> O Aegis é uma invenção do roleplay. A arma, a munição, o motor de combustão e a blindagem são do catálogo canônico de 3026; nada nele é lostech.
 >
 > Relacionados: `../Veiculos_de_Combate.md` (entrada BV-21 e o Hoplon, BV-06), `../Regras_de_Combate.md`, `../Armas_e_Equipamento_de_Infantaria.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
-![Hypaspist HYP-3M](imagens/Hypaspist_HYP-3M.png)
+![Aegis AEG-3M](imagens/Aegis_AEG-3M.png)
 
 ---
 
@@ -14,17 +14,17 @@
 
 | Campo | Dado | Marca |
 |---|---|---|
-| Nome e designação | Hypaspist HYP-3M | [INVENÇÃO] |
-| Apelidos | *Scudo*, entre os soldados da Liga; *Hippo*, entre os mercenários | [INVENÇÃO] |
+| Nome e designação | Aegis AEG-3M | [INVENÇÃO] |
+| Apelido | *Scudo*, entre os soldados da Liga | [INVENÇÃO] |
 | Tipo | Veículo de combate de infantaria (VCI) sobre rodas, 6×6, com torre | [INVENÇÃO] |
 | Classe de peso no roleplay | Médio (40 t) | [INVENÇÃO] |
 | Fabricante | Oriente Mezzi Corazzati, Oriente (Liga dos Mundos Livres) | [INVENÇÃO] |
-| Licenciado | Ceres Metals (Confederação Capelana), como HYP-3L, desde 3023 | [INVENÇÃO sobre CÂNONE] |
+| Licenciado | Ceres Metals (Confederação Capelana), como AEG-3L, desde 3023 | [INVENÇÃO sobre CÂNONE] |
 | Entrada em produção | 3018 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 4.900 (4.550 da Oriente, 350 da Ceres) | [INVENÇÃO] |
 | Preço de tabela, novo, em 3026 | 760.000 C-bills | [INVENÇÃO] |
-| Tripulação | 3: motorista, atirador e comandante | [INVENÇÃO] |
-| Tropa | 12 soldados equipados | [JOGADOR] |
+| Tripulação | 2: motorista e atirador | [JOGADOR] |
+| Transportados | 9: um oficial e oito soldados equipados. Só o oficial tem acesso à tela das câmeras externas | [JOGADOR] |
 | Armamento | Um autocanhão de 30 mm da classe AC/2, na torre. Nenhuma outra arma | [JOGADOR; arma CÂNONE] |
 | Motor | Combustão interna policarburante de 640 cv | [JOGADOR; INVENÇÃO] |
 | Consumo | 8 km/L em estrada, com diesel | [JOGADOR] |
@@ -37,13 +37,13 @@
 
 ## 1. Introdução
 
-O Hypaspist é a caixa de aço que leva doze soldados até a linha de fogo, fica com eles enquanto lutam e os traz de volta, inclusive os que não conseguem andar. Não é um tanque e não finge ser. Tem um canhão de 30 milímetros, uma blindagem que um veículo de transporte normalmente não tem e um motor que bebe o que houver no tanque. Foi desenhado por gente que tinha visto a guerra civil da Liga de perto e que saiu dela com três convicções: a infantaria precisa de um veículo que aguente fogo; esse veículo precisa evacuar feridos sem esperar uma ambulância que não vem; e ele precisa continuar andando depois de um ano de campanha, longe de qualquer fábrica, mantido por mecânicos de caminhão.
+O Aegis é a caixa de aço que leva nove homens, um oficial e oito soldados, até a linha de fogo, fica com eles enquanto lutam e os traz de volta, inclusive os que não conseguem andar. Não é um tanque e não finge ser. Tem um canhão de 30 milímetros, uma blindagem que um veículo de transporte normalmente não tem e um motor que bebe o que houver no tanque. Foi desenhado por gente que tinha visto a guerra civil da Liga de perto e que saiu dela com três convicções: a infantaria precisa de um veículo que aguente fogo; esse veículo precisa evacuar feridos sem esperar uma ambulância que não vem; e ele precisa continuar andando depois de um ano de campanha, longe de qualquer fábrica, mantido por mecânicos de caminhão.
 
-O nome vem do grego. Os hipaspistas eram os escudeiros da guarda de Alexandre, a infantaria que segurava o centro da linha macedônica. A Oriente Mezzi Corazzati, que já tinha batizado o seu VCI anterior de Hoplon, o escudo do hoplita, quis um nome que dissesse "o que vem depois do escudo". Os soldados da Liga encurtaram para *Scudo*. Os mercenários, que o conheceram de segunda mão, o chamam de *Hippo*, pelo som do nome e pelo tamanho.
+O nome vem do grego. A égide era o escudo de Zeus, que Atena levava para a batalha e que nenhuma arma atravessava. A Oriente Mezzi Corazzati, que já tinha batizado o seu VCI anterior de Hoplon, o escudo do hoplita, quis um nome que dissesse que o novo veículo era um escudo maior. Aegis é também o nome de uma velha classe de cruzadores pesados da Hegemonia Terrana [CÂNONE]; a Oriente nunca disse se a coincidência foi homenagem. Os soldados da Liga o chamam de *Scudo*, escudo em italiano.
 
-Em 3026, o Hypaspist é um dos VCIs mais comuns da Esfera Interna fora dos exércitos de linha das Casas Steiner, Davion e Kurita. A Liga o fabrica em massa, vende a quem paga e licenciou a produção para a Confederação Capelana. Milícias planetárias o compram porque é barato de manter, simples de dirigir e porque um motorista de caminhão aprende a guiá-lo em três semanas. Companhias mercenárias o compram porque ele roda mil quilômetros com o que se encontra em qualquer porto e porque os mecânicos que conhecem o motor existem em metade dos mundos com indústria.
+Em 3026, o Aegis é um dos VCIs mais comuns da Esfera Interna fora dos exércitos de linha das Casas Steiner, Davion e Kurita. A Liga o fabrica em massa, vende a quem paga e licenciou a produção para a Confederação Capelana. Milícias planetárias o compram porque é barato de manter, simples de dirigir e porque um motorista de caminhão aprende a guiá-lo em três semanas. Companhias mercenárias o compram porque ele roda mil quilômetros com o que se encontra em qualquer porto e porque os mecânicos que conhecem o motor existem em metade dos mundos com indústria.
 
-Não é a melhor máquina em nenhuma coisa isolada. O Bastion davionista é mais rápido sobre lagartas, o Hoplon-A tem míssil antitanque, a ambulância Asklepios é melhor hospital. O Hypaspist é a máquina que faz tudo isso de forma suficiente e que ainda está andando no fim da campanha.
+Não é a melhor máquina em nenhuma coisa isolada. O Bastion davionista é mais rápido sobre lagartas, o Hoplon-A tem míssil antitanque, a ambulância Asklepios é melhor hospital. O Aegis é a máquina que faz tudo isso de forma suficiente e que ainda está andando no fim da campanha.
 
 ---
 
@@ -57,7 +57,7 @@ A guerra civil mudou o julgamento. De 22 de maio de 3014 a maio de 3015, Janos M
 
 - **A blindagem cedia.** As placas do Hoplon resistiam a armas de infantaria e a metralhadoras, mas um AC/5 inimigo, com o qual o próprio Hoplon andava armado, abria o flanco em poucos acertos. Num combate entre dois Hoplons, quem atirava primeiro geralmente vencia, e os sete soldados de dentro do perdedor morriam junto.
 - **A munição ficava no casco.** O AC/5 era alimentado por cofres sob o piso do compartimento de tropa. Um acerto ali incendiava a munição no meio dos soldados.
-- **Sete lugares não bastavam.** Um esquadrão de sete enchia o veículo. Não sobrava espaço para o médico, para o engenheiro, para o operador de rádio do pelotão, e muito menos para um ferido.
+- **Sete lugares não bastavam.** Um esquadrão de sete enchia o veículo. Não sobrava lugar para o oficial que comandava o grupo, nem para o enfermeiro, e muito menos para um ferido.
 - **A ambulância não chegava.** A doutrina da FWLM mandava os feridos para trás nas ambulâncias Asklepios ASK-1M, de 20 toneladas [INVENÇÃO; BV-17]. Havia poucas, eram pouco blindadas e não podiam entrar onde os Hoplons estavam sendo destruídos. Os relatórios da guerra civil contam feridos que morreram esperando horas a cem metros de um Hoplon intacto, que não tinha onde colocá-los.
 - **O motor exigia oficina.** O Hoplon usava um motor de alta rotação, potente para o peso e ruim de manter, que pedia revisões frequentes e peças que só a Oriente fazia. Nas campanhas longas da guerra civil, com as linhas de suprimento cortadas pelos dois lados, unidades inteiras pararam por falta de filtro e de injetor.
 
@@ -65,7 +65,7 @@ A guerra civil mudou o julgamento. De 22 de maio de 3014 a maio de 3015, Janos M
 
 Em 3016, com a guerra terminada e o tesouro da Liga esvaziado, o comando da FWLM publicou o requisito de um novo VCI [INVENÇÃO]. O texto era curto e, para os padrões da Liga, incomumente franco:
 
-1. Levar um esquadrão completo e mais uma equipe de apoio: doze soldados com equipamento de combate.
+1. Levar um esquadrão completo, o oficial que o comanda e um especialista: um oficial e oito soldados com equipamento de combate, além da tripulação de dois.
 2. Resistir de frente a um autocanhão médio e, de lado, a metralhadoras pesadas e a autocanhões leves.
 3. Evacuar feridos deitados sem conversão de oficina.
 4. Uma única arma, capaz de matar infantaria, veículos leves e aeronaves de asa rotativa, e de suprimir fortificações de campanha.
@@ -79,73 +79,73 @@ O sétimo item foi o que mais pesou. O requisito não pedia o melhor VCI possív
 
 Três empresas responderam [INVENÇÃO]. O Arsenal de Atreus, fabricante da Asklepios, propôs blindar e armar a ambulância, o que deu um veículo de 26 toneladas, bem protegido para os feridos e fraco em todo o resto. Uma segunda proposta, de um consórcio da Comunalidade de Stewart, oferecia um VCI sobre lagartas, melhor fora de estrada e caro demais. A Oriente Mezzi Corazzati, dona do Hoplon e com mais a perder, apresentou o projeto do engenheiro-chefe Corrado Vescovi.
 
-Vescovi partiu de uma ideia simples: em vez de tirar peso do Hoplon para ganhar desempenho, pôr peso no Hoplon para ganhar sobrevivência, e pagar esse peso com velocidade. O Hypaspist ficou dez toneladas mais pesado que o antecessor, perdeu cerca de vinte quilômetros por hora de velocidade máxima e trocou o AC/5 por um autocanhão de 30 milímetros mais leve, cuja munição cabia na torre, longe dos soldados. O peso economizado na arma foi todo para a blindagem e para o compartimento de tropa.
+Vescovi partiu de uma ideia simples: em vez de tirar peso do Hoplon para ganhar desempenho, pôr peso no Hoplon para ganhar sobrevivência, e pagar esse peso com velocidade. O Aegis ficou dez toneladas mais pesado que o antecessor, perdeu cerca de vinte quilômetros por hora de velocidade máxima e trocou o AC/5 por um autocanhão de 30 milímetros mais leve, cuja munição cabia na torre, longe dos soldados. O peso economizado na arma foi todo para a blindagem e para o compartimento de tropa.
 
-A segunda ideia de Vescovi foi industrial. Em vez de desenhar um motor militar, a Oriente militarizou o motor diesel MV-700 da Motori Valcamonica, um V12 de uso civil que já movia caminhões de mineração, tratores, geradores e barcaças fluviais em toda a Liga e era exportado para a Periferia e para as outras Casas. Os pneus seguiram uma medida civil de caminhão pesado, fabricada em quase todo mundo que tem indústria de borracha. Os eixos, os freios e a suspensão foram desenhados para usar rolamentos, retentores e molas de medidas comerciais. A Oriente vendeu essa escolha ao comando da FWLM com uma frase que os engenheiros da empresa repetem até hoje: o Hoplon protege a infantaria; o Hypaspist a traz de volta, e volta também [INVENÇÃO].
+A segunda ideia de Vescovi foi industrial. Em vez de desenhar um motor militar, a Oriente militarizou o motor diesel MV-700 da Motori Valcamonica, um V12 de uso civil que já movia caminhões de mineração, tratores, geradores e barcaças fluviais em toda a Liga e era exportado para a Periferia e para as outras Casas. Os pneus seguiram uma medida civil de caminhão pesado, fabricada em quase todo mundo que tem indústria de borracha. Os eixos, os freios e a suspensão foram desenhados para usar rolamentos, retentores e molas de medidas comerciais. A Oriente vendeu essa escolha ao comando da FWLM com uma frase que os engenheiros da empresa repetem até hoje: o Hoplon protege a infantaria; o Aegis a traz de volta, e volta também [INVENÇÃO].
 
 ### 2.4 Inspirações
 
-O Hypaspist não nasceu do nada. Dentro do universo, os engenheiros da Oriente reconhecem quatro fontes [INVENÇÃO]:
+O Aegis não nasceu do nada. Dentro do universo, os engenheiros da Oriente reconhecem quatro fontes [INVENÇÃO]:
 
-- **O Hoplon HPL-2M.** Do antecessor vieram a configuração 6×6, a torre e, sobretudo, as placas de blindagem aparafusadas em módulos, que se trocam no campo com uma chave de impacto e um guindaste leve. A carroceria do Hypaspist é, na prática, um Hoplon alongado, alargado e com o dobro das placas.
+- **O Hoplon HPL-2M.** Do antecessor vieram a configuração 6×6, a torre e, sobretudo, as placas de blindagem aparafusadas em módulos, que se trocam no campo com uma chave de impacto e um guindaste leve. A carroceria do Aegis é, na prática, um Hoplon alongado, alargado e com o dobro das placas.
 - **A ambulância Asklepios.** Dela vieram os suportes de maca no teto, a rampa traseira larga o bastante para passar uma maca carregada por dois homens e o kit médico fixo.
 - **Os caminhões civis da Liga.** O motor, a transmissão automática, o painel do motorista e a filosofia de manutenção são de caminhão pesado. Um motorista civil reconhece quase tudo na cabine.
-- **Os transportes baratos das milícias.** O Hover APC e o Heavy Hover APC [CÂNONE; ver TR-01 e TR-02] eram, e ainda são, o que a maior parte das milícias da Esfera Interna tem para mover infantaria. São leves, rápidos e não aguentam fogo. O Hypaspist foi desenhado também para tomar esse mercado: custar mais que um aerodeslizador, muito menos que um tanque, e sobreviver ao primeiro acerto.
+- **Os transportes baratos das milícias.** O Hover APC e o Heavy Hover APC [CÂNONE; ver TR-01 e TR-02] eram, e ainda são, o que a maior parte das milícias da Esfera Interna tem para mover infantaria. São leves, rápidos e não aguentam fogo. O Aegis foi desenhado também para tomar esse mercado: custar mais que um aerodeslizador, muito menos que um tanque, e sobreviver ao primeiro acerto.
 
 ### 2.5 Protótipos e testes (3016–3017)
 
-O **HYP-1M** foi o primeiro protótipo, montado à mão em 3016 [INVENÇÃO]. Usava ainda o AC/5 do Hoplon e pesava 42 toneladas. Reprovou nos testes de lama: o peso sobre seis rodas afundava o veículo em terreno que o Hoplon atravessava. A Oriente trocou a arma pelo 30 mm, redistribuiu a blindagem e acrescentou o sistema de calibragem central dos pneus.
+O **AEG-1M** foi o primeiro protótipo, montado à mão em 3016 [INVENÇÃO]. Usava ainda o AC/5 do Hoplon e pesava 42 toneladas. Reprovou nos testes de lama: o peso sobre seis rodas afundava o veículo em terreno que o Hoplon atravessava. A Oriente trocou a arma pelo 30 mm, redistribuiu a blindagem e acrescentou o sistema de calibragem central dos pneus.
 
-O **HYP-2M**, de 3017, já tinha 40 toneladas, a torre definitiva e o sistema de câmeras Panoptes [INVENÇÃO]. Três unidades fizeram doze mil quilômetros de testes em Oriente, em desertos, pântanos e na neve de montanha, com motoristas recrutados entre caminhoneiros civis sem experiência militar. Os relatórios de teste registram duas exigências que entraram no modelo de série: o assento suspenso do teto, depois que um protótipo passou sobre uma carga de demolição enterrada e quebrou as pernas de quatro soldados de teste sentados em bancos presos ao piso; e as persianas blindadas dos para-brisas acionadas também pelo comandante, depois que um motorista ferido não conseguiu fechá-las sozinho.
+O **AEG-2M**, de 3017, já tinha 40 toneladas, a torre definitiva e o sistema de câmeras Panoptes [INVENÇÃO]. Três unidades fizeram doze mil quilômetros de testes em Oriente, em desertos, pântanos e na neve de montanha, com motoristas recrutados entre caminhoneiros civis sem experiência militar. Os relatórios de teste registram duas exigências que entraram no modelo de série: o assento suspenso do teto, depois que um protótipo passou sobre uma carga de demolição enterrada e quebrou as pernas de quatro soldados de teste sentados em bancos presos ao piso; e as persianas blindadas dos para-brisas acionadas também do assento do oficial, depois que um motorista ferido não conseguiu fechá-las sozinho.
 
 ### 2.6 Produção, licenças e exportação (3018–3026)
 
-O **HYP-3M** entrou em produção em 3018, na fábrica principal da Oriente Mezzi Corazzati em Oriente [INVENÇÃO]. A primeira encomenda da FWLM foi de 1.200 unidades. Em 3021, a empresa abriu uma segunda linha, no complexo de Valmadera, no mesmo planeta, e a produção somada passou de cerca de trezentos para cerca de setecentos veículos por ano.
+O **AEG-3M** entrou em produção em 3018, na fábrica principal da Oriente Mezzi Corazzati em Oriente [INVENÇÃO]. A primeira encomenda da FWLM foi de 1.200 unidades. Em 3021, a empresa abriu uma segunda linha, no complexo de Valmadera, no mesmo planeta, e a produção somada passou de cerca de trezentos para cerca de setecentos veículos por ano.
 
-A Liga vendeu o Hypaspist cedo e para muita gente. Havia dois motivos. O tesouro precisava de divisas depois da guerra civil. E o parlamento da Liga, sempre mais mercantil que as outras Casas, não via razão para impedir uma empresa de Oriente de vender um veículo sem lostech, de tecnologia conhecida, a quem pagasse em C-bills. A partir de 3019, a Oriente vendeu a companhias mercenárias, a Estados da Periferia e a milícias planetárias de mundos independentes ou de fronteira [INVENÇÃO]. As versões de exportação saem da fábrica sem o módulo de criptografia da FWLM; o resto é igual.
+A Liga vendeu o Aegis cedo e para muita gente. Havia dois motivos. O tesouro precisava de divisas depois da guerra civil. E o parlamento da Liga, sempre mais mercantil que as outras Casas, não via razão para impedir uma empresa de Oriente de vender um veículo sem lostech, de tecnologia conhecida, a quem pagasse em C-bills. A partir de 3019, a Oriente vendeu a companhias mercenárias, a Estados da Periferia e a milícias planetárias de mundos independentes ou de fronteira [INVENÇÃO]. As versões de exportação saem da fábrica sem o módulo de criptografia da FWLM; o resto é igual.
 
-Em 3023, dentro da cooperação militar da Concórdia de Kapteyn [CÂNONE quanto ao tratado], a Liga licenciou a fabricação para a Ceres Metals, na Confederação Capelana [INVENÇÃO]. O HYP-3L capelão entrou em produção em 3024. A CCAF tinha o Tianma TM-6L, leve, de 25 toneladas, e nenhum VCI pesado; o Hypaspist preencheu o buraco.
+Em 3023, dentro da cooperação militar da Concórdia de Kapteyn [CÂNONE quanto ao tratado], a Liga licenciou a fabricação para a Ceres Metals, na Confederação Capelana [INVENÇÃO]. O AEG-3L capelão entrou em produção em 3024. A CCAF tinha o Tianma TM-6L, leve, de 25 toneladas, e nenhum VCI pesado; o Aegis preencheu o buraco.
 
-Nas mãos da Comunidade de Lyran, da Federação dos Sóis e do Combine Draconis, o Hypaspist chega por segunda mão [INVENÇÃO]: veículos capturados nas fronteiras, lotes revendidos por companhias mercenárias que trocaram de equipamento, compras feitas por milícias de mundos de fronteira junto aos corretores de Galatea. A Oriente não vende diretamente aos exércitos de Steiner, Davion e Kurita, mas também não pergunta muito a um corretor mercenário para onde vai o lote.
+Nas mãos da Comunidade de Lyran, da Federação dos Sóis e do Combine Draconis, o Aegis chega por segunda mão [INVENÇÃO]: veículos capturados nas fronteiras, lotes revendidos por companhias mercenárias que trocaram de equipamento, compras feitas por milícias de mundos de fronteira junto aos corretores de Galatea. A Oriente não vende diretamente aos exércitos de Steiner, Davion e Kurita, mas também não pergunta muito a um corretor mercenário para onde vai o lote.
 
-Em março de 3026, a Oriente terá fabricado cerca de 4.550 Hypaspists, e a Ceres Metals cerca de 350 [INVENÇÃO]. Perto de 4.300 continuam em serviço; o resto foi destruído, canibalizado para peças ou está encostado em depósitos de reserva.
+Em março de 3026, a Oriente terá fabricado cerca de 4.550 Aegis, e a Ceres Metals cerca de 350 [INVENÇÃO]. Perto de 4.300 continuam em serviço; o resto foi destruído, canibalizado para peças ou está encostado em depósitos de reserva.
 
 ---
 
 ## 3. Doutrina e funções
 
-### 3.1 O que o Hypaspist faz
+### 3.1 O que o Aegis faz
 
-A FWLM escreveu a doutrina do Hypaspist em torno de quatro tarefas [INVENÇÃO]:
+A FWLM escreveu a doutrina do Aegis em torno de quatro tarefas [INVENÇÃO]:
 
 **Transporte protegido.** Levar a infantaria até o ponto de desembarque, o mais perto possível do objetivo, com a tropa descansada, seca e inteira. A blindagem permite desembarcar sob fogo de armas leves, coisa que um caminhão ou um aerodeslizador não permite.
 
-**Apoio de fogo.** Depois do desembarque, o veículo recua para uma posição de tiro coberta, a algumas centenas de metros, e dá apoio com o 30 mm: suprime ninhos de metralhadora, destrói veículos leves, afasta helicópteros. O comandante do veículo e o líder da infantaria falam pela mesma rede de rádio, e o líder vê pelo repetidor da mira o que o atirador vê.
+**Apoio de fogo.** Depois do desembarque, o veículo recua para uma posição de tiro coberta, a algumas centenas de metros, e dá apoio com o 30 mm: suprime ninhos de metralhadora, destrói veículos leves, afasta helicópteros. Com a tropa a pé, o atirador comanda o veículo, e ele e o oficial falam pela mesma rede de rádio.
 
-**Redução de fortificações.** Contra posições de campanha (abrigos de troncos, sacos de areia, terra e madeira), rajadas de 30 mm na seteira matam os ocupantes ou os obrigam a se abaixar. Contra uma casamata de concreto armado, o 30 mm não derruba a parede; ele mantém a seteira cega enquanto a equipe de sapadores do próprio veículo chega pelo ângulo morto com cargas de demolição. O Hypaspist leva um armário blindado de demolição para isso.
+**Redução de fortificações.** Contra posições de campanha (abrigos de troncos, sacos de areia, terra e madeira), rajadas de 30 mm na seteira matam os ocupantes ou os obrigam a se abaixar. Contra uma casamata de concreto armado, o 30 mm não derruba a parede; ele mantém a seteira cega enquanto a equipe de sapadores do próprio veículo chega pelo ângulo morto com cargas de demolição. O Aegis leva um armário blindado de demolição para isso.
 
-**Evacuação sob fogo.** É a tarefa que deu ao veículo a sua reputação. O Hypaspist entra numa posição aliada sob ataque, interpõe o casco entre o inimigo e os feridos, baixa a rampa do lado protegido e recolhe quem não consegue andar.
+**Evacuação sob fogo.** É a tarefa que deu ao veículo a sua reputação. O Aegis entra numa posição aliada sob ataque, interpõe o casco entre o inimigo e os feridos, baixa a rampa do lado protegido e recolhe quem não consegue andar.
 
 ### 3.2 A manobra do escudo
 
 Os manuais da FWLM descrevem a evacuação sob fogo em seis passos, que as tripulações ensaiam até fazer de olhos fechados [INVENÇÃO]:
 
-1. O comandante identifica de onde vem o fogo inimigo e o lado em que estão os feridos.
+1. O oficial, pelas câmeras, identifica de onde vem o fogo inimigo e o lado em que estão os feridos.
 2. O motorista se aproxima de frente para o inimigo, a parte mais blindada do casco, enquanto o atirador suprime a fonte do fogo.
-3. A cerca de trinta metros dos feridos, o comandante dispara uma salva de fumígenos para o lado do inimigo e liga o gerador de fumaça do motor.
+3. A cerca de trinta metros dos feridos, o oficial dispara uma salva de fumígenos para o lado do inimigo e liga o gerador de fumaça do motor.
 4. O motorista gira o veículo de modo a deixar a frente ou o flanco para o inimigo e a traseira para os feridos, e para.
-5. A rampa desce. A equipe de apoio, ou os próprios soldados embarcados, puxa os feridos para dentro; os que não estão feridos entram por último.
+5. A rampa desce. Os soldados embarcados descem, puxam os feridos para dentro e entram por último.
 6. A rampa sobe ainda com o veículo andando, e o motorista sai pelo caminho da fumaça.
 
 Uma tripulação treinada faz a manobra em menos de dois minutos, contados da parada à saída. A traseira, que é a parte mais fraca do casco, fica sempre virada para longe do inimigo; é essa a razão de todo o desenho do procedimento.
 
 ### 3.3 Organização
 
-O esquadrão de infantaria da Esfera Interna tem sete soldados, e o pelotão tem quatro esquadrões, 28 soldados [CÂNONE; ver `Estrutura_Militar_das_Grandes_Casas.md`]. O Hypaspist foi dimensionado para essa organização [INVENÇÃO]:
+O esquadrão de infantaria da Esfera Interna tem sete soldados, e o pelotão tem quatro esquadrões, 28 soldados [CÂNONE; ver `Estrutura_Militar_das_Grandes_Casas.md`]. O Aegis foi dimensionado em torno do esquadrão [INVENÇÃO]:
 
-- **Por veículo:** um esquadrão de sete mais uma equipe de apoio de cinco. A equipe de apoio é o que a missão pedir: uma equipe de armas pesadas (metralhadora pesada e lança-foguetes), uma equipe de sapadores, uma equipe médica com dois enfermeiros, ou o grupo de comando do pelotão.
-- **Por pelotão:** três Hypaspists levam os 28 soldados e sobram oito lugares, que vão para o tenente, o operador de rádio, o enfermeiro, sapadores ou feridos. A FWLM usa pelotões de três veículos; muitas milícias e mercenários usam quatro, para ter um veículo dedicado à evacuação e ao comando.
-- **Por companhia:** nove a doze veículos, mais um de comando (HYP-3M-C) e, nas unidades mais ricas, um de recuperação pesado de outro modelo.
+- **Por veículo:** nove homens, um oficial e oito soldados, que a doutrina da FWLM chama de grupo de veículo [JOGADOR quanto à composição]. Os oito soldados são um esquadrão de sete e um especialista, que é o que a missão pedir: enfermeiro, sapador, operador de rádio ou o atirador de uma arma de apoio. O oficial é parte do grupo: comanda o veículo enquanto está embarcado, desce com os soldados e luta com eles.
+- **Por pelotão:** quatro Aegis levam os quatro esquadrões do pelotão, os 28 soldados, mais quatro especialistas e quatro oficiais. O mais antigo comanda o pelotão; os outros três comandam cada um o seu grupo. As unidades que usam o Aegis têm, por isso, mais oficiais na infantaria do que o pelotão comum. A FWLM achou que valia o custo, porque é o oficial quem vê o campo pelas câmeras e decide o desembarque.
+- **Por companhia:** doze veículos em três pelotões, mais um de comando (AEG-3M-C) e, nas unidades mais ricas, um de recuperação pesado de outro modelo.
 
 ---
 
@@ -166,7 +166,7 @@ O esquadrão de infantaria da Esfera Interna tem sete soldados, e o pelotão tem
 | Peso em ordem de combate | 40,0 t | [ESTIMATIVA] |
 | Carga útil | 5,4 t (tropa equipada, munição, água, combustível e carga) | [ESTIMATIVA] |
 
-Doze soldados com o equipamento de combate dos documentos de infantaria, entre 23 e 26 quilos por homem [ver `Armas_e_Equipamento_de_Infantaria.md`], somam perto de 1,3 tonelada com os próprios corpos. As mochilas de marcha não entram no compartimento: vão nos bagageiros externos do teto traseiro [imagem].
+Nove homens com o equipamento de combate dos documentos de infantaria, entre 23 e 26 quilos por homem [ver `Armas_e_Equipamento_de_Infantaria.md`], somam perto de uma tonelada com os próprios corpos. As mochilas de marcha não entram no compartimento: vão nos bagageiros externos do teto traseiro [imagem].
 
 ---
 
@@ -174,12 +174,12 @@ Doze soldados com o equipamento de combate dos documentos de infantaria, entre 2
 
 ### 5.1 Disposição interna
 
-O Hypaspist é dividido em quatro espaços, da frente para trás [INVENÇÃO; imagem]:
+O Aegis é dividido em quatro espaços, da frente para trás [INVENÇÃO; imagem]:
 
-1. **A cabine de condução**, na proa. É a parte com para-brisas da ilustração. O motorista senta à esquerda; à direita fica o assento do líder da infantaria, com o painel tático. Os para-brisas de vidro blindado têm persianas de aço que descem em dois segundos. Sobre a cabine, duas cabeças de câmera e de periscópio [imagem].
+1. **A cabine de condução**, na proa. É a parte com para-brisas da ilustração. O motorista senta à esquerda; à direita fica o assento do oficial, com o painel tático e a única tela das câmeras externas. Os para-brisas de vidro blindado têm persianas de aço que descem em dois segundos. Sobre a cabine, duas cabeças de câmera e de periscópio [imagem].
 2. **O compartimento do motor**, à direita, atrás da cabine, sob as grelhas laterais entre o primeiro e o segundo eixo [imagem]. À esquerda do motor, um corredor de um metro de largura liga a cabine ao resto do veículo.
-3. **A torre**, sobre o centro do casco, com dois tripulantes: o atirador à esquerda e o comandante à direita. A torre tem um cesto raso, que avança pouco no espaço da tropa. A munição pronta fica no piso desse cesto, numa caixa blindada.
-4. **O compartimento de tropa**, atrás da torre, com doze assentos e a rampa traseira. Atrás, no alto do lado direito, ficam as grelhas da unidade auxiliar de energia e do ar-condicionado [imagem].
+3. **A torre**, sobre o centro do casco, com um tripulante, o atirador, sentado à esquerda do canhão. À direita dele ficam os rádios e o mecanismo da mira panorâmica, que o oficial comanda da cabine. A torre tem um cesto raso, que avança pouco no espaço da tropa. A munição pronta fica no piso desse cesto, numa caixa blindada.
+4. **O compartimento de tropa**, atrás da torre, com oito assentos e a rampa traseira. Atrás, no alto do lado direito, ficam as grelhas da unidade auxiliar de energia e do ar-condicionado [imagem].
 
 Uma antepara blindada separa o compartimento de tropa do cesto da torre e do motor. Se a munição pegar fogo, ou o motor, a antepara dá aos soldados os segundos necessários para sair pela rampa.
 
@@ -190,8 +190,8 @@ Uma antepara blindada separa o compartimento de tropa do cesto da torre e do mot
 | Rampa traseira | Popa | Hidráulica, abre em seis segundos; tem uma porta individual embutida para entrar e sair sem baixá-la; bomba manual de reserva |
 | Escotilhas do compartimento de tropa | Duas no teto, uma de cada lado | Observação, vigia e saída de emergência; dois soldados podem atirar com fuzil por elas |
 | Escotilha do motorista | Sobre o assento do motorista | Dirigir com a cabeça para fora em marcha administrativa |
-| Escotilha do líder | Sobre o assento direito da cabine | Saída e observação |
-| Escotilhas da torre | Uma para o atirador, uma para o comandante (esta com seis episcópios) | Acesso da tripulação da torre |
+| Escotilha do oficial | Sobre o assento direito da cabine | Saída e observação; por ela o oficial desembarca |
+| Escotilha da torre | Uma, a do atirador, com seis episcópios | Acesso do atirador |
 | Painéis do motor | Teto e lateral direita | Acesso ao motor; o grupo motor-transmissão sai inteiro pelo teto |
 
 ### 5.3 As placas aparafusadas
@@ -206,7 +206,7 @@ Nas regras do jogo, isso não muda nada: blindagem perdida se repõe por ponto, 
 
 ### 6.1 A blindagem
 
-O Hypaspist leva o máximo de blindagem que o chassi de 40 toneladas aceita, 180 pontos de blindagem padrão, distribuídos assim [ESTIMATIVA]:
+O Aegis leva o máximo de blindagem que o chassi de 40 toneladas aceita, 180 pontos de blindagem padrão, distribuídos assim [ESTIMATIVA]:
 
 | Local | Pontos | O que isso significa no campo |
 |---|---|---|
@@ -214,15 +214,15 @@ O Hypaspist leva o máximo de blindagem que o chassi de 40 toneladas aceita, 180
 | Flanco esquerdo | 38 | Imune a armas de infantaria; aguenta uma rajada de SRM ou alguns acertos de AC/5 antes de expor o casco. |
 | Flanco direito | 38 | Igual ao esquerdo. É o lado do motor. |
 | Traseira | 22 | O ponto fraco. Resiste a armas leves; um laser médio ou um AC/5 a abre depressa. É por isso que a manobra do escudo vira a traseira para longe do inimigo. |
-| Torre | 30 | Protege o canhão, a munição pronta e os dois tripulantes. |
+| Torre | 30 | Protege o canhão, a munição pronta e o atirador. |
 
-A comparação com o Hoplon explica a diferença de reputação. O Hoplon tinha 30 toneladas e chassi para no máximo 145 pontos [ESTIMATIVA]; o Hypaspist tem 180, distribuídos com mais peso na frente e nos flancos, e não leva munição no casco.
+A comparação com o Hoplon explica a diferença de reputação. O Hoplon tinha 30 toneladas e chassi para no máximo 145 pontos [ESTIMATIVA]; o Aegis tem 180, distribuídos com mais peso na frente e nos flancos, e não leva munição no casco.
 
 ### 6.2 Minas e explosivos enterrados
 
-O fundo do casco é em V raso, com uma placa defletora sob o compartimento de tropa [INVENÇÃO]. Os doze assentos da tropa, os da cabine e os da torre são suspensos do teto ou das paredes, não presos ao piso: a onda de choque que deforma o piso não chega às pernas dos soldados. Isso não torna o veículo imune a minas, que destroem rodas e eixos com facilidade, mas faz com que um Hypaspist que passa sobre uma mina antitanque costume perder uma roda e não doze homens.
+O fundo do casco é em V raso, com uma placa defletora sob o compartimento de tropa [INVENÇÃO]. Os oito assentos da tropa, os da cabine e os da torre são suspensos do teto ou das paredes, não presos ao piso: a onda de choque que deforma o piso não chega às pernas dos soldados. Isso não torna o veículo imune a minas, que destroem rodas e eixos com facilidade, mas faz com que um Aegis que passa sobre uma mina antitanque costume perder uma roda e não nove homens.
 
-Perder uma roda não imobiliza o veículo. Com a tração permanente e os bloqueios de diferencial, um Hypaspist anda com cinco rodas, devagar, e consegue sair de um campo de fogo com quatro, se as duas que faltam não forem do mesmo eixo [INVENÇÃO].
+Perder uma roda não imobiliza o veículo. Com a tração permanente e os bloqueios de diferencial, um Aegis anda com cinco rodas, devagar, e consegue sair de um campo de fogo com quatro, se as duas que faltam não forem do mesmo eixo [INVENÇÃO].
 
 ### 6.3 Fogo
 
@@ -230,7 +230,7 @@ O veículo de combustão tem um ponto fraco que o veículo de fusão não tem: o
 
 - os dois tanques de 160 litros ficam nos flancos dianteiros, atrás da blindagem lateral e longe do compartimento de tropa; nenhum combustível fica nas portas ou na rampa;
 - os tanques têm revestimento autosselante, que fecha furos de bala e estilhaço;
-- um sistema automático de extinção, com garrafas de agente supressor, cobre o compartimento do motor e o da tropa, e dispara sozinho quando os sensores detectam chama, ou pelo botão do motorista e do comandante;
+- um sistema automático de extinção, com garrafas de agente supressor, cobre o compartimento do motor e o da tropa, e dispara sozinho quando os sensores detectam chama, ou pelo botão do motorista, do oficial e do atirador;
 - o diesel, o combustível padrão, é pouco volátil e pega fogo com dificuldade.
 
 O quarto ponto deixa de valer quando o tanque está cheio de gasolina ou de álcool. Os manuais pedem que, com combustível leve no tanque, a tripulação evite o combate sempre que possível. Em campanha, ninguém consegue sempre.
@@ -244,7 +244,7 @@ O quarto ponto deixa de valer quando o tanque está cheio de gasolina ou de álc
 
 ### 6.5 O que a blindagem não resolve
 
-Doze soldados numa caixa só é uma escolha com custo. Um acerto que atravesse o compartimento de tropa, uma salva de LRM bem colocada, um AC/20 pela traseira, mata ou fere muita gente de uma vez. As doutrinas que usam o Hypaspist respondem com distância: o veículo desembarca a tropa cedo, longe do alcance das armas pesadas, e só se aproxima carregado quando a manobra exige.
+Nove homens numa caixa só é uma escolha com custo. Um acerto que atravesse o compartimento de tropa, uma salva de LRM bem colocada, um AC/20 pela traseira, mata ou fere muita gente de uma vez. As doutrinas que usam o Aegis respondem com distância: o veículo desembarca a tropa cedo, longe do alcance das armas pesadas, e só se aproxima carregado quando a manobra exige.
 
 ---
 
@@ -262,7 +262,7 @@ Doze soldados numa caixa só é uma escolha com custo. Um acerto que atravesse o
 | Relação peso-potência | 16 cv por tonelada |
 | Intervalo entre revisões gerais | 6.000 horas de motor |
 
-O segredo do consumo do MV-640P está numa tecnologia que a Liga Estelar já conhecia e que nunca se perdeu, porque nunca foi sofisticada demais para as fábricas da Esfera Interna: câmaras de combustão revestidas de cerâmica, que perdem pouco calor para o bloco, e um turbocompound que aproveita a energia dos gases de escape para ajudar o virabrequim [INVENÇÃO]. Somados à transmissão automática com travamento do conversor, aos pneus de baixa resistência e ao limitador de velocidade, dão ao Hypaspist um consumo de **8 km/L com diesel, em estrada, a 50 km/h** [JOGADOR].
+O segredo do consumo do MV-640P está numa tecnologia que a Liga Estelar já conhecia e que nunca se perdeu, porque nunca foi sofisticada demais para as fábricas da Esfera Interna: câmaras de combustão revestidas de cerâmica, que perdem pouco calor para o bloco, e um turbocompound que aproveita a energia dos gases de escape para ajudar o virabrequim [INVENÇÃO]. Somados à transmissão automática com travamento do conversor, aos pneus de baixa resistência e ao limitador de velocidade, dão ao Aegis um consumo de **8 km/L com diesel, em estrada, a 50 km/h** [JOGADOR].
 
 ### 7.2 Combustíveis aceitos
 
@@ -294,7 +294,7 @@ O sistema de combustível tem dois filtros em série, um separador de água com 
 
 [ESTIMATIVA, sobre o consumo de 8 km/L fixado pelo jogador]
 
-A unidade auxiliar de energia é um pequeno gerador a diesel de 10 kW, que alimenta rádios, câmeras, miras, ar-condicionado e o carregamento das baterias com o motor principal desligado [INVENÇÃO]. Numa posição de vigia, o Hypaspist fica dias com os sensores ligados, fazendo menos barulho que um caminhão parado e gastando um décimo do combustível do motor em marcha lenta.
+A unidade auxiliar de energia é um pequeno gerador a diesel de 10 kW, que alimenta rádios, câmeras, miras, ar-condicionado e o carregamento das baterias com o motor principal desligado [INVENÇÃO]. Numa posição de vigia, o Aegis fica dias com os sensores ligados, fazendo menos barulho que um caminhão parado e gastando um décimo do combustível do motor em marcha lenta.
 
 ### 7.4 Transmissão e tração
 
@@ -327,13 +327,13 @@ A unidade auxiliar de energia é um pequeno gerador a diesel de 10 kW, que alime
 | Inclinação lateral | 30% | [ESTIMATIVA] |
 | Degrau vertical | 0,55 m | [ESTIMATIVA] |
 | Vala | 1,20 m | [ESTIMATIVA] |
-| Vau sem preparação | 1,50 m; o Hypaspist não é anfíbio | [ESTIMATIVA] |
+| Vau sem preparação | 1,50 m; o Aegis não é anfíbio | [ESTIMATIVA] |
 
 ### 7.7 Terreno: onde ele vai e onde não vai
 
-O Hypaspist é um veículo de estrada e de terra firme que consegue sair dela. Vai bem em planícies, desertos de chão duro, cerrados, cidades, plantações e estradas de terra. Vai mal em pântano, lama profunda, areia muito fofa e encostas íngremes molhadas: quarenta toneladas sobre seis rodas exercem mais pressão no solo do que um veículo de lagartas do mesmo peso, e a calibragem central atenua isso sem resolver [INVENÇÃO]. Floresta fechada é proibida: o veículo não derruba árvores grandes e não passa entre elas [NÃO VERIFICADO quanto à regra exata de veículos de rodas em mata no Total Warfare].
+O Aegis é um veículo de estrada e de terra firme que consegue sair dela. Vai bem em planícies, desertos de chão duro, cerrados, cidades, plantações e estradas de terra. Vai mal em pântano, lama profunda, areia muito fofa e encostas íngremes molhadas: quarenta toneladas sobre seis rodas exercem mais pressão no solo do que um veículo de lagartas do mesmo peso, e a calibragem central atenua isso sem resolver [INVENÇÃO]. Floresta fechada é proibida: o veículo não derruba árvores grandes e não passa entre elas [NÃO VERIFICADO quanto à regra exata de veículos de rodas em mata no Total Warfare].
 
-O limitador de 65 km/h é a escolha mais discutida do projeto. Os críticos lembram que um VCI sobre rodas existe para ser rápido. A Oriente responde que a velocidade cobra em pneus, freios, suspensão e transmissão, e que o Hypaspist foi feito para durar um ano de campanha, não para ganhar corridas. As oficinas de algumas milícias desativam o limitador; o veículo passa dos 80 km/h em estrada e gasta pneu e freio no dobro do ritmo.
+O limitador de 65 km/h é a escolha mais discutida do projeto. Os críticos lembram que um VCI sobre rodas existe para ser rápido. A Oriente responde que a velocidade cobra em pneus, freios, suspensão e transmissão, e que o Aegis foi feito para durar um ano de campanha, não para ganhar corridas. As oficinas de algumas milícias desativam o limitador; o veículo passa dos 80 km/h em estrada e gasta pneu e freio no dobro do ritmo.
 
 ---
 
@@ -346,7 +346,7 @@ O limitador de 65 km/h é a escolha mais discutida do projeto. Os críticos lemb
 | Arma | Autocanhão de 30 mm Castelmarte CM-30 *Saetta* | [INVENÇÃO] |
 | Classe nas regras | AC/2 | [JOGADOR; regra CÂNONE] |
 | Fabricante | Fonderia Castelmarte, fornecedora da Oriente | [INVENÇÃO] |
-| Montagem | Torre de dois lugares, giro de 360° | [INVENÇÃO] |
+| Montagem | Torre de um lugar, giro de 360° | [INVENÇÃO] |
 | Elevação | de −8° a +60° | [INVENÇÃO] |
 | Velocidade de giro da torre | 30° por segundo, motorizada elétrica; manivela manual de reserva | [INVENÇÃO] |
 | Modos de tiro | Tiro único; rajada curta; rajada contínua | [CÂNONE: o AC/2 dispara um a um ou em rajadas] |
@@ -363,23 +363,23 @@ O AC/2 é a família de autocanhões mais leve da Esfera Interna e dispara proj�
 
 ### 8.2 Alcances, na prosa e nas regras
 
-Nas regras, o AC/2 tem o maior alcance entre os autocanhões, 720 metros [CÂNONE]. Na narrativa, isso quer dizer que o Hypaspist engaja um alvo antes de a maioria das armas leves alcançá-lo, e que um tanque com AC/10 ou um 'Mech com laser grande o alcança praticamente na mesma distância.
+Nas regras, o AC/2 tem o maior alcance entre os autocanhões, 720 metros [CÂNONE]. Na narrativa, isso quer dizer que o Aegis engaja um alvo antes de a maioria das armas leves alcançá-lo, e que um tanque com AC/10 ou um 'Mech com laser grande o alcança praticamente na mesma distância.
 
-O alcance mínimo de 120 metros não significa que o canhão não atira perto. Significa que, perto demais, a pontaria piora: o computador balístico e a mira de alta ampliação foram calibrados para distância, o alvo atravessa o campo de visão mais depressa do que o atirador consegue acompanhar no aumento de dez vezes, e ele tem de passar para a ampliação baixa e atirar quase a olho. Contra infantaria que chega a menos de cem metros do veículo, quem defende o Hypaspist é a infantaria dele.
+O alcance mínimo de 120 metros não significa que o canhão não atira perto. Significa que, perto demais, a pontaria piora: o computador balístico e a mira de alta ampliação foram calibrados para distância, o alvo atravessa o campo de visão mais depressa do que o atirador consegue acompanhar no aumento de dez vezes, e ele tem de passar para a ampliação baixa e atirar quase a olho. Contra infantaria que chega a menos de cem metros do veículo, quem defende o Aegis é a infantaria dele.
 
 ### 8.3 Munição disponível em 3026
 
-O catálogo canônico de munições especiais de autocanhão é quase todo posterior a 3050. Em março de 3026, o 30 mm do Hypaspist pode carregar só três tipos [CÂNONE]:
+O catálogo canônico de munições especiais de autocanhão é quase todo posterior a 3050. Em março de 3026, o 30 mm do Aegis pode carregar só três tipos [CÂNONE]:
 
-| Tipo | Disparos por tonelada (regra) | Preço por tonelada | Desde | Uso no Hypaspist |
+| Tipo | Disparos por tonelada (regra) | Preço por tonelada | Desde | Uso no Aegis |
 |---|---|---|---|---|
 | Padrão, HEAP (alto explosivo perfurante) | 45 | 1.000 C-bills | 2300 | A munição de todo dia: infantaria, veículos, seteiras, prédios leves |
 | Flak (espoleta de proximidade, explode no ar) | 45 | 1.500 C-bills | c. 2310 | Contra helicópteros e VTOLs. Na narrativa, as tripulações também a usam por cima de trincheiras [INVENÇÃO quanto a esse uso] |
-| Traçante | 45 | 1.500 C-bills | c. 2300 | Coordenação de fogo à noite: o rastro mostra à infantaria e às outras viaturas para onde o Hypaspist está atirando |
+| Traçante | 45 | 1.500 C-bills | c. 2300 | Coordenação de fogo à noite: o rastro mostra à infantaria e às outras viaturas para onde o Aegis está atirando |
 
-**Não existem ainda**, e não aparecem no Hypaspist de 3026: a munição perfurante dedicada (protótipo em 3053, produção em 3059), a de flechettes (3055), a de precisão (3062) e a sem estojo (3079) [CÂNONE].
+**Não existem ainda**, e não aparecem no Aegis de 3026: a munição perfurante dedicada (protótipo em 3053, produção em 3059), a de flechettes (3055), a de precisão (3062) e a sem estojo (3079) [CÂNONE].
 
-**O que é um disparo.** Nas regras, uma tonelada de munição de AC/2 rende 45 disparos [CÂNONE]. Na narrativa do roleplay, cada disparo de regra é uma rajada curta de cinco cartuchos de 30 mm [INVENÇÃO]. As duas toneladas do Hypaspist são, portanto, 90 disparos, ou 450 cartuchos.
+**O que é um disparo.** Nas regras, uma tonelada de munição de AC/2 rende 45 disparos [CÂNONE]. Na narrativa do roleplay, cada disparo de regra é uma rajada curta de cinco cartuchos de 30 mm [INVENÇÃO]. As duas toneladas do Aegis são, portanto, 90 disparos, ou 450 cartuchos.
 
 **Onde ficam.** Trezentos cartuchos estão prontos nas duas caixas de alimentação sob a torre, fita A e fita B; os outros 150 ficam nos cofres de reserva do cesto, e a tripulação da torre os passa para as caixas em cerca de quinze minutos, com o veículo parado e coberto [INVENÇÃO]. A configuração mais comum é a fita A com HEAP e a fita B com flak. Em operações noturnas, a fita B leva traçantes, ou uma fita mista.
 
@@ -394,9 +394,9 @@ O catálogo canônico de munições especiais de autocanhão é quase todo poste
 | Ninho de metralhadora, abrigo de campanha | Rajadas na seteira matam os ocupantes ou os calam. |
 | Casamata de concreto armado | Não derruba; cega a seteira enquanto os sapadores chegam com as cargas. |
 | Carros de reconhecimento, caminhões, aerodeslizadores leves | Destrói. |
-| Outros VCIs, inclusive outro Hypaspist | Desgasta. Um duelo entre dois Hypaspists é longo, e quem acerta o flanco ou a traseira primeiro geralmente vence. |
+| Outros VCIs, inclusive outro Aegis | Desgasta. Um duelo entre dois Aegis é longo, e quem acerta o flanco ou a traseira primeiro geralmente vence. |
 | Tanques médios e pesados | Arranha a blindagem e procura rodas, lagartas, sensores e antenas. Não é arma antitanque. |
-| BattleMechs | Um 'Mech médio aguenta dezenas de acertos. Contra 'Mechs, o Hypaspist recua, esconde a infantaria e chama quem pode lutar. |
+| BattleMechs | Um 'Mech médio aguenta dezenas de acertos. Contra 'Mechs, o Aegis recua, esconde a infantaria e chama quem pode lutar. |
 | Helicópteros e VTOLs | Com flak, é uma ameaça séria a até 720 metros, e a elevação de 60° permite atirar em aeronaves próximas. |
 | Caças | Só por sorte. |
 
@@ -418,40 +418,40 @@ O catálogo canônico de munições especiais de autocanhão é quase todo poste
 | Estabilização | Em dois eixos; o canhão atira com precisão útil com o veículo a 30 km/h em terreno irregular |
 | Reserva | Luneta óptica fixa de seis vezes, paralela ao canhão, que funciona sem energia |
 
-A Argo é a peça mais cara do Hypaspist depois do motor e a mais difícil de encontrar fora da Liga (seção 14). É também o motivo pelo qual um atirador de Hypaspist bem treinado acerta veículos em movimento a setecentos metros, à noite, com o próprio veículo andando.
+A Argo é a peça mais cara do Aegis depois do motor e a mais difícil de encontrar fora da Liga (seção 14). É também o motivo pelo qual um atirador de Aegis bem treinado acerta veículos em movimento a setecentos metros, à noite, com o próprio veículo andando.
 
-O computador balístico é parte da mira e do sistema de tiro, como em qualquer tanque da Esfera Interna. Não é o computador de mira das regras de BattleTech, que a Esfera Interna só vai ter em 3062, quando a Federação dos Sóis desenvolver o seu [CÂNONE]. O efeito do sistema de tiro do Hypaspist já está contido na perícia de artilharia da tripulação.
+O computador balístico é parte da mira e do sistema de tiro, como em qualquer tanque da Esfera Interna. Não é o computador de mira das regras de BattleTech, que a Esfera Interna só vai ter em 3062, quando a Federação dos Sóis desenvolver o seu [CÂNONE]. O efeito do sistema de tiro do Aegis já está contido na perícia de artilharia da tripulação.
 
-### 9.2 A mira do comandante
+### 9.2 A mira panorâmica do oficial
 
 | Item | Dado [INVENÇÃO] |
 |---|---|
 | Modelo | Ottica Arcangeli OA-9P *Argo Panoramico* |
-| Posição | Cabeça giratória no topo da torre, à direita, a caixa maior da ilustração [imagem] |
+| Posição | Cabeça giratória no topo da torre, à direita, a caixa maior da ilustração [imagem]; comandada a distância do assento do oficial, na cabine |
 | Giro | 360°, independente da torre |
-| Canais | Diurno de 2 e de 8 vezes; intensificador de luz para a noite. No HYP-3M, não tem canal térmico; o HYP-3M-C tem |
-| Designação | Botão de entregar: com um toque, a torre gira e o canhão se alinha com a linha de visada do comandante |
-| Comando prioritário | Punho com gatilho que permite ao comandante disparar o canhão da própria posição, se o atirador estiver ferido ou morto |
+| Canais | Diurno de 2 e de 8 vezes; intensificador de luz para a noite. No AEG-3M, não tem canal térmico; o AEG-3M-C tem |
+| Designação | Botão de entregar: com um toque, a torre gira e o canhão se alinha com a linha de visada do oficial |
+| Comando prioritário | Punho com gatilho que permite ao oficial disparar o canhão da cabine, se o atirador estiver ferido ou morto |
 
-O par das duas miras permite o que as tripulações chamam de caçar e matar: o comandante procura o próximo alvo com a panorâmica enquanto o atirador destrói o atual; quando o atirador termina, o comandante entrega o novo alvo com um toque, e a torre gira até ele.
+O par das duas miras permite o que as tripulações chamam de caçar e matar: o oficial procura o próximo alvo com a panorâmica enquanto o atirador destrói o atual; quando o atirador termina, o oficial entrega o novo alvo com um toque, e a torre gira até ele. Quando o oficial desembarca, a panorâmica fica parada, e o atirador luta só com a Argo.
 
 ### 9.3 O sistema de câmeras Panoptes
 
-É o equipamento que torna o Hypaspist diferente dos VCIs de 3026 com o mesmo canhão [JOGADOR; detalhes INVENÇÃO]. Argos Panoptes, o gigante de cem olhos da mitologia grega, dá o nome ao sistema, também da Ottica Arcangeli.
+É o equipamento que torna o Aegis diferente dos VCIs de 3026 com o mesmo canhão [JOGADOR; detalhes INVENÇÃO]. Argos Panoptes, o gigante de cem olhos da mitologia grega, dá o nome ao sistema, também da Ottica Arcangeli.
 
 - **Oito câmeras blindadas** no casco: duas na frente (nas cabeças sobre a cabine), duas em cada flanco e duas na traseira [imagem quanto às cabeças dianteiras].
 - **Seis câmeras de baixa luz**, que enxergam com luar e luz de estrelas, e **duas térmicas**, a frontal direita e a traseira esquerda.
-- **Cinco monitores** no veículo: um para o motorista, um para o líder da infantaria na cabine, um para o comandante na torre e dois na antepara dianteira do compartimento de tropa.
-- **Seletor de vistas** em cada monitor: uma câmera em tela cheia, quatro câmeras em quadros, ou a vista do visor do atirador repetida.
-- **Gravador** de fita com quatro horas de capacidade, que registra a vista escolhida pelo comandante. A FWLM o instalou para treinamento e investigação de incidentes; as companhias mercenárias descobriram que a fita também serve para provar ao empregador, e ao Conselho de Revisão Mercenária, o que aconteceu num combate.
+- **Uma tela de observação**, a do oficial, no painel tático da cabine. Só ele tem acesso às câmeras externas [JOGADOR]. O motorista tem uma tela pequena que mostra a câmera traseira quando engata a ré, e nada mais; o atirador tem a própria mira.
+- **Seletor de vistas** na tela do oficial: uma câmera em tela cheia, quatro câmeras em quadros, ou a vista do visor do atirador repetida.
+- **Gravador** de fita com quatro horas de capacidade, que registra a vista escolhida pelo oficial. A FWLM o instalou para treinamento e investigação de incidentes; as companhias mercenárias descobriram que a fita também serve para provar ao empregador, e ao Conselho de Revisão Mercenária, o que aconteceu num combate.
 
-Com as câmeras, a tropa vê o campo de batalha antes de desembarcar: onde está o muro que vai servir de abrigo, de onde vem o fogo, onde o líder vai mandar cada equipe. O líder da infantaria dá as ordens de desembarque olhando a mesma imagem que os soldados veem. Os oficiais que comandam pelotões de Hypaspists costumam dizer que perderam o hábito de desembarcar às cegas e que não conseguem mais trabalhar de outro jeito.
+Com as câmeras, o oficial vê o campo de batalha antes de mandar a tropa descer: onde está o muro que vai servir de abrigo, de onde vem o fogo, para onde vai cada soldado. Ele passa as ordens pelo alto-falante do compartimento de tropa e pelos fones dos chefes de equipe, e os soldados descem sabendo o que vão encontrar. A Oriente chegou a instalar monitores para a tropa no AEG-2M e os tirou no modelo de série, a pedido da FWLM: o comando preferiu oito soldados ouvindo um oficial que viu tudo a oito soldados olhando oito imagens diferentes e tirando oito conclusões. Os oficiais que comandam grupos de Aegis costumam dizer que perderam o hábito de desembarcar às cegas e que não conseguem mais trabalhar de outro jeito.
 
-O Hypaspist não tem seteiras de tiro para os soldados atirarem de dentro, como alguns VCIs mais antigos. A Oriente preferiu o casco inteiro e as câmeras.
+O Aegis não tem seteiras de tiro para os soldados atirarem de dentro, como alguns VCIs mais antigos. A Oriente preferiu o casco inteiro e as câmeras.
 
 ### 9.4 Visão do motorista e operação noturna
 
-Com as persianas abertas, o motorista dirige pelos para-brisas. Com as persianas fechadas, dirige por três periscópios diurnos; o central se troca por um periscópio noturno passivo, de intensificação de luz, em menos de um minuto. O monitor do motorista mostra automaticamente a câmera traseira quando ele engata a ré e, em combate, pode mostrar as câmeras frontais, inclusive a térmica. Os faróis têm modo de comboio (luzes de marcação mínimas, invisíveis a mais de algumas centenas de metros) e um farol infravermelho para o periscópio noturno [INVENÇÃO].
+Com as persianas abertas, o motorista dirige pelos para-brisas. Com as persianas fechadas, dirige por três periscópios diurnos; o central se troca por um periscópio noturno passivo, de intensificação de luz, em menos de um minuto. A tela do motorista mostra a câmera traseira quando ele engata a ré; o resto das câmeras é do oficial, que guia o motorista pelo intercomunicador quando as persianas estão fechadas e a visão pelos periscópios não basta. Os faróis têm modo de comboio (luzes de marcação mínimas, invisíveis a mais de algumas centenas de metros) e um farol infravermelho para o periscópio noturno [INVENÇÃO].
 
 ---
 
@@ -462,30 +462,30 @@ Com as persianas abertas, o motorista dirige pelos para-brisas. Com as persianas
 | Equipamento | Dado [INVENÇÃO] |
 |---|---|
 | Rádio tático 1 | Teleradio Verbano TR-44, VHF, salto de frequência; rede do pelotão de viaturas; alcance de 25 a 40 km conforme o terreno |
-| Rádio tático 2 | Segundo TR-44, na rede da infantaria; o líder da infantaria e os soldados com rádio portátil falam com o veículo por ele |
+| Rádio tático 2 | Segundo TR-44, na rede da infantaria; o oficial desembarcado e os soldados com rádio portátil falam com o veículo por ele |
 | Rádio de longo alcance | TR-12, HF; de cem a algumas centenas de quilômetros com antena de mastro, mais com antena de fio estendida no acampamento |
 | Transmissão | Em rajada, para reduzir o tempo no ar; criptografia por chave carregada antes da missão |
 | Criptografia | O módulo da FWLM só vai nos veículos da Liga; as versões de exportação saem com um módulo comercial mais simples, e cada comprador instala o seu |
-| Intercomunicador | Seis estações da tripulação e da cabine, mais quatro tomadas no compartimento de tropa para os fones do líder de esquadrão e dos chefes de equipe |
-| Telefone de infantaria | Caixa blindada no lado direito da rampa, com fone e cabo de dez metros: um soldado desembarcado, abrigado atrás do veículo, fala com o comandante sem rádio |
-| Navegação | Inercial, corrigida pelo odômetro das rodas, com bússola giroscópica; mostra a posição em coordenadas de grade no painel do líder e do comandante; erra cerca de um por cento da distância percorrida e é corrigida em pontos conhecidos do mapa |
+| Intercomunicador | Três estações (motorista, oficial e atirador), quatro tomadas no compartimento de tropa para os fones dos chefes de equipe e um alto-falante para a tropa |
+| Telefone de infantaria | Caixa blindada no lado direito da rampa, com fone e cabo de dez metros: um soldado desembarcado, abrigado atrás do veículo, fala com o atirador sem rádio |
+| Navegação | Inercial, corrigida pelo odômetro das rodas, com bússola giroscópica; mostra a posição em coordenadas de grade no painel do oficial e no do atirador; erra cerca de um por cento da distância percorrida e é corrigida em pontos conhecidos do mapa |
 
 As antenas que aparecem na ilustração são as do TR-44 duplo, a do TR-12 e o mastro fino do sensor de vento do computador balístico [imagem; INVENÇÃO].
 
-### 10.2 Guerra eletrônica: o que o Hypaspist tem
+### 10.2 Guerra eletrônica: o que o Aegis tem
 
-- **Receptor de alerta de laser** [INVENÇÃO]: quatro sensores nos cantos da torre detectam quando um telêmetro ou um designador a laser ilumina o veículo. O painel do comandante acende o quadrante de onde veio o feixe e soa um alarme no intercomunicador.
-- **Modo de silêncio eletrônico** [INVENÇÃO]: uma chave do comandante corta as transmissões de rádio e os faróis e deixa só os receptores ligados. É o modo de vigia e de aproximação.
+- **Receptor de alerta de laser** [INVENÇÃO]: quatro sensores nos cantos da torre detectam quando um telêmetro ou um designador a laser ilumina o veículo. Os painéis do oficial e do atirador acendem o quadrante de onde veio o feixe e soa um alarme no intercomunicador.
+- **Modo de silêncio eletrônico** [INVENÇÃO]: uma chave do oficial, repetida no painel do atirador, corta as transmissões de rádio e os faróis e deixa só os receptores ligados. É o modo de vigia e de aproximação.
 - **Disciplina de emissão** [INVENÇÃO]: transmissão em rajada e salto de frequência dificultam a localização do veículo por goniometria inimiga, sem torná-la impossível.
 
 ### 10.3 Fumaça
 
-- **Doze lançadores de fumígenos**, seis em cada lado da torre, em duas fileiras de três [imagem]. As granadas de fumaça carregam partículas que turvam também a visão térmica por cerca de um minuto [INVENÇÃO]. O comandante dispara salvas pela esquerda, pela direita, pelas duas ou para a frente.
+- **Doze lançadores de fumígenos**, seis em cada lado da torre, em duas fileiras de três [imagem]. As granadas de fumaça carregam partículas que turvam também a visão térmica por cerca de um minuto [INVENÇÃO]. O oficial ou o atirador dispara salvas pela esquerda, pela direita, pelas duas ou para a frente.
 - **Gerador de fumaça do motor**: injeta combustível no escapamento quente e solta uma nuvem densa enquanto o veículo anda [INVENÇÃO]. Gasta cerca de dois litros por minuto.
 
 Os lançadores não são armas: não ferem ninguém e não têm regra de dano. Servem para esconder o veículo e, na manobra do escudo, os feridos.
 
-### 10.4 O que o Hypaspist não tem
+### 10.4 O que o Aegis não tem
 
 Não tem contramedida eletrônica do tipo Guardian, que a Esfera Interna perdeu em 2845 e só recupera em 3045 [CÂNONE]. Não tem sonda ativa nem qualquer equipamento eletrônico de batalha das regras de BattleTech. Os sistemas desta seção são equipamentos de serviço, sem peso nem efeito de regra; o que eles fazem aparece na narrativa e na perícia da tripulação.
 
@@ -519,25 +519,29 @@ O posto do motorista foi copiado de propósito de um caminhão pesado da Liga, p
 - botão de extinção de incêndio do motor, sob capa vermelha;
 - puxador do freio de estacionamento.
 
-**Na visão:** os para-brisas, três periscópios para dirigir com as persianas fechadas (o central troca pelo noturno) e o monitor Panoptes de 25 centímetros.
+**Na visão:** os para-brisas, três periscópios para dirigir com as persianas fechadas (o central troca pelo noturno) e a tela da câmera de ré, de 15 centímetros.
 
 A chave geral das baterias fica na antepara atrás do assento; a tomada de partida auxiliar, para dar partida com a bateria de outro veículo, fica do lado de fora, sob uma tampa na proa.
 
-### 11.2 O líder da infantaria (cabine, à direita)
+### 11.2 O oficial (cabine, à direita)
 
-O assento direito da cabine é do líder do esquadrão embarcado ou, no veículo de comando do pelotão, do tenente [INVENÇÃO]. Daqui, ele vê o terreno pelos para-brisas e pelas câmeras antes de mandar a tropa descer.
+O assento direito da cabine é do oficial do grupo embarcado [JOGADOR]. Ele é um dos nove que o veículo transporta, não da tripulação; embarcado, comanda o veículo, e é o único a bordo com acesso à tela das câmeras externas. Daqui, vê o terreno pelos para-brisas, pelas câmeras e pela mira panorâmica antes de mandar a tropa descer.
 
-- **Painel tático**: monitor Panoptes de 30 centímetros com seletor de câmeras e de quadros; repetidor do visor do atirador.
-- **Rádios**: seletor entre a rede da infantaria e a rede das viaturas, com o fone do intercomunicador.
+- **Painel tático**: tela Panoptes de 30 centímetros com seletor de câmeras e de quadros e controle do gravador; repetidor do visor do atirador.
+- **Mira panorâmica**: punho com polegar para girar e elevar a cabeça da mira, botões de ampliação e de intensificador; botão de entregar o alvo; punho de comando prioritário, com gatilho.
+- **Painel de rádio mestre**: escolhe qual rede cada um ouve e em qual fala, entre a rede da infantaria, a das viaturas e o rádio de longo alcance; prioridade do oficial sobre todas as estações.
 - **Navegação**: tela da posição em grade e o marcador de pontos de rota.
 - **Prancheta de mapa** iluminada por luz vermelha, que não estraga a visão noturna.
-- **Avisos à tropa**: botão de luz e campainha no compartimento de tropa. Luz âmbar quer dizer preparar; luz verde quer dizer rampa.
-- **Comando da rampa**, em paralelo com o do comandante.
-- **Persianas do para-brisa direito** e periscópio próprio.
+- **Avisos à tropa**: botão de luz e campainha no compartimento de tropa (luz âmbar quer dizer preparar; luz verde quer dizer rampa) e o alto-falante do intercomunicador.
+- **Painel de fumígenos**: salvas à esquerda, à direita, nas duas e para a frente, sob capa; chave do gerador de fumaça do motor.
+- **Painel de alerta de laser**, com os quatro quadrantes, e **chave de silêncio eletrônico**.
+- **Comandos da rampa e das persianas** dos para-brisas, em paralelo com o motorista e o atirador.
+- **Botão de extinção de incêndio** de todos os compartimentos.
+- **Periscópio próprio.**
 
-Para desembarcar com a tropa, o líder passa pelo corredor à esquerda do motor até o compartimento de tropa, ou sai pela escotilha sobre o assento. Muitos líderes preferem descer o corredor quando a luz âmbar acende, e passar os últimos segundos olhando os monitores junto dos seus soldados.
+Para desembarcar, o oficial sai pela escotilha sobre o assento ou passa pelo corredor à esquerda do motor até o compartimento de tropa. Quando ele desce, leva consigo o olho do veículo: a tela das câmeras fica sem ninguém, a panorâmica para, e o atirador assume o comando do Aegis com a Argo e o rádio. Muitos oficiais ficam no assento até o último instante, olhando a tela, e descem pela escotilha quando os soldados já estão saindo pela rampa.
 
-### 11.3 O atirador (torre, à esquerda)
+### 11.3 O atirador (torre)
 
 - **Ocular e monitor da Argo**, com o seletor dia e térmico e o seletor de ampliação.
 - **Punhos de controle**, um par em forma de guidão. O polegar direito move a pontaria; o indicador direito dispara o canhão; o polegar esquerdo dispara o telêmetro; o indicador esquerdo escolhe a fita A ou B; uma chave de três posições escolhe tiro único, rajada curta ou contínua.
@@ -546,26 +550,14 @@ Para desembarcar com a tropa, o líder passa pelo corredor à esquerda do motor 
 - **Manivelas manuais** de giro e de elevação, para operar sem energia.
 - **Luneta de reserva** de seis vezes.
 - **Pedal de disparo de emergência**, com bateria própria.
+- **Painel de comando reduzido**, para quando o oficial desembarca: rádio mestre, fumígenos, alerta de laser, silêncio eletrônico, sobrepressão do ar e extinção de incêndio.
+- **Escotilha com seis episcópios**, para olhar em volta sem a mira.
 
-### 11.4 O comandante (torre, à direita)
+### 11.4 O compartimento de tropa
 
-- **Controles da panorâmica**: punho com polegar para girar e elevar a cabeça da mira, botões de ampliação e de intensificador.
-- **Botão de entregar o alvo** e **punho de comando prioritário**, com gatilho.
-- **Monitor Panoptes**, com controle do gravador.
-- **Painel de rádio mestre**: escolhe qual rede cada tripulante ouve e em qual fala; prioridade do comandante sobre todas as estações.
-- **Painel de fumígenos**: salvas à esquerda, à direita, nas duas e para a frente, sob capa; chave do gerador de fumaça do motor.
-- **Painel de alerta de laser**, com os quatro quadrantes.
-- **Chave de silêncio eletrônico.**
-- **Comandos da rampa e das persianas** dos para-brisas, em paralelo com o motorista e o líder.
-- **Chave da sobrepressão e da filtragem de ar.**
-- **Botão de extinção de incêndio** de todos os compartimentos.
-- **Escotilha com seis episcópios** para olhar em volta sem a mira.
-
-### 11.5 O compartimento de tropa
-
-- **Doze assentos suspensos**, seis de cada lado, de frente uns para os outros, com cintos de quatro pontos e encosto recortado para o equipamento de combate.
+- **Oito assentos suspensos**, quatro de cada lado, de frente uns para os outros, com cintos de quatro pontos e encosto recortado para o equipamento de combate.
 - **Suporte de fuzil** ao lado de cada assento.
-- **Dois monitores Panoptes** na antepara dianteira. O primeiro soldado de cada lado, normalmente o chefe de equipe, tem o seletor de câmeras ao alcance da mão.
+- **Alto-falante do intercomunicador**, por onde o oficial dá as ordens de desembarque. Não há telas de câmera no compartimento [JOGADOR].
 - **Luzes de desembarque** âmbar e verde e campainha.
 - **Quatro tomadas de intercomunicador** com fones.
 - **Duas escotilhas de teto.**
@@ -582,23 +574,23 @@ Para desembarcar com a tropa, o líder passa pelo corredor à esquerda do motor 
 
 ### 12.1 Dimensões úteis
 
-O compartimento tem 4,2 metros de comprimento, 2,5 de largura e 1,6 de altura livre [ESTIMATIVA]. Doze soldados sentados, com equipamento de combate, ocupam tudo; a viagem é apertada, e os manuais recomendam parar a cada três horas para a tropa esticar as pernas.
+O compartimento tem 4,2 metros de comprimento, 2,5 de largura e 1,6 de altura livre [ESTIMATIVA]. Oito soldados sentados, com equipamento de combate, viajam com folga: o espaço entre os assentos é o que permite levar feridos sem desembarcar ninguém. Os manuais recomendam parar a cada quatro horas para a tropa esticar as pernas.
 
 ### 12.2 Configurações
 
 | Configuração | Ocupação | Tempo para montar | Marca |
 |---|---|---|---|
-| Tropa | 12 soldados sentados | — | [JOGADOR] |
+| Tropa | Um oficial, na cabine, e 8 soldados sentados | — | [JOGADOR] |
 | Evacuação de emergência | Tropa embarcada mais dois feridos deitados no corredor, no chão, entre as pernas dos soldados | Imediato | [INVENÇÃO] |
-| Evacuação mista | 4 macas (duas de cada lado, em dois níveis), 4 feridos sentados e 1 enfermeiro | 10 minutos | [INVENÇÃO] |
-| Evacuação leve | 2 macas e 8 feridos sentados | 5 minutos | [INVENÇÃO] |
+| Evacuação mista | 2 macas (de um lado, em dois níveis) e 4 feridos sentados (do outro) | 5 minutos | [INVENÇÃO] |
+| Evacuação pesada | 4 macas (duas de cada lado, em dois níveis) e 1 enfermeiro num assento dobrável da antepara | 10 minutos | [INVENÇÃO] |
 | Evacuação de massa, com a tropa desembarcada | Até 6 feridos deitados no chão e nas macas, mais os que couberem sentados | 2 minutos, sem montar nada | [INVENÇÃO] |
 
-Para a evacuação mista, os assentos de um lado sobem e travam contra a parede, as macas descem dos suportes do teto e encaixam em trilhos laterais. Tudo se faz sem ferramenta.
+Para as evacuações mista e pesada, os assentos sobem e travam contra a parede, as macas descem dos suportes do teto e encaixam em trilhos laterais. Tudo se faz sem ferramenta.
 
 ### 12.3 O kit médico fixo
 
-Oxigênio em duas garrafas, soro e equipos, torniquetes, curativos compressivos, talas, colar cervical, analgésicos, uma bolsa de reanimação e as tabelas de triagem impressas na parede [INVENÇÃO]. Não substitui um hospital de campanha; serve para manter um ferido vivo até chegar a um. Nos veículos da FWLM, um dos cinco soldados da equipe de apoio é sempre enfermeiro.
+Oxigênio em duas garrafas, soro e equipos, torniquetes, curativos compressivos, talas, colar cervical, analgésicos, uma bolsa de reanimação e as tabelas de triagem impressas na parede [INVENÇÃO]. Não substitui um hospital de campanha; serve para manter um ferido vivo até chegar a um. Nos veículos da FWLM, o especialista do grupo costuma ser enfermeiro.
 
 ---
 
@@ -608,11 +600,10 @@ Oxigênio em duas garrafas, soro e equipos, torniquetes, curativos compressivos,
 
 | Função | Patente típica | Responsabilidade |
 |---|---|---|
-| Comandante | Sargento | Comanda o veículo, escolhe os alvos, fala com o líder da infantaria e com o pelotão de viaturas, comanda a manobra do escudo |
-| Atirador | Cabo ou soldado | Opera a Argo e o canhão, carrega as fitas, cuida da munição e da torre |
+| Atirador | Sargento | Opera a Argo e o canhão, carrega as fitas, cuida da munição e da torre; comanda o veículo quando o oficial desembarca e fala com as outras viaturas |
 | Motorista | Soldado | Dirige, faz a manutenção diária do motor e da rodagem, cuida do combustível |
 
-O líder da infantaria e os onze soldados não são tripulação. Desembarcam e lutam a pé; o veículo, quando a tropa sai, continua com três.
+O oficial e os oito soldados não são tripulação. O oficial comanda o veículo enquanto está embarcado; quando desembarca, desce com o grupo e luta a pé, e o veículo fica com dois: o atirador no comando e o motorista.
 
 ### 13.2 Treinamento
 
@@ -621,7 +612,8 @@ O líder da infantaria e os onze soldados não são tripulação. Desembarcam e 
 | Motorista, para quem já tem habilitação de caminhão pesado | 3 semanas | O ponto forte do projeto. Milícias treinam motoristas entre os caminhoneiros do próprio mundo |
 | Motorista sem experiência | 8 semanas | |
 | Atirador | 8 semanas | A Argo e o computador balístico são o que exige mais tempo |
-| Comandante | 6 semanas, depois de servir como atirador | Inclui a doutrina de evacuação e a coordenação com a infantaria |
+| Atirador chefe de viatura | 3 semanas, depois do curso de atirador | Comando do veículo sem o oficial, rádio, coordenação com as outras viaturas |
+| Oficial de grupo de Aegis | 3 semanas, para oficial de infantaria | Câmeras, mira panorâmica, rádios, doutrina de desembarque e de evacuação |
 | Mecânico de primeiro escalão | 4 semanas, para mecânico de diesel civil | O motor é conhecido; o novo é a torre e as placas |
 
 ### 13.3 A manutenção diária
@@ -634,7 +626,7 @@ Todo dia de operação, antes de sair, a tripulação faz a checagem de vinte mi
 
 ### 14.1 A filosofia
 
-O requisito pedia mil horas entre revisões de oficina; a Oriente entregou 1.200 [INVENÇÃO]. O Hypaspist foi desenhado para que quase tudo o que quebra se conserte com as ferramentas do próprio veículo, por gente que aprendeu mecânica em caminhão. Três decisões sustentam isso:
+O requisito pedia mil horas entre revisões de oficina; a Oriente entregou 1.200 [INVENÇÃO]. O Aegis foi desenhado para que quase tudo o que quebra se conserte com as ferramentas do próprio veículo, por gente que aprendeu mecânica em caminhão. Três decisões sustentam isso:
 
 1. **Peças de uso civil.** Motor, transmissão, eixos, rolamentos, freios, molas, amortecedores, filtros e pneus seguem padrões comerciais ou são versões militares de peças civis.
 2. **O grupo motor-transmissão sai inteiro.** Motor, transmissão, radiadores e filtros formam um conjunto que sai pelo teto, com um guindaste de cinco toneladas, em cerca de duas horas, e entra um conjunto de reserva no mesmo tempo. O veículo volta ao combate enquanto o motor estragado vai para a oficina de retaguarda.
@@ -667,7 +659,7 @@ Pela escala de disponibilidade da economia do roleplay [ver `Economia_3026.md`, 
 | Mira Argo, panorâmica, câmeras Panoptes | Comum | Incomum: semanas | Rara: meses, salvo em salvado ou de corretor especializado |
 | Módulo de criptografia da FWLM | Só para a FWLM | Indisponível | Indisponível |
 
-O ponto fraco da logística do Hypaspist fora da Liga é a eletrônica da torre. Os mecânicos mercenários resolvem como sempre resolveram: canibalizam veículos destruídos e guardam uma Argo de reserva para cada quatro veículos.
+O ponto fraco da logística do Aegis fora da Liga é a eletrônica da torre. Os mecânicos mercenários resolvem como sempre resolveram: canibalizam veículos destruídos e guardam uma Argo de reserva para cada quatro veículos.
 
 ---
 
@@ -678,7 +670,7 @@ O ponto fraco da logística do Hypaspist fora da Liga é a eletrônica da torre.
 | Origem | Preço aproximado [INVENÇÃO] |
 |---|---|
 | Novo, da Oriente, preço de tabela em 3026 | 760.000 C-bills; fila de entrega de dois a quatro meses |
-| Novo, HYP-3L da Ceres Metals, na Confederação | 800.000 C-bills |
+| Novo, AEG-3L da Ceres Metals, na Confederação | 800.000 C-bills |
 | Usado e revisado, de corretor em Galatea | 520.000 a 650.000 C-bills |
 | Usado no estado em que está (lote de milícia, salvado reparado) | 350.000 a 480.000 C-bills, mais a reforma |
 | Grupo motor-transmissão de reserva | 95.000 C-bills |
@@ -687,9 +679,9 @@ O ponto fraco da logística do Hypaspist fora da Liga é a eletrônica da torre.
 
 ### 15.2 Manter
 
-A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor em tempo de paz e em 1% em campanha [ver `Economia_3026.md`, seção 6]. O Hypaspist foi feito para gastar menos: **0,2% em paz e 0,6% em campanha** [INVENÇÃO]. O preço do combustível não está nas tabelas da economia; a ficha propõe 1,2 C-bills por litro de diesel num mundo médio, até 4 C-bills na Periferia ou num mundo sitiado [ESTIMATIVA].
+A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor em tempo de paz e em 1% em campanha [ver `Economia_3026.md`, seção 6]. O Aegis foi feito para gastar menos: **0,2% em paz e 0,6% em campanha** [INVENÇÃO]. O preço do combustível não está nas tabelas da economia; a ficha propõe 1,2 C-bills por litro de diesel num mundo médio, até 4 C-bills na Periferia ou num mundo sitiado [ESTIMATIVA].
 
-**Custo mensal de um Hypaspist** [ESTIMATIVA]:
+**Custo mensal de um Aegis** [ESTIMATIVA]:
 
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
@@ -697,17 +689,17 @@ A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor
 | Pneus (amortização) | 150 | 600 | |
 | Combustível | 300 (250 L) | 1.200 (1.000 L) | 1,2 C-bills por litro |
 | Munição de 30 mm | 500 (meia tonelada de treino) | 3.000 (3 t de HEAP e flak) | preço canônico da tonelada |
-| Tripulação de três, no padrão da AFFS | 7.800 | 10.140 | sargento e dois soldados, com o multiplicador de tripulação de blindado e, em campanha, o adicional de zona de combate |
+| Tripulação de dois, no padrão da AFFS | 5.800 | 7.540 | sargento (atirador) e soldado (motorista), com o multiplicador de tripulação de blindado e, em campanha, o adicional de zona de combate; o oficial e os soldados são da infantaria e não entram na conta |
 | Mecânico, mais um quarto do técnico de eletrônica | 2.700 | 3.510 | técnico ×1,3, com o adicional em campanha |
-| **Total por veículo** | **cerca de 13.000 C-bills** | **cerca de 23.000 C-bills** | |
+| **Total por veículo** | **cerca de 11.000 C-bills** | **cerca de 20.400 C-bills** | |
 
 Os salários seguem a tabela da AFFS em Pounds, convertida ao câmbio de 1,20 £ por C-bill [ver `Economia_3026.md`, seções 2 e 4.2]. Companhias mercenárias costumam pagar acima disso; a tabela serve de piso.
 
-**Um pelotão de quatro Hypaspists** custa, portanto, cerca de 52.000 C-bills por mês em paz e 92.000 em campanha, sem contar a infantaria que ele leva. Para comparação, só a manutenção de um Centurion em tempo de paz, sem a equipe técnica, passa de 10.000 C-bills por mês [ver `Economia_3026.md`, seção 6]. Um mês de um pelotão inteiro de Hypaspists em paz custa o mesmo que cerca de cinco meses de peças de consumo de um Centurion.
+**Um pelotão de quatro Aegis** custa, portanto, cerca de 44.000 C-bills por mês em paz e 82.000 em campanha, sem contar a infantaria que ele leva. Para comparação, só a manutenção de um Centurion em tempo de paz, sem a equipe técnica, passa de 10.000 C-bills por mês [ver `Economia_3026.md`, seção 6]. Um mês de um pelotão inteiro de Aegis em paz custa o mesmo que pouco mais de quatro meses de peças de consumo de um Centurion.
 
 **Reparo de combate.** Placas, estrutura, rodas, eixos e eletrônica destruídos em combate não entram na manutenção mensal; pagam-se pelo preço canônico de cada item, consultado na hora, como manda a economia do roleplay.
 
-**Veículo parado esperando peça.** Continua custando a tripulação e o mecânico. É a razão pela qual as companhias mercenárias que operam Hypaspists guardam um conjunto motor-transmissão de reserva para cada quatro veículos e uma Argo de reserva para a companhia.
+**Veículo parado esperando peça.** Continua custando a tripulação e o mecânico. É a razão pela qual as companhias mercenárias que operam Aegis guardam um conjunto motor-transmissão de reserva para cada quatro veículos e uma Argo de reserva para a companhia.
 
 ---
 
@@ -715,26 +707,26 @@ Os salários seguem a tabela da AFFS em Pounds, convertida ao câmbio de 1,20 £
 
 Todo este histórico é [INVENÇÃO], salvo os acontecimentos marcados.
 
-**3018.** As primeiras viaturas chegam aos regimentos de infantaria do exército regular da FWLM. A tropa desconfia: o Hypaspist é mais lento que o Hoplon, e os motoristas veteranos estranham o painel de caminhão.
+**3018.** As primeiras viaturas chegam aos regimentos de infantaria do exército regular da FWLM. A tropa desconfia: o Aegis é mais lento que o Hoplon, e os motoristas veteranos estranham o painel de caminhão.
 
 **3019.** As primeiras exportações para companhias mercenárias e Estados da Periferia. A Oriente monta um pequeno serviço de assistência técnica em Galatea.
 
-**3020–3024.** Nas incursões lyranas contra mundos de fronteira da Liga, o Hypaspist é posto à prova. O episódio que fez a sua reputação aconteceu em 3021, num mundo de fronteira da Comunalidade de Stewart: três Hypaspists de um pelotão de infantaria da FWLM, sob o comando da tenente Ilaria Dragoumis, retiraram em duas viagens trinta e um feridos de um posto de socorro cercado por infantaria e blindados lyranos. Um dos três voltou com onze acertos de AC/5 e de SRM na blindagem e uma roda arrancada, rodando sobre cinco. Nenhum soldado de dentro dele morreu. As fotografias do veículo esburacado circularam pelos jornais militares da Liga, e a FWLM aumentou a encomenda.
+**3020–3024.** Nas incursões lyranas contra mundos de fronteira da Liga, o Aegis é posto à prova. O episódio que fez a sua reputação aconteceu em 3021, num mundo de fronteira da Comunalidade de Stewart: três Aegis de um pelotão de infantaria da FWLM, sob o comando da tenente Ilaria Dragoumis, retiraram em duas viagens trinta e um feridos de um posto de socorro cercado por infantaria e blindados lyranos. Um dos três voltou com onze acertos de AC/5 e de SRM na blindagem e uma roda arrancada, rodando sobre cinco. Nenhum soldado de dentro dele morreu. As fotografias do veículo esburacado circularam pelos jornais militares da Liga, e a FWLM aumentou a encomenda.
 
 **3021.** A segunda linha de produção, em Valmadera, entra em funcionamento.
 
 **3022–3023.** Assinada a Concórdia de Kapteyn [CÂNONE, 13/10/3022], a Liga licencia a fabricação para a Ceres Metals. As primeiras unidades vendidas ao Combine Draconis vão para milícias de segunda linha, em lotes pequenos.
 
-**3024.** O HYP-3L capelão entra em produção e começa a substituir caminhões blindados na infantaria motorizada da CCAF.
+**3024.** O AEG-3L capelão entra em produção e começa a substituir caminhões blindados na infantaria motorizada da CCAF.
 
-**3025–3026.** O Hypaspist está espalhado pela Esfera Interna. A FWLM e as forças provinciais da Liga o usam como VCI padrão; milícias de mundos independentes e de fronteira de todas as Casas o compram de segunda mão; companhias mercenárias de infantaria mecanizada o preferem a qualquer outro veículo de transporte sobre rodas pelo custo de manutenção. Lotes capturados aparecem em milícias lyranas da fronteira com a Liga.
+**3025–3026.** O Aegis está espalhado pela Esfera Interna. A FWLM e as forças provinciais da Liga o usam como VCI padrão; milícias de mundos independentes e de fronteira de todas as Casas o compram de segunda mão; companhias mercenárias de infantaria mecanizada o preferem a qualquer outro veículo de transporte sobre rodas pelo custo de manutenção. Lotes capturados aparecem em milícias lyranas da fronteira com a Liga.
 
 **O que os relatos de campo dizem** [INVENÇÃO]:
 - O veículo aguenta mais do que se espera dele, e a tropa de dentro volta.
 - A traseira é o ponto fraco, e as tripulações aprendem cedo a nunca virá-la para o inimigo.
-- Em lama e em floresta, o Hypaspist fica para trás dos veículos de lagartas, e às vezes fica atolado.
+- Em lama e em floresta, o Aegis fica para trás dos veículos de lagartas, e às vezes fica atolado.
 - O 30 mm é suficiente contra infantaria e veículos leves, e nada contra um 'Mech.
-- Num ano de campanha longe de fábricas, as unidades de Hypaspist mantêm mais veículos rodando do que as de qualquer outro VCI.
+- Num ano de campanha longe de fábricas, as unidades de Aegis mantêm mais veículos rodando do que as de qualquer outro VCI.
 
 ---
 
@@ -742,12 +734,12 @@ Todo este histórico é [INVENÇÃO], salvo os acontecimentos marcados.
 
 | Designação | Ano | O que muda [INVENÇÃO] |
 |---|---|---|
-| **HYP-1M** | 3016 | Protótipo; AC/5, 42 t; reprovado na lama |
-| **HYP-2M** | 3017 | Pré-série de três unidades, já com o 30 mm e o Panoptes |
-| **HYP-3M** | 3018 | Modelo de série, descrito nesta ficha |
-| **HYP-3M-C**, de comando | 3020 | Seis lugares de tropa em vez de doze; no lugar dos outros seis, uma mesa de mapas, um terceiro TR-44, um segundo rádio HF, um gerador auxiliar maior e o canal térmico na panorâmica do comandante. Mesmo canhão. Um por companhia |
-| **HYP-3L** | 3024 | Licença capelã da Ceres Metals: rádios capelães, assentos e kit médico de padrão da CCAF, o motor MV-640P fabricado sob licença; o resto igual |
-| **HYP-3M (exportação)** | desde 3019 | Igual ao HYP-3M, com módulo de criptografia comercial |
+| **AEG-1M** | 3016 | Protótipo; AC/5, 42 t; reprovado na lama |
+| **AEG-2M** | 3017 | Pré-série de três unidades, já com o 30 mm e o Panoptes |
+| **AEG-3M** | 3018 | Modelo de série, descrito nesta ficha |
+| **AEG-3M-C**, de comando | 3020 | Quatro lugares de tropa em vez de oito; no lugar dos outros quatro, uma mesa de mapas, um terceiro TR-44, um segundo rádio HF, um gerador auxiliar maior, uma segunda tela de câmeras para o comandante da companhia e o canal térmico na panorâmica. Mesmo canhão. Um por companhia |
+| **AEG-3L** | 3024 | Licença capelã da Ceres Metals: rádios capelães, assentos e kit médico de padrão da CCAF, o motor MV-640P fabricado sob licença; o resto igual |
+| **AEG-3M (exportação)** | desde 3019 | Igual ao AEG-3M, com módulo de criptografia comercial |
 
 **Não existem**, e a Oriente recusou fazer, versões com outra arma na torre. O anel da torre e o cesto foram dimensionados para o canhão da classe AC/2, e trocar a arma significaria refazer a torre inteira. Quem precisa de um VCI com míssil antitanque compra o Hoplon HPL-2M-A.
 
@@ -764,14 +756,14 @@ Todo este histórico é [INVENÇÃO], salvo os acontecimentos marcados.
 | Lugar | Raridade do veículo | Como se consegue [INVENÇÃO] |
 |---|---|---|
 | Liga dos Mundos Livres | Comum | Direto da Oriente, ou de segunda mão de unidades da FWLM e das forças provinciais |
-| Confederação Capelana | Incomum, ficando comum | HYP-3L da Ceres Metals; lotes da Liga |
+| Confederação Capelana | Incomum, ficando comum | AEG-3L da Ceres Metals; lotes da Liga |
 | Combine Draconis | Incomum | Lotes pequenos vendidos às milícias pela Concórdia de Kapteyn |
 | Comunidade de Lyran | Incomum | Veículos capturados na fronteira com a Liga; corretores de Galatea |
 | Federação dos Sóis | Incomum | Corretores de Galatea; companhias mercenárias que vendem o excedente; milícias de mundos de fronteira que compram o que aparece |
 | Periferia | Incomum | Venda direta da Oriente a Estados periféricos; mercado de segunda mão |
 | Mercado mercenário | Comum | Galatea, sobretudo, onde a Oriente mantém assistência técnica |
 
-Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar um lote de quatro revisados, com conjuntos de reserva, leva meses.
+Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lote de quatro revisados, com conjuntos de reserva, leva meses.
 
 ---
 
@@ -779,9 +771,9 @@ Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar u
 
 **Fortes**
 - Blindagem máxima do chassi, muito acima de qualquer transporte de infantaria comum.
-- Doze lugares: um esquadrão inteiro e uma equipe de apoio, ou feridos.
+- Nove lugares: um oficial, um esquadrão inteiro e um especialista, com espaço de sobra para feridos.
 - Evacuação sob fogo prevista no projeto, não improvisada.
-- Câmeras que mostram o campo de batalha à tropa antes do desembarque.
+- Câmeras que mostram o campo de batalha ao oficial antes do desembarque.
 - Mira estabilizada com canal térmico e computador balístico; acerta à noite e em movimento.
 - Motor policarburante, consumo baixo, autonomia de campanha.
 - Manutenção barata, peças civis, conjunto motor-transmissão de troca rápida, placas aparafusadas.
@@ -796,14 +788,15 @@ Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar u
 - Uma única arma, inútil contra 'Mechs e fraca contra tanques.
 - Alcance mínimo do canhão: perto demais, a pontaria piora, e a defesa do veículo é a própria infantaria.
 - Silhueta alta, de 3,30 metros, difícil de esconder.
-- Doze soldados numa caixa: um acerto que atravesse o compartimento de tropa causa muitas baixas de uma vez.
+- Nove homens numa caixa: um acerto que atravesse o compartimento de tropa causa muitas baixas de uma vez.
+- Quando o oficial desembarca, o veículo perde a tela das câmeras e a mira panorâmica; o atirador fica sozinho com a Argo.
 - Eletrônica da torre difícil de encontrar fora da Liga.
 
 ---
 
 ## 20. Ficha nos números de BattleTech
 
-((FICHA DE JOGO — HYPASPIST HYP-3M))
+((FICHA DE JOGO — AEGIS AEG-3M))
 
 | Campo | Valor | Marca |
 |---|---|---|
@@ -816,9 +809,9 @@ Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar u
 | Estrutura interna | 4 pontos por local | [ESTIMATIVA] |
 | Arma | AC/2 na torre (calor 1, dano 2, alcances 4/8/16/24) | [CÂNONE] |
 | Munição | 2 t, 90 disparos | [CÂNONE quanto aos 45 por tonelada] |
-| Infantaria | Compartimento para 12 soldados | [JOGADOR] |
-| Carga | 2 t | [ESTIMATIVA] |
-| Tripulação | 3 | [ESTIMATIVA] |
+| Infantaria | Compartimento para 9 (um oficial e oito soldados) | [JOGADOR] |
+| Carga | 2,5 t | [ESTIMATIVA] |
+| Tripulação | 2 (ver abaixo) | [JOGADOR] |
 
 **Distribuição do peso** [ESTIMATIVA; as regras de construção de veículos usadas aqui são do TechManual, aplicadas sem conferência na sessão — ver NÃO VERIFICADO]:
 
@@ -830,12 +823,13 @@ Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar u
 | Torre | 1,0 t | 10% das armas da torre, arredondado para cima ao meio ponto |
 | AC/2 | 6,0 t | [CÂNONE] |
 | Munição do AC/2 | 2,0 t | 90 disparos |
-| Compartimento de infantaria | 1,5 t | Doze soldados a pé; um pelotão de 28 tem peso de transporte de 3 t [CÂNONE], o que dá cerca de 1,3 t para doze, arredondado |
+| Compartimento de infantaria | 1,0 t | Nove soldados a pé; um pelotão de 28 tem peso de transporte de 3 t [CÂNONE], o que dá cerca de 0,96 t para nove, arredondado |
 | Blindagem padrão | 11,5 t | 16 pontos por tonelada, limitada ao teto do chassi, 3,5 × 40 + 40 = 180 pontos |
-| Carga | 2,0 t | Macas, kit médico, armário de demolição, água, rações, ferramentas |
+| Carga | 2,5 t | Macas, kit médico, armário de demolição, água, rações, ferramentas |
 | **Total** | **40,0 t** | |
 
 **Pontos de jogo a lembrar:**
+- Tripulação: se a regra de tripulação mínima for a de uma pessoa por 15 toneladas [NÃO VERIFICADO], um veículo de 40 t pede três. Na mesa, trate o oficial embarcado como o terceiro tripulante, o comandante; com ele desembarcado, o Aegis opera com tripulação reduzida.
 - Veículo de motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE].
 - O AC/2 sofre penalidade de alcance mínimo abaixo de 4 hexágonos [CÂNONE].
 - A munição flak tem efeito reduzido contra alvos de solo e é feita para alvos aéreos [CÂNONE quanto à função].
@@ -857,6 +851,7 @@ Para um comprador fora da Liga, encontrar um Hypaspist leva semanas; encontrar u
 | Traçante: Hegemonia Terrana, 2300; usada para coordenar o fogo à noite; os carregadores modernos, quando a usam, intercalam um traçante a cada cinquenta tiros | https://www.sarna.net/wiki/Tracer |
 | Munição perfurante: protótipo da Federação dos Sóis em 3053, produção em 3059 | https://www.sarna.net/wiki/Armor-Piercing |
 | Guardian ECM: extinta na Esfera Interna em 2845, reintroduzida em 3045 pela Confederação Capelana | https://cfw.sarna.net/wiki/Guardian_ECM |
+| Aegis: nome de uma classe de cruzador pesado (WarShip) da Hegemonia Terrana, de 2372; sem relação com o VCI | https://cfw.sarna.net/wiki/Aegis |
 | Computador de mira da Esfera Interna: desenvolvido pela Federação dos Sóis em 3062 | https://cfw.sarna.net/wiki/Targeting_Module |
 | Infantaria a pé: um pelotão de 28 fuzileiros tem peso de transporte de 3 t | https://cfw.sarna.net/wiki/Foot_Ballistic_Rifle |
 | Regras de baias de transporte de infantaria: TechManual, pp. 239–240 (não lidas) | https://www.sarna.net/wiki/Transport_Bay |
@@ -868,7 +863,7 @@ Do repositório, já registrados como cânone: a guerra civil de Marik (22/05/30
 
 - **Regras de construção de veículos** usadas na seção 20: fator de suspensão 20 para veículos de rodas; peso do motor de combustão igual ao dobro do de fusão; estrutura de 10%, controles de 5%, torre de 10% das armas; teto de blindagem de 3,5 × tonelagem + 40; tripulação mínima de uma pessoa por 15 toneladas; peso do compartimento de infantaria por soldado. Usadas de memória do narrador, sem conferência no TechManual nesta sessão.
 - **Restrições de terreno** dos veículos de rodas no Total Warfare (mata, terreno acidentado).
-- **Baia de DropShip** em que o Hypaspist cabe: provavelmente a de veículo leve, de até 50 t; a conferir antes de usar em logística.
+- **Baia de DropShip** em que o Aegis cabe: provavelmente a de veículo leve, de até 50 t; a conferir antes de usar em logística.
 
 ### ESTIMATIVA
 
@@ -876,12 +871,12 @@ Dimensões, pesos, desempenho, consumo por combustível, autonomia, a distribui�
 
 ### INVENÇÃO
 
-O veículo, o nome, os apelidos, a história do requisito de 3016, os protótipos, a produção, os números fabricados, a licença da Ceres Metals, as exportações, as empresas Motori Valcamonica, Fonderia Castelmarte, Ottica Arcangeli e Teleradio Verbano, o complexo de Valmadera, o engenheiro Corrado Vescovi, a tenente Ilaria Dragoumis e o episódio de 3021, a doutrina, a manobra do escudo, os controles, as variantes e os preços.
+O veículo, o apelido, a história do requisito de 3016, os protótipos, a produção, os números fabricados, a licença da Ceres Metals, as exportações, as empresas Motori Valcamonica, Fonderia Castelmarte, Ottica Arcangeli e Teleradio Verbano, o complexo de Valmadera, o engenheiro Corrado Vescovi, a tenente Ilaria Dragoumis e o episódio de 3021, a doutrina, a manobra do escudo, os controles, as variantes e os preços.
 
 ### Decisões do jogador [JOGADOR]
 
-VCI sobre rodas com torre, baseado na ilustração; doze soldados; um único canhão de 30 mm; blindagem bem mais robusta que a do Hoplon; mira avançada operada por um atirador; câmeras no casco para a tropa ver o campo de batalha; motor de combustão interna policarburante, de 8 km/L; pouca manutenção, ideal para campanhas longas; fabricado em massa, sem lostech, relativamente comum na Esfera Interna, boa opção para milícias; origem inventada pelo narrador.
+Nome Aegis AEG-3M; VCI sobre rodas com torre, baseado na ilustração; tripulação de dois, motorista e atirador; nove transportados, um oficial e oito soldados, com o oficial como parte do grupo; só o oficial tem acesso à tela das câmeras externas; um único canhão de 30 mm; blindagem bem mais robusta que a do Hoplon; mira avançada operada por um atirador; câmeras no casco para observar o campo de batalha; motor de combustão interna policarburante, de 8 km/L; pouca manutenção, ideal para campanhas longas; fabricado em massa, sem lostech, relativamente comum na Esfera Interna, boa opção para milícias; origem inventada pelo narrador.
 
 ### Inspirações reais (fora do universo)
 
-O Hypaspist mistura ideias de veículos reais. Do **Ratel** sul-africano, um 6×6 feito com peças de caminhão comercial para guerras longas no mato, vem a filosofia de manutenção. Do **Boxer** alemão e holandês, do **VBCI** francês e do **Patria AMV** finlandês vem o VCI sobre rodas pesado e bem blindado. Do **Namer** israelense, um transporte de infantaria muito pesado usado também para evacuar feridos, vem a ideia de pôr a blindagem antes da velocidade. Do **Puma** alemão e do **CV90** sueco vêm as câmeras para a tropa, a mira térmica estabilizada e o par de miras de caçar e matar. Do **M113** americano vem a lição da simplicidade e dos onze lugares. Dos motores policarburantes militares do século XX, como o do caminhão americano M35, vem a ideia de aceitar qualquer combustível.
+O Aegis mistura ideias de veículos reais. Do **Ratel** sul-africano, um 6×6 feito com peças de caminhão comercial para guerras longas no mato, vem a filosofia de manutenção. Do **Boxer** alemão e holandês, do **VBCI** francês e do **Patria AMV** finlandês vem o VCI sobre rodas pesado e bem blindado. Do **Namer** israelense, um transporte de infantaria muito pesado usado também para evacuar feridos, vem a ideia de pôr a blindagem antes da velocidade. Do **Puma** alemão e do **CV90** sueco vêm as câmeras para a tropa, a mira térmica estabilizada e o par de miras de caçar e matar. Do **M113** americano vem a lição da simplicidade e dos onze lugares. Dos motores policarburantes militares do século XX, como o do caminhão americano M35, vem a ideia de aceitar qualquer combustível.

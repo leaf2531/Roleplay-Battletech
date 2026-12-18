@@ -88,6 +88,12 @@
 *Função e história:* tanque de linha das forças federais e de várias províncias da Liga. O nome é o dos heróis das lendas eslavas.
 *Variantes:* **BGT-5M-A**, versão anfíbia com flutuadores para os mundos de muitos rios da Liga.
 
+**TP-11 · Dreadnought DRN-1S "Mark I"** [INVENÇÃO] · 100 t · lagartas · Alarion Panzerwerke, Alarion · 2966 · 5.400.000 C-bills
+*Motor e armas:* reator de fusão de 300; 54 km/h; tripulação de 7; AC/20 de 150 mm (perfil rápido), AC/2 de 40 mm numa torre menor à esquerda do casco, SRM-6 e o sistema de defesa de ponto Igel (RETCON) na torre principal.
+*Aparência:* casco enorme de placas chanfradas, canhão longo com freio de boca, torre principal com a estação giratória do Igel e a caixa do SRM-6 no teto, torre menor na frente esquerda do casco, sete rodas de apoio de cada lado.
+*Função e história:* "o Atlas sobre lagartas". Tanque de comando e de acompanhamento das lanças de assalto da LCAF, com o mesmo peso e a mesma velocidade do Atlas; blindagem igual na frente e na traseira, suporte de vida para semanas, rádios de longo alcance, radar, drone de reconhecimento e tenda de quartel-general alimentada pelo reator. Caro pelo reator, barato de manter. Os planos vazaram em 2991, e há pelo menos oito versões catalogadas, inclusive cópias de combustão.
+*Ficha completa:* `Veiculos/Dreadnought_DRN-1S.md`.
+
 ---
 
 ## 3. Tanques médios (40 a 55 toneladas)
@@ -788,7 +794,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
 | **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
-| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
+| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |

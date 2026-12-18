@@ -99,6 +99,16 @@ Decisão do jogador, 18/12/2026.
 - **Precisão.** Os foguetes não têm guiagem e são imprecisos [CÂNONE]. O modificador exato de acerto e o uso da tabela de acertos de salva ficam [NÃO VERIFICADO].
 - **Na narrativa** [INVENÇÃO]: ogivas de fragmentação, contra infantaria, ou altamente explosivas, contra estruturas e fortificações. Nas regras, o dano é o mesmo.
 
+**RETCON: o sistema de defesa de ponto Igel.** No cânone, o AMS deixa de ser fabricado na Esfera Interna em 2835 e só volta em 3040, com a Federated Commonwealth [CÂNONE]. No roleplay, a Comunidade de Lyran fabrica desde 2966 uma cópia primitiva, o Igel, derivada do sistema de rastreamento Garret D2j do Rifleman: menos eficiente que o AMS contra mísseis, melhor contra helicópteros e VTOLs e capaz de atirar como metralhadora contra infantaria. O AMS de 3040 continua sendo a redescoberta do sistema verdadeiro (decisão do jogador, 18/12/2026). Em 3026, o Igel equipa o tanque Dreadnought (`Veiculos/Dreadnought_DRN-1S.md`).
+
+| Modo | Efeito [INVENÇÃO] |
+|---|---|
+| Antiaéreo | Contra helicópteros e VTOLs: dano 2; alcances 3 / 6 / 9 (90 / 180 / 270 m); −1 no número para acertar, pelo radar |
+| Antipessoal | Como uma metralhadora: dano 2; alcances 1 / 2 / 3 (30 / 60 / 90 m); regra das metralhadoras contra infantaria |
+| Antimíssil | Automático, contra uma salva por turno que atinja a unidade: com 4 a 6 num dado, derruba metade dos mísseis que acertariam (arredondado para baixo); gasta um disparo |
+
+Peso 1,5 t; calor 1; munição a 100 disparos por tonelada, 1.000 C-bills por tonelada; 60.000 C-bills [INVENÇÃO]. Um modo por turno; sem escolha, fica no antimíssil.
+
 ### 2.5 Calibres e perfis dos autocanhões [RETCON]
 
 Decisão do jogador, 18/12/2026.
@@ -336,6 +346,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançador de foguetes moderno: Marian Hegemony, 3064, a partir dos lançadores portáteis; uso amplo na Esfera Interna por volta de 3067; versões rudimentares da Aliança Terrana — https://www.sarna.net/wiki/Rocket_Launcher
 - Lançador de foguetes 10: salva única, calor 3, 1 por foguete, alcances 5/11/18, 0,5 t, 15.000 C-bills — https://www.sarna.net/wiki/Rocket_Launcher_10
 - Lançador de foguetes 15: calor 4, 1 por foguete, alcances 4/9/15, 1 t, 30.000 C-bills — https://www.sarna.net/wiki/Rocket_Launcher-15
+- AMS: produção encerrada até 2835, redescoberto pela Federated Commonwealth em 3040; Garret D2j do Rifleman — https://cfw.sarna.net/wiki/AMS e https://www.sarna.net/news/?p=8418
 - Lançador de foguetes 20: salva única, calor 5, 1 por foguete, alcances 3/7/12, 1,5 t, 45.000 C-bills — https://cfw.sarna.net/wiki/Rocket_Launcher_20
 - Guardian ECM extinta em 2845 e reintroduzida em 3045; munição perfurante de autocanhão em 3059; computador de mira da Esfera Interna em 3062 — https://cfw.sarna.net/wiki/Guardian_ECM , https://www.sarna.net/wiki/Armor-Piercing e https://cfw.sarna.net/wiki/Targeting_Module
 
@@ -352,6 +363,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Toda arma de infantaria é balística; armas de energia portáteis não existem no roleplay (decisão do jogador, 23/11/2026).
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).
+- Sistema de defesa de ponto Igel, cópia lyrana primitiva do AMS em serviço desde 2966 (decisão do jogador, 18/12/2026; seção 2.4).
 
 ### Pendências
 - Conferir no MUL os 'Mechs que entrarem em cena, um a um, antes de usar.

@@ -10,7 +10,7 @@
 
 - **Cada ficha** traz código, nome e designação, peso, locomoção, fabricante, ano de entrada em produção e, quando o cânone dá, o custo. Depois vêm aparência, função, história e variantes.
 - **Nos veículos canônicos**, os números de peso, motor, velocidade, armas, ano, fabricante e custo são do cânone; aparência e variantes marcadas [INVENÇÃO] são do roleplay e não contradizem o cânone.
-- **Nos veículos inventados**, as armas são as do catálogo canônico disponível em 3026 (autocanhões AC/2, AC/5, AC/10 e AC/20, mísseis LRM e SRM, lasers pequeno, médio e grande, PPC, metralhadora e lança-chamas). Nenhum leva lostech.
+- **Nos veículos inventados**, as armas são as do catálogo canônico disponível em 3026 (autocanhões AC/2, AC/5, AC/10 e AC/20, mísseis LRM e SRM, lasers pequeno, médio e grande, PPC, metralhadora e lança-chamas), mais os lançadores de foguetes, disponíveis em 3026 por RETCON. Nenhum leva lostech. Os autocanhões das fichas novas têm calibre e perfil (rápido, padrão ou pesado), conforme `Regras_de_Combate.md`, seções 2.4 e 2.5.
 - **Classes de peso no roleplay** [INVENÇÃO]: leve, até 35 toneladas; médio, de 40 a 55; pesado, de 60 em diante. O cânone tem ainda a classe de assalto (80 a 100); aqui ela entra nos pesados.
 - **Designações** [INVENÇÃO]: o nome vem primeiro, seguido de um código de três letras, o número do modelo e uma letra que indica a Casa que mais o usa ou que fez a variante: **D** Davion, **S** Steiner, **K** Kurita, **L** Liao, **M** Marik. Exemplo: *Agincourt AGN-3D*.
 

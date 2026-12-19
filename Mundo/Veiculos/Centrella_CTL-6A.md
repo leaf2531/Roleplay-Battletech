@@ -1,6 +1,6 @@
 # Centrella CTL-6A — tanque leve caçador de flanco
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no battletech.com nesta sessão, ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador (o chassi; os quadros de texto da ilustração não valem).
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no battletech.com nesta sessão, ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
 > O Centrella é uma invenção do roleplay. O AC/5, as metralhadoras, o motor de combustão e a blindagem são do catálogo canônico de 3026; o calibre de 57 mm segue a regra de perfis de `../Regras_de_Combate.md`, seção 2.5. Nada nele é lostech.
 >
@@ -117,7 +117,7 @@ O Centrella não procura o inimigo de frente [JOGADOR]. O manual de 2926, revist
 | Rodas | Cinco rodas grandes de cada lado, roda motriz na frente | [imagem; INVENÇÃO] |
 | Peso em ordem de combate | 30 t | [JOGADOR] |
 
-As medidas mantêm as proporções do chassi da ilustração; os números do quadro de texto dela não valem [JOGADOR].
+As medidas mantêm as proporções do chassi da ilustração.
 
 ---
 
@@ -444,7 +444,7 @@ A Crimson Vehicle Works, a história do requisito de 2919, as versões, os núme
 
 ### Decisões do jogador [JOGADOR]
 
-Nome Centrella CTL-6A; tanque leve caçador de flanco, de 30 toneladas, com o chassi da ilustração (os quadros de texto não valem); AC/5 de 57 mm, perfil rápido; metralhadoras como armas secundárias; torre remota; tripulação de dois; motor de combustão a diesel, na frente do casco; 86 km/h de máxima; blindagem fina aceita; desenvolvido e produzido pelo Magistrado de Canopus, cem anos em serviço na Periferia como um dos poucos tanques padronizados e trinta anos na Esfera Interna; antigo e comum; mira térmica estabilizada, drone de reconhecimento e radar de vigilância; fumaça e alerta de laser.
+Nome Centrella CTL-6A; tanque leve caçador de flanco, de 30 toneladas, com o chassi da ilustração; AC/5 de 57 mm, perfil rápido; metralhadoras como armas secundárias; torre remota; tripulação de dois; motor de combustão a diesel, na frente do casco; 86 km/h de máxima; blindagem fina aceita; desenvolvido e produzido pelo Magistrado de Canopus, cem anos em serviço na Periferia como um dos poucos tanques padronizados e trinta anos na Esfera Interna; antigo e comum; mira térmica estabilizada, drone de reconhecimento e radar de vigilância; fumaça e alerta de laser.
 
 ### Inspirações reais (fora do universo)
 

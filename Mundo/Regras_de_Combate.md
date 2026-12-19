@@ -275,8 +275,10 @@ Decisão do jogador, 18/12/2026: todo equipamento de aeronave do roleplay tem ef
 | Visor no capacete | 0 t | Munição infravermelha de SRM/AIR pode ser disparada também contra alvos nos arcos laterais | 25.000 |
 | Enlace de dados | 0,5 t | Dispara munição de radar semiativo com a trava de uma aeronave, estação ou unidade aliada, até a faixa longa; quem dispara pode manter o próprio radar desligado | 30.000 |
 | Bocais orientáveis (decolagem vertical) | 3% do peso, arredondado ao meio ponto mais próximo | Decola e pousa na vertical ou em 50 m de pista | 50.000 |
-| Lançadores retráteis | 10% do peso dos lançadores que guardam, arredondado ao meio ponto mais próximo | Lançadores /AIR guardados dentro da asa ou da fuselagem; abrir leva um turno, e as salvas saem no turno seguinte; abertos, anulam a blindagem furtiva | 20.000 |
+| Lançadores retráteis | 10% do peso dos lançadores que guardam, arredondado ao meio ponto mais próximo | Lançadores /AIR guardados dentro da asa ou da fuselagem; abrir leva um turno, e as salvas saem no turno seguinte; abertos, anulam a blindagem furtiva; fechados, não sofrem acerto crítico | 20.000 por lançador |
 | Torreta de queixo | 0,5 t | Armas leves sob o nariz, com giro livre: atiram em qualquer arco contra alvos no solo com a aeronave pousada, pairando ou em voo baixo a velocidade 3 ou menos; em voo normal, só no arco frontal | 15.000 |
+| Assento de instrutor | 1,5 t | Segundo assento em tandem, com comandos duplicados. Se o piloto for ferido ou ficar inconsciente, o segundo tripulante assume no turno seguinte; com dois a bordo, o caça faz manobra evasiva sem perder a trava de radar que mantém para aliados pelo enlace de dados | 40.000 |
+| Mira de sistemas | 1 t | Computador de pontaria contra naves: o ataque a sistemas (`Regras_de_Combate_Espacial.md`, seção 9) leva +2 para acertar, em vez de +3 | 90.000 |
 
 **Decolagem e lançamento.**
 - De pista comum: a aeronave começa o primeiro turno com velocidade 3.
@@ -341,6 +343,28 @@ Decisão do jogador, 18/12/2026.
 - **Compartimento de veículo:** pesa a capacidade em toneladas, mais 1 t de trilhos, travas e rampa. Com a aeronave pousada, a rampa desce num turno, e o veículo sai no turno seguinte.
 - **Compartimento de tropa pressurizado:** 0,15 t por soldado. A tropa desembarca pela rampa, dez soldados por turno.
 - **Pouso vertical:** com os bocais orientáveis da seção 2.10.
+
+### 2.13 Célula compacta de caça aeroespacial [RETCON]
+
+Decisão do jogador, 19/12/2026, com o Starscream SCR-1 (`Veiculos/Starscream_SCR-1.md`): um caça feito para ser levado em grande número, dois por cubículo.
+
+**O que diz o cânone.** As DropShips levam caças em cubículos de caça; a Union tem dois [CÂNONE]. Que cada caça ocupe um cubículo inteiro, qualquer que seja o peso, fica [NÃO VERIFICADO].
+
+**A regra** [números do narrador]:
+
+| Item | Regra |
+|---|---|
+| Quem pode ter | Caça aeroespacial de até 45 t, projetado com a célula compacta desde a prancheta; não se converte um caça comum |
+| Tamanho máximo | 17 m de comprimento, 10 m de envergadura e 5 m de altura |
+| Guarda | Dois por cubículo, num berço duplo giratório, com as pontas das asas sobrepostas em alturas diferentes. Os lançadores precisam ser retráteis ou internos, e nada fica nos pilones durante a guarda |
+| Capacidade das naves | Todo número de caças de uma nave conta cubículos: um cruzador de 30 cubículos leva 60 caças compactos; uma Union, quatro |
+| Adaptar um cubículo | Berço duplo de 2 t, que sai da carga da nave; 60.000 C-bills; 3 dias de oficina ou de estaleiro |
+| Lançamento | O par sai pela mesma porta, um caça por turno |
+| Recolhimento | Um caça por turno por porta; o segundo do par espera do lado de fora |
+| Rearmamento e manutenção | Com os dois no cubículo, +50% no tempo |
+| Preço | O preço de construção do caça sobe 50% |
+| Manutenção mensal | 0,75% do preço em paz e 2,25% em campanha, em vez de 0,5% e 1,5% |
+| Em combate | Nenhuma diferença: o caça luta como qualquer outro do mesmo peso |
 
 ---
 
@@ -565,6 +589,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
 - Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
 - Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Célula compacta de caça aeroespacial, dois por cubículo, com o Starscream SCR-1; assento de instrutor; mira de sistemas; lançadores retráteis fechados protegidos contra acerto crítico (decisão do jogador, 19/12/2026; seções 2.10 e 2.13).
 - Frotas espaciais: motor K-F leve, Line Ships, naves-mãe, NT-Ships, Boarding Craft, armas de nave só no vácuo, combate espacial e Marines (decisão do jogador, 19/12/2026; `Frota_Espacial_3026.md`, `Regras_de_Combate_Espacial.md` e `Marines_3026.md`).
 - Cinco mísseis ar-terra com nome e Casa de origem, bomba comum de baixa precisão e bomba Swarm (decisão do jogador, 18/12/2026; seção 2.8).
 - Blindagem furtiva só para caças atmosféricos em voo, sem ECM, em 3026 (decisão do jogador, 18/12/2026; seção 2.9).

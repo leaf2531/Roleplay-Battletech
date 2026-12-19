@@ -77,6 +77,7 @@ O motor que sobreviveu à Queda recebe, dentro do mundo, o nome que a Liga Estel
 | Cruzador | 1 principal (400 a 500 mm) | 2 | 4 lançadores e 2 tubos de torpedo | 10 | Até 30 |
 
 - Nada de pilhas de torres: um cruzador tem no máximo uma bateria principal [JOGADOR].
+- A coluna de caças conta cubículos. Caças de célula compacta, como o Starscream SCR-1, vão dois por cubículo (`Regras_de_Combate.md`, seção 2.13) [RETCON].
 - As armas de nave só funcionam no vácuo. Uma nave que dá fogo de apoio às tropas precisa de armas de solo embaixo do casco, fora desses limites, pagando a massa (ver `Regras_de_Combate_Espacial.md`, seção 9) [JOGADOR].
 - O resto da massa vai para hangares, blindagem, motor, combustível, tripulação e carga.
 

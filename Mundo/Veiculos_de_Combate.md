@@ -762,9 +762,9 @@ No roleplay [INVENÇÃO], **VTOL** nesta seção designa aeronaves de decolagem 
 *Variantes:* nenhuma.
 
 ---
-## 13. Caças aeroespaciais (11)
+## 13. Caças aeroespaciais (12)
 
-Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos são do cânone; a aparência é invenção do roleplay. Variantes posteriores a 3026 foram omitidas.
+Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12 são invenções do roleplay. Os dados técnicos são do cânone; a aparência é invenção do roleplay. Variantes posteriores a 3026 foram omitidas.
 
 **AE-01 · Sparrowhawk SPR-H5** · caça leve, 30 t [peso de fonte secundária]
 *O que diz o cânone:* escolta de aeronaves maiores e de DropShips. A Federação adquiriu linhas de produção do Sparrowhawk na Primeira Guerra de Sucessão, e ele tirou o lugar do Centurion, o primeiro caça aeroespacial davionense.
@@ -822,6 +822,12 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 *Função e história:* transporte em primeiro lugar, apoio aproximado em segundo e bombardeio em terceiro: 20 soldados e um veículo de até 55 t, do espaço ao chão, com pouso vertical e compartimento pressurizado. Derivado do Magpie, um cargueiro civil barato de comércio entre os planetas de um sistema. Viaja numa DropShip ocupando dois cubículos de caça (classe da seção 2.12 de `Regras_de_Combate.md`). Comum: cada Casa tem a sua variante, o Herald HRL-3D da Federação, o Fährmann FMN-2S da Comunidade, o Hakobune HKB-1K do Combine, o Argonauta ARG-4M da Liga e o Yunche YC-2L da Confederação. Na Terceira Guerra de Sucessão, o Herald foi peça da doutrina de armas combinadas da AFFS.
 *Ficha completa:* `Veiculos/Courier_COU-001.md`.
 
+**AE-12 · Starscream SCR-1** [INVENÇÃO] · caça aeroespacial leve multifunção · 45 t · Corrigan Aerospace, Robinson · 2849 · 3.490.000 C-bills
+*Motor e armas:* fusão 225; empuxo de 7/11; um tripulante; dois AC/2 de 30 mm sob as raízes das asas; dois MRM/Aerospace-4 retráteis sob as asas, com a munição escolhida antes de cada decolagem; blindagem de 56 pontos; radar multimodo, infravermelho passivo, enlace de dados, visor no capacete e sinalizadores; decolagem vertical; sem pilones.
+*Aparência:* pequeno, estreito e facetado, de asas curtas em flecha, canopi longo, duas naceles grandes e duas derivas inclinadas; os lançadores de quatro tubos de pontas vermelhas giram para dentro das asas.
+*Função e história:* primeiro caça de célula compacta, dois por cubículo (seção 2.13 de `Regras_de_Combate.md`): dobra a ala aeroespacial de qualquer nave, ao preço de lançar o par pela mesma porta, um por turno. Nasceu de um requisito de batedor leve de frota da AFFS, de 2843, ficou pesado demais, deu melhor como generalista e nunca é empregado como batedor: vê menos longe que as naves que o lançam. Comum: cada Casa tem a sua versão, o Starscream SCR-1 original na Federação, o Schreiadler SRA-2S na Comunidade, o Hototogisu HTG-1K no Combine, o Mingdi MGD-3L na Confederação e o Rondone RND-4M na Liga; variantes de treino, interceptador e caça-naves.
+*Ficha completa:* `Veiculos/Starscream_SCR-1.md`.
+
 **Outros caças canônicos em serviço em 3026** [CÂNONE]: Seydlitz SYD-21 (leve; Shipil Company e United Outworlders; 2504; interceptor de defesa planetária usado sobretudo pela Casa Steiner, com um único laser grande no nariz); Lucifer LCF-R15 (médio; Lockheed-CBM, Donegal); Centurion CNT-1D (leve; primeiro caça davionense; Jalastar e Lockheed-CBM); Sholagar SL-21 (leve; Mangon Aeronautics, Combine; 2803; a empresa estava em crise em 3025 e disputava um contrato do Almirantado); Transgressor TR-13 (pesado; Saroyan Special Productions, Confederação); Riever F-100 (pesado; Andurien AeroTech, Liga); Samurai SL-25 (Fairchild Dornier; 2472).
 
 ---
@@ -838,6 +844,8 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Centrella (TL-11, do Magistrado de Canopus, comum na Periferia e em milícias e mercenários), Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 
 O Courier COU-001 (AE-11) serve a todas as Casas, cada uma com a sua variante: Herald HRL-3D na AFFS, Fährmann FMN-2S na LCAF, Hakobune HKB-1K na DCMS, Argonauta ARG-4M na FWLM e Yunche YC-2L na CCAF [INVENÇÃO].
+
+O Starscream (AE-12) também serve a todas: o SCR-1 original na AFFS, o Schreiadler SRA-2S na LCAF, o Hototogisu HTG-1K na DCMS, o Mingdi MGD-3L na CCAF e o Rondone RND-4M na FWLM [INVENÇÃO].
 
 ---
 

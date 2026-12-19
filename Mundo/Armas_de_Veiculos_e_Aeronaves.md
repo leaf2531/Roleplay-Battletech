@@ -158,6 +158,18 @@ Cada arma tem a família em inglês e a designação da Casa que a adotou. Quand
 
 Os modelos de cada Casa estão na seção 14.
 
+**Designação de modelo** [JOGADOR, 19/12/2026]: um modelo de arma pode levar um código com significado, à maneira militar real. O código junta a família, o calibre e a classe, a série, o traço ou a geração. Os primeiros, do Dreadnought DRN-1S:
+
+| Designação | O que diz |
+|---|---|
+| G 155-H | Giantslayer, 155 mm, classe pesada |
+| RG-40S | Rapid Gun, 40 mm, Standard (o modelo de série) |
+| LMM-HMK2 | Lineguide Missile médio, Hyper (hipervelocidade), Mark 2 |
+
+- O código é o do modelo de arma do veículo original.
+- Uma Casa pode montar outro modelo e criar uma variante.
+- Os códigos de família em uso estão na ficha do Dreadnought, seção 17.
+
 ---
 
 ## 2. Fogo direto
@@ -347,6 +359,20 @@ Inspirado no SPG-9 de 73 mm, no Carl Gustaf de 84 mm e no M40 de 106 mm. Leve e 
 - A onda de pressão ignora a cobertura de prédio fechado, casamata e caverna contra a infantaria lá dentro.
 - Não guiado: +1.
 - Contra grau de 'Mech: um quarto.
+
+### 2.11 Vehicle Gauss — canhão Gauss vehicular, anti-'Mech, lostech [JOGADOR]
+
+O Rifle Gauss é arma do cânone e fica com os 'Mechs. O Gauss vehicular é uma adaptação dele para veículos, montada com peças recuperadas da Liga Estelar, e por isso é lostech. O Gauss foi introduzido em 2590 pela Hegemonia Terrana e saiu de uso na Esfera Interna nas guerras de sucessão [CÂNONE]. Nenhuma fábrica de 3026 o produz; cada canhão é montado à mão por uma oficina que tenha as bobinas.
+
+| Classe | Dano | Alcance (hex) | Alcance (m) | Mínimo | Disparos por tonelada | Peso | Preço | Munição por tonelada |
+|---|---|---|---|---|---|---|---|---|
+| Pesada | 15 | 7 / 15 / 22 | 210 / 450 / 660 | 2 hex | 8 | 22,5 t | 300.000, quando há quem venda | 20.000 |
+
+- **Referência:** o Rifle Gauss de 'Mech, com 15 de dano, alcance mínimo de 2, alcances de 7, 15 e 22, 8 disparos por tonelada, 300.000 C-bills e munição a 20.000 [CÂNONE]. Pesa 1,5 vez os 15 t do Gauss de 'Mech [RETCON].
+- **Dano:** cheio contra qualquer alvo; a munição é o projétil ferroso do Gauss, sem tipos.
+- **Explosão:** o canhão destruído explode, como o Gauss do cânone, com 20 de dano no local [CÂNONE quanto a explodir; ESTIMATIVA quanto ao número].
+- **Disponibilidade:** peças, bobinas e munição são raras em toda a Esfera Interna.
+- **Primeiro modelo:** o VG 90-H do Dreadnought Mark III, com projétil de 90 mm e classe pesada [INVENÇÃO quanto ao calibre].
 
 ---
 

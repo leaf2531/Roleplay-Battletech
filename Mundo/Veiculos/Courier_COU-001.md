@@ -32,6 +32,7 @@
 | Compartimento | Pressurizado: leva tropa no espaço | [JOGADOR] |
 | Motor | Fusão | [CÂNONE quanto à exigência de fusão para voar no espaço] |
 | Empuxo | 5 seguro, 8 máximo (2,5 G e 4 G); com a carga padrão nos pilones, 4 e 6 | [JOGADOR; RETCON] |
+| Velocidade máxima na atmosfera | Mach 1,4 a grande altitude, cerca de 1.490 km/h | [INVENÇÃO] |
 | Armamento | Dois MRM/Aerospace-8 nas asas; duas metralhadoras de 12,7 mm numa torreta de queixo | [JOGADOR; RETCON] |
 | Pilones | 4 mísseis ar-terra e 2 bombas comuns | [JOGADOR] |
 | Blindagem | Média: 136 pontos | [JOGADOR quanto ao nível; ESTIMATIVA quanto aos pontos] |
@@ -181,7 +182,8 @@ Blindagem média, padrão [JOGADOR; ESTIMATIVA]:
 |---|---|---|
 | Empuxo | 5 seguro, 8 máximo: 2,5 G e 4 G | [JOGADOR] |
 | Com a carga padrão nos pilones | 4 e 6: 2 G e 3 G | [RETCON: 6 pontos de carga externa tiram 1] |
-| Velocidade máxima na atmosfera | Mach 1,4, cerca de 1.700 km/h | [INVENÇÃO] |
+| Velocidade máxima na atmosfera | Mach 1,4 a grande altitude, cerca de 1.490 km/h | [INVENÇÃO] |
+| No espaço | Sem velocidade máxima: depende do tempo de queima. Dez minutos a 2,5 G dão cerca de 14,7 km/s (53.000 km/h); uma hora, cerca de 88 km/s (318.000 km/h) | [DEDUÇÃO sobre o empuxo] |
 | Combustível | 5 t: cerca de 2,7 dias de queima a 1 G | [ESTIMATIVA; 1,84 t por dia, fonte secundária] |
 | Autonomia na atmosfera | Cerca de 2 horas | [ESTIMATIVA] |
 | Pouso e decolagem | Verticais, com bocais orientáveis; também em pista comum | [JOGADOR; RETCON] |

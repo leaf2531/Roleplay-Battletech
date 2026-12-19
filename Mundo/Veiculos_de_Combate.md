@@ -442,10 +442,10 @@
 *Função:* "Grad" é granizo. É a artilharia das forças provinciais da Liga, das milícias e dos mercenários pobres.
 *Variantes:* **GRD-20M**, versão de vinte tubos sobre um caminhão leve.
 
-**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 980.000 C-bills
-*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 KHV-155 (classe Sniper), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa.
+**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 830.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 Kathil FH 155-H *Jericho* (Field Howitzer com os números da classe pesada: 20 e 10 de dano a 30 km, 45 com propulsão adicional), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa [armas novas desde 19/12/2026]; paiol isolado; rede de batalha; disparar e sair e supressão de doutrina.
 *Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
-*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem só na cabine.
+*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento; **HBG-80M**, de milícia.
 *Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
 
 ---

@@ -253,7 +253,7 @@ Não é o computador de mira das regras, que só existe na Esfera Interna a part
 
 - **Receptor de alerta de laser**: quatro sensores na torre; acende o quadrante de onde vem um telêmetro ou um designador inimigo [JOGADOR; INVENÇÃO quanto aos detalhes].
 - **Lançadores de fumaça**: dois grupos de quatro tubos, um de cada lado da torre [JOGADOR; imagem]. O alerta de laser e a fumaça trabalham juntos: quando o alerta soa, o comandante solta a fumaça e o motorista sai da posição.
-- Nenhum dos dois tem efeito de regra; entram na narrativa e na decisão da tripulação.
+- Os dois têm efeito de regra (`../Regras_de_Combate.md`, seção 2.15): quando o alerta soa, a tripulação solta a fumaça como reação, antes do disparo inimigo, que leva +2 [RETCON, 19/12/2026].
 
 ---
 
@@ -412,7 +412,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 **Pontos de jogo a lembrar:**
 - AC/5 de perfil rápido: dano 4, alcances 7/14/21, mínimo 3 [RETCON; CÂNONE].
 - Tripulação de dois: compatível com a tripulação mínima de uma pessoa por 15 toneladas, se for essa a regra [NÃO VERIFICADO].
-- Radar, drone, fumaça e alerta de laser não têm regra; entram na narrativa.
+- Radar, drone, fumaça e alerta de laser: tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
 - Motor de combustão: acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 
 ---

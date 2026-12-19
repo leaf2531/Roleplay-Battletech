@@ -366,6 +366,77 @@ Decisão do jogador, 19/12/2026, com o Starscream SCR-1 (`Veiculos/Starscream_SC
 | Manutenção mensal | 0,75% do preço em paz e 2,25% em campanha, em vez de 0,5% e 1,5% |
 | Em combate | Nenhuma diferença: o caça luta como qualquer outro do mesmo peso |
 
+### 2.14 Mísseis superfície-ar [RETCON]
+
+Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para terra e para navios, com a guiagem decidida pela munição e um modelo de cada Casa, como os /AIR [números do narrador].
+
+**Regras gerais.**
+1. Atacam aeronaves, helicópteros, VTOLs, caças, DropShips e naves auxiliares em voo atmosférico, e mísseis antinavio em voo. Não atacam alvos no solo nem na água.
+2. Valem as regras dos /AIR (seção 2.7): −1 para acertar alvos em voo; espoleta de proximidade, +1 de dano por acerto.
+3. Contramedidas da seção 2.7: os sinalizadores contra a guiagem infravermelha; a manobra evasiva contra a guiagem por radar e por comando.
+4. Um radar ligado denuncia a bateria: mísseis antirradiação (Tingfeng, seção 2.8; Segugio, seção 2.11) só atacam radares ligados e levam −2 contra eles.
+5. Versão naval de cada nível, com o mesmo peso e o mesmo preço (`Regras_de_Combate_Naval.md`, seção 10).
+
+| Nível | Quem leva | Lançador e mísseis | Alcance | Teto | Dano por míssil | Peso | Preço |
+|---|---|---|---|---|---|---|---|
+| **Portátil** | Equipe de dois soldados: atirador e municiador | Unidade de disparo reutilizável e tubo de um míssil; a equipe leva três | Escala de solo: 6 / 12 / 18 hex (180 / 360 / 540 m), contra alvos em voo baixo | 3.000 m | 6 | Unidade de disparo, 5 kg; tubo com míssil, 11 kg | Unidade 3.000; míssil 2.500 |
+| **Curto alcance** | Veículo antiaéreo ou navio | Lançador quádruplo, 2,5 t, 4 mísseis prontos; recarga de 1 t = 8 mísseis; dispara 1 ou 2 por turno, cada um com rolagem própria | Escala de solo: 8 / 16 / 24 hex (240 / 480 / 720 m); na escala naval, só no mesmo hexágono | 6.000 m | 8 | 2,5 t; radar de busca do veículo, 1 t, para a guiagem por radar | Lançador 120.000; míssil 8.000; radar 150.000 |
+| **Longo alcance** | Bateria fixa, rebocada ou em caminhões | Lançador séxtuplo de 12 t, com 6 mísseis de 1 t; recarga dos 6 em 30 minutos com o veículo de recarga | Escala naval: curta 2–10 km, média 11–25 km, longa 26–40 km; mínimo de 2 km | 25.000 m | 20 | Lançador 12 t; radar de busca e tiro 6 t; posto de controle 2 t | Lançador 400.000; radar 1.500.000; posto 300.000; míssil 60.000 |
+
+- **Bateria de longo alcance típica:** um radar, um posto de controle e quatro lançadores: 24 mísseis prontos. Sem o radar, os lançadores não disparam, salvo os modelos de guiagem infravermelha.
+- **Contra DropShips em descida:** é para isso que as Casas pagam as baterias de longo alcance. Uma bateria completa dispara até 4 mísseis por turno naval, um por lançador.
+
+**Os modelos de cada Casa** [JOGADOR quanto aos nomes por Casa; INVENÇÃO quanto aos nomes e às guiagens]:
+
+| Casa | Portátil | Curto alcance | Longo alcance |
+|---|---|---|---|
+| **Federação dos Sóis** | **Whipcord**: infravermelho de cauda; +1 para acertar se o atirador estiver no arco frontal do alvo; sinalizadores, +2 | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
+| **Comunidade de Lyran** | **Stachel**: infravermelho de todos os aspectos; sinalizadores, +2; preço ×1,3 | **Wachhund**: radar ativo, dispara e esquece; manobra do alvo, +1; preço ×1,5 | **Himmelswacht**: radar ativo terminal; o radar da bateria pode desligar depois do disparo; manobra do alvo, +1; preço ×1,5 |
+| **Combine Draconis** | **Tsubute**: infravermelho de imagem; sinalizadores, só +1; preço ×1,5 | **Yumitori**: infravermelho de imagem; dispensa radar, e o veículo não emite nada; sinalizadores, +1 | **Tenshu**: duas ogivas de 10 em sequência; se a primeira errar, a segunda rola de novo com +2 |
+| **Confederação Capelense** | **Fengwei**: infravermelho simples; +1 para acertar; sinalizadores, +2; metade do preço | **Tiebi**: radar semiativo com ogiva de fragmentação; +2 de dano no lugar do +1 da espoleta | **Tianmen**: de saturação; cada lançamento dispara 2 mísseis de 12, com rolagens próprias; faixa longa só até 30 km; metade do preço por míssil |
+| **Liga dos Mundos Livres** | **Strale**: comando por rádio; o atirador guia até o impacto, parado; imune a sinalizadores; manobra do alvo, +2 | **Phylax**: comando por rádio com câmera térmica; imune a sinalizadores; não emite radar; manobra do alvo, +2 | **Pharos**: radar semiativo de alcance maior: faixa longa até 60 km, teto de 30.000 m; preço ×1,3 |
+
+Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem.
+
+### 2.15 Equipamentos de veículos de solo [RETCON]
+
+Decisão do jogador, 19/12/2026: os sistemas das fichas de veículos que ficaram só na narrativa ganham peso, efeito e preço [números do narrador]. As fichas antigas citam esta tabela.
+
+**Peso.** Os itens de 0 t cabem no peso dos controles do veículo (5% da tonelagem), até um item para cada 5 t de veículo; acima disso, 0,5 t cada. Nas fichas antigas, os itens de 0 t já estão nos controles e os de peso próprio já estão nas tabelas de distribuição: nenhum peso muda.
+
+**Modificadores que esta tabela usa** [RETCON; as regras canônicas de visibilidade ficam NÃO VERIFICADO]: escuridão, +2 para acertar; cortina de fumaça, +2; névoa ou chuva forte, +1; alvo não localizado (infantaria escondida ou dentro de um prédio que ainda não foi vista), +2; emboscada, −1 no primeiro ataque de quem ainda não foi detectado.
+
+| Equipamento | Peso | Efeito | Preço |
+|---|---|---|---|
+| **Lançadores de fumaça** (dois grupos de quatro tubos) | 0 t | Duas cortinas por carga, uma por turno, à frente ou num flanco: os dois hexágonos daquele lado ficam com fumaça por 3 turnos (+2 para acertar através dela, também com mira térmica comum). Recarga: 2 minutos, fora de combate | 8.000; 400 por cortina |
+| **Lançadores de granadas de fragmentação e fumaça** | 0 t | Como os de fumaça; com fragmentação, uma salva contra a infantaria a descoberto nos hexágonos vizinhos à frente da torre: 4 de dano em cada unidade de infantaria, sem rolar para acertar; não fere veículos nem 'Mechs; duas salvas por carga | 10.000; 500 por salva |
+| **Gerador de fumaça do motor** | 0 t | Em movimento, deixa fumaça no hexágono de onde sai e no seguinte por 2 turnos (+1 para acertar através dela); cada hora de uso tira 10% da autonomia | 3.000 |
+| **Receptor de alerta de laser** | 0 t | Quando um inimigo mede a distância ou designa o veículo com laser (toda arma de fogo direto de veículo e de 'Mech tem telêmetro), a tripulação sabe o quadrante e pode soltar a fumaça como reação, antes do disparo, uma vez por turno: o disparo leva +2 | 15.000 |
+| **Câmeras 360°** | 0 t | Sem pontos cegos: infantaria a até 3 hexágonos é sempre vista, também em janelas e telhados; quem ataca o veículo de surpresa não ganha o −1 de emboscada | 20.000 |
+| **Detector de atiradores** | 0 t | Localiza no mesmo instante a origem de qualquer disparo a até 10 hexágonos (300 m): o atirador deixa de ser alvo não localizado no turno seguinte; a torre pode girar para lá sozinha | 12.000 |
+| **Mira térmica estabilizada** | 0 t | Anula o +2 de escuridão e o +1 de névoa; vê através da fumaça dos próprios lançadores (cortinas inimigas continuam valendo). Não dá bônus para acertar: isso é do computador de mira, que só existe na Esfera Interna a partir de 3062 [CÂNONE] | 30.000 |
+| **Radar de vigilância em mastro** | 0 t; 0,5 t nos modelos de longo alcance | Detecta veículos em movimento a 10 km e helicópteros e VTOLs a 15 km (o de longo alcance, a 20 e 30 km); com o mastro erguido, vê por cima de uma crista sem expor o casco; serve de observador para fogo indireto; ligado, denuncia o veículo a goniômetros e a mísseis antirradiação a até 20 km | 50.000; longo alcance, 120.000 |
+| **Drone leve de reconhecimento** | 0 t: na carga da tripulação | Quatro rotores, 30 a 40 minutos de voo, enlace de 5 km: dá linha de visada para observar e serve de observador para fogo indireto e para LRM; lançado com o veículo parado; cai com qualquer acerto | 15.000; bateria de reserva, 500 |
+| **Drone com compartimento** | 1 t | Como o leve, com 2 horas de voo e enlace de 15 km; pousa e recarrega no compartimento | 60.000 |
+| **Telefone de infantaria** | 0 t | A infantaria abrigada atrás do casco fala com o comandante sem rádio, imune a interferência; o soldado ao telefone indica alvos, e o veículo ignora o +2 de alvo não localizado contra quem ele apontar | 1.000 |
+| **Computador balístico, navegação inercial e radar de velocidade de boca** (artilharia) | 0,5 t | Só fogo indireto de artilharia: −1 para acertar no primeiro disparo e mais −1 do segundo em diante contra o mesmo alvo; dispara um turno depois de parar, sem levantamento topográfico (sem eles, três turnos). Não vale para fogo direto | 120.000 |
+| **Radar de contrabateria** | 1 t | Acompanha granadas e foguetes inimigos em voo a até 15 km e calcula de onde saíram; no turno seguinte, a artilharia aliada que recebe a posição dispara contra a peça inimiga sem observador, com −1 para acertar. O mastro leva 2 minutos (12 turnos) para subir; ligado, denuncia o veículo a mísseis antirradiação a até 20 km | 250.000 |
+| **Rádio de bateria** | 0 t | As peças de uma bateria partilham os dados: depois que uma acerta um alvo, as outras têm −1 contra ele | 10.000 |
+| **Pás hidráulicas** | 1 t | Arriar ou recolher, 1 turno. Com elas, a peça dispara na cadência normal; sem elas, a cadência cai à metade e o erro da artilharia aumenta 1 hexágono | 20.000 |
+| **Carregador semiautomático** | 0 t: dentro da peça | Rajada de três disparos num turno, com impactos quase simultâneos, uma vez a cada 4 turnos; fora disso, cadência normal | 40.000 |
+| **Lâmina de engenharia** | 1,5 t | Parado, limpa um hexágono de escombros, barricadas ou carros em 1 turno; derruba um muro ou um prédio leve em 2 turnos; cava uma posição de casco abaixo em 10 minutos: nela, o veículo leva +1 para ser acertado, e os acertos de movimento não contam | 25.000 |
+| **Teto reforçado** | Sai da blindagem do veículo: 8 pontos | Acertos vindos de cima (VTOL, helicóptero, prédio mais alto, granada de mão, artilharia que cai no hexágono) fazem 1 a menos de dano cada, com mínimo de 1 | 5.000 |
+| **Equipamento de brecha do esquadrão** | Na carga | A infantaria embarcada entra num prédio por qualquer face em 1 turno, sem procurar porta, e abre um muro leve com carga de demolição em 1 turno | 3.000 |
+| **Quatro conjuntos de lagartas** | 0 t: na estrutura | A primeira perda de unidade de rodagem tira 1 PM em vez de imobilizar; a segunda imobiliza | +10% no preço do chassi |
+| **Suspensão ajustável** | 0 t: na estrutura | Baixa, com o veículo parado: +1 para ser acertado. Alta: ignora o custo extra de um terreno acidentado por turno | 30.000 |
+| **Módulo lança-pontes** | Conforme a ficha | Lança pela frente uma ponte de 20 m para até 70 t em 24 turnos (4 minutos) e a recolhe em 48 (8 minutos); o vão vira estrada | Conforme a ficha |
+| **Módulo de recuperação e reboque** | Conforme a ficha | Guindaste de 20 t: troca motor, módulo ou unidade de rodagem no campo em 4 horas; guincho de 60 t (180 t com polias): tira um veículo ou 'Mech de atoleiro ou barranco em 10 minutos; reboque de até 90 t a 20 km/h; trenó para 'Mech caído de até 60 t | Conforme a ficha |
+| **Kit de desminagem frontal** | 5 t | Detona as minas do hexágono à frente antes de entrar (`Regras_de_Combate_Naval.md`, seção 5): o veículo não rola contra elas; aguenta de 15 a 30 minas; velocidade máxima de 55 km/h | 40.000 |
+| **Proteção eletrônica** | 0 t | +3 para qualquer tentativa de invasão eletrônica do veículo e de interceptação das comunicações dele | 60.000 |
+| **Reator como usina** | Exige reator de fusão | Parado, fornece até 2 MW contínuos a uma base, um hospital de campanha ou um posto de comando, sem gastar combustível: poupa cerca de 3.000 C-bills por dia de gerador a diesel | — |
+| **Suporte de vida vedado** | 0 t | A tripulação opera sem máscara em atmosfera tóxica, contaminada ou rarefeita, e contra gás e fumaça tóxica: 72 horas; com reciclagem de água e ar, semanas | 25.000 |
+| **Kit de quartel-general** (tenda, cabos, mastro) | 0,5 t | Monta um posto de comando em 30 minutos; enquanto ele funciona, o lado tem +1 na rolagem de iniciativa, para uma força de até um batalhão | 15.000 |
+
 ---
 
 ## 3. Calor
@@ -470,6 +541,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 - **Veículos blindados.** Mais baratos e mais numerosos que os 'Mechs. Formam o grosso das guarnições e das milícias. Um tanque bem posicionado mata um 'Mech; um tanque com a lagarta quebrada vira alvo. [INVENÇÃO]
 - **Caças aeroespaciais.** Dominam o céu e o espaço próximo; acompanham as DropShips (a Union leva dois). [CÂNONE quanto à Union]
 - **Frotas espaciais.** As Line Ships, as naves-mãe e as NT-Ships lutam pela órbita antes de qualquer pouso: regras em `Regras_de_Combate_Espacial.md`, naves em `Frota_Espacial_3026.md`, abordagem em `Marines_3026.md` [RETCON de 19/12/2026].
+- **Navios e submarinos.** Regras em `Regras_de_Combate_Naval.md`; classes em `Forcas_Navais.md`.
 - **Infantaria.** Toma e segura terreno, guarda instalações, faz o trabalho que um 'Mech não faz dentro de um prédio. Em 3026, a infantaria convencional não tem armadura de combate motorizada; usa capacete, colete e placas [INVENÇÃO]. Armas e proteção em `Armas_e_Equipamento_de_Infantaria.md`; veículos e aeronaves em `Veiculos_de_Combate.md`; navios em `Forcas_Navais.md`; organização em `Estrutura_Militar_das_Grandes_Casas.md`.
 
 ---
@@ -589,6 +661,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
 - Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
 - Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Mísseis superfície-ar em três níveis, com um modelo de cada Casa; tabela de equipamentos de veículos de solo para os sistemas que eram só narrativos; regras de combate naval (decisão do jogador, 19/12/2026; seções 2.14 e 2.15 e `Regras_de_Combate_Naval.md`).
 - Célula compacta de caça aeroespacial, dois por cubículo, com o Starscream SCR-1; assento de instrutor; mira de sistemas; lançadores retráteis fechados protegidos contra acerto crítico (decisão do jogador, 19/12/2026; seções 2.10 e 2.13).
 - Frotas espaciais: motor K-F leve, Line Ships, naves-mãe, NT-Ships, Boarding Craft, armas de nave só no vácuo, combate espacial e Marines (decisão do jogador, 19/12/2026; `Frota_Espacial_3026.md`, `Regras_de_Combate_Espacial.md` e `Marines_3026.md`).
 - Cinco mísseis ar-terra com nome e Casa de origem, bomba comum de baixa precisão e bomba Swarm (decisão do jogador, 18/12/2026; seção 2.8).

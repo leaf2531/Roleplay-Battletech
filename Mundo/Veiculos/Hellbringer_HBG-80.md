@@ -245,7 +245,7 @@ As três peças de artilharia de tubo do cânone disparam granadas de fragmenta�
 | Radar de contrabateria | Mastro dobrável atrás da cabine; acompanha granadas inimigas em voo e calcula de onde saíram, a até 15 km; leva dois minutos para subir |
 | Rádio de bateria | Troca coordenadas e dados de radar com as outras peças e com o HBG-80C |
 
-Esses sistemas são tecnologia do século XXI [RETCON] e não têm regra própria; entram na narrativa. O computador de mira das regras só existe na Esfera Interna a partir de 3062 [CÂNONE].
+Esses sistemas são tecnologia do século XXI [RETCON]; os efeitos de regra estão na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026]. Nenhum deles dá bônus no fogo direto. O computador de mira das regras só existe na Esfera Interna a partir de 3062 [CÂNONE].
 
 ---
 
@@ -392,7 +392,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - A artilharia segue as regras de tiro indireto, com um observador que veja o alvo; pode também atirar direto, pelas regras de artilharia de tiro direto [CÂNONE, fonte secundária].
 - Dano 20 no hexágono do alvo e 10 nos vizinhos [CÂNONE].
 - Arma na frente: atira só no arco frontal.
-- Os radares, o computador, as pás e o carregador não têm regra; entram na narrativa.
+- Os radares, o computador, as pás e o carregador: tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
 - Motor de combustão: acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 
 ---

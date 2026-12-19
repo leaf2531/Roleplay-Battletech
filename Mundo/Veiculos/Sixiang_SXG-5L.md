@@ -825,7 +825,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - Veículo de motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 - O AC/5 sofre penalidade de alcance mínimo abaixo de 3 hexágonos [CÂNONE].
 - Cada bloco de foguetes dispara uma vez por combate; nas regras, é um lançador de foguetes 10 [RETCON].
-- As quatro lagartas, a suspensão ajustável e os módulos de engenharia não têm regra canônica própria: o narrador os aplica na narrativa e na mobilidade. Na mesa, a perda de uma unidade de rodagem pode ser tratada como dano de sistema de movimento de −1 PM, em vez da imobilização [INVENÇÃO].
+- As quatro lagartas, a suspensão ajustável e os módulos de engenharia não têm regra canônica própria; os efeitos de regra estão na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026]: a primeira perda de unidade de rodagem tira 1 PM em vez de imobilizar.
 - As configurações alternativas (canhões de 50, 40 ou 30 mm; módulos de engenharia; kit de desminagem) estão na seção 12.6; nas regras, o kit de desminagem custa 1 PM.
 - O custo em C-bills é de tabela da ficha, não calculado pela fórmula do TechManual.
 

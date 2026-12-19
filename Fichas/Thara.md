@@ -14,6 +14,8 @@
 
 ---
 
+> **RETCON de 18/12/2026, a pedido do jogador:** a Mk II tem ala aérea ampliada, com hangar no anel externo do equador para um caça de transporte pesado (que ocupa dois cubículos), dois caças médios e quatro leves, e elevadores e trilhos que levam veículos e pessoal do setor de veículos até a posição de embarque. A nave cresceu para 5.950 t e ficou mais lenta. Ver 2.2, 8.4 e `../Mundo/Regras_de_Combate.md`, seção 2.12.
+
 ## 1. Identificação
 
 | Campo | Dado |
@@ -25,7 +27,7 @@
 | Fabricante | Boeing Interstellar, nos estaleiros da Liga em Galax [CÂNONE quanto à empresa e aos estaleiros; INVENÇÃO quanto à nave] |
 | Casco | Número 07 de 14 da série Mk II [INVENÇÃO] |
 | Lançamento | 2746 [INVENÇÃO; o jogador fixou a construção na Era da Liga Estelar] |
-| Irmã | A *Tenacity*, da mesma série e da mesma planta [CAP. 5], antiga *Fortitude*, casco 09 [INVENÇÃO]. Ficou em Waycross com a Força-Tarefa Sentinela [CAP. 6]. |
+| Irmã | A *Tenacity*, da mesma série e da mesma planta [CAP. 5], sem a ala aérea ampliada [RETCON], antiga *Fortitude*, casco 09 [INVENÇÃO]. Ficou em Waycross com a Força-Tarefa Sentinela [CAP. 6]. |
 | Dono | André Silverseal, pela força [CAP. 4]. Nenhum papel, ainda [CAP. 6]. |
 | Autoridade raiz | A prancheta da Liga de André, e só ela. Toda porta, todo reator, todo computador, toda trava de berço e toda escotilha obedecem a essa chave [CAP. 5; CAP. 6]. |
 | Capitão | Arthur Penhallow, desde 02/04/3026, 08:00 e pouco [CAP. 6] |
@@ -43,26 +45,26 @@ Comparação com a Union do cânone, para quem conhece a classe. O verbete do Sa
 
 | Campo | Union (2708) [CÂNONE] | Union Mk II, *Thara* |
 |---|---|---|
-| Massa | 3.600 t (as fontes antigas diziam 3.500) | **4.800 t** [INVENÇÃO sobre o JOGADOR: "maior que uma Union"] |
-| Comprimento × largura × altura | 81,5 × 81,5 × 78 m | **92 × 92 × 88 m** [INVENÇÃO] |
+| Massa | 3.600 t (as fontes antigas diziam 3.500) | **5.950 t** [INVENÇÃO sobre o JOGADOR: "maior que uma Union"; RETCON de 18/12/2026: 4.800 t mais a ala aérea, ver 2.2] |
+| Comprimento × largura × altura | 81,5 × 81,5 × 78 m | **104 × 104 × 88 m**: o anel da ala aérea alarga o equador [INVENÇÃO; RETCON] |
 | Tipo | Esferoide | Esferoide |
 | Introdução | 2708 | 2741; a *Thara* é de 2746 [INVENÇÃO] |
 | Uso | Transporte de 'Mechs e de caças | Transporte de companhia, comando de operações e longa permanência [INVENÇÃO] |
 | Motor | Star League V250 | **Star League V300** [INVENÇÃO], versão maior do mesmo motor |
-| Empuxo seguro / máximo | 1,5 G / 2,5 G | 1,5 G / 2,5 G [INVENÇÃO] |
-| Combustível | 215 t, 116,8 dias de queima | **290 t, cerca de 118 dias de queima** [INVENÇÃO; ver 5.3] |
-| Blindagem | 37,5 t, padrão | **44 t, padrão** [INVENÇÃO] |
+| Empuxo seguro / máximo | 1,5 G / 2,5 G | **1 G / 1,5 G** [INVENÇÃO; RETCON: o mesmo motor para 5.950 t] |
+| Combustível | 215 t, 116,8 dias de queima | **355 t, cerca de 117 dias de queima** [INVENÇÃO; RETCON; ver 5.3] |
+| Blindagem | 37,5 t, padrão | **50 t, padrão** [INVENÇÃO; RETCON] |
 | Integridade estrutural | 11 | **12** [INVENÇÃO] |
 | Dissipadores de calor | 90 simples | **110 simples** [INVENÇÃO] |
 | Tripulação da nave | 14 (3 oficiais, 5 praças, 6 artilheiros) | **20** (4 oficiais, 8 praças, 8 artilheiros) [INVENÇÃO] |
-| Pessoal de baia | 28 | **40** [INVENÇÃO] |
-| Passageiros de projeto | não informado | **73**: 12 MechWarriors, 2 pilotos de caça, 30 guarnições de veículo, 8 do estado-maior, 20 da segurança e 1 comandante [INVENÇÃO] |
-| Leitos | não informado | **133** [INVENÇÃO; ver 9.5] |
+| Pessoal de baia | 28 | **52**: 40 do hangar e da oficina e 12 da ala aérea [INVENÇÃO; RETCON] |
+| Passageiros de projeto | não informado | **82**: 12 MechWarriors, 6 pilotos de caça, 5 tripulantes do caça de transporte, 30 guarnições de veículo, 8 do estado-maior, 20 da segurança e 1 comandante [INVENÇÃO; RETCON] |
+| Leitos | não informado | **161** [INVENÇÃO; RETCON; ver 9.5] |
 | Cápsulas de fuga / botes | 7 / 0 | **12 / 0** [INVENÇÃO] |
 | Armamento | 3 PPC, 6 AC/5, 6 LRM-20, 12 lasers médios, lasers grandes (5 no quadro, 6 no texto do Sarna) | **O mesmo**, com 6 lasers grandes [CAP. 5; CÂNONE; ver 6] |
 | 'Mechs | 12 (baias de 4 e de 8) | **12**, numa baia só, em anel, com um elevador cada [JOGADOR] |
 | Veículos | — | **10** (4 vagas pesadas e 6 leves) [JOGADOR; INVENÇÃO quanto à divisão] |
-| Caças | 2 | **2**, com lançamento com a nave pousada [JOGADOR; INVENÇÃO; ver 8.4] |
+| Caças | 2 | **Ala aérea de 7**: um caça de transporte pesado de até 200 t (dois cubículos), dois caças médios e quatro leves, com lançamento também com a nave pousada [JOGADOR; INVENÇÃO; RETCON; ver 8.4] |
 | Carga | 74 t | **420 t** de armazém, mais **60 t** de paiol e **45 t** de câmaras frias e despensa [INVENÇÃO] |
 | Calhas de queda | 4, no fundo, para uma lança | **4** [CÂNONE quanto à Union] |
 | Interior | Cabines pequenas, sem vigias nem área de recreação; apertado, espartano, de ar "viciado" | Cabines decentes, ala recreativa, mirante, jardim de bordo, oficina completa [JOGADOR; INVENÇÃO] |
@@ -81,6 +83,24 @@ Ordem de grandeza, não regra de construção:
 | **Total** | **1.200** |
 
 A Mk II não leva uma arma a mais que a Union. Trocou massa de arma por massa de casa.
+
+### 2.2 A ala aérea ampliada: mais 1.150 toneladas [RETCON de 18/12/2026; INVENÇÃO quanto aos números]
+O jogador pediu que a Mk II levasse um caça de transporte pesado, como o Courier COU-001 e as variantes das Casas, mais dois caças médios e quatro leves, e preferiu uma nave maior e mais lenta a perder 'Mechs:
+
+| Destino | Toneladas |
+|---|---|
+| Seis cubículos de caça a mais, no anel externo do equador (o hangar tinha 2; agora tem 8) | 900 |
+| Trilhos e carrinhos de lançamento | 40 |
+| Dois elevadores de veículo de 60 t, do setor de veículos à posição de embarque | 30 |
+| Ala dos aviadores: 24 leitos, sala de prontidão e vestiário | 30 |
+| Oficina de caças ampliada | 25 |
+| Combustível a mais | 65 |
+| Casco, estrutura e blindagem a mais | 60 |
+| **Total** | **1.150** |
+
+A ala ampliada é só da *Thara*: a Liga a acrescentou à *Constancy* em 2768, num programa de teste que não passou de um casco [INVENÇÃO]. A *Tenacity* e as outras Mk II ficaram com o hangar original de dois caças.
+
+O motor continua o V300. Com 5.950 t, o empuxo seguro cai de 1,5 G para 1 G, e o máximo, de 2,5 G para 1,5 G [DEDUÇÃO sobre a INVENÇÃO].
 
 ---
 
@@ -103,7 +123,7 @@ A Liga pediu uma Union que fosse também quartel, oficina e posto de comando. A 
 - Em 3026, até onde a AFFS sabe, eram as duas últimas Mk II da Esfera Interna. Agora uma é de André.
 
 ### 3.4 O que a distingue de longe [INVENÇÃO]
-Para um olho treinado, a Mk II é uma Union gorda: mais larga no equador, com uma fileira de vigias de quartzo blindadas na calota de cima (o mirante), um mastro de sensores mais alto e duas portas de lançamento de caça a mais, mais baixas, perto do hangar. Para qualquer outra pessoa, é uma Union.
+Para um olho treinado, a Mk II é uma Union gorda: mais larga no equador, com uma fileira de vigias de quartzo blindadas na calota de cima (o mirante), um mastro de sensores mais alto e um cinturão saliente no equador, o anel da ala aérea, com quatro portas de lançamento de caça. Para qualquer outra pessoa, é uma Union.
 
 ---
 
@@ -141,7 +161,7 @@ Para um olho treinado, a Mk II é uma Union gorda: mais larga no equador, com um
                 |   ↑ ↑ ↑ elevadores ↑ ↑ ↑ |
   N5            |  passarela circular  |
   N4  RAMPA 1 ==|  HANGAR PRINCIPAL    |== RAMPA 2    35–20 m
-                |  12 baias · 10 vagas · 2 caças
+                |  12 baias · 10 vagas · anel da ala aérea (7 aeronaves)
   N3            |  tanques · bombas · ponte auxiliar |   20–15 m
   N2             \  reator · sala de máquinas  /        15–9 m
   N1              '. tubeiras · calhas · resíduos.'      9–0 m
@@ -155,7 +175,7 @@ O jogador pensou a nave em quatro andares, e a planta respeita isso. Cada andar 
 | Andar | Níveis | O quê |
 |---|---|---|
 | **Máquinas** | 1 a 3 | Tubeiras, reator, tanques, bombas, resíduos, ponte auxiliar |
-| **Hangar principal** | 4 e 5 | 12 baias de 'Mech, 10 vagas de veículo, hangar de 2 caças, as rampas |
+| **Hangar principal** | 4 e 5 | 12 baias de 'Mech, 10 vagas de veículo, a ala aérea no anel externo, as rampas |
 | **Oficina e armazém** | 6 a 8 | Oficina de 'Mechs, armazém, paiol, câmaras frias; alojamentos da equipe técnica e das tropas; refeitórios, cozinha, ala comum, enfermaria, arsenal |
 | **Comando** | 9 a 12, e a cúpula | Anel dos oficiais, Centro de Operações, cabine do capitão, ala recreativa, jardim, suporte de vida, ponte, drones e sensores |
 
@@ -169,16 +189,16 @@ O jogador pensou a nave em quatro andares, e a planta respeita isso. Cada andar 
 - **Bombas de alta vazão**, comuns em DropShips militares, que mantêm o fluxo de combustível constante e permitem mudar o empuxo depressa [CÂNONE].
 
 ### 5.2 Desempenho
-- Empuxo seguro de 1,5 G e máximo de 2,5 G [INVENÇÃO, iguais aos da Union].
+- Empuxo seguro de 1 G e máximo de 1,5 G [RETCON de 18/12/2026; antes, 1,5 G e 2,5 G, iguais aos da Union].
 - **Pouso e decolagem verticais** em mundos de gravidade padrão.
 - Exemplo real: de Waycross até a JumpShip, 600 mil km, a 1 G, em quatro horas e meia [CAP. 6].
 
 ### 5.3 Combustível [INVENÇÃO salvo indicação]
-- **Capacidade:** 290 t de hidrogênio, em tanques distribuídos no nível 3 e no anel do equador.
-- **Queima:** a Union leva 215 t para 116,8 dias de queima [CÂNONE], ou cerca de 1,84 t por dia [DEDUÇÃO]. A Mk II, com um terço a mais de massa, queima cerca de **2,45 t por dia a 1 G** [DEDUÇÃO sobre a INVENÇÃO da massa].
-- **Autonomia:** cerca de **118 dias de queima** a 1 G.
+- **Capacidade:** 355 t de hidrogênio, em tanques distribuídos no nível 3 e no anel do equador [RETCON].
+- **Queima:** a Union leva 215 t para 116,8 dias de queima [CÂNONE], ou cerca de 1,84 t por dia [DEDUÇÃO]. A Mk II, com 5.950 t, queima cerca de **3,04 t por dia a 1 G** [DEDUÇÃO sobre a INVENÇÃO da massa].
+- **Autonomia:** cerca de **117 dias de queima** a 1 G.
 - **Decolagem e pouso:** uma decolagem até a órbita num mundo de 1 G gasta perto de 7 t; um pouso, perto de 4 t [INVENÇÃO, para a contabilidade].
-- **Caças:** como a Union, o combustível dá para reabastecer os dois caças duas vezes [CÂNONE quanto à Union].
+- **Ala aérea:** o combustível dá para reabastecer a ala inteira duas vezes [INVENÇÃO; a Union reabastece os dois caças dela duas vezes, CÂNONE].
 
 ---
 
@@ -304,10 +324,30 @@ Um salão circular de 78 m de diâmetro no piso e 15 m de pé-direito, com a pas
 - Na *Tenacity*, as dez vagas levavam 2 Manticores, 2 Vedettes, 4 Condors e os Drovers [CAP. 5]. Na *Resolute*, o Pegasus e os dois Hover APC que saíram em 01/04 [CAP. 4], todos destruídos.
 - **Ocupação hoje:** nenhuma [DEDUÇÃO].
 
-**O hangar de caças** [JOGADOR; INVENÇÃO]:
-- Dois berços de caça num setor fechado do hangar, com duas portas de lançamento no casco.
-- **Trilhos de lançamento atmosférico:** a Mk II solta os caças com a nave pousada ou em voo baixo, o que a maioria das DropShips não faz. Foi assim que os caças da *Resolute* decolaram com ela no chão em Waycross [CAP. 3; CAP. 4; ver divergência 7].
+**A ala aérea** [JOGADOR; INVENÇÃO; RETCON de 18/12/2026]:
+- **Onde:** no anel externo dos níveis 4 e 5, o cinturão que alarga o equador. O nível 4 guarda os berços; o nível 5 é o convés de lançamento, com quatro portas no casco.
+- **Capacidade:** oito cubículos. Um caça de transporte pesado, de 100 a 200 t, ocupa dois (o berço 1-2, junto da posição de embarque); os caças médios ficam nos berços 3 e 4; os leves, nos berços 5 a 8 (ver `../Mundo/Regras_de_Combate.md`, seção 2.12).
+- **Trilhos e carrinhos:** cada aeronave fica num carrinho sobre trilhos, que a leva do berço à porta de lançamento sem que ninguém a reboque.
+- **Elevadores de veículo:** dois, de 60 t, ligam as vagas de veículo do anel do meio à posição de embarque do caça de transporte. A tropa sobe pela escada de serviço e pelo elevador de pessoal ao lado.
+- **Lançamento atmosférico:** a Mk II solta os caças com a nave pousada ou em voo baixo, o que a maioria das DropShips não faz. Foi assim que os caças da *Resolute* decolaram com ela no chão em Waycross [CAP. 3; CAP. 4; ver divergência 7].
 - **Ocupação hoje:** nenhuma. O Kestrel 2 de Sutton foi abatido e o Kestrel 1 de Quill caiu [CAP. 4].
+
+**Quanto tempo leva embarcar um caça de transporte e pô-lo na porta** [ESTIMATIVA; pedido do jogador]. Exemplo: um tanque de 55 t e 20 soldados, com a nave em voo no espaço.
+
+| Etapa | Minutos | Observação |
+|---|---|---|
+| A guarnição do tanque chega à vaga, solta as amarras, liga o motor | 2 | Com a guarnição já no hangar |
+| O tanque roda até o elevador de veículo | 1 | |
+| O elevador sobe à posição de embarque e trava | 2 | 60 t, um nível |
+| O tanque sobe a rampa do caça e é travado | 4 | Em paralelo, a tropa embarca (3 min) e a tripulação liga o motor |
+| A rampa fecha; teste de pressão do compartimento | 1 | |
+| O carrinho leva o caça até a porta de lançamento | 2 | |
+| Despressurização do convés e abertura da porta | 2 | Com a nave pousada ou em atmosfera: 1 minuto, sem despressurizar |
+| **Total** | **14** | **13** pousada ou em atmosfera |
+
+- **A frio**, com a guarnição e a tropa nos alojamentos e o caça desligado: cerca de **22 minutos**.
+- **Em prontidão**, com o tanque e a tropa já a bordo e o motor quente: **4 minutos**, do carrinho à porta.
+- Depois do caça de transporte, as quatro portas soltam os outros seis caças em cerca de 3 minutos.
 
 **O resto do hangar:**
 | Compartimento | Placa | O quê |
@@ -335,7 +375,7 @@ O maior espaço da nave, na altura do equador, com 14 m de pé-direito.
 | Laboratório de miômeros e atuadores | MYOMER LAB | Bancada de feixes de miômero, banho de teste, calibradores de atuador |
 | Laboratório de eletrônica | ELECTRONICS | Bancadas de sensores, de computadores de tiro e de neurocapacetes |
 | Bancada de armas | WEAPONS BENCH | Desmontagem e calibragem de armas de 'Mech, sem disparo |
-| Oficina de veículos e de caças | VEHICLE SHOP | Um berço de veículo e um de caça, servidos pelo monta-cargas |
+| Oficina de veículos e de caças | VEHICLE SHOP | Um berço de veículo e dois de caça, servidos pelo monta-cargas e pelos trilhos da ala aérea [RETCON] |
 | Almoxarifado de ferramentas | TOOL CRIB | |
 | Sala dos técnicos | TECH OFFICE | Mesa de planejamento, arquivo de manuais, a cafeteira |
 
@@ -434,6 +474,7 @@ O coração da nave para André, e o que a separa de qualquer outra Union [JOGAD
 - **Escada central**, do hangar à ponte [CAP. 5].
 - **Dois monta-cargas de 40 t**, do hangar ao armazém.
 - **Doze elevadores de 'Mech**, do hangar à oficina [JOGADOR].
+- **Dois elevadores de veículo de 60 t**, das vagas de veículo à posição de embarque da ala aérea, e os trilhos dos carrinhos de lançamento [RETCON].
 - **Escada de serviço** do anel às baias [CAP. 6]; escada privativa do capitão à ponte; duas escadas de emergência.
 - **Corrimãos e presilhas** em todas as anteparas, para a microgravidade.
 
@@ -447,8 +488,8 @@ Doze, de até 100 t, um por baia, com elevador para a oficina [JOGADOR; INVENÇ�
 ### 9.2 Veículos
 Dez: quatro de até 100 t e seis de até 50 t [JOGADOR; INVENÇÃO quanto à divisão].
 
-### 9.3 Caças
-Dois, com lançamento atmosférico [JOGADOR; INVENÇÃO].
+### 9.3 Ala aérea
+Sete aeronaves: um caça de transporte pesado de até 200 t, que ocupa dois cubículos, dois caças médios e quatro leves, com lançamento atmosférico [JOGADOR; INVENÇÃO; RETCON de 18/12/2026; ver 8.4].
 
 ### 9.4 Carga
 420 t de armazém, 60 t de paiol e 45 t de câmaras frias e despensa [INVENÇÃO].
@@ -463,10 +504,11 @@ Dois, com lançamento atmosférico [JOGADOR; INVENÇÃO].
 | Anel dos oficiais (nível 9) | 24 |
 | Comandante e estado-maior (nível 10) | 3 |
 | Capitão, oficiais da nave e hóspedes (nível 11) | 6 |
+| Ala dos aviadores (anel externo, nível 5) | 24 |
 | Enfermaria (não conta) | 8 |
-| **Total** | **137** |
+| **Total** | **161** |
 
-- **Lotação de projeto:** 133 pessoas: 20 de tripulação, 40 de baia, 12 MechWarriors, 2 pilotos de caça, 30 de guarnição, 8 de estado-maior, 20 de segurança e o comandante.
+- **Lotação de projeto:** 154 pessoas: 20 de tripulação, 52 de baia, 12 MechWarriors, 6 pilotos de caça, 5 tripulantes do caça de transporte, 30 de guarnição, 8 de estado-maior, 20 de segurança e o comandante [RETCON; eram 133].
 - **Lotação de emergência:** 180 pessoas por 30 dias, com leitos quentes e colchões no refeitório das tropas.
 - Na noite de 01/04, a *Tenacity* levava 110 federais vivos e 17 mortos: 127 pessoas, dentro da lotação [CAP. 5].
 
@@ -475,6 +517,8 @@ Dois, com lançamento atmosférico [JOGADOR; INVENÇÃO].
 ## 10. Suprimentos e autonomia
 
 ### 10.1 De projeto, com 133 pessoas a bordo [INVENÇÃO salvo indicação]
+Com a ala aérea completa, a lotação sobe para 154, e o consumo deste quadro sobe cerca de 16% [RETCON; DEDUÇÃO].
+
 | Recurso | Capacidade | Consumo | Duração |
 |---|---|---|---|
 | Comida | 45 t, cerca de 24.000 pessoas-dia | 133 por dia | **180 dias** |
@@ -514,7 +558,7 @@ O inventário real é trabalho de Alana: ela vai contar tudo, item por item, e o
 | Oficiais da nave | Capitão, imediato e piloto-chefe, navegador, chefe de máquinas |
 | Praças da nave | Copiloto, três engenheiros de máquinas, dois de comunicações e sensores, um intendente e um sargento de bordo |
 | Artilheiros | Oito |
-| Pessoal de baia e de apoio | 28 técnicos, seis de carga, dois cozinheiros, um médico e um enfermeiro, dois de manutenção da habitação |
+| Pessoal de baia e de apoio | 28 técnicos, seis de carga, dois cozinheiros, um médico e um enfermeiro, dois de manutenção da habitação; 12 técnicos da ala aérea [RETCON] |
 
 ### 11.2 Mínima
 - **Uma pessoa, por uma semana:** Ros consegue voar a nave sozinha por uma semana, mas não por um mês [CAP. 6].
@@ -667,8 +711,9 @@ A Boeing Interstellar tinha sede na Terra e construía para a Hegemonia e para a
 4. **A tripulação.** Doze pessoas numa nave para 133. Sem artilheiros, a nave luta com uma estação só (ver 6.4).
 5. **A chave única.** Se a prancheta de André se perder ou for destruída, ninguém mais destrava a nave [DEDUÇÃO sobre CAP. 6].
 6. **Sem médico.** E André não pode ter um médico de verdade perto dele: qualquer exame sério o denuncia [ficha de André].
-7. **Peças da Liga.** O motor, o núcleo, a mesa tática e os elevadores de 'Mech não têm reposição na Esfera Interna de 3026 [INVENÇÃO].
-8. **A Tenacity.** Uma irmã com a mesma planta, um major derrotado e 110 pessoas que conhecem cada corredor.
+7. **O anel da ala aérea.** As quatro portas de lançamento no cinturão do equador são grandes e menos blindadas que o casco; um acerto numa porta aberta chega ao convés de lançamento [INVENÇÃO; RETCON].
+8. **Peças da Liga.** O motor, o núcleo, a mesa tática e os elevadores de 'Mech não têm reposição na Esfera Interna de 3026 [INVENÇÃO].
+9. **A Tenacity.** Uma irmã com a mesma planta, um major derrotado e 110 pessoas que conhecem cada corredor.
 
 ---
 

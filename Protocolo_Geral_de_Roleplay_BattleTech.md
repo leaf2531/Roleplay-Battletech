@@ -524,7 +524,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Politica_Leis_e_Nobreza_3026.md:** governos planetários, leis, títulos e justiça.
 - **Mundo/Armas_e_Equipamento_de_Infantaria.md:** armas, munição, proteção, loadouts e rações.
 - **Mundo/Veiculos_de_Combate.md**, **Mundo/Forcas_Navais.md** e **Mundo/Estrutura_Militar_das_Grandes_Casas.md:** máquinas, navios, organização, patentes e forças especiais.
-- **Mundo/Veiculos/:** fichas técnicas avançadas de veículos, uma por arquivo (Aegis AEG-3M, Sixiang SXG-5L, Dreadnought DRN-1S, Tiedun TD-2L, Centrella CTL-6A, Lilith LTH-2, Hellbringer HBG-80 e Mörder MRD-16).
+- **Mundo/Veiculos/:** fichas técnicas avançadas de veículos, uma por arquivo (Aegis AEG-3M, Sixiang SXG-5L, Dreadnought DRN-1S, Tiedun TD-2L, Centrella CTL-6A, Lilith LTH-2, Hellbringer HBG-80, Mörder MRD-16 e Courier COU-001).
 - **Capítulos**, quando existirem: a continuidade narrativa.
 
 **Fontes do cânone:** o **Master Unit List** e o **Sarna.net**. Quando os dois divergem, prevalece o Master Unit List.

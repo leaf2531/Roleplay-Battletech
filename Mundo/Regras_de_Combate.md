@@ -189,31 +189,44 @@ Calibres fora dessas faixas: a definir pelo jogador quando aparecerem. Como nos 
 
 **Munições em 3026.** Além do explosivo comum, as três peças disparam granadas de fumaça, de iluminação, de fragmentação e de flechette [CÂNONE]. O cânone consultado não dá data para elas; pela regra da seção 2.4, existem em 3026 [RETCON]. A flechette foi proibida pela Liga Estelar e é de uso comum nos Estados Sucessores [CÂNONE]. As granadas de minas (Thunder) e as guiadas a laser (Copperhead) só voltam à Esfera Interna em 3051, pela Confederação Capelense, e não existem em 3026 [CÂNONE].
 
-### 2.7 Mísseis ar-ar e contramedidas [RETCON]
+### 2.7 Lançadores de mísseis para aeronaves (/AIR) e contramedidas [RETCON]
 
-Decisão do jogador, 18/12/2026: regra própria do roleplay, que substitui os mísseis ar-ar do cânone. No cânone, o primeiro míssil ar-ar leve aparece em 3072, na Liga dos Mundos Livres, com meia tonelada e um ponto de carga externa [CÂNONE]. No roleplay, mísseis ar-ar guiados existem em 3026 como tecnologia do século XXI (seção 2.4), com estes números [RETCON; números do narrador]:
+Decisão do jogador, 18/12/2026: regra própria do roleplay, no lugar dos mísseis ar-ar do cânone. No cânone, o primeiro míssil ar-ar leve aparece em 3072, na Liga dos Mundos Livres, com meia tonelada e um ponto de carga externa [CÂNONE]. No roleplay, as aeronaves de 3026 usam três famílias de lançadores próprios: LRM/AIR, SRM/AIR e MRM/Aerospace (míssil multialcance) [RETCON; números do narrador]. Elas substituem os mísseis ar-ar de tiro único que esta seção trazia antes.
 
-| Míssil | Guiagem | Peso | Pontos de carga | Dano | Alcance (hex) | Alcance (m) | Faixas no combate aeroespacial | Modificador para acertar | Preço |
-|---|---|---|---|---|---|---|---|---|---|
-| Ar-ar de curto alcance | Infravermelho | 0,25 t | 1 | 6 | 6 / 12 / 18 | 180 / 360 / 540 | Curta e média | −1 | 8.000 |
-| Ar-ar de médio alcance | Radar | 0,5 t | 1 | 10 | 9 / 18 / 27 | 270 / 540 / 810 | Curta, média e longa | 0 | 20.000 |
+**Regras gerais.**
+1. Só aeronaves montam: caças atmosféricos, caças aeroespaciais, caças de transporte (seção 2.12), helicópteros e VTOLs. 'Mechs e veículos de solo não.
+2. Levam o dobro de mísseis por tonelada que os lançadores de solo.
+3. O rastreamento foi feito para alvos muito rápidos: −1 para acertar alvos em voo.
+4. Espoleta de proximidade: +1 de dano em cada salva que acerta um alvo em voo.
+5. Atacam alvos no solo sem penalidade, com o dano normal da munição.
+6. **A guiagem é da munição, não do lançador** (seção 2.11). O mesmo lançador dispara munição de radar ou de infravermelho, conforme o que estiver carregado.
+7. Usam a tabela de mísseis em salva com o número de tubos do lançador.
+8. Montagem interna, com tubos fixos, ou em lançador retrátil (seção 2.10).
 
-**Regras de disparo.**
-1. Atacam só aeronaves em voo: caças, VTOLs, helicópteros e DropShips em voo atmosférico. Não atacam unidades no solo.
-2. Cada míssil é um ataque separado, de um só uso, e acerta um só local; não usa a tabela de mísseis em salva.
-3. **Infravermelho:** dispara e esquece. Só contra alvo no arco frontal de quem dispara, salvo com visor no capacete (seção 2.10). +1 para acertar quando quem dispara está no arco frontal do alvo, porque o calor do motor fica escondido.
-4. **Radar:** quem dispara mantém o alvo travado do disparo ao impacto e não pode fazer manobra evasiva nesse turno. Exige radar multimodo; com enlace de dados, a trava pode ser de uma aeronave ou estação aliada (seção 2.10).
-5. Os modificadores da blindagem furtiva (seção 2.9) valem contra os dois.
-6. Levados em pilones sob as asas, contam como carga externa: anulam a furtividade e reduzem o empuxo como bombas (seção 2.8).
+| Lançador | Peso | Calor | Alcance (hex) | Alcance (m) | Alcance mínimo | Salvas por tonelada | Preço |
+|---|---|---|---|---|---|---|---|
+| LRM/AIR-6 | 2,5 t | 2 | 7 / 14 / 21 | 210 / 420 / 630 | 6 | 40 | 40.000 |
+| LRM/AIR-12 | 5,5 t | 4 | 7 / 14 / 21 | 210 / 420 / 630 | 6 | 20 | 110.000 |
+| LRM/AIR-18 | 8 t | 5 | 7 / 14 / 21 | 210 / 420 / 630 | 6 | 13 | 180.000 |
+| LRM/AIR-24 | 11 t | 7 | 7 / 14 / 21 | 210 / 420 / 630 | 6 | 10 | 250.000 |
+| SRM/AIR-3 | 1,5 t | 2 | 3 / 6 / 9 | 90 / 180 / 270 | — | 66 | 25.000 |
+| SRM/AIR-6 | 3 t | 4 | 3 / 6 / 9 | 90 / 180 / 270 | — | 33 | 60.000 |
+| SRM/AIR-9 | 4,5 t | 5 | 3 / 6 / 9 | 90 / 180 / 270 | — | 22 | 95.000 |
+| SRM/AIR-12 | 6 t | 6 | 3 / 6 / 9 | 90 / 180 / 270 | — | 16 | 130.000 |
+| MRM/Aerospace-4 | 2,5 t | 3 | Conforme a munição | Conforme a munição | 6 com munição longa | 60 longas ou 50 curtas | 45.000 |
+| MRM/Aerospace-8 | 5 t | 5 | Conforme a munição | Conforme a munição | 6 com munição longa | 30 longas ou 25 curtas | 100.000 |
+| MRM/Aerospace-12 | 7,5 t | 7 | Conforme a munição | Conforme a munição | 6 com munição longa | 20 longas ou 16 curtas | 160.000 |
+
+**MRM/Aerospace.** Duas munições no mesmo tubo: cada tonelada leva munição longa (as do LRM/AIR, com o alcance e o alcance mínimo do LRM) ou curta (as do SRM/AIR, com o alcance do SRM). Antes de cada salva, quem dispara escolhe de que tonelada ela sai.
 
 **Contramedidas.**
 
 | Contramedida | Peso | Efeito | Preço |
 |---|---|---|---|
-| Sinalizadores térmicos | 0,5 t, com 10 salvas | Uma salva por turno, disparada quando um míssil infravermelho é lançado contra a aeronave: +3 no número para acertar desse míssil. Não afeta mísseis de radar nem outras armas. | 5.000 o lançador; 300 por salva |
-| Manobra evasiva | — | A aeronave gasta 2 pontos de empuxo e não dispara no turno. Mísseis contra ela: +2 os de radar, +1 os infravermelhos, somados aos sinalizadores. | — |
+| Sinalizadores térmicos | 0,5 t, com 10 salvas | Uma salva por turno, contra uma salva de munição infravermelha disparada contra a aeronave: o número para acertar sobe o que a munição disser (seção 2.11). Não afetam munição de radar. | 5.000 o lançador; 300 por salva |
+| Manobra evasiva | — | A aeronave gasta 2 pontos de empuxo e não dispara no turno. Salvas contra ela sobem o que a munição disser: +2 nas de radar semiativo, +1 nas de radar ativo e nas infravermelhas, salvo indicação. | — |
 
-[RETCON; números do narrador. A manobra evasiva do combate aeroespacial canônico tem regra própria, NÃO VERIFICADO; esta tabela vale para os mísseis guiados.]
+[RETCON; números do narrador. A manobra evasiva do combate aeroespacial canônico tem regra própria, NÃO VERIFICADO; esta tabela vale para os mísseis /AIR.]
 
 ### 2.8 Armas ar-terra e bombas [RETCON]
 
@@ -221,13 +234,17 @@ Decisão do jogador, 18/12/2026, para os bombardeiros e para qualquer aeronave c
 
 | Arma | Guiagem | Peso | Pontos de carga | Dano | Alcance | Modificador para acertar | Preço |
 |---|---|---|---|---|---|---|---|
-| Míssil ar-terra antiblindagem | TV ou infravermelho | 0,5 t | 1 | 12 num só local | 5 / 10 / 15 hex (150 / 300 / 450 m) | −1 | 15.000 |
+| Míssil ar-terra Lookdown (Federação dos Sóis) | Antiblindagem por TV | 0,5 t | 1 | 12 num só local | 5 / 10 / 15 hex (150 / 300 / 450 m) | −1 | 15.000 |
+| Míssil ar-terra Nachtjäger (Comunidade de Lyran) | Antiblindagem infravermelho | 0,5 t | 1 | 12 num só local; não perde nada no escuro nem na fumaça | 5 / 10 / 15 hex | −1 | 20.000 |
+| Míssil ar-terra Kabutowari (Combine Draconis) | Carga em tandem | 1 t | 1 | 18 num só local | 4 / 8 / 12 hex | 0 | 30.000 |
+| Míssil ar-terra Martello (Liga dos Mundos Livres) | Destruidor de estruturas | 1 t | 1 | 30 contra prédios e fortificações; 8 contra unidades | 3 / 6 / 9 hex | +1 | 25.000 |
+| Míssil ar-terra Tingfeng (Confederação Capelense) | Antirradiação | 0,5 t | 1 | 10 num só local, só contra radares ligados (antiaéreos, postos de comando) | 5 / 10 / 15 hex | −2 | 25.000 |
 | Bomba comum, de explosivo | Nenhuma | 1 t | 1 | 10 no hexágono do alvo [CÂNONE] | Solta sobre o alvo | +2 | 2.000 |
 | Bomba Swarm | Nenhuma | 1 t | 1 | 5 em cada unidade do hexágono do alvo e 2 em cada unidade dos seis vizinhos; o dano dobra contra infantaria a descoberto | Solta sobre o alvo | 0 | 4.000 |
 
 [Peso, ponto de carga e dano da bomba de explosivo: CÂNONE. O resto: RETCON.]
 
-1. **Míssil antiblindagem:** só contra unidades no solo ou na água, com linha de visada; dispara e esquece; lançado num ataque em voo baixo.
+1. **Mísseis ar-terra:** só contra unidades e construções no solo ou na água, com linha de visada; disparam e esquecem; são lançados num ataque em voo baixo. Cada um leva o nome do fabricante da Casa que o desenvolveu [INVENÇÃO]. Guiados a laser ficam de fora: o TAG, que guia essas munições nas regras, só volta à Esfera Interna em 3044 [CÂNONE].
 2. **Bomba comum:** a bomba de queda livre erra muito. Se errar, cai a 1D6 hexágonos do alvo, numa direção sorteada, e explode onde cair.
 3. **Bomba Swarm:** dezenas de pequenas ogivas que se espalham sobre a área, feitas contra formações de infantaria. Se errar, cai a 1D3 hexágonos do alvo.
 4. **Carga externa:** cada 5 pontos de carga externa ocupados tiram 1 ponto de empuxo seguro, e qualquer carga externa anula a blindagem furtiva [RETCON; a regra canônica de carga externa fica NÃO VERIFICADO].
@@ -241,7 +258,7 @@ Decisão do jogador, 18/12/2026.
 **A regra.**
 - Existe em 3026 apenas em caças atmosféricos (convencionais), e só funciona em voo. O revestimento depende do ar correndo em alta velocidade sobre as placas facetadas: no solo, pairando, na decolagem e no pouso vertical, não tem efeito. 'Mechs, veículos, VTOLs, helicópteros e caças aeroespaciais não podem usá-la.
 - **Efeito:** +1 para acertar a média distância e +2 a longa e extrema, sem ECM.
-- **Anulada:** enquanto a aeronave leva carga externa; no turno em que as baias de armas estão abertas; no turno em que dispara armas que saem por portas, como mísseis e SRM. Lasers não anulam.
+- **Anulada:** enquanto a aeronave leva carga externa; no turno em que os lançadores retráteis estão abertos; no turno em que dispara mísseis. Lasers não anulam.
 - **Dano:** se a aeronave perdeu mais da metade da blindagem, o efeito some até o reparo.
 - **Peso:** 16 pontos por tonelada, como a blindagem padrão.
 - **Preço:** 50.000 C-bills por tonelada [ESTIMATIVA].
@@ -253,12 +270,13 @@ Decisão do jogador, 18/12/2026: todo equipamento de aeronave do roleplay tem ef
 
 | Equipamento | Peso | Efeito | Preço |
 |---|---|---|---|
-| Radar multimodo | 0 t: substitui o sensor básico | Necessário para mísseis de radar; detecta e trava aeronaves até a faixa longa | 60.000 |
-| Infravermelho passivo | 0,5 t | Detecta aeronaves pelo calor até a faixa média sem emitir nada; −1 para acertar com mísseis infravermelhos; contra alvo furtivo, anula o +1 da média distância | 40.000 |
-| Visor no capacete | 0 t | Mísseis infravermelhos podem ser disparados também contra alvos nos arcos laterais | 25.000 |
-| Enlace de dados | 0,5 t | Dispara mísseis de radar com a trava de uma aeronave ou estação aliada, até a faixa longa; quem dispara pode manter o próprio radar desligado | 30.000 |
+| Radar multimodo | 0 t: substitui o sensor básico | Detecta e trava aeronaves até a faixa longa; necessário para munição de radar semiativo | 60.000 |
+| Infravermelho passivo | 0,5 t | Detecta aeronaves pelo calor até a faixa média sem emitir nada; −1 para acertar com munição infravermelha; contra alvo furtivo, anula o +1 da média distância | 40.000 |
+| Visor no capacete | 0 t | Munição infravermelha de SRM/AIR pode ser disparada também contra alvos nos arcos laterais | 25.000 |
+| Enlace de dados | 0,5 t | Dispara munição de radar semiativo com a trava de uma aeronave, estação ou unidade aliada, até a faixa longa; quem dispara pode manter o próprio radar desligado | 30.000 |
 | Bocais orientáveis (decolagem vertical) | 3% do peso, arredondado ao meio ponto mais próximo | Decola e pousa na vertical ou em 50 m de pista | 50.000 |
-| Baias retráteis | 0,5 t para cada 8 mísseis | Mísseis guardados dentro da asa; abrir as baias leva um turno, e os mísseis saem no turno seguinte; abertas, anulam a blindagem furtiva | 20.000 |
+| Lançadores retráteis | 10% do peso dos lançadores que guardam, arredondado ao meio ponto mais próximo | Lançadores /AIR guardados dentro da asa ou da fuselagem; abrir leva um turno, e as salvas saem no turno seguinte; abertos, anulam a blindagem furtiva | 20.000 |
+| Torreta de queixo | 0,5 t | Armas leves sob o nariz, com giro livre: atiram em qualquer arco contra alvos no solo com a aeronave pousada, pairando ou em voo baixo a velocidade 3 ou menos; em voo normal, só no arco frontal | 15.000 |
 
 **Decolagem e lançamento.**
 - De pista comum: a aeronave começa o primeiro turno com velocidade 3.
@@ -266,6 +284,63 @@ Decisão do jogador, 18/12/2026: todo equipamento de aeronave do roleplay tem ef
 - Da baia de uma Union, que leva dois caças [CÂNONE]: só com a nave pousada ou em voo atmosférico, um caça por turno.
 
 A decolagem vertical de caças convencionais existe no cânone desde antes de 3026; o Guardian, de 2831, tem bocais orientáveis [CÂNONE]. Os números acima são do roleplay.
+
+### 2.11 Munições de mísseis aéreos [RETCON]
+
+Decisão do jogador, 18/12/2026: quem decide a guiagem é a munição. Munição melhor custa mais. Cada munição leva o nome do fabricante da Casa que a desenvolveu [INVENÇÃO]; todas se vendem em toda a Esfera Interna, mais caras fora da Casa de origem. O +1 de dano da espoleta de proximidade (seção 2.7) vale para todas, salvo indicação.
+
+**LRM/AIR, atmosféricas** (também a munição longa do MRM/Aerospace):
+
+| Munição | Nome e origem | Guiagem | Dano por míssil | Efeito | Salvas por tonelada | Preço por tonelada |
+|---|---|---|---|---|---|---|
+| Padrão | Highreach (Federação dos Sóis) | Radar semiativo | 1 | Exige a trava do radar multimodo de quem dispara, ou de um aliado pelo enlace, até o impacto; quem dispara não faz manobra evasiva. Manobra do alvo: +2. | Normal | 60.000 |
+| Radar ativo | Fernblick (Comunidade de Lyran) | Radar ativo | 1 | Dispara e esquece. Manobra do alvo: +1. | Normal | 120.000 |
+| Infravermelho de imagem | Mimizuku (Combine Draconis) | Infravermelho | 1 | Passiva: dispensa radar. Sinalizadores: +2. | Normal | 90.000 |
+| Antirradiação | Segugio (Liga dos Mundos Livres) | Emissões de radar | 1 | Só contra quem está com radar ligado, aeronave ou estação em terra: −2 para acertar. | Normal | 120.000 |
+| Haste contínua | Lianhuan (Confederação Capelense) | Radar semiativo | 2 contra aeronaves, 1 contra o solo | Como a Highreach. | Metade | 150.000 |
+
+**SRM/AIR, atmosféricas** (também a munição curta do MRM/Aerospace):
+
+| Munição | Nome e origem | Guiagem | Dano por míssil | Efeito | Salvas por tonelada | Preço por tonelada |
+|---|---|---|---|---|---|---|
+| Padrão | Gadfly (Federação dos Sóis) | Infravermelho de cauda | 2 | +1 para acertar se quem dispara estiver no arco frontal do alvo; arcos laterais só com visor no capacete. Sinalizadores: +2. | Normal | 54.000 |
+| Todos os aspectos | Rundblick (Comunidade de Lyran) | Infravermelho | 2 | Sem a penalidade de frente. Sinalizadores: +2. | Normal | 81.000 |
+| Infravermelho de imagem | Kitsunebi (Combine Draconis) | Infravermelho | 2 | Sinalizadores: só +1. | Normal | 108.000 |
+| Radar ativo curto | Smeriglio (Liga dos Mundos Livres) | Radar ativo | 2 | Imune a sinalizadores. Manobra do alvo: +2. | Normal | 108.000 |
+| Fragmentação | Shiliu (Confederação Capelense) | Infravermelho | 1, dobrado contra infantaria a descoberto | Apoio aproximado. Contra aeronaves, +2 de dano por salva no lugar do +1 da espoleta. Sinalizadores: +2. | Normal | 54.000 |
+
+**Espaciais** (sufixo -E: sem aletas, com motor de queima longa):
+
+| Munição | Nome e origem | Família | Guiagem | Dano por míssil | Efeito | Salvas por tonelada | Preço por tonelada |
+|---|---|---|---|---|---|---|---|
+| Padrão espacial | Farcaster (Federação dos Sóis) | LRM/AIR-E | Radar semiativo | 1 | Como a Highreach, no vácuo. | Normal | 70.000 |
+| Caçador de escape | Funkenflug (Comunidade de Lyran) | LRM/AIR-E | Infravermelho | 1 | Segue o jato do motor: −1 contra alvo que usou empuxo máximo no turno. Sinalizadores: +2. | Normal | 100.000 |
+| Antinave | Kiri (Combine Draconis) | LRM/AIR-E | Radar ativo | 2 contra DropShips e naves auxiliares, 1 contra caças | Dispara e esquece; ogiva perfurante. | Metade | 160.000 |
+| Caçador de escape curto | Scintilla (Liga dos Mundos Livres) | SRM/AIR-E | Infravermelho | 2 | −1 contra alvo que usou empuxo máximo no turno. Sinalizadores: +2. | Normal | 80.000 |
+| Radar ativo espacial | Xunlei (Confederação Capelense) | SRM/AIR-E | Radar ativo | 2 | Imune a sinalizadores. Manobra do alvo: +2. | Normal | 110.000 |
+| Perfurante | Gimlet (Federação dos Sóis) | SRM/AIR-E | Radar ativo | 3 contra DropShips e naves auxiliares, 2 contra caças | Dispara e esquece. | Metade | 140.000 |
+
+**Atmosfera e espaço.** Munição atmosférica no vácuo leva +3 para acertar e perde a faixa longa: as aletas não têm ar onde morder. Munição espacial na atmosfera leva +2 e perde a faixa mais longa que teria. A nave escolhe a munição antes de decolar: trocar uma tonelada leva 15 minutos com equipe treinada, e não se troca em voo.
+
+### 2.12 Caça aeroespacial pesado de transporte [RETCON]
+
+Decisão do jogador, 18/12/2026.
+
+**O que diz o cânone.** Caças aeroespaciais vão até 100 t. Toda nave espacial de 100 a 200 t é uma nave auxiliar (small craft), que viaja numa baia de nave auxiliar; acima de 200 t, é DropShip [CÂNONE]. A Union leva dois caças e 74 t de carga [CÂNONE].
+
+**A regra.**
+- Existe uma classe de caça aeroespacial de 100 a 200 t, feita para levar tropa e um veículo. Luta com as regras de caça aeroespacial, voa no espaço e na atmosfera e viaja numa DropShip ocupando dois cubículos de caça. É lançada e recolhida pelas portas de caça.
+- Numa Union comum, ocupa as duas baias de caça. Não cabe no depósito de carga, que tem 74 t.
+- **Construção:**
+  - Motor: peso × empuxo seguro × 0,065 t [fonte secundária: a fórmula das naves auxiliares].
+  - Integridade estrutural: empuxo seguro + 2, pesando 3,5% do peso.
+  - Combustível: cerca de 1,84 t por dia de queima [fonte secundária].
+  - Dez dissipadores no motor [NÃO VERIFICADO].
+  - Cabine: 3 t, mais 0,25 t por tripulante além do terceiro.
+  - Até 8 pontos de carga externa nos pilones (seção 2.8).
+- **Compartimento de veículo:** pesa a capacidade em toneladas, mais 1 t de trilhos, travas e rampa. Com a aeronave pousada, a rampa desce num turno, e o veículo sai no turno seguinte.
+- **Compartimento de tropa pressurizado:** 0,15 t por soldado. A tropa desembarca pela rampa, dez soldados por turno.
+- **Pouso vertical:** com os bocais orientáveis da seção 2.10.
 
 ---
 
@@ -467,6 +542,8 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Míssil ar-ar leve: Liga dos Mundos Livres, 3072, meia tonelada, um ponto de carga externa; míssil Arrow lançado do ar: Hegemonia Terrana, 2600, 1 t, cinco pontos de carga — https://www.sarna.net/wiki/Light_Air-to-Air_Missile e https://cfw.sarna.net/wiki/Air-Launched_Arrow_Missile
 - Bomba de explosivo: 1 t, um ponto de carga, 10 de dano no hexágono do alvo — https://www.sarna.net/wiki/High-Explosive_Bomb
 - Blindagem furtiva: Confederação Capelense, 3063; mesma proteção da padrão; exige ECM Guardian; +1 a média e +2 a longa distância — https://lostech.miraheze.org/wiki/Stealth_Armor e https://www.sarna.net/wiki/Null_Signature_System
+- Naves auxiliares: toda nave espacial de 100 a 200 t, que viaja numa baia de nave auxiliar; acima de 200 t, DropShip; a K-1 DropShuttle tem 200 t; o Ares Landing Craft, transporte de carga armado de 2438, tem 200 t — https://cfw.sarna.net/wiki/Small_Craft , https://www.sarna.net/wiki/Small_Craft e https://www.sarna.net/wiki/Ares_Landing_Craft
+- Union de 2708: 3.600 t, 12 cubículos de 'Mech, 2 de caça, 74 t de carga, tripulação de 14 e 28 de baia; a Union-X, da Shipil, de 3065, tira quatro cubículos de 'Mech para ganhar dois caças — https://server6.sarna.net/wiki/Union e https://cfw.sarna.net/wiki/Union-X
 - Caças convencionais: de 10 a 50 t, turbina ou fusão, com decolagem vertical possível; Guardian de 2831 com bocais orientáveis; sensor básico em toda unidade de combate desde 2439 — https://cfw.sarna.net/wiki/Conventional_Fighter , https://www.sarna.net/wiki/Besch%C3%BCtzer e https://www.sarna.net/wiki/ON-6
 - Guardian ECM extinta em 2845 e reintroduzida em 3045; munição perfurante de autocanhão em 3059; computador de mira da Esfera Interna em 3062 — https://cfw.sarna.net/wiki/Guardian_ECM , https://www.sarna.net/wiki/Armor-Piercing e https://cfw.sarna.net/wiki/Targeting_Module
 
@@ -484,10 +561,12 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).
 - Sistema de defesa de ponto Igel, cópia lyrana primitiva do AMS em serviço desde 2966 (decisão do jogador, 18/12/2026; seção 2.4).
-- Mísseis ar-ar de curto alcance (infravermelho) e de médio alcance (radar), sinalizadores e manobra evasiva contra mísseis, no lugar dos mísseis ar-ar canônicos de 3072 (decisão do jogador, 18/12/2026; seção 2.7).
-- Mísseis ar-terra antiblindagem, bomba comum de baixa precisão e bomba Swarm (decisão do jogador, 18/12/2026; seção 2.8).
+- Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
+- Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
+- Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Cinco mísseis ar-terra com nome e Casa de origem, bomba comum de baixa precisão e bomba Swarm (decisão do jogador, 18/12/2026; seção 2.8).
 - Blindagem furtiva só para caças atmosféricos em voo, sem ECM, em 3026 (decisão do jogador, 18/12/2026; seção 2.9).
-- Todo equipamento de aeronave tem efeito de regra: radar multimodo, infravermelho passivo, visor no capacete, enlace de dados, decolagem vertical e baias retráteis (decisão do jogador, 18/12/2026; seção 2.10).
+- Todo equipamento de aeronave tem efeito de regra: radar multimodo, infravermelho passivo, visor no capacete, enlace de dados, decolagem vertical, lançadores retráteis e torreta de queixo (decisão do jogador, 18/12/2026; seção 2.10).
 - Calibres em milímetros para os obuses: 105 a 130 mm valem Thumper, 150 a 175 mm valem Sniper, 200 a 210 mm valem Long Tom (decisão do jogador, 18/12/2026; seção 2.6).
 - Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
 

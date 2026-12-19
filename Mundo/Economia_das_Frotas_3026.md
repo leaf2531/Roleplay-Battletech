@@ -58,6 +58,7 @@ As Line Ships não são chamadas de naves de guerra, nem na narração nem nos d
 | **Paz** | 5% do preço da nave | Cerca de 0,42% |
 | **Guerra** (nave em campanha) | 15% do preço | 1,25% |
 
+- **Vale para:** Line Ships, naves-mãe, NT-Ships e estações de defesa. DropShips e JumpShips de transporte, sem baterias de nave nem defesa de ponto, gastam muito menos: cerca de 0,3% do valor por ano paradas e 0,6% em operação, na conta da Thara (`../Fichas/Thara.md`, seção 12) [INVENÇÃO calibrada nos capítulos].
 - **Inclui:** peças, consumíveis, docagens de rotina, revisão de sensores e de armas, desgaste do motor.
 - **Não inclui:** tripulação, combustível, munição e reparo de dano de combate.
 - **Revisão geral:** a cada 5 anos, de 3 a 6 meses numa doca de estaleiro ou de estação de defesa, a 10% do preço da nave, fora da manutenção anual [ESTIMATIVA].

@@ -16,6 +16,8 @@
 
 > **RETCON de 18/12/2026, a pedido do jogador:** a Mk II tem ala aérea ampliada, com hangar no anel externo do equador para um caça de transporte pesado (que ocupa dois cubículos), dois caças médios e quatro leves, e elevadores e trilhos que levam veículos e pessoal do setor de veículos até a posição de embarque. A nave cresceu para 5.950 t e ficou mais lenta. Ver 2.2, 8.4 e `../Mundo/Regras_de_Combate.md`, seção 2.12.
 
+> **Atualização de 19/12/2026:** a ficha passa às regras novas do projeto: combustível e propulsão (5.3 e 10), perfil de combate espacial (6.5), célula compacta na ala aérea (8.4 e 9.3), números para a eletrônica e os drones (7), defesa contra abordagem (7.5) e custos (12). Nada muda na planta, na massa nem nos capítulos.
+
 ## 1. Identificação
 
 | Campo | Dado |
@@ -184,7 +186,7 @@ O jogador pensou a nave em quatro andares, e a planta respeita isso. Cada andar 
 ## 5. Propulsão, reator e combustível
 
 ### 5.1 Motor e reator
-- **Motor de fusão Star League V300**, a versão maior do V250 da Union [INVENÇÃO sobre CÂNONE]. Peça da Liga, bem conservada, que Moss chama de "motor da Liga" [CAP. 5].
+- **Motor de fusão Star League V300**, a versão maior do V250 da Union [INVENÇÃO sobre CÂNONE]. Peça da Liga, bem conservada, que Moss chama de "motor da Liga" [CAP. 5]. É um motor de fusão comum, o padrão das naves de 3026; a nave não tem motor misto (`../Mundo/Combustivel_e_Propulsao_3026.md`, seção 1).
 - **Reator:** sistema fechado. Numa DropShip, a usina de fusão que gera a energia reprocessa os próprios resíduos e quase não pede combustível; o hidrogênio vai para o empuxo [CÂNONE].
 - **Bombas de alta vazão**, comuns em DropShips militares, que mantêm o fluxo de combustível constante e permitem mudar o empuxo depressa [CÂNONE].
 
@@ -198,7 +200,12 @@ O jogador pensou a nave em quatro andares, e a planta respeita isso. Cada andar 
 - **Queima:** a Union leva 215 t para 116,8 dias de queima [CÂNONE], ou cerca de 1,84 t por dia [DEDUÇÃO]. A Mk II, com 5.950 t, queima cerca de **3,04 t por dia a 1 G** [DEDUÇÃO sobre a INVENÇÃO da massa].
 - **Autonomia:** cerca de **117 dias de queima** a 1 G.
 - **Decolagem e pouso:** uma decolagem até a órbita num mundo de 1 G gasta perto de 7 t; um pouso, perto de 4 t [INVENÇÃO, para a contabilidade].
-- **Ala aérea:** o combustível dá para reabastecer a ala inteira duas vezes [INVENÇÃO; a Union reabastece os dois caças dela duas vezes, CÂNONE].
+- **Empuxo máximo:** a 1,5 G, o gasto sobe na proporção do G, para cerca de 4,56 t por dia [RETCON: gasto proporcional ao G].
+- **Batalha:** a nave não gasta combustível em batalha; os caças dela, sim [RETCON].
+- **Reserva:** 35,5 t, 10% do tanque. Abaixo disso, o regulamento manda reabastecer; com zero, a nave fica à deriva, só com os propulsores de manobra [RETCON].
+- **Reabastecimento:** numa estação ou num estaleiro, a 200 t por hora: o tanque inteiro em cerca de 1 h 47 min; de um navio-tanque da frota, a 100 t por hora (duas mangueiras); pousada num porto, a 200 t por hora, ao preço do planeta [RETCON; ESTIMATIVA quanto às vazões].
+- **Preço:** hidrogênio a 500 C-bills por tonelada no preço de base: encher o tanque vazio custa 177.500 C-bills; +50% em mundos agrícolas e pobres, +100% na Periferia [ESTIMATIVA, `../Mundo/Combustivel_e_Propulsao_3026.md`, seção 7].
+- **Ala aérea:** a ala completa leva cerca de 35 t de combustível nos próprios tanques; o da nave dá para enchê-los duas vezes, 70 t, cerca de 23 dias de queima da nave [ESTIMATIVA; a Union reabastece os dois caças dela duas vezes, CÂNONE]. Cada caça dura 1 dia de combate ou 14 dias fora dele com 10% do peso em combustível (`../Mundo/Combustivel_e_Propulsao_3026.md`, seção 5).
 
 ---
 
@@ -244,6 +251,30 @@ Numa esferoide, o "nariz" é o topo e a "popa" é o fundo.
 - Oito estações de artilharia (duas na ponte, seis nos postos das torres) para uma tripulação completa.
 - O computador da Liga permite disparar o armamento inteiro de uma estação só, com menos precisão e mais calor. Foi assim, com a tripulação reduzida, que a nave disparou a salva completa de Waycross [CAP. 5 quanto à salva].
 
+### 6.5 Na escala do combate espacial [RETCON; ESTIMATIVA quanto aos números da nave]
+As armas da *Thara* são armas de solo: funcionam no vácuo e na atmosfera, ao contrário das baterias das Line Ships, que só funcionam no vácuo (`../Mundo/Regras_de_Combate_Espacial.md`, seção 2). No mapa espacial, a faixa de cada arma sai do alcance longo dela:
+
+| Arma | Alcance longo (solo) | Faixa no espaço | Dano |
+|---|---|---|---|
+| PPC | 18 | Longa (13 a 20 hexágonos) | 10 |
+| AC/5 | 18 | Longa | 5 |
+| LRM-20 | 21 | Longa | 1 por míssil, salva de 20 |
+| Laser grande | 15 | Média (7 a 12) | 8 |
+| Laser médio | 9 | Curta (1 a 6) | 5 |
+
+| Item | Dado |
+|---|---|
+| Número para acertar | Perícia de artilharia, mais a faixa (curta 0, média +2, longa +4) e os modificadores |
+| Calor | 110 dissipadores; a salva completa gera 156 de calor (3 PPC, 30; 6 AC/5, 6; 6 LRM-20, 36; 6 lasers grandes, 48; 12 lasers médios, 36). Acima de 110 num turno, as armas de energia não disparam no turno seguinte. Sem passar de 110: todos os lasers, todos os AC/5 e um PPC (100) |
+| Blindagem | 800 pontos, padrão (50 t): nariz 180, flanco esquerdo 220, flanco direito 220, popa 180 |
+| Estrutura | 240 |
+| Sensores | Radar de longo alcance de 25 hexágonos, como as Line Ships; sensores passivos como os delas; sem interferência de nave |
+| Defesa de ponto | Nenhuma: a Union não leva AMS [CÂNONE quanto ao armamento da Union]. Mísseis e torpedos de nave chegam sem interceptação |
+| Críticos | A tabela do combate espacial; no 9, o hangar e as portas da ala aérea; no 12, o colar de acoplamento: a nave não acopla a uma JumpShip até o reparo |
+| Portas da ala aérea abertas | Um acerto num flanco com as portas abertas rola crítico com +2 (ver 16) |
+
+Para comparar: uma corveta tem de 600 a 1.000 pontos de blindagem e até duas baterias leves de Line Gun (`../Mundo/Frota_Espacial_3026.md`). A *Thara* tem a blindagem de uma corveta, nenhuma arma de nave e a capacidade de lutar também na atmosfera e no chão.
+
 ---
 
 ## 7. Eletrônica, comando e segurança
@@ -253,15 +284,16 @@ Numa esferoide, o "nariz" é o topo e a "popa" é o fundo.
 - As AFFS nunca entenderam a arquitetura original. Nas revisões do século XXIX, os técnicos federais montaram por cima dela uma camada de comando própria, com os códigos e as chaves da Federação, e trataram o resto como caixa-preta.
 - André entrou por baixo dessa camada com a prancheta da Liga, que fala a língua do núcleo. Apagou os registros (o que os sensores viram desde Kentares, o que o rádio ouviu, o que as câmeras gravaram), reiniciou a nave por partes sem desligar o reator e escreveu a própria chave na autoridade raiz [CAP. 5].
 - **Hoje:** só a prancheta de André manda na nave. Ninguém a bordo sabe destravá-la, e, segundo André, só uma equipe militar de sistemas, das boas, trabalhando meses, conseguiria [CAP. 6].
+- **Na regra** [INVENÇÃO coerente com o CAP. 6]: a invasão eletrônica das escotilhas e dos sistemas da *Thara* não funciona em combate; quem aborda precisa forçar as portas com ferramentas ou romper o casco (`../Mundo/Marines_3026.md`, seção 6). Fora de combate, uma equipe militar de sistemas leva 1D6 + 2 meses para tomar o núcleo.
 
 ### 7.2 Sensores e comunicação [INVENÇÃO salvo indicação]
 - Radar de longo alcance, térmico e óptico no mastro; câmeras externas, entre elas a câmera do mastro, a da rampa e a de baixo [CAP. 5; CAP. 6].
-- **Mesa de guerra eletrônica** na ponte, a mesma em que a capitã Hart acompanhou a rede de rádio dos piratas [CAP. 4].
+- **Mesa de guerra eletrônica** na ponte, a mesma em que a capitã Hart acompanhou a rede de rádio dos piratas [CAP. 4]. Na regra [INVENÇÃO]: escuta e localiza rádios e radares ligados a até 50 hexágonos espaciais (900 km) ou a até 100 km na superfície; decifra redes sem criptografia militar em 1D6 horas; redes militares, não; contra proteção eletrônica como a *Brandmauer*, +3 (`../Mundo/Regras_de_Combate.md`, seção 2.15).
 - Rádio de longo alcance, transmissor a laser para a JumpShip e enlace cifrado de companhia. **Não há HPG**: notícia de longe só pela ComStar ou pelo correio de naves.
 - **Transponder:** ainda transmite a identidade federal e o número de série (ver 17).
 
 ### 7.3 Drones
-- Plataforma de pouso no topo, "a plataforma de cima" [CAP. 5], e um hangar pequeno para **dois drones** de rotor duplo [INVENÇÃO quanto à capacidade].
+- Plataforma de pouso no topo, "a plataforma de cima" [CAP. 5], e um hangar pequeno para **dois drones** de rotor duplo [INVENÇÃO quanto à capacidade]. Na regra, cada um é um drone com compartimento: 2 horas de voo, enlace de 15 km, observador para fogo indireto, 60.000 C-bills (`../Mundo/Regras_de_Combate.md`, seção 2.15) [RETCON].
 - O drone da *Resolute*, verde-oliva, com o sol e a espada no corpo, foi sacrificado às 17:40 de 01/04/3026 para o resgate de Pryce [CAP. 5]. **Hoje não há nenhum drone a bordo** [DEDUÇÃO].
 
 ### 7.4 Segurança interna
@@ -269,6 +301,21 @@ Numa esferoide, o "nariz" é o topo e a "popa" é o fundo.
 - **Sensores de movimento** em todos os conveses [CAP. 5].
 - **Sala de segurança da baia**, no hangar, junto da rampa de pessoal, com o console que controla as rampas, as portas e as câmeras do hangar [CAP. 5].
 - Duas armarias: o **arsenal da infantaria**, no nível 8 [CAP. 5], e um armário de armas no Centro de Operações [INVENÇÃO].
+
+### 7.5 Defesa contra abordagem [RETCON quanto ao método, `../Mundo/Marines_3026.md`, seção 7; INVENÇÃO quanto aos números]
+A nave é tomada quando os Marines controlam a ponte e a engenharia. As seções são os quatro andares:
+
+| Seção | Portas de segurança | Observação |
+|---|---|---|
+| Máquinas (níveis 1 a 3): a engenharia | +10 | Portas de pressão; a ponte auxiliar do nível 3 |
+| Hangar (níveis 4 e 5) | +5 | Rampas e portas de caça são as entradas mais fáceis |
+| Oficina e armazém (níveis 6 a 8) | +10 | O arsenal da infantaria fica aqui |
+| Comando (níveis 9 a 12): a ponte | +15 | A ponte é uma caixa-forte [CAP. 4] |
+
+- Valor de defesa: as portas da seção, mais 1 por tripulante armado e 2 por guarda de segurança presente.
+- **Sensores de movimento** em todos os conveses [CAP. 5]: os defensores sabem onde estão os atacantes; quem aborda não ganha a surpresa da primeira rodada, e os defensores podem mudar de seção antes do combate.
+- **Seções pressurizadas:** as portas de pressão de cada corredor isolam o rombo; quem defende de traje luta com −1, sem traje fica fora de combate na seção rompida.
+- Com a tripulação de 12 pessoas de hoje, a ponte vale 15 mais os defensores que estiverem nela.
 
 ---
 
@@ -327,6 +374,7 @@ Um salão circular de 78 m de diâmetro no piso e 15 m de pé-direito, com a pas
 **A ala aérea** [JOGADOR; INVENÇÃO; RETCON de 18/12/2026]:
 - **Onde:** no anel externo dos níveis 4 e 5, o cinturão que alarga o equador. O nível 4 guarda os berços; o nível 5 é o convés de lançamento, com quatro portas no casco.
 - **Capacidade:** oito cubículos. Um caça de transporte pesado, de 100 a 200 t, ocupa dois (o berço 1-2, junto da posição de embarque); os caças médios ficam nos berços 3 e 4; os leves, nos berços 5 a 8 (ver `../Mundo/Regras_de_Combate.md`, seção 2.12).
+- **Caças de célula compacta** [RETCON, `../Mundo/Regras_de_Combate.md`, seção 2.13]: caças de até 45 t feitos para isso, como o Starscream, vão dois por cubículo. Os seis cubículos comuns levam até doze; sem o caça de transporte, o berço 1-2 leva mais quatro. Cada cubículo adaptado pede um berço duplo de 2 t, que sai do armazém, 60.000 C-bills e 3 dias de oficina. A ala dos aviadores tem 24 leitos: com doze caças compactos e o caça de transporte, os pilotos e os técnicos passam disso, e o resto dorme nas cabines técnicas do nível 8.
 - **Trilhos e carrinhos:** cada aeronave fica num carrinho sobre trilhos, que a leva do berço à porta de lançamento sem que ninguém a reboque.
 - **Elevadores de veículo:** dois, de 60 t, ligam as vagas de veículo do anel do meio à posição de embarque do caça de transporte. A tropa sobe pela escada de serviço e pelo elevador de pessoal ao lado.
 - **Lançamento atmosférico:** a Mk II solta os caças com a nave pousada ou em voo baixo, o que a maioria das DropShips não faz. Foi assim que os caças da *Resolute* decolaram com ela no chão em Waycross [CAP. 3; CAP. 4; ver divergência 7].
@@ -347,7 +395,7 @@ Um salão circular de 78 m de diâmetro no piso e 15 m de pé-direito, com a pas
 
 - **A frio**, com a guarnição e a tropa nos alojamentos e o caça desligado: cerca de **22 minutos**.
 - **Em prontidão**, com o tanque e a tropa já a bordo e o motor quente: **4 minutos**, do carrinho à porta.
-- Depois do caça de transporte, as quatro portas soltam os outros seis caças em cerca de 3 minutos.
+- Depois do caça de transporte, as quatro portas soltam os outros seis caças em cerca de 3 minutos. Com caças compactos, o par de cada cubículo sai pela mesma porta, um por turno: doze compactos pelas quatro portas levam cerca de 3 minutos no espaço.
 
 **O resto do hangar:**
 | Compartimento | Placa | O quê |
@@ -489,7 +537,7 @@ Doze, de até 100 t, um por baia, com elevador para a oficina [JOGADOR; INVENÇ�
 Dez: quatro de até 100 t e seis de até 50 t [JOGADOR; INVENÇÃO quanto à divisão].
 
 ### 9.3 Ala aérea
-Sete aeronaves: um caça de transporte pesado de até 200 t, que ocupa dois cubículos, dois caças médios e quatro leves, com lançamento atmosférico [JOGADOR; INVENÇÃO; RETCON de 18/12/2026; ver 8.4].
+Sete aeronaves: um caça de transporte pesado de até 200 t, que ocupa dois cubículos, dois caças médios e quatro leves, com lançamento atmosférico [JOGADOR; INVENÇÃO; RETCON de 18/12/2026; ver 8.4]. Com caças de célula compacta, até doze nos seis cubículos comuns, mais o caça de transporte [RETCON de 19/12/2026].
 
 ### 9.4 Carga
 420 t de armazém, 60 t de paiol e 45 t de câmaras frias e despensa [INVENÇÃO].
@@ -526,7 +574,7 @@ Com a ala aérea completa, a lotação sobe para 154, e o consumo deste quadro s
 | Oxigênio | Eletrólise da água, com energia do reator | — | **Indefinido**, enquanto houver reator e água |
 | Oxigênio de reserva | Cilindros | — | **30 dias** se a eletrólise parar |
 | Filtros de CO2 de emergência | Cartuchos | — | **10 dias** se os filtros regenerativos pararem |
-| Combustível | 290 t | 2,45 t por dia de queima a 1 G | **118 dias de queima**; cerca de 7 t por decolagem e 4 t por pouso |
+| Combustível | 355 t | 3,04 t por dia de queima a 1 G; 4,56 t a 1,5 G | **Cerca de 117 dias de queima**; cerca de 7 t por decolagem e 4 t por pouso; reserva de 35,5 t |
 | Reator | Sistema fechado [CÂNONE] | Quase nenhum combustível | Anos; revisão geral a cada cinco anos |
 | Munição de AC/5 | 12 t, 240 tiros | — | 40 tiros por canhão |
 | Munição de LRM-20 | 24 t, 144 salvas | — | 24 salvas por lançador |
@@ -541,7 +589,7 @@ André come por quatro [ficha de André; `Economia_3026.md`], então são 15 ra�
 | Comida | ~5.500 pessoas-dia: o que sobrou da missão federal e o que o Júnior mandou [ESTIMATIVA] | 15 por dia | **~1 ano** |
 | Água | ~500 t; cheia em Waycross [ESTIMATIVA] | ~0,05 t por dia líquidas | **anos** |
 | Oxigênio | Normal | — | indefinido |
-| Combustível | **~282 t** [ESTIMATIVA: cheia na plataforma um; ~7 t na subida e ~1 t no trânsito e na atracação] | 2,45 t por dia de queima | **~115 dias de queima** |
+| Combustível | **~347 t** [ESTIMATIVA: cheia na plataforma um, com 355 t; ~7 t na subida e ~1 t no trânsito e na atracação] | 3,04 t por dia de queima a 1 G | **~114 dias de queima** |
 | Munição de AC/5 | ~11 t [ESTIMATIVA] | — | — |
 | Munição de LRM-20 | ~21 t, depois da salva de 01/04 [CAP. 5; ESTIMATIVA] | — | — |
 | Peças e medicamentos | Os da missão federal [a conferir] | — | — |
@@ -594,8 +642,11 @@ Copiloto, três engenheiros, dois de comunicações, oito artilheiros, médico, 
 | Manutenção da nave parada em porto | ~45.000 |
 | Manutenção da nave em operação | ~90.000 |
 | O Centurion parado, "só para não enferrujar" | ~30.000 [CAP. 6] |
-| Hidrogênio, taxas de porto, JumpShip | **[a definir]** |
+| Hidrogênio | 500 C-bills por tonelada no preço de base: encher o tanque vazio, 177.500; o que se queima por mês depende das viagens [`../Mundo/Combustivel_e_Propulsao_3026.md`] |
+| JumpShip | A automatizada é deles. Numa JumpShip de linha, uma DropShip acoplada paga de 50.000 a 150.000 por salto [`../Mundo/Viagem_e_Logistica_Espacial_3026.md`, seção 5] |
+| Taxas de porto | 10 a 50 por pessoa no desembarque [`../Mundo/Viagem_e_Logistica_Espacial_3026.md`]; a taxa de pouso de DropShip **[a definir]** |
 
+- **Manutenção:** as taxas de 5% ao ano em paz e 15% em guerra da `../Mundo/Economia_das_Frotas_3026.md` são das Line Ships, com baterias, defesa de ponto e tripulação de combate. A *Thara*, DropShip de transporte, fica com a conta de Arthur: cerca de 0,3% do valor por ano parada e 0,6% em operação [INVENÇÃO calibrada no CAP. 6].
 - **Despesas únicas em Cartago:** tinta, porto, o primo do Júnior, papel de DropShip com histórico que aguente inspeção, documentos para Azami e para Alana, registro na ComStar [CAP. 6]. Arthur diz que o papel da nave custa "o que um baronete ganha em dez anos" [CAP. 6]: entre 300 mil e 3 milhões de C-bills, pela renda de terra de um nobre menor [DEDUÇÃO sobre `Economia_3026.md`].
 - **O veredito de Arthur:** com 5 milhões, a companhia dura treze meses, doze se o Centurion espirrar, e precisa de contrato em seis, para não negociar com fome [CAP. 6]. A conta fecha com uns 1,75 milhão de despesas únicas em Cartago [DEDUÇÃO].
 
@@ -693,7 +744,7 @@ A Boeing Interstellar tinha sede na Terra e construía para a Hegemonia e para a
 | Gravidade | Nenhuma desde a atracação: microgravidade até o salto e a queima de chegada [CAP. 6] |
 | Casco | Remendos antigos e a risca do laser de Pryde. Sem avaria nova [CAP. 5; CAP. 6]. |
 | Sistemas | Todos sob a chave de André. Registros federais apagados desde Kentares [CAP. 5]. |
-| Combustível | ~282 t [ESTIMATIVA] |
+| Combustível | ~347 t [ESTIMATIVA] |
 | Munição | Quase completa, menos uma salva [CAP. 5; ESTIMATIVA] |
 | 'Mechs | O Centurion na baia 3, ainda sem Gauss e sem Streak [CAP. 6] |
 | Veículos, caças, drones | Nenhum [DEDUÇÃO] |
@@ -714,6 +765,8 @@ A Boeing Interstellar tinha sede na Terra e construía para a Hegemonia e para a
 7. **O anel da ala aérea.** As quatro portas de lançamento no cinturão do equador são grandes e menos blindadas que o casco; um acerto numa porta aberta chega ao convés de lançamento [INVENÇÃO; RETCON].
 8. **Peças da Liga.** O motor, o núcleo, a mesa tática e os elevadores de 'Mech não têm reposição na Esfera Interna de 3026 [INVENÇÃO].
 9. **A Tenacity.** Uma irmã com a mesma planta, um major derrotado e 110 pessoas que conhecem cada corredor.
+10. **Sem defesa de ponto.** No espaço, mísseis antinave e torpedos chegam sem interceptação; contra uma Line Ship, a *Thara* só tem a blindagem e os lasers (ver 6.5) [RETCON].
+11. **A descida.** Na atmosfera, uma bateria superfície-ar de longo alcance a alcança a 40 km, com 20 de dano por míssil e até quatro mísseis por turno (`../Mundo/Regras_de_Combate.md`, seção 2.14) [RETCON].
 
 ---
 
@@ -798,11 +851,20 @@ A massa de 4.800 t e as dimensões; o motor V300; combustível, blindagem, integ
 10. **Lasers grandes.** O Sarna dá 5 no quadro e 6 no texto. **Adotado 6.**
 11. **A Union Mk II não existe no cânone** conferido. O Sarna cita só uma "Command Union", sem ano. A Mk II é [JOGADOR].
 
+### Atualização de 19/12/2026 [RETCON e INVENÇÃO sobre as regras novas]
+- Combustível: motor de fusão comum; tanque de 355 t, 3,04 t por dia a 1 G e 4,56 t a 1,5 G; reserva de 35,5 t; reabastecimento e preço do hidrogênio; a linha de 290 t da seção 10.1 e as estimativas de 282 t das seções 10.2 e 15, que vinham de antes da ala aérea ampliada, corrigidas para 355 t e cerca de 347 t.
+- Perfil de combate espacial: faixas das armas, calor da salva, 800 pontos de blindagem por seção, estrutura de 240, sensores, sem defesa de ponto, críticos.
+- Ala aérea com caças de célula compacta, até doze nos cubículos comuns.
+- Núcleo da Liga imune à invasão eletrônica em combate; mesa de guerra eletrônica e drones com números.
+- Defesa contra abordagem por seção.
+- Custos: hidrogênio, JumpShip e taxas de porto; a manutenção fica com a conta de Arthur.
+- Vulnerabilidades novas: sem defesa de ponto; baterias superfície-ar na descida.
+
 ### A imagem de referência
 O corte de Union que o jogador mandou é arte oficial de BattleTech, de terceiros. O repositório é público, então a imagem não foi copiada para ele; a seção 4.3 e a nota do alto descrevem o que ela mostra.
 
 ### Pendências
 - A pintura e o nome que a nave vai usar nos papéis de Cartago.
 - O inventário de Alana: comida, peças, munição, medicamentos.
-- O preço do hidrogênio e as taxas de porto, que o projeto ainda não fixou.
+- A taxa de pouso de DropShip; o hidrogênio já tem preço (`../Mundo/Combustivel_e_Propulsao_3026.md`).
 - A ficha da JumpShip automatizada.

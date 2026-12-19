@@ -32,7 +32,7 @@
 | Preço de tabela em 3026 | 880.000 C-bills | [ESTIMATIVA] |
 | Tripulação | 3: comandante, atirador e motorista, todos no casco | [JOGADOR] |
 | Torre | Remota | [JOGADOR] |
-| Armamento | Chain Gun leve de 35 mm, a Spatha; Pintle Gun coaxial de 7,62 mm; Pintle Gun de 12,7 mm em estação remota | [JOGADOR; RETCON] |
+| Armamento | Light Gun de 35 mm, a Spatha; ISM Gun 7,62 coaxial; ISM Gun 12,7 em estação remota | [JOGADOR; RETCON] |
 | Tropa | Um esquadrão de 7 soldados | [JOGADOR quanto ao compartimento; INVENÇÃO quanto ao número] |
 | Motor | Combustão interna a diesel | [JOGADOR] |
 | Velocidade | 54 km/h de máxima; 32 km/h de cruzeiro | [JOGADOR] |
@@ -268,7 +268,7 @@ As três armas são de grau padrão: fazem um quarto do dano contra 'Mechs, caç
 | Item | Dado | Marca |
 |---|---|---|
 | Arma | Canhão automático de 35 mm Arsenal de Atreus *Spatha*, Mod. 35/80 | [JOGADOR quanto ao calibre; INVENÇÃO quanto ao nome e à designação] |
-| Família e classe | Chain Gun leve, padrão | [JOGADOR; RETCON] |
+| Família e classe | Light Gun, padrão; de 35 mm, acima da faixa comum, com cano curto e os números da classe | [JOGADOR; RETCON] |
 | Tiro a tiro | 2 de dano; −1 para acertar | [RETCON] |
 | Rajada | 5 projéteis de 1, pela tabela de salvas de 5; gasta 5 disparos | [RETCON] |
 | Alcance | 700, 1.500 e 2.500 m (23, 50 e 83 hexágonos); sem alcance mínimo | [RETCON] |
@@ -292,7 +292,7 @@ O canhão novo não tem o alcance mínimo de 120 metros do AC/2 antigo. A Lilith
 
 | Item | Coaxial | Estação remota |
 |---|---|---|
-| Família e classe | Pintle Gun leve, 7,62 mm | Pintle Gun média, 12,7 mm |
+| Família e classe | ISM Gun 7,62, leve | ISM Gun 12,7, média |
 | Dano | 1 | 2 |
 | Contra infantaria a descoberto | 1D6 | 2D6 |
 | Alcance | 300, 600 e 1.000 m (10, 20 e 33 hex) | 500, 1.000 e 1.800 m (17, 33 e 60 hex) |
@@ -487,7 +487,7 @@ Entram:
 | Blindagem | Modular, grau de veículo, 197 pontos: frente 42, flancos 39 e 39, traseira 36, torre 33; teto reforçado (8 pontos) | [JOGADOR; ESTIMATIVA] |
 | Proteção | Reativa não explosiva nos dois flancos; paiol isolado | [JOGADOR] |
 | Estrutura interna | 5 pontos por local | [ESTIMATIVA] |
-| Armas | Chain Gun leve de 35 mm (Spatha); Pintle Gun leve coaxial; Pintle Gun média em estação remota; todas na torre, todas padrão | [JOGADOR; RETCON] |
+| Armas | Light Gun de 35 mm (Spatha); ISM Gun 7,62 coaxial; ISM Gun 12,7 em estação remota; todas na torre, todas padrão | [JOGADOR; RETCON] |
 | Munição | Spatha: 0,5 t, 22 disparos; coaxial: 0,5 t, 200 rajadas; 12,7 mm: 0,25 t, 50 rajadas | [JOGADOR] |
 | Infantaria | Compartimento para 7 soldados | [JOGADOR; INVENÇÃO] |
 | Tripulação | 3 | [JOGADOR] |
@@ -501,11 +501,11 @@ Entram:
 | Motor de combustão 135 | 9,0 t | 45 × 3; fusão de 135 = 4,5 t; combustão pesa o dobro; inclui o tanque |
 | Controles | 2,5 t | 5%, arredondado para cima ao meio ponto |
 | Torre | 1,0 t | 10% das armas da torre (7 t) |
-| Spatha | 6,0 t | Chain Gun leve |
+| Spatha | 6,0 t | Light Gun |
 | Munição da Spatha | 0,5 t | 22 disparos |
-| Pintle Gun coaxial | 0,25 t | |
+| ISM Gun 7,62 coaxial | 0,25 t | |
 | Munição da coaxial | 0,5 t | 200 rajadas |
-| Pintle Gun de 12,7 mm e estação remota | 0,75 t | 0,5 t mais 0,25 t |
+| ISM Gun 12,7 e estação remota | 0,75 t | 0,5 t mais 0,25 t |
 | Munição da 12,7 mm | 0,25 t | 50 rajadas |
 | Paiol isolado | 0,5 t | |
 | Compartimento de infantaria | 1,0 t | Sete soldados a pé; um pelotão de 28 tem peso de transporte de 3 t [CÂNONE] |
@@ -564,7 +564,7 @@ Entram:
 - Liga dos Mundos Livres; do meio da guerra.
 
 **Da reforma de 19/12/2026, com as armas novas:**
-- Armas: Chain Gun leve de 35 mm (a Spatha), Pintle Gun coaxial de 7,62 mm com 0,5 t de munição, Pintle Gun de 12,7 mm na estação remota.
+- Armas: Light Gun de 35 mm (a Spatha), ISM Gun 7,62 coaxial com 0,5 t de munição, ISM Gun 12,7 na estação remota.
 - Nenhuma arma anticarro.
 - Blindagem modular; teto reforçado pela regra da seção 2.15.
 - Proteção que não fira a infantaria: reativa não explosiva nos flancos.

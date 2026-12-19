@@ -519,6 +519,9 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Mapa_Regiao_Terra_Robinson.md:** a região de Terra a Robinson, com as zonas de influência das Grandes Casas (marcas, PDZs, distritos, prefeituras, comunalidades e províncias), as capitais e as coordenadas de março de 3026.
 - **Mundo/Viagem_e_Logistica_Espacial_3026.md:** saltos, recargas, tempos de viagem, custos e comunicações.
 - **Mundo/Regras_de_Combate.md:** armas, calor, dano, neuro-capacete, combate pessoal e o registro técnico.
+- **Mundo/Regras_de_Combate_Espacial.md:** escala, armas de nave, munições, defesa de ponto, sensores, blindagens, críticos, caças contra naves, bombardeio e abordagem.
+- **Mundo/Frota_Espacial_3026.md:** o motor K-F leve, as Line Ships (Combat Ships e Assault Ships), as naves-mãe, as NT-Ships, as Boarding Craft, os números por Casa e o direito de presa.
+- **Mundo/Marines_3026.md:** os fuzileiros de abordagem: corpos das Casas, organização, trajes, armas, combate a bordo e soldo.
 - **Mundo/Economia_3026.md:** moedas, câmbio, salários, preços e contratos.
 - **Mundo/Planetas_e_Qualidade_de_Vida_3026.md:** classes de mundo, custo de vida e fichas de planetas.
 - **Mundo/Politica_Leis_e_Nobreza_3026.md:** governos planetários, leis, títulos e justiça.

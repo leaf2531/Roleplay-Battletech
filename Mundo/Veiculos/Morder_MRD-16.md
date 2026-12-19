@@ -101,7 +101,7 @@ Contra bombardeiros e DropShips em voo atmosférico, o empuxo de 7/11 o põe em 
 - Não voa no espaço: é um caça atmosférico.
 - Não aguenta castigo: 40 pontos de blindagem.
 - Não ataca o solo com furtividade: bombas e mísseis ar-terra vão em pilones externos e anulam o revestimento. Os /AIR atacam o solo sem penalidade, mas os lançadores abertos também o denunciam.
-- Não fica muito tempo no ar: 2 t de combustível.
+- Fica menos tempo no ar que os outros caças: 2 t de combustível, cerca de 13 h 40 min de combate, metade de um Starscream.
 
 ### 3.4 Organização
 
@@ -195,8 +195,8 @@ O laser grande não anula a furtividade.
 | Empuxo | 7 seguro, 11 máximo | [JOGADOR] |
 | Velocidade máxima | Mach 2,5 a grande altitude, cerca de 2.650 km/h | [INVENÇÃO] |
 | Cruzeiro | Supersônico sem pós-combustão, Mach 1,4, cerca de 1.490 km/h | [INVENÇÃO] |
-| Combustível | 2 t, 320 pontos | [ESTIMATIVA; 160 pontos por tonelada, fonte secundária] |
-| Autonomia | Cerca de 50 minutos de combate ou 1 h 40 de patrulha | [ESTIMATIVA] |
+| Combustível | 2 t: 5,7% do peso | [RETCON, `../Combustivel_e_Propulsao_3026.md`] |
+| Autonomia | Cerca de 13 h 40 min de combate ou 8 dias de patrulha | [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5] |
 | Teto | 18.000 m | [INVENÇÃO] |
 | Decolagem de pista comum | Começa com velocidade 3: o modo ideal para chegar à velocidade máxima | [JOGADOR; RETCON] |
 | Decolagem vertical | Começa com velocidade 0 e acelera no máximo 2 por turno nos dois primeiros turnos | [JOGADOR; RETCON] |
@@ -326,11 +326,11 @@ A Comunidade não vende Mörders a mercenários sem contrato longo com a LCAF; o
 |---|---|---|---|
 | Manutenção | 24.000 | 72.000 | 0,5% e 1,5% de 4.800.000 |
 | Revestimento furtivo | 20.000 | 100.000 | 1.000 por tonelada (2,5 t) por surtida [RETCON] |
-| Combustível | 8.000 | 40.000 | 2 t por surtida a 500 C-bills por tonelada |
+| Combustível | 1.167 | 5.833 | 0,29 t por surtida (2 horas de combate) a 500 C-bills por tonelada |
 | Munição | 13.500 | 609.000 | Paz: um quarto de tonelada de Gadfly para treino; campanha: 3 t de Fernblick, 3 t de Rundblick e 20 salvas de sinalizadores |
 | Piloto | 7.750 | 10.075 | Leutnant no padrão de soldos usado nas outras fichas, com multiplicador de 1,5 para piloto de caça |
 | Equipe *Läufer* de seis | 13.020 | 16.920 | Seis técnicos no padrão das outras fichas |
-| **Total** | **cerca de 86.300 C-bills** | **cerca de 848.000 C-bills** | |
+| **Total** | **cerca de 79.400 C-bills** | **cerca de 813.800 C-bills** | |
 
 A munição guiada domina a campanha: uma tonelada de Fernblick custa 120.000 C-bills, e uma semana de combate gasta três.
 
@@ -396,7 +396,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Empuxo | 7 seguro, 11 máximo | [JOGADOR] |
 | Motor | Fusão, classificação 245 (35 × 7) | [fonte secundária quanto à fórmula] |
 | Integridade estrutural | 7 | [NÃO VERIFICADO] |
-| Combustível | 320 pontos | [fonte secundária] |
+| Combustível | 2 t: cerca de 13 h 40 min de combate | [RETCON, `../Combustivel_e_Propulsao_3026.md`] |
 | Dissipadores | 10 | [NÃO VERIFICADO] |
 | Blindagem | Furtiva aeronáutica, 40: nariz 14, asas 9 e 9, cauda 8 | [RETCON; ESTIMATIVA] |
 | Nariz | Laser grande | [CÂNONE] |
@@ -410,7 +410,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Componente | Peso | Cálculo |
 |---|---|---|
 | Motor de fusão 245 | 12,0 t | Tabela de motores |
-| Combustível | 2,0 t | 320 pontos; o mínimo recomendado |
+| Combustível | 2,0 t | 5,7% do peso; o mínimo recomendado |
 | Cabine e controles | 3,0 t | [NÃO VERIFICADO] |
 | Laser grande | 5,0 t | [CÂNONE] |
 | Dois SRM/AIR-3 | 3,0 t | [RETCON] |
@@ -445,7 +445,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 
 ### Fonte secundária
 
-- Classificação do motor do caça convencional igual a peso × empuxo seguro; turbina ou fusão; 160 pontos de combustível por tonelada; 2 t como mínimo recomendado — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
+- Classificação do motor do caça convencional igual a peso × empuxo seguro; turbina ou fusão; 2 t de combustível como mínimo recomendado (a conta antiga de 160 pontos por tonelada foi substituída pela regra de combustível do roleplay) — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
 
 ### RETCON
 

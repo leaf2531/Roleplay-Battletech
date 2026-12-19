@@ -336,7 +336,7 @@ Decisão do jogador, 18/12/2026.
 - **Construção:**
   - Motor: peso × empuxo seguro × 0,065 t [fonte secundária: a fórmula das naves auxiliares].
   - Integridade estrutural: empuxo seguro + 2, pesando 3,5% do peso.
-  - Combustível: cerca de 1,84 t por dia de queima [fonte secundária].
+  - Combustível: a regra dos caças de `Combustivel_e_Propulsao_3026.md`, seção 5 (10% do peso dá 1 dia de combate ou 14 dias fora dele).
   - Dez dissipadores no motor [NÃO VERIFICADO].
   - Cabine: 3 t, mais 0,25 t por tripulante além do terceiro.
   - Até 8 pontos de carga externa nos pilones (seção 2.8).
@@ -661,6 +661,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
 - Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
 - Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Combustível: fusão, fissão e combustão química; caças com 10% do peso duram 1 dia de combate ou 14 dias fora dele, no lugar das contas de pontos e de naves auxiliares (decisão do jogador, 19/12/2026; `Combustivel_e_Propulsao_3026.md`).
 - Mísseis superfície-ar em três níveis, com um modelo de cada Casa; tabela de equipamentos de veículos de solo para os sistemas que eram só narrativos; regras de combate naval (decisão do jogador, 19/12/2026; seções 2.14 e 2.15 e `Regras_de_Combate_Naval.md`).
 - Célula compacta de caça aeroespacial, dois por cubículo, com o Starscream SCR-1; assento de instrutor; mira de sistemas; lançadores retráteis fechados protegidos contra acerto crítico (decisão do jogador, 19/12/2026; seções 2.10 e 2.13).
 - Frotas espaciais: motor K-F leve, Line Ships, naves-mãe, NT-Ships, Boarding Craft, armas de nave só no vácuo, combate espacial e Marines (decisão do jogador, 19/12/2026; `Frota_Espacial_3026.md`, `Regras_de_Combate_Espacial.md` e `Marines_3026.md`).

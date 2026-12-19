@@ -524,6 +524,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Marines_3026.md:** os fuzileiros de abordagem: corpos das Casas, organização, trajes, armas, combate a bordo e soldo.
 - **Mundo/Estacoes_Orbitais_3026.md:** as estações de comércio e controle, de defesa e os estaleiros: porte, armas, docas, preços, quantidades, regras de combate e leis.
 - **Mundo/Economia_das_Frotas_3026.md:** preços, tempos de construção, manutenção, tripulação, combustível, munição, custo anual por subclasse, orçamento naval de uma Casa e a marinha oceânica.
+- **Mundo/Combustivel_e_Propulsao_3026.md:** motores de fusão, fissão e combustão química, autonomia de naves, caças e navios, reabastecimento, reserva e recarga do motor de salto.
 - **Mundo/Regras_de_Combate_Naval.md:** escalas naval e de solo, canhões navais, torpedos, mísseis antinavio, minas, submarinos e sonar, alagamento, dano e navio contra terra.
 - **Mundo/Economia_3026.md:** moedas, câmbio, salários, preços e contratos.
 - **Mundo/Planetas_e_Qualidade_de_Vida_3026.md:** classes de mundo, custo de vida e fichas de planetas.

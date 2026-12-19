@@ -90,10 +90,10 @@
 *Função e história:* tanque de linha das forças federais e de várias províncias da Liga. O nome é o dos heróis das lendas eslavas.
 *Variantes:* **BGT-5M-A**, versão anfíbia com flutuadores para os mundos de muitos rios da Liga.
 
-**TP-11 · Dreadnought DRN-1S "Mark I"** [INVENÇÃO] · 100 t · lagartas · Alarion Panzerwerke, Alarion · 2966 · 5.400.000 C-bills
-*Motor e armas:* reator de fusão de 300; 54 km/h; tripulação de 7; AC/20 de 150 mm (perfil rápido), AC/2 de 40 mm numa torre menor à esquerda do casco, SRM-6 e o sistema de defesa de ponto Igel (RETCON) na torre principal.
-*Aparência:* casco enorme de placas chanfradas, canhão longo com freio de boca, torre principal com a estação giratória do Igel e a caixa do SRM-6 no teto, torre menor na frente esquerda do casco, sete rodas de apoio de cada lado.
-*Função e história:* "o Atlas sobre lagartas". Tanque de comando e de acompanhamento das lanças de assalto da LCAF, com o mesmo peso e a mesma velocidade do Atlas; blindagem igual na frente e na traseira, suporte de vida para semanas, rádios de longo alcance, radar, drone de reconhecimento e tenda de quartel-general alimentada pelo reator. Caro pelo reator, barato de manter. Os planos vazaram em 2991, e há pelo menos oito versões catalogadas, inclusive cópias de combustão.
+**TP-11 · Dreadnought DRN-1S "Mark I"** [INVENÇÃO] · 100 t · lagartas · Alarion Panzerwerke, Alarion · 2966 · 5.600.000 C-bills
+*Motor e armas:* reator de fusão de 300; 54 km/h; tripulação de 7; Giantslayer G 155-H anti-'Mech (perfil rápido), Rapid Gun RG-40S numa torre menor à esquerda do casco, Lineguide Missile LMM-HMK2 e o sistema de defesa de ponto Igel (RETCON) na torre principal [armas novas desde 19/12/2026]; blindagem Bollwerk de grau de 'Mech, interferência, paiol isolado.
+*Aparência:* casco enorme de placas chanfradas, canhão longo com freio de boca, torre principal com a estação giratória do Igel e o lançador de mísseis no teto, torre menor na frente esquerda do casco, sete rodas de apoio de cada lado.
+*Função e história:* "o Atlas sobre lagartas". Tanque de assalto, de rompimento e de comando tático de linha de frente das lanças de assalto da LCAF, com o mesmo peso e a mesma velocidade do Atlas; blindagem igual na frente e na traseira, suporte de vida para semanas, posto de comando da rede de batalha, rádios de longo alcance, radar, goniometria, drone designador e tenda de quartel-general alimentada pelo reator. Caro pelo reator, barato de manter. Os planos vazaram em 2991, e há pelo menos oito versões catalogadas, inclusive cópias de combustão.
 *Ficha completa:* `Veiculos/Dreadnought_DRN-1S.md`.
 
 ---

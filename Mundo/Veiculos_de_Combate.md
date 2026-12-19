@@ -164,6 +164,12 @@
 *Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kit frontal de desminagem; canhão trocável por AC/5 de 50 mm ou por AC/2. Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
 *Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
 
+**TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 820.000 C-bills
+*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; AC/2 de 35 mm (perfil padrão) em torre remota, metralhadora coaxial e metralhadora em estação remota, dois grupos de lançadores de granadas.
+*Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
+*Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem máxima do chassi, por igual em volta, com teto reforçado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone, radar e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
+*Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
+
 ---
 ## 4. Tanques leves (até 35 toneladas)
 
@@ -810,7 +816,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
-| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
+| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Lilith (TM-12), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Centrella (TL-11, do Magistrado de Canopus, comum na Periferia e em milícias e mercenários), Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 
 ---

@@ -445,6 +445,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 
 - **Veículos blindados.** Mais baratos e mais numerosos que os 'Mechs. Formam o grosso das guarnições e das milícias. Um tanque bem posicionado mata um 'Mech; um tanque com a lagarta quebrada vira alvo. [INVENÇÃO]
 - **Caças aeroespaciais.** Dominam o céu e o espaço próximo; acompanham as DropShips (a Union leva dois). [CÂNONE quanto à Union]
+- **Frotas espaciais.** As Line Ships, as naves-mãe e as NT-Ships lutam pela órbita antes de qualquer pouso: regras em `Regras_de_Combate_Espacial.md`, naves em `Frota_Espacial_3026.md`, abordagem em `Marines_3026.md` [RETCON de 19/12/2026].
 - **Infantaria.** Toma e segura terreno, guarda instalações, faz o trabalho que um 'Mech não faz dentro de um prédio. Em 3026, a infantaria convencional não tem armadura de combate motorizada; usa capacete, colete e placas [INVENÇÃO]. Armas e proteção em `Armas_e_Equipamento_de_Infantaria.md`; veículos e aeronaves em `Veiculos_de_Combate.md`; navios em `Forcas_Navais.md`; organização em `Estrutura_Militar_das_Grandes_Casas.md`.
 
 ---
@@ -564,6 +565,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
 - Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
 - Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Frotas espaciais: motor K-F leve, Line Ships, naves-mãe, NT-Ships, Boarding Craft, armas de nave só no vácuo, combate espacial e Marines (decisão do jogador, 19/12/2026; `Frota_Espacial_3026.md`, `Regras_de_Combate_Espacial.md` e `Marines_3026.md`).
 - Cinco mísseis ar-terra com nome e Casa de origem, bomba comum de baixa precisão e bomba Swarm (decisão do jogador, 18/12/2026; seção 2.8).
 - Blindagem furtiva só para caças atmosféricos em voo, sem ECM, em 3026 (decisão do jogador, 18/12/2026; seção 2.9).
 - Todo equipamento de aeronave tem efeito de regra: radar multimodo, infravermelho passivo, visor no capacete, enlace de dados, decolagem vertical, lançadores retráteis e torreta de queixo (decisão do jogador, 18/12/2026; seção 2.10).

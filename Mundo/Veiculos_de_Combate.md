@@ -818,8 +818,8 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 *Aparência* [INVENÇÃO]: pequeno e liso, de asas em delta e nariz pontudo.
 *Uso em 3026:* o caça leve da Liga.
 
-**AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 5.900.000 C-bills
-*Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois MRM/Aerospace-8 nas asas; duas metralhadoras de 12,7 mm numa torreta de queixo; 4 mísseis ar-terra e 2 bombas nos pilones.
+**AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 6.450.000 C-bills
+*Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois lançadores de asa WL-70M *Quiver*, cada um com 8 mísseis ar-ar Highreach e três salvas de 19 foguetes de 70 mm; duas ISM 12,7-CT *Beak* numa torreta de queixo; 4 mísseis ar-terra Lookdown e 2 Iron Bomb pesadas nos pilones [armas novas desde 19/12/2026]; blindagem de grau de 'Mech, 171 pontos.
 *Aparência:* casco largo e facetado de chapas planas, duas derivas inclinadas, asas grossas com os tubos de ponta vermelha dos lançadores, quatro pernas de pouso e uma rampa traseira que abre para um compartimento com dez assentos de cada lado.
 *Função e história:* transporte em primeiro lugar, apoio aproximado em segundo e bombardeio em terceiro: 20 soldados e um veículo de até 55 t, do espaço ao chão, com pouso vertical e compartimento pressurizado. Derivado do Magpie, um cargueiro civil barato de comércio entre os planetas de um sistema. Viaja numa DropShip ocupando dois cubículos de caça (classe da seção 2.12 de `Regras_de_Combate.md`). Comum: cada Casa tem a sua variante, o Herald HRL-3D da Federação, o Fährmann FMN-2S da Comunidade, o Hakobune HKB-1K do Combine, o Argonauta ARG-4M da Liga e o Yunche YC-2L da Confederação. Na Terceira Guerra de Sucessão, o Herald foi peça da doutrina de armas combinadas da AFFS.
 *Ficha completa:* `Veiculos/Courier_COU-001.md`.

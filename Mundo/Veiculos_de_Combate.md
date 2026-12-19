@@ -160,10 +160,10 @@
 *Função e história:* "Strelec" é arqueiro. Apoio de fogo barato para as forças provinciais.
 *Variantes:* **STR-3M-T**, transporte de munição; **STR-3M-S**, com SRM no lugar dos LRM para defesa de cidade.
 
-**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Ceres Metals, Capella · 3017 (SXG-4L em 3008) · 1.180.000 C-bills
-*Motor e armas:* combustão a diesel de 220; 72 km/h em estrada; tripulação de 4; AC/5 de 75 mm (perfil padrão), lançador de foguetes de oito tubos em dois blocos, duas metralhadoras em estações remotas, dois lançadores de fumaça.
+**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Ceres Metals, Capella · 3017 (SXG-4L em 3008) · 1.120.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 72 km/h em estrada; tripulação de 4; Tank Gun TG 75-LA *Baihu*, de 75 mm, com rajada curta; lançador termobárico TL 120-LD *Xuanwu*, de oito tubos em dois blocos, *Gui* (termobárico) e *She* (fragmentação); duas ISM 12,7-RD em estações remotas, *Heng* e *Ha*; dois lançadores de fumaça [armas novas desde 19/12/2026]; blindagem modular de 184 pontos, paiol isolado.
 *Aparência:* casco alto e chanfrado sobre quatro unidades de lagarta, uma em cada canto; torre de canhão longo com a caixa de foguetes atrás, à esquerda, e duas estações de metralhadora no teto.
-*Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kit frontal de desminagem; canhão trocável por AC/5 de 50 mm ou por AC/2. Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
+*Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kits frontais de desminagem e de lâmina; canhão trocável pela Storm Gun SG-50S *Zhuque*, de 50 mm, ou pelos antiaéreos RG 40-A *Hushi*, de 40 mm, e LG 30-A *Tiangou*, de 30 mm; variantes de caçador de blindados (SXG-5L-H, com o míssil HJ-9) e de comando (SXG-5L-C). Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
 *Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
 
 **TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 880.000 C-bills

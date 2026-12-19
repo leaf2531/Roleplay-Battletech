@@ -607,10 +607,10 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Função:* "Jianji" quer dizer caça. A Confederação o fabrica em grandes lotes para as forças planetárias.
 *Variantes:* **JJ-9L-J**, de treino.
 
-**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 4.800.000 C-bills
-*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM/AIR-3 e um LRM/AIR-6 em lançadores retráteis.
-*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a ótica do laser brilha em azul no nariz.
-*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 40 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
+**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 5.100.000 C-bills
+*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; canhão revólver de 27 mm ACN 27-MR *Schachmatt* no nariz, atrás de uma porta que não anula a furtividade; quatro mísseis ar-ar Rundblick nas baias retráteis das asas e seis Fernblick na baia ventral [armas novas desde 19/12/2026].
+*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a cúpula do sistema de tiro brilha em azul no nariz.
+*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 80 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
 *Ficha completa:* `Veiculos/Morder_MRD-16.md`.
 
 ---

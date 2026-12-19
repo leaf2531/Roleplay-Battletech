@@ -606,9 +606,9 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Variantes:* **JJ-9L-J**, de treino.
 
 **CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 4.800.000 C-bills
-*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM-4 nas asas e oito mísseis ar-ar em baias retráteis (quatro de curto alcance, infravermelhos, e quatro de médio, por radar).
+*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM/AIR-3 e um LRM/AIR-6 em lançadores retráteis.
 *Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a ótica do laser brilha em azul no nariz.
-*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
+*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 40 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
 *Ficha completa:* `Veiculos/Morder_MRD-16.md`.
 
 ---
@@ -762,7 +762,7 @@ No roleplay [INVENÇÃO], **VTOL** nesta seção designa aeronaves de decolagem 
 *Variantes:* nenhuma.
 
 ---
-## 13. Caças aeroespaciais (10)
+## 13. Caças aeroespaciais (11)
 
 Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos são do cânone; a aparência é invenção do roleplay. Variantes posteriores a 3026 foram omitidas.
 
@@ -816,6 +816,12 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 *Aparência* [INVENÇÃO]: pequeno e liso, de asas em delta e nariz pontudo.
 *Uso em 3026:* o caça leve da Liga.
 
+**AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 5.900.000 C-bills
+*Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois MRM/Aerospace-8 nas asas; duas metralhadoras de 12,7 mm numa torreta de queixo; 4 mísseis ar-terra e 2 bombas nos pilones.
+*Aparência:* casco largo e facetado de chapas planas, duas derivas inclinadas, asas grossas com os tubos de ponta vermelha dos lançadores, quatro pernas de pouso e uma rampa traseira que abre para um compartimento com dez assentos de cada lado.
+*Função e história:* transporte em primeiro lugar, apoio aproximado em segundo e bombardeio em terceiro: 20 soldados e um veículo de até 55 t, do espaço ao chão, com pouso vertical e compartimento pressurizado. Derivado do Magpie, um cargueiro civil barato de comércio entre os planetas de um sistema. Viaja numa DropShip ocupando dois cubículos de caça (classe da seção 2.12 de `Regras_de_Combate.md`). Comum: cada Casa tem a sua variante, o Herald HRL-3D da Federação, o Fährmann FMN-2S da Comunidade, o Hakobune HKB-1K do Combine, o Argonauta ARG-4M da Liga e o Yunche YC-2L da Confederação. Na Terceira Guerra de Sucessão, o Herald foi peça da doutrina de armas combinadas da AFFS.
+*Ficha completa:* `Veiculos/Courier_COU-001.md`.
+
 **Outros caças canônicos em serviço em 3026** [CÂNONE]: Seydlitz SYD-21 (leve; Shipil Company e United Outworlders; 2504; interceptor de defesa planetária usado sobretudo pela Casa Steiner, com um único laser grande no nariz); Lucifer LCF-R15 (médio; Lockheed-CBM, Donegal); Centurion CNT-1D (leve; primeiro caça davionense; Jalastar e Lockheed-CBM); Sholagar SL-21 (leve; Mangon Aeronautics, Combine; 2803; a empresa estava em crise em 3025 e disputava um contrato do Almirantado); Transgressor TR-13 (pesado; Saroyan Special Productions, Confederação); Riever F-100 (pesado; Andurien AeroTech, Liga); Samurai SL-25 (Fairchild Dornier; 2472).
 
 ---
@@ -830,6 +836,8 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Lilith (TM-12), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Centrella (TL-11, do Magistrado de Canopus, comum na Periferia e em milícias e mercenários), Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
+
+O Courier COU-001 (AE-11) serve a todas as Casas, cada uma com a sua variante: Herald HRL-3D na AFFS, Fährmann FMN-2S na LCAF, Hakobune HKB-1K na DCMS, Argonauta ARG-4M na FWLM e Yunche YC-2L na CCAF [INVENÇÃO].
 
 ---
 

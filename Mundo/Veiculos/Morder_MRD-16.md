@@ -194,7 +194,7 @@ O laser grande não anula a furtividade.
 |---|---|---|
 | Empuxo | 7 seguro, 11 máximo | [JOGADOR] |
 | Velocidade máxima | Mach 2,5 a grande altitude, cerca de 2.650 km/h | [INVENÇÃO] |
-| Cruzeiro | Supersônico sem pós-combustão, Mach 1,4 | [INVENÇÃO] |
+| Cruzeiro | Supersônico sem pós-combustão, Mach 1,4, cerca de 1.490 km/h | [INVENÇÃO] |
 | Combustível | 2 t, 320 pontos | [ESTIMATIVA; 160 pontos por tonelada, fonte secundária] |
 | Autonomia | Cerca de 50 minutos de combate ou 1 h 40 de patrulha | [ESTIMATIVA] |
 | Teto | 18.000 m | [INVENÇÃO] |

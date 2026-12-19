@@ -416,6 +416,7 @@ Inspirado no 2S1 e no LG1 de 105 mm, no PzH 2000, no Archer, no Caesar e no M109
   - A média e a pesada disparam 1 vez.
   - O carregador semiautomático da seção 2.15 dá a rajada de três.
 - Os equipamentos de artilharia da seção 2.15 continuam: computador balístico, pás, rádio de bateria e radar de contrabateria.
+- Um modelo pode entregar os números de outra classe quando o desenho justifica: o *Jericho* FH 155-H do Hellbringer HBG-80, de 155 mm, com câmara longa e carga modular pesada, é uma Field Howitzer pesada [INVENÇÃO].
 
 ### 4.2 Field Mortar — morteiro pesado em veículo, padrão
 
@@ -438,7 +439,10 @@ Contra grau de 'Mech, um quarto. Dispara de dentro do veículo, por escotilha no
 | **Guiada a laser** (inspirada no Krasnopol e no Copperhead) | Exige um designador laser sobre o alvo: observador, drone ou aeronave (seção 11). Ataca a unidade, não o hexágono, com rolagem de fogo direto e −1; sem desvio. Dano só no alvo | ×6 |
 | **Guiada inercial** | Ataca o hexágono com −1; se errar, desvia 1 hexágono, no lugar do desvio comum. Onde houver constelação de navegação, −2 e sem desvio | ×4 |
 | **Submunição** | Dano à metade no hexágono e nos seis vizinhos; dobrado contra infantaria a descoberto; contra blindados, ataca o teto: +1 na rolagem de crítico. Deixa no hexágono do alvo um campo de densidade 1 de submunições não detonadas, que vale como minas antipessoal (12.1) | ×2 |
-| **Fumaça, iluminação, fragmentação, flechette** | As do cânone (seção 2.6 de `Regras_de_Combate.md`) | Base |
+| **Fragmentação** (a do cânone, seção 2.6 de `Regras_de_Combate.md`) | O dano dos vizinhos no hexágono do alvo e em cada um dos seis vizinhos; contra infantaria a descoberto, dobrado [INVENÇÃO quanto ao efeito] | Base |
+| **Flechette** (a do cânone) | Contra infantaria a descoberto, dano dobrado no hexágono e nos vizinhos; contra blindados e estruturas, um quarto [INVENÇÃO quanto ao efeito] | Base |
+| **Fumaça** (a do cânone) | O hexágono do alvo e os seis vizinhos ficam com fumaça por 6 turnos: +2 para acertar através dela [INVENÇÃO quanto ao efeito] | Base |
+| **Iluminação** (a do cânone) | Num raio de 15 hexágonos (450 m) em volta do ponto de queda, anula o +2 de escuridão por 6 turnos, para os dois lados [INVENÇÃO quanto ao efeito] | Base |
 | **Minas dispersáveis** | Seis disparos de 155 mm, ou doze de 105 mm, fazem um campo de densidade 1 num hexágono (12.1) | ×3 |
 
 **Guiagem em 3026** [JOGADOR]:

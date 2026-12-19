@@ -373,10 +373,10 @@
 *Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
 *Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
 
-**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.150.000 C-bills
-*Armas:* dois canhões Shuanglian de 57 mm, cópias capelãs primitivas do UAC/5 com quatro canos rotativos (RETCON), e dois LRM-5 numa caixa de dez tubos; motor de combustão; 54 km/h; tripulação de 3.
-*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa de mísseis no teto e uma cabeça de sensores entre os canhões.
-*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
+**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.240.000 C-bills
+*Armas:* dois canhões rotativos de 57 mm SG 57-RA *Houyi*, Storm Gun antiaérea, cópias capelãs primitivas do UAC/5 com quatro canos rotativos e rajada longa (RETCON), e um lançador quádruplo do míssil superfície-ar Tiebi, com 8 mísseis de recarga [armas novas desde 19/12/2026]; blindagem compósita de 88 pontos, paiol isolado, rede de batalha; motor de combustão; 54 km/h; tripulação de 3.
+*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa do lançador de mísseis no teto e uma cabeça de sensores entre os canhões.
+*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual contra salvas de foguetes e mísseis guiados, que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
 *Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
 
 ---
@@ -442,10 +442,10 @@
 *Função:* "Grad" é granizo. É a artilharia das forças provinciais da Liga, das milícias e dos mercenários pobres.
 *Variantes:* **GRD-20M**, versão de vinte tubos sobre um caminhão leve.
 
-**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 980.000 C-bills
-*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 KHV-155 (classe Sniper), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa.
+**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 830.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 Kathil FH 155-H *Jericho* (Field Howitzer com os números da classe pesada: 20 e 10 de dano a 30 km, 45 com propulsão adicional), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa [armas novas desde 19/12/2026]; paiol isolado; rede de batalha; disparar e sair e supressão de doutrina.
 *Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
-*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem só na cabine.
+*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento; **HBG-80M**, de milícia.
 *Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
 
 ---
@@ -607,10 +607,10 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Função:* "Jianji" quer dizer caça. A Confederação o fabrica em grandes lotes para as forças planetárias.
 *Variantes:* **JJ-9L-J**, de treino.
 
-**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 4.800.000 C-bills
-*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM/AIR-3 e um LRM/AIR-6 em lançadores retráteis.
-*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a ótica do laser brilha em azul no nariz.
-*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 40 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
+**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 5.100.000 C-bills
+*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; canhão revólver de 27 mm ACN 27-MR *Schachmatt* no nariz, atrás de uma porta que não anula a furtividade; quatro mísseis ar-ar Rundblick nas baias retráteis das asas e seis Fernblick na baia ventral [armas novas desde 19/12/2026].
+*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a cúpula do sistema de tiro brilha em azul no nariz.
+*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 80 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
 *Ficha completa:* `Veiculos/Morder_MRD-16.md`.
 
 ---
@@ -818,15 +818,15 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 *Aparência* [INVENÇÃO]: pequeno e liso, de asas em delta e nariz pontudo.
 *Uso em 3026:* o caça leve da Liga.
 
-**AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 5.900.000 C-bills
-*Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois MRM/Aerospace-8 nas asas; duas metralhadoras de 12,7 mm numa torreta de queixo; 4 mísseis ar-terra e 2 bombas nos pilones.
+**AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 6.450.000 C-bills
+*Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois lançadores de asa WL-70M *Quiver*, cada um com 8 mísseis ar-ar Highreach e três salvas de 19 foguetes de 70 mm; duas ISM 12,7-CT *Beak* numa torreta de queixo; 4 mísseis ar-terra Lookdown e 2 Iron Bomb pesadas nos pilones [armas novas desde 19/12/2026]; blindagem de grau de 'Mech, 171 pontos.
 *Aparência:* casco largo e facetado de chapas planas, duas derivas inclinadas, asas grossas com os tubos de ponta vermelha dos lançadores, quatro pernas de pouso e uma rampa traseira que abre para um compartimento com dez assentos de cada lado.
 *Função e história:* transporte em primeiro lugar, apoio aproximado em segundo e bombardeio em terceiro: 20 soldados e um veículo de até 55 t, do espaço ao chão, com pouso vertical e compartimento pressurizado. Derivado do Magpie, um cargueiro civil barato de comércio entre os planetas de um sistema. Viaja numa DropShip ocupando dois cubículos de caça (classe da seção 2.12 de `Regras_de_Combate.md`). Comum: cada Casa tem a sua variante, o Herald HRL-3D da Federação, o Fährmann FMN-2S da Comunidade, o Hakobune HKB-1K do Combine, o Argonauta ARG-4M da Liga e o Yunche YC-2L da Confederação. Na Terceira Guerra de Sucessão, o Herald foi peça da doutrina de armas combinadas da AFFS.
 *Ficha completa:* `Veiculos/Courier_COU-001.md`.
 
-**AE-12 · Starscream SCR-1** [INVENÇÃO] · caça aeroespacial leve multifunção · 45 t · Corrigan Aerospace, Robinson · 2849 · 3.490.000 C-bills
-*Motor e armas:* fusão 225; empuxo de 7/11; um tripulante; dois AC/2 de 30 mm sob as raízes das asas; dois MRM/Aerospace-4 retráteis sob as asas, com a munição escolhida antes de cada decolagem; blindagem de 56 pontos; radar multimodo, infravermelho passivo, enlace de dados, visor no capacete e sinalizadores; decolagem vertical; sem pilones.
-*Aparência:* pequeno, estreito e facetado, de asas curtas em flecha, canopi longo, duas naceles grandes e duas derivas inclinadas; os lançadores de quatro tubos de pontas vermelhas giram para dentro das asas.
+**AE-12 · Starscream SCR-1** [INVENÇÃO] · caça aeroespacial leve multifunção · 45 t · Corrigan Aerospace, Robinson · 2849 · 3.540.000 C-bills
+*Motor e armas:* fusão 225; empuxo de 7/11; um tripulante; Tankbuster leve TB 30-LT *Echo*, anti-'Mech, com um cano de 30 mm sob cada raiz de asa; dois berços retráteis RB-4 sob as asas, com até 16 mísseis escolhidos antes de cada decolagem [armas novas desde 19/12/2026]; blindagem de grau de 'Mech, 80 pontos; radar multimodo, infravermelho passivo, enlace de dados, visor no capacete e sinalizadores; decolagem vertical; sem pilones.
+*Aparência:* pequeno, estreito e facetado, de asas curtas em flecha, canopi longo, duas naceles grandes e duas derivas inclinadas; os berços de quatro mísseis de pontas vermelhas giram para dentro das asas.
 *Função e história:* primeiro caça de célula compacta, dois por cubículo (seção 2.13 de `Regras_de_Combate.md`): dobra a ala aeroespacial de qualquer nave, ao preço de lançar o par pela mesma porta, um por turno. Nasceu de um requisito de batedor leve de frota da AFFS, de 2843, ficou pesado demais, deu melhor como generalista e nunca é empregado como batedor: vê menos longe que as naves que o lançam. Comum: cada Casa tem a sua versão, o Starscream SCR-1 original na Federação, o Schreiadler SRA-2S na Comunidade, o Hototogisu HTG-1K no Combine, o Mingdi MGD-3L na Confederação e o Rondone RND-4M na Liga; variantes de treino, interceptador e caça-naves.
 *Ficha completa:* `Veiculos/Starscream_SCR-1.md`.
 

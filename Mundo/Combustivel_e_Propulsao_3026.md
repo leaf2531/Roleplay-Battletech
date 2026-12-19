@@ -94,11 +94,11 @@ A mesma fração de massa dá 2,5 vezes mais dias com fissão e um décimo dos d
 
 | Caça | Combustível | Fração | Combate | Fora de combate |
 |---|---|---|---|---|
-| Starscream SCR-1, SCR-1I e versões das Casas, salvo o Rondone | 5 t em 45 t | 11,1% | Cerca de 26 h 40 min | Cerca de 15 dias e meio |
+| Starscream SCR-1, SCR-1I e versões das Casas, salvo o Rondone e o Mingdi | 5 t em 45 t | 11,1% | Cerca de 26 h 40 min | Cerca de 15 dias e meio |
 | Rondone RND-4M | 6 t em 45 t | 13,3% | 32 h | Cerca de 18 dias e meio |
 | Starscream SCR-1T | 3,5 t em 45 t | 7,8% | Cerca de 18 h 40 min | Cerca de 11 dias |
-| Starscream SCR-1H | 7 t em 45 t | 15,6% | Cerca de 37 h 20 min | Cerca de 22 dias |
-| Mörder MRD-16 | 2 t em 35 t | 5,7% | Cerca de 13 h 40 min | 8 dias |
+| Starscream SCR-1H e Mingdi MGD-3L (desde 19/12/2026) | 7 t em 45 t | 15,6% | Cerca de 37 h 20 min | Cerca de 22 dias |
+| Mörder MRD-16 (desde 19/12/2026; antes, 2 t) | 3,5 t em 35 t | 10% | 24 h | 14 dias |
 | Courier COU-001 | 5 t em 150 t | 3,3% | 8 h | Cerca de 4 dias e 16 h |
 
 [DEDUÇÃO sobre as fichas. Para chegar a um dia inteiro de combate, o Courier precisaria de 15 t de combustível.]

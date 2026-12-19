@@ -833,7 +833,7 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 - Veículo de motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE].
 - O AC/2 sofre penalidade de alcance mínimo abaixo de 4 hexágonos [CÂNONE].
 - A munição flak tem efeito reduzido contra alvos de solo e é feita para alvos aéreos [CÂNONE quanto à função].
-- Câmeras, receptor de alerta de laser, fumígenos e gerador de fumaça não têm efeito de regra; entram na narrativa.
+- Câmeras, receptor de alerta de laser, fumígenos e gerador de fumaça têm efeito de regra na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
 - O custo em C-bills é de tabela da ficha, não calculado pela fórmula de custo do TechManual.
 
 ---

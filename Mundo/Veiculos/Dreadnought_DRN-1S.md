@@ -654,7 +654,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - Reator de fusão: sem acerto crítico de tanque de combustível, que só existe nos veículos de combustão [CÂNONE, fonte secundária].
 - AC/20 de perfil rápido: dano 18, alcances 4/7/10; AC/2 de perfil pesado: dano 3, alcances 6/12/18 [RETCON].
 - Igel: três modos, um por turno; regras na seção 8.4 e em `../Regras_de_Combate.md`, seção 2.4 [RETCON].
-- O drone, a tenda, o reator como usina, o suporte de vida e a proteção eletrônica não têm regra canônica; entram na narrativa e na logística.
+- O drone, a tenda, o reator como usina, o suporte de vida e a proteção eletrônica não têm regra canônica; os efeitos de regra estão na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
 - Duas torres: a regra de veículos com duas torres não foi conferida [NÃO VERIFICADO].
 - A blindagem Bollwerk é padrão nas regras; só muda o preço da reposição.
 - O preço é de tabela da ficha, não calculado pela fórmula do TechManual.

@@ -105,7 +105,7 @@ Sem contar pilotos, técnicos de caça e Marines. O número exato depende do mod
 | Destróier | 350 milhões | Idem |
 | Cruzador | 1 bilhão | Idem |
 
-Sem caças, sem munição e sem tripulação.
+Sem caças, sem munição e sem tripulação. Manutenção, tempos de construção e custo anual: `Economia_das_Frotas_3026.md`; estações orbitais: `Estacoes_Orbitais_3026.md`.
 
 ### 3.5 Quantas existem [JOGADOR]
 

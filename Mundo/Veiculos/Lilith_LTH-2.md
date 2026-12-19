@@ -238,7 +238,7 @@ Dois grupos de quatro tubos, um de cada lado da torre, com granadas de fumaça e
 | Lâmina de engenharia | Lâmina hidráulica dobrável sob o nariz; empurra barricadas, carros e escombros e derruba muros leves |
 | Equipamento do esquadrão | Cargas de demolição, aríetes, escadas dobráveis e cabos, num armário do compartimento de tropa |
 
-Nenhum desses sistemas tem regra própria; entram na narrativa. O computador de mira das regras só existe na Esfera Interna a partir de 3062 [CÂNONE].
+Os efeitos de regra desses sistemas estão na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026]. O computador de mira das regras só existe na Esfera Interna a partir de 3062 [CÂNONE].
 
 ---
 
@@ -378,7 +378,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 
 **Pontos de jogo a lembrar:**
 - AC/2: alcance mínimo de 4 hexágonos [CÂNONE].
-- O teto reforçado, a lâmina, os sensores e os lançadores de granadas não têm regra; entram na narrativa.
+- O teto reforçado, a lâmina, os sensores e os lançadores de granadas: tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
 - Motor de combustão: acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 
 ---

@@ -544,7 +544,7 @@
 *Variantes:* **STG-1M-P**, versão de luxo para os comandantes provinciais, com sala de reuniões.
 
 ---
-## 9. Caças atmosféricos (10)
+## 9. Caças atmosféricos (11)
 
 Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroespacial e são o grosso da força aérea de qualquer planeta [INVENÇÃO sobre CÂNONE].
 
@@ -604,6 +604,12 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Aparência:* monomotor de asa em delta, simples e numeroso.
 *Função:* "Jianji" quer dizer caça. A Confederação o fabrica em grandes lotes para as forças planetárias.
 *Variantes:* **JJ-9L-J**, de treino.
+
+**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 4.800.000 C-bills
+*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM-4 nas asas e oito mísseis ar-ar em baias retráteis (quatro de curto alcance, infravermelhos, e quatro de médio, por radar).
+*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a ótica do laser brilha em azul no nariz.
+*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
+*Ficha completa:* `Veiculos/Morder_MRD-16.md`.
 
 ---
 
@@ -819,7 +825,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
 | **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
-| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
+| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Lilith (TM-12), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |

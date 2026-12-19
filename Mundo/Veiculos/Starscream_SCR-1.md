@@ -257,22 +257,21 @@ Blindagem média, padrão [JOGADOR; ESTIMATIVA]:
 | Empuxo | 7 seguro, 11 máximo: 3,5 G e 5,5 G | [JOGADOR] |
 | Velocidade máxima na atmosfera | Mach 2,2 a grande altitude, cerca de 2.340 km/h | [INVENÇÃO] |
 | Cruzeiro na atmosfera | Mach 0,9 a grande altitude, cerca de 960 km/h | [INVENÇÃO] |
-| No espaço | Sem velocidade máxima: depende do tempo de queima. Dez minutos a 3,5 G dão cerca de 20,6 km/s (74.100 km/h) e gastam 70 pontos de combustível | [DEDUÇÃO sobre o empuxo] |
-| Combustível | 5 t: 400 pontos | [JOGADOR quanto ao peso; fonte secundária quanto aos pontos] |
+| No espaço | Sem velocidade máxima: depende do tempo de queima. Dez minutos a 3,5 G dão cerca de 20,6 km/s (74.100 km/h) | [DEDUÇÃO sobre o empuxo] |
+| Combustível | 5 t: 11,1% do peso | [JOGADOR quanto ao peso; RETCON quanto à regra, `../Combustivel_e_Propulsao_3026.md`] |
 | Pouso e decolagem | Verticais, com bocais orientáveis; pista comum; lançamento e recolhimento por porta de caça | [JOGADOR; RETCON] |
 
 ### 7.1 Combustível e autonomia
 
-Regra de trabalho: 1 ponto de combustível por ponto de empuxo gasto, em turnos de 1 minuto [NÃO VERIFICADO; ESTIMATIVA quanto aos regimes].
+Regra de combustível dos caças [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5]: 10% do peso em combustível dá 1 dia inteiro de combate ou 14 dias fora de combate. O Starscream leva 11,1%:
 
-| Regime | Empuxo por turno | Duração com 400 pontos |
-|---|---|---|
-| Cruzeiro espacial a 1 G | 2 | 200 turnos: 3 h 20 min |
-| Patrulha na atmosfera | 4 | 100 turnos: 1 h 40 min |
-| Combate, no empuxo seguro | 7 | 57 turnos: cerca de 57 min |
-| Empuxo máximo | 11 | 36 turnos: 36 min |
+| Regime | Duração com 5 t |
+|---|---|
+| Combate: manobra acima de 1 G, combate aéreo, ataque ao solo | Cerca de 26 h 40 min |
+| Fora de combate: queima de até 1 G no espaço, cruzeiro na atmosfera | Cerca de 15 dias e meio |
+| Parado, pousado ou à deriva | Não gasta |
 
-Na prática, a AFFS divide o tanque em três: um terço para ir, um terço para lutar e um terço para voltar. Uma surtida típica de combate espacial dura cerca de uma hora.
+Uma surtida típica gasta cerca de 2 horas de combate: 0,375 t. Abaixo de 10% do tanque, o regulamento manda voltar.
 
 ### 7.2 Lançamento, recolhimento e decolagem
 
@@ -451,11 +450,11 @@ Manutenção a 0,75% em paz e a 2,25% em campanha, pela célula compacta; 8 surt
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
 | Manutenção | 26.175 | 78.525 | 0,75% e 2,25% de 3.490.000 |
-| Combustível | 20.000 | 100.000 | 5 t por surtida a 500 C-bills por tonelada |
+| Combustível | 1.500 | 7.500 | 0,375 t por surtida (2 horas de combate) a 500 C-bills por tonelada |
 | Munição | 28.750 | 433.000 | Paz: um quarto de tonelada de munição de AC/2, um de Highreach e um de Gadfly; campanha: 4 t de munição de AC/2, 3 t de Highreach, 3 t de Rundblick e 20 salvas de sinalizadores |
 | Piloto | 7.750 | 10.075 | Leftenant no padrão de soldos das outras fichas, com multiplicador de 1,5 para piloto de caça |
 | Quatro técnicos | 8.680 | 11.280 | No padrão das outras fichas |
-| **Total** | **cerca de 91.400 C-bills** | **cerca de 632.900 C-bills** | |
+| **Total** | **cerca de 72.900 C-bills** | **cerca de 540.400 C-bills** | |
 
 A munição guiada pesa na campanha, como em todo caça com /AIR. A manutenção pesa na paz: um Starscream parado no hangar custa mais por mês que um caça comum do mesmo preço.
 
@@ -503,7 +502,7 @@ Uma versão por Casa [JOGADOR]. Nomes e designações na cultura de quem fabrica
 | **Schreiadler SRA-2S** | Comunidade de Lyran; Brandt Raumfahrtwerke, Skye | 2871 | Licença comprada da Corrigan | Sem bocais orientáveis: pista e porta de nave; 1,5 t a mais de blindagem (80 pontos) | 40 mm, pesado: dano 3; 6 / 12 / 18 hex; 36 tiros; no espaço, faixa longa | 3.430.000 |
 | **Hototogisu HTG-1K** | Combine Draconis; Kanzaki Kōkū Kōgyō, Benjamin | 2877 | Engenharia reversa de caças capturados | Sem enlace de dados; meia tonelada a mais de blindagem (64 pontos) | 35 mm, padrão: dano 2; 8 / 16 / 24 hex; 45 tiros | 3.450.000 |
 | **Mingdi MGD-3L** | Confederação Capelense; Gao Shi Hangtian, Capella | 2889 | Cópia de caças capturados e de plantas do mercado negro | Sem infravermelho passivo nem bocais orientáveis; 1 t a mais de munição de canhão e 1 t a mais de blindagem (72 pontos) | 25 mm, rápido: dano 2; 9 / 18 / 27 hex; 54 tiros por tonelada, 108 no total | 3.340.000 |
-| **Rondone RND-4M** | Liga dos Mundos Livres; Ferrante Aerospaziale, Oriente | 2882 | Licença comprada da Corrigan | Uma tonelada de munição de MRM a menos e uma de combustível a mais (480 pontos) | 30 mm, padrão: dano 2; 8 / 16 / 24 hex; 45 tiros | 3.490.000 |
+| **Rondone RND-4M** | Liga dos Mundos Livres; Ferrante Aerospaziale, Oriente | 2882 | Licença comprada da Corrigan | Uma tonelada de munição de MRM a menos e uma de combustível a mais: 32 horas de combate | 30 mm, padrão: dano 2; 8 / 16 / 24 hex; 45 tiros | 3.490.000 |
 
 [INVENÇÃO quanto às mudanças e aos fabricantes; RETCON quanto aos perfis de canhão; ESTIMATIVA quanto aos preços, calculados como em 12.1]
 
@@ -513,7 +512,7 @@ Uma versão por Casa [JOGADOR]. Nomes e designações na cultura de quem fabrica
 
 **Mingdi.** A versão mais barata. A CCAF tirou o que custava caro e não atirava: o infravermelho passivo e os bocais. O que sobrou de peso virou munição de canhão e blindagem. Com 108 tiros de 25 mm de perfil rápido, o Mingdi atira de mais longe e por mais tempo que qualquer outra versão, e depende do radar para achar o alvo.
 
-**Rondone.** A Liga patrulha um território comprido e deu ao Rondone o combustível para isso: 480 pontos, 68 turnos no empuxo seguro. Paga com uma tonelada só de munição de MRM: o piloto escolhe um tipo, não dois.
+**Rondone.** A Liga patrulha um território comprido e deu ao Rondone o combustível para isso: 6 t, 32 horas de combate ou cerca de 18 dias e meio fora dele. Paga com uma tonelada só de munição de MRM: o piloto escolhe um tipo, não dois.
 
 ### 14.1 Distribuição do peso das versões
 
@@ -547,17 +546,17 @@ As três seguem o padrão do SCR-1 [JOGADOR quanto às funções; INVENÇÃO qua
 
 | Variante | Função | O que muda | Empuxo | Blindagem | Preço |
 |---|---|---|---|---|---|
-| **SCR-1T** | Treino | Assento de instrutor em tandem, sob o canopi longo, no lugar de 1,5 t de combustível (280 pontos); mantém todo o armamento e pode lutar | 7 / 11 | 56 | 3.560.000 |
+| **SCR-1T** | Treino | Assento de instrutor em tandem, sob o canopi longo, no lugar de 1,5 t de combustível (fica com 3,5 t); mantém todo o armamento e pode lutar | 7 / 11 | 56 | 3.560.000 |
 | **SCR-1I** | Interceptador | Motor 225 trocado por um 270; empuxo 8 / 12 (4 G e 6 G); um AC/2 só, no eixo, sob o nariz; 1,5 t a mais de blindagem | 8 / 12 | 80 | 3.720.000 |
-| **SCR-1H** | Caça-naves | Sem canhões; dois MRM/Aerospace-8 retráteis no lugar dos MRM-4; 4 t de munição de MRM; mira de sistemas; 7 t de combustível (560 pontos); 2,5 t a mais de blindagem | 7 / 11 | 96 | 3.630.000 |
+| **SCR-1H** | Caça-naves | Sem canhões; dois MRM/Aerospace-8 retráteis no lugar dos MRM-4; 4 t de munição de MRM; mira de sistemas; 7 t de combustível; 2,5 t a mais de blindagem | 7 / 11 | 96 | 3.630.000 |
 
 [ESTIMATIVA quanto aos preços, calculados como em 12.1; RETCON quanto ao assento de instrutor e à mira de sistemas, seção 2.10]
 
-**SCR-1T, de treino.** O canopi longo do original já cobria o lugar do segundo assento; a Corrigan só o pôs de volta. O instrutor assume o caça no turno seguinte se o aluno desmaiar, e, com dois a bordo, o caça faz manobra evasiva sem perder a trava de radar que mantém para aliados pelo enlace. Com 280 pontos de combustível, tem 40 turnos no empuxo seguro: voo de treino curto, ou combate de emergência perto de casa.
+**SCR-1T, de treino.** O canopi longo do original já cobria o lugar do segundo assento; a Corrigan só o pôs de volta. O instrutor assume o caça no turno seguinte se o aluno desmaiar, e, com dois a bordo, o caça faz manobra evasiva sem perder a trava de radar que mantém para aliados pelo enlace. Com 3,5 t de combustível, tem cerca de 18 h 40 min de combate ou 11 dias fora dele: voo de treino, ou combate de emergência perto de casa.
 
-**SCR-1I, interceptador.** Mais empuxo, menos armas [JOGADOR]. O motor 270 dá 4 G seguros e 6 G máximos, e a integridade estrutural sobe para 8. Um canhão sai, o outro vai para o eixo, e a blindagem chega a 80 pontos. Calor: 7 por turno. É o Starscream das alas de defesa de órbita, que sobem contra bombardeiros e voltam. Combustível: 50 turnos no empuxo seguro, 33 no máximo.
+**SCR-1I, interceptador.** Mais empuxo, menos armas [JOGADOR]. O motor 270 dá 4 G seguros e 6 G máximos, e a integridade estrutural sobe para 8. Um canhão sai, o outro vai para o eixo, e a blindagem chega a 80 pontos. Calor: 7 por turno. É o Starscream das alas de defesa de órbita, que sobem contra bombardeiros e voltam. Combustível: o mesmo do original, cerca de 26 h 40 min de combate.
 
-**SCR-1H, caça-naves.** Mais munição antinave e ataque a sistemas [JOGADOR]. Os dois MRM-8 disparam salvas de oito; a carga típica é de 2 t de Kiri (30 salvas, 2 de dano por míssil contra naves) e 2 t de Gimlet (24 salvas, 3 de dano por míssil contra naves). A mira de sistemas baixa o ataque a sistemas de +3 para +2. Calor: 10 por turno, no limite dos dissipadores. Os 560 pontos de combustível dão 80 turnos no empuxo seguro, para a aproximação longa que um ataque a naves pede; os 96 pontos de blindagem, para atravessar a defesa de ponto. Sem canhões, depende da escolta contra caças.
+**SCR-1H, caça-naves.** Mais munição antinave e ataque a sistemas [JOGADOR]. Os dois MRM-8 disparam salvas de oito; a carga típica é de 2 t de Kiri (30 salvas, 2 de dano por míssil contra naves) e 2 t de Gimlet (24 salvas, 3 de dano por míssil contra naves). A mira de sistemas baixa o ataque a sistemas de +3 para +2. Calor: 10 por turno, no limite dos dissipadores. As 7 t de combustível dão cerca de 37 h 20 min de combate, para a aproximação longa que um ataque a naves pede; os 96 pontos de blindagem, para atravessar a defesa de ponto. Sem canhões, depende da escolta contra caças.
 
 ### 15.1 Distribuição do peso das variantes
 
@@ -621,7 +620,7 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 | Empuxo | 7 seguro, 11 máximo | [JOGADOR] |
 | Motor | Fusão, classificação 225: 45 × (7 − 2) | [NÃO VERIFICADO quanto à fórmula; fonte secundária quanto ao exemplo] |
 | Integridade estrutural | 7 | [NÃO VERIFICADO] |
-| Combustível | 400 pontos (5 t) | [fonte secundária quanto aos pontos por tonelada] |
+| Combustível | 5 t: cerca de 26 h 40 min de combate ou 15 dias e meio fora dele | [RETCON, `../Combustivel_e_Propulsao_3026.md`] |
 | Dissipadores | 10 | [NÃO VERIFICADO] |
 | Blindagem | 56: nariz 18, asas 14 e 14, cauda 10 | [ESTIMATIVA] |
 | Asa esquerda | AC/2 de 30 mm; MRM/Aerospace-4 retrátil | [JOGADOR; RETCON] |
@@ -631,14 +630,14 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 | Guarda | Dois por cubículo; o par sai pela mesma porta, um por turno | [RETCON] |
 | Tripulação | 1 | [JOGADOR] |
 
-**Distribuição do peso** [construção de caça aeroespacial NÃO VERIFICADO, salvo o combustível, de fonte secundária; equipamentos RETCON]:
+**Distribuição do peso** [construção de caça aeroespacial NÃO VERIFICADO; combustível e equipamentos RETCON]:
 
 | Componente | Peso | Cálculo |
 |---|---|---|
 | Motor de fusão 225 | 10,0 t | Tabela de motores [NÃO VERIFICADO] |
 | Integridade estrutural 7 | 0,0 t | Sem peso no caça aeroespacial [NÃO VERIFICADO] |
 | Cabine | 3,0 t | [NÃO VERIFICADO] |
-| Combustível | 5,0 t | 400 pontos, a 80 por tonelada |
+| Combustível | 5,0 t | 11,1% do peso |
 | Dois AC/2 | 12,0 t | [CÂNONE] |
 | Munição de AC/2 | 1,0 t | 45 tiros |
 | Dois MRM/Aerospace-4 | 5,0 t | [RETCON] |
@@ -659,7 +658,7 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 - Os /AIR: −1 para acertar alvos em voo e +1 de dano por salva contra eles.
 - Munição atmosférica no vácuo: +3 e sem faixa longa; espacial na atmosfera: +2.
 - AC/2 no mapa espacial: faixa extrema.
-- Combustível: 1 ponto por ponto de empuxo; 57 turnos no empuxo seguro.
+- Combustível: cerca de 26 h 40 min de combate; uma surtida típica, 2 horas.
 - Dois por cubículo; lançamento e recolhimento de um caça por turno por porta.
 
 ---
@@ -676,7 +675,7 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 
 ### Fonte secundária
 
-- 80 pontos de combustível por tonelada de caça aeroespacial; classificação do motor aplicada num exemplo como peso × (empuxo seguro − 2) — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
+- Classificação do motor aplicada num exemplo como peso × (empuxo seguro − 2); a conta antiga de 80 pontos de combustível por tonelada foi substituída pela regra de combustível do roleplay — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
 
 ### RETCON
 
@@ -686,7 +685,7 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 
 ### NÃO VERIFICADO
 
-- Fórmula geral da classificação do motor do caça aeroespacial; peso dos motores 225 (10 t) e 270 (14,5 t); integridade estrutural igual ao empuxo seguro e sem peso; cabine de 3 t; dez dissipadores no motor; calor 1 do AC/2; consumo de 1 ponto de combustível por ponto de empuxo; fórmula de preço do TechManual; um caça por cubículo como regra geral do cânone.
+- Fórmula geral da classificação do motor do caça aeroespacial; peso dos motores 225 (10 t) e 270 (14,5 t); integridade estrutural igual ao empuxo seguro e sem peso; cabine de 3 t; dez dissipadores no motor; calor 1 do AC/2; fórmula de preço do TechManual; um caça por cubículo como regra geral do cânone.
 
 ### ESTIMATIVA
 
@@ -694,7 +693,7 @@ Dimensões, distribuição da blindagem, cargas por missão, regimes de autonomi
 
 ### DEDUÇÃO
 
-Velocidade no espaço depois de dez minutos a 3,5 G; turnos de combustível por regime; contas de cubículos.
+Velocidade no espaço depois de dez minutos a 3,5 G; autonomias pela regra de combustível; contas de cubículos.
 
 ### INVENÇÃO
 

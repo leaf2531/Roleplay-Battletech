@@ -71,11 +71,11 @@ De uma a três em cada sistema habitado com tráfego regular: uma na órbita do 
 
 ### 2.4 Estação de recarga
 
-A estação de comércio e controle de um ponto de salto, com a central de recarga [CÂNONE quanto à existência; INVENÇÃO quanto aos números]:
+A estação de comércio e controle de um ponto de salto, com a central de recarga [CÂNONE quanto à existência e às 100 horas; INVENÇÃO quanto aos preços]:
 
 | Item | Dado |
 |---|---|
-| Recarga | Uma JumpShip recarrega na estação em metade do tempo de recarga do sistema. Uma Assault Ship, de motor leve, recarrega no tempo normal do sistema, em vez de 50% mais devagar |
+| Recarga | Ligação direta: 100 horas com segurança [CÂNONE]; uma Assault Ship, de motor leve, 150 horas. Mais depressa, com risco ao motor (`Combustivel_e_Propulsao_3026.md`, seção 8) |
 | Preço | 60.000 C-bills por recarga de JumpShip comum; 150.000 para Assault Ships e naves-mãe |
 | Fila | Uma nave de cada vez por central; as maiores têm duas |
 
@@ -237,7 +237,7 @@ Massas, armas, blindagens, estruturas, sensores, caças, docas, tripulações, p
 
 ### INVENÇÃO
 
-Números da recarga em estação; a lista do que é lostech numa estação de defesa; as leis aplicadas às estações; as quatro faces e o núcleo; os críticos de estação.
+Preços da recarga em estação; a lista do que é lostech numa estação de defesa; as leis aplicadas às estações; as quatro faces e o núcleo; os críticos de estação.
 
 ### NÃO VERIFICADO
 

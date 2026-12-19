@@ -30,7 +30,7 @@ Documentos ligados: `Economia_3026.md` (preços, seção 7), `Planetas_e_Qualida
 ### 1.2 O que fica em aberto
 - **Pontos piratas.** Pontos de salto fora do zênite e do nadir, mais perto do planeta. [NÃO VERIFICADO] Até a confirmação, o roleplay trata como manobra rara, cara e perigosa: exige navegador excelente, aumenta o risco de erro de salto e é usada por piratas, contrabandistas e forças militares com pressa. [INVENÇÃO]
 - **Aceleração.** Os dias até o ponto de salto pressupõem uma queima constante confortável, em torno de 1 G. [NÃO VERIFICADO] Correr mais é possível, mas cansa a tripulação e consome combustível. [INVENÇÃO]
-- **Recarga forçada.** Recarregar pelo reator da nave, mais depressa que pela vela, fica [NÃO VERIFICADO]. Se o narrador usar, custa caro e desgasta o motor. [INVENÇÃO]
+- **Recarga forçada.** O reator da nave e a estação de recarga podem carregar o motor mais depressa que a vela; a estação, em 100 horas com segurança [CÂNONE]; abaixo de 175 horas, há risco de dano ao motor [fonte secundária]. Regras em `Combustivel_e_Propulsao_3026.md`, seção 8.
 
 ---
 
@@ -239,7 +239,7 @@ O narrador escolhe ou sorteia conforme a rota. Em rotas internas e tranquilas, u
 ### NÃO VERIFICADO
 - Pontos piratas.
 - Aceleração de cerca de 1 G como base dos dias até o ponto de salto.
-- Recarga forçada pelo reator.
+- Tabela canônica de recarga rápida (`Combustivel_e_Propulsao_3026.md`, seção 8).
 - Número de colares da Invader e da Merchant.
 - Deque de gravidade nas JumpShips de 3026.
 - Preço de mensagem por HPG.

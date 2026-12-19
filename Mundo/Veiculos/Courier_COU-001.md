@@ -184,8 +184,8 @@ Blindagem média, padrão [JOGADOR; ESTIMATIVA]:
 | Com a carga padrão nos pilones | 4 e 6: 2 G e 3 G | [RETCON: 6 pontos de carga externa tiram 1] |
 | Velocidade máxima na atmosfera | Mach 1,4 a grande altitude, cerca de 1.490 km/h | [INVENÇÃO] |
 | No espaço | Sem velocidade máxima: depende do tempo de queima. Dez minutos a 2,5 G dão cerca de 14,7 km/s (53.000 km/h); uma hora, cerca de 88 km/s (318.000 km/h) | [DEDUÇÃO sobre o empuxo] |
-| Combustível | 5 t: cerca de 2,7 dias de queima a 1 G | [ESTIMATIVA; 1,84 t por dia, fonte secundária] |
-| Autonomia na atmosfera | Cerca de 2 horas | [ESTIMATIVA] |
+| Combustível | 5 t: 3,3% do peso; cerca de 4 dias e 16 h fora de combate | [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5] |
+| Autonomia em combate | 8 horas; para um dia inteiro, precisaria de 15 t | [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5] |
 | Pouso e decolagem | Verticais, com bocais orientáveis; também em pista comum | [JOGADOR; RETCON] |
 | Decolagem vertical | Começa com velocidade 0 e acelera no máximo 2 por turno nos dois primeiros turnos | [RETCON] |
 | Lançamento da DropShip | Pela porta de caça; com a nave pousada, também | [RETCON] |
@@ -305,11 +305,11 @@ Uma equipe de quatro técnicos mantém um Courier.
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
 | Manutenção | 29.500 | 88.500 | 0,5% e 1,5% de 5.900.000 |
-| Combustível | 15.000 | 75.000 | 5 t por surtida a 500 C-bills por tonelada |
+| Combustível | 3.750 | 18.750 | 1,25 t por surtida (2 horas de combate) a 500 C-bills por tonelada |
 | Munição | 28.500 | 604.000 | Paz: um quarto de tonelada de Highreach e um de Shiliu; campanha: 3 t de cada, 16 Lookdown, 8 bombas e 20 salvas de sinalizadores |
 | Tripulação de cinco | 23.470 | 30.510 | Dois Leftenants pilotos (multiplicador de 1,5), artilheiro e mestre de carga como tripulação de blindado (1,2) e médico como técnico (1,3), no padrão das outras fichas |
 | Quatro técnicos | 8.680 | 11.280 | No padrão das outras fichas |
-| **Total** | **cerca de 105.100 C-bills** | **cerca de 809.300 C-bills** | |
+| **Total** | **cerca de 93.900 C-bills** | **cerca de 753.000 C-bills** | |
 
 A tropa e o veículo não entram na conta.
 
@@ -383,7 +383,7 @@ Cada Casa fez a sua a partir do chassi original [JOGADOR]. Nomes e designações
 | Empuxo | 5 seguro, 8 máximo; 4 e 6 com a carga padrão | [JOGADOR; RETCON] |
 | Motor | Fusão; 150 × 5 × 0,065 = 48,75 t | [fonte secundária quanto à fórmula] |
 | Integridade estrutural | 7 | [RETCON] |
-| Combustível | 5 t | [ESTIMATIVA] |
+| Combustível | 5 t: 8 horas de combate | [RETCON, `../Combustivel_e_Propulsao_3026.md`] |
 | Dissipadores | 10 | [NÃO VERIFICADO] |
 | Blindagem | 136: nariz 40, asas 34 e 34, cauda 28 | [ESTIMATIVA] |
 | Asas | Um MRM/Aerospace-8 em cada; 1 t de munição longa e 1 t de curta | [RETCON] |
@@ -433,7 +433,7 @@ A carga dos pilones é externa e não entra no peso de construção; tira empuxo
 
 ### Fonte secundária
 
-- Motor de nave auxiliar: peso × empuxo seguro × 0,065; 1,84 t de combustível por dia de queima — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
+- Motor de nave auxiliar: peso × empuxo seguro × 0,065; a conta de 1,84 t de combustível por dia de queima foi substituída pela regra de combustível do roleplay — página de usuário do Sarna com os passos de construção, https://www.sarna.net/wiki/Doneve/Aerospace_Construction_Steps
 
 ### RETCON
 

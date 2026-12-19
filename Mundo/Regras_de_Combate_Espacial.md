@@ -51,6 +51,8 @@ No BattleSpace, cada hexágono é a distância que uma nave percorre num turno d
 
 Cada ficha dá o empuxo do próprio modelo.
 
+**Combustível:** as naves não gastam combustível em batalha; os caças gastam [JOGADOR]. Regras em `Combustivel_e_Propulsao_3026.md`.
+
 ---
 
 ## 2. Como se acerta

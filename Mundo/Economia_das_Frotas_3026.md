@@ -106,7 +106,7 @@ Uma nave queima cerca de **0,05% da própria massa em combustível por dia de qu
 | Cruzador | 47.500 t | 23,75 t | 11.875 |
 | Nave-mãe | 50.000 t | 25 t | 12.500 |
 
-O combustível pesa pouco no orçamento; pesa na autonomia.
+O combustível pesa pouco no orçamento; pesa na autonomia. Esses números são de motores de fusão; fissão, combustão química, motores mistos, caças, reabastecimento e navios estão em `Combustivel_e_Propulsao_3026.md`.
 
 ### 5.2 Munição [ESTIMATIVA, sobre `Regras_de_Combate_Espacial.md`]
 

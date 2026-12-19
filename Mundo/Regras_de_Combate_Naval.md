@@ -2,7 +2,7 @@
 
 > Regras do roleplay para navios e submarinos no oceano. Marcas: **[CÂNONE]** conferido no Sarna.net ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão.
 >
-> Os navios e as classes estão em `Forcas_Navais.md`. As armas de solo, os /AIR, os mísseis superfície-ar e os equipamentos estão em `Regras_de_Combate.md`; a economia dos navios, em `Economia_das_Frotas_3026.md`. As armas de nave espacial só funcionam no vácuo (`Regras_de_Combate_Espacial.md`, seção 2) e não existem no mar.
+> Os navios e as classes estão em `Forcas_Navais.md`. As armas de solo, os /AIR, os mísseis superfície-ar e os equipamentos estão em `Regras_de_Combate.md`; a economia dos navios, em `Economia_das_Frotas_3026.md`. As armas de nave espacial só funcionam no vácuo (`Regras_de_Combate_Espacial.md`, seção 2) e não existem no mar. Os navios grandes usam as armas atmosféricas de nave (`Armas_Atmosfericas_de_Nave.md`), junto com os canhões navais; as armas do cânone ficaram para os BattleMechs, e as armas de solo dos navios pequenos seguem as de veículo até a família própria delas [RETCON de 19/12/2026].
 
 ---
 

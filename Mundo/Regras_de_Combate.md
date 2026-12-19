@@ -542,6 +542,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 - **Caças aeroespaciais.** Dominam o céu e o espaço próximo; acompanham as DropShips (a Union leva dois). [CÂNONE quanto à Union]
 - **Frotas espaciais.** As Line Ships, as naves-mãe e as NT-Ships lutam pela órbita antes de qualquer pouso: regras em `Regras_de_Combate_Espacial.md`, naves em `Frota_Espacial_3026.md`, abordagem em `Marines_3026.md` [RETCON de 19/12/2026].
 - **Navios e submarinos.** Regras em `Regras_de_Combate_Naval.md`; classes em `Forcas_Navais.md`.
+- **Armas do cânone só nos BattleMechs** [RETCON de 19/12/2026]. As naves levam armas de nave, só no vácuo, e armas atmosféricas de nave, só na atmosfera (`Armas_Atmosfericas_de_Nave.md`); veículos e aeronaves ganharão famílias próprias numa etapa seguinte, e até lá as fichas deles ficam como estão.
 - **Infantaria.** Toma e segura terreno, guarda instalações, faz o trabalho que um 'Mech não faz dentro de um prédio. Em 3026, a infantaria convencional não tem armadura de combate motorizada; usa capacete, colete e placas [INVENÇÃO]. Armas e proteção em `Armas_e_Equipamento_de_Infantaria.md`; veículos e aeronaves em `Veiculos_de_Combate.md`; navios em `Forcas_Navais.md`; organização em `Estrutura_Militar_das_Grandes_Casas.md`.
 
 ---
@@ -661,6 +662,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançadores de mísseis para aeronaves LRM/AIR, SRM/AIR e MRM/Aerospace, sinalizadores e manobra evasiva, no lugar dos mísseis ar-ar canônicos de 3072 e dos mísseis ar-ar de tiro único da primeira versão desta regra (decisão do jogador, 18/12/2026; seção 2.7).
 - Munições de mísseis aéreos com nome e Casa de origem: a guiagem é da munição; cinco atmosféricas de LRM/AIR, cinco de SRM/AIR, três espaciais de cada e a regra de troca entre atmosfera e espaço (decisão do jogador, 18/12/2026; seção 2.11).
 - Caça aeroespacial pesado de transporte, de 100 a 200 t, que ocupa dois cubículos de caça (decisão do jogador, 18/12/2026; seção 2.12).
+- Armas do cânone só nos BattleMechs; naves com armas de nave (vácuo) e armas atmosféricas de nave (atmosfera), em proporção livre, com o triplo do poder das armas de 'Mech; veículos e aeronaves, inclusive os canônicos, com famílias próprias numa etapa seguinte (decisão do jogador, 19/12/2026; `Armas_Atmosfericas_de_Nave.md`).
 - Combustível: fusão, fissão e combustão química; caças com 10% do peso duram 1 dia de combate ou 14 dias fora dele, no lugar das contas de pontos e de naves auxiliares (decisão do jogador, 19/12/2026; `Combustivel_e_Propulsao_3026.md`).
 - Mísseis superfície-ar em três níveis, com um modelo de cada Casa; tabela de equipamentos de veículos de solo para os sistemas que eram só narrativos; regras de combate naval (decisão do jogador, 19/12/2026; seções 2.14 e 2.15 e `Regras_de_Combate_Naval.md`).
 - Célula compacta de caça aeroespacial, dois por cubículo, com o Starscream SCR-1; assento de instrutor; mira de sistemas; lançadores retráteis fechados protegidos contra acerto crítico (decisão do jogador, 19/12/2026; seções 2.10 e 2.13).

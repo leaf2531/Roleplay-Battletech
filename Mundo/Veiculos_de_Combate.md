@@ -8,6 +8,8 @@
 
 ## 0. Como ler as fichas
 
+- **RETCON de 19/12/2026:** as armas do cânone ficaram só para os BattleMechs. Os veículos e as aeronaves deste catálogo, inclusive os canônicos, vão receber armas de famílias próprias, numa etapa seguinte; até lá, as armas listadas aqui valem como estão.
+
 - **Cada ficha** traz código, nome e designação, peso, locomoção, fabricante, ano de entrada em produção e, quando o cânone dá, o custo. Depois vêm aparência, função, história e variantes.
 - **Nos veículos canônicos**, os números de peso, motor, velocidade, armas, ano, fabricante e custo são do cânone; aparência e variantes marcadas [INVENÇÃO] são do roleplay e não contradizem o cânone.
 - **Nos veículos inventados**, as armas são as do catálogo canônico disponível em 3026 (autocanhões AC/2, AC/5, AC/10 e AC/20, mísseis LRM e SRM, lasers pequeno, médio e grande, PPC, metralhadora e lança-chamas), mais os lançadores de foguetes, disponíveis em 3026 por RETCON. Nenhum leva lostech. Os autocanhões das fichas novas têm calibre e perfil (rápido, padrão ou pesado), conforme `Regras_de_Combate.md`, seções 2.4 e 2.5.

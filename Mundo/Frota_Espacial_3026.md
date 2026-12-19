@@ -78,7 +78,7 @@ O motor que sobreviveu à Queda recebe, dentro do mundo, o nome que a Liga Estel
 
 - Nada de pilhas de torres: um cruzador tem no máximo uma bateria principal [JOGADOR].
 - A coluna de caças conta cubículos. Caças de célula compacta, como o Starscream SCR-1, vão dois por cubículo (`Regras_de_Combate.md`, seção 2.13) [RETCON].
-- As armas de nave só funcionam no vácuo. Uma nave que dá fogo de apoio às tropas precisa de armas de solo embaixo do casco, fora desses limites, pagando a massa (ver `Regras_de_Combate_Espacial.md`, seção 9) [JOGADOR].
+- As armas de nave só funcionam no vácuo. Uma nave que dá fogo de apoio às tropas precisa de armas atmosféricas de nave embaixo do casco, fora desses limites, pagando a massa (`Armas_Atmosfericas_de_Nave.md`) [JOGADOR].
 - O resto da massa vai para hangares, blindagem, motor, combustível, tripulação e carga.
 
 ### 3.2 Sensores

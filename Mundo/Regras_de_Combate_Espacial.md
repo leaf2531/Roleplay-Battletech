@@ -174,7 +174,7 @@ Cada seção pode ter um tipo.
 
 ### 8.2 Seções e estrutura
 
-- **Seções:** proa, flanco esquerdo, flanco direito e popa. Quem desce à atmosfera tem também o ventre, onde vão as armas de solo.
+- **Seções:** proa, flanco esquerdo, flanco direito e popa. Quem desce à atmosfera tem também o ventre, onde vão as armas atmosféricas de nave (`Armas_Atmosfericas_de_Nave.md`).
 - **Estrutura:** o dano que passa da blindagem de uma seção vai para a estrutura da nave. Estrutura a zero: a nave está destruída ou à deriva, sem motor nem armas.
 - **Faixas típicas** [ESTIMATIVA]:
 
@@ -216,7 +216,7 @@ Rola-se crítico quando um acerto faz, sozinho, 10% ou mais da blindagem origina
 ## 10. Bombardeio a partir do espaço [JOGADOR]
 
 - Da órbita, nenhuma nave atira no chão: as armas de nave só funcionam no vácuo.
-- Para atacar o solo, a nave desce à atmosfera e usa armas de solo montadas no ventre (tabela 2.1 de `Regras_de_Combate.md`), pagando a massa fora dos limites de armamento da subclasse.
+- Para atacar o solo, a nave desce à atmosfera e usa as armas atmosféricas de nave montadas no ventre (`Armas_Atmosfericas_de_Nave.md`), pagando a massa fora dos limites de armamento da subclasse.
 - Na atmosfera, a nave fica exposta à defesa antiaérea, aos caças, aos /AIR e à artilharia antiaérea.
 - As Convenções de Ares proíbem atacar alvos civis.
 

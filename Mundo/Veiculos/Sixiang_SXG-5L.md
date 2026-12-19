@@ -2,9 +2,9 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Sixiang é uma invenção do roleplay. A arma principal, as metralhadoras, o motor de combustão e a blindagem são do catálogo canônico de 3026; os lançadores de foguetes e os perfis de calibre seguem as regras da casa de `../Regras_de_Combate.md`, seções 2.4 e 2.5. Nada nele é lostech.
+> O Sixiang é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes das armas; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada TM-11), `Aegis_AEG-3M.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Veiculos_de_Combate.md` (entrada TM-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `Aegis_AEG-3M.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Sixiang SXG-5L](imagens/Sixiang_SXG-5L.png)
 
@@ -22,15 +22,17 @@
 | Fabricante | Ceres Metals, Capella (Confederação Capelana) | [INVENÇÃO sobre CÂNONE] |
 | Entrada em produção | SXG-4L em 3008; SXG-5L, o modelo atual, em 3017 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 2.400 chassis, das duas versões | [INVENÇÃO] |
-| Preço de tabela em 3026 | 1.180.000 C-bills com o módulo de combate | [INVENÇÃO] |
+| Preço de tabela em 3026 | 1.120.000 C-bills com o módulo de combate | [ESTIMATIVA] |
 | Tripulação | 4: comandante, atirador, motorista e operador de sistemas | [ESTIMATIVA] |
-| Armamento padrão | Autocanhão de 75 mm (AC/5, perfil padrão), lançador de foguetes de oito tubos, duas metralhadoras em estações remotas, dois lançadores de granadas de fumaça | [JOGADOR] |
-| Canhões alternativos | AC/5 de 50 mm (perfil rápido); AC/2 de 40 mm (perfil pesado) ou de 30 mm (perfil padrão) | [JOGADOR; perfis RETCON] |
+| Armamento padrão | Tank Gun **TG 75-LA** *Baihu*, de 75 mm; lançador termobárico **TL 120-LD** *Xuanwu*, de oito tubos em dois blocos (*Gui* e *She*); duas **ISM 12,7-RD** em estações remotas (*Heng* e *Ha*); dois lançadores de granadas de fumaça | [JOGADOR quanto às armas do desenho; INVENÇÃO quanto aos modelos e nomes, escolha do narrador a pedido do jogador] |
+| Canhões alternativos | Storm Gun **SG-50S** *Zhuque*, de 50 mm; Rapid Gun **RG 40-A** *Hushi*, de 40 mm, antiaérea; Light Gun **LG 30-A** *Tiangou*, de 30 mm, antiaérea | [JOGADOR quanto aos calibres; INVENÇÃO quanto aos modelos, escolha do narrador a pedido do jogador] |
 | Módulos | Combate, lança-pontes de 20 m, recuperação e reboque; kit frontal de desminagem | [JOGADOR] |
 | Motor | Combustão interna a diesel de 960 cv, trocável inteiro em campo | [JOGADOR; INVENÇÃO] |
 | Velocidade máxima | 72 km/h em estrada | [JOGADOR] |
 | Altura livre do solo | Ajustável de 0,45 a 0,75 m | [JOGADOR; ESTIMATIVA] |
-| Blindagem | 208 pontos de blindagem padrão | [ESTIMATIVA] |
+| Blindagem | Modular, grau de veículo, 184 pontos | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| Proteção | Paiol isolado; receptor de alerta de laser e fumaça | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| Sensores com regra | Mira térmica estabilizada; caçador-matador; telefone de infantaria | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
 | Manutenção | Rigorosa, com peças fáceis de trocar | [JOGADOR] |
 | Raridade | Comum na Confederação; incomum na Liga e no Combine; raro nas outras Casas | [INVENÇÃO] |
 
@@ -61,7 +63,7 @@ O comando logístico da CCAF fez as contas no fim da década de 2990. Manter cin
 O requisito, publicado em 3002, pedia [INVENÇÃO]:
 
 1. Um chassi médio, de no máximo 55 toneladas, para caber nas baias de veículo das DropShips capelãs e nas pontes civis da maioria dos mundos.
-2. Uma torre de combate com autocanhão de classe média, capaz de servir como tanque principal em unidades de segunda linha e como apoio de fogo nas de primeira.
+2. Uma torre de combate com canhão automático de tanque, capaz de servir como tanque principal em unidades de segunda linha e como apoio de fogo nas de primeira.
 3. A torre removível em campo, para dar lugar a um lança-pontes ou a um sistema de recuperação, com o mesmo chassi, o mesmo motor e a mesma tripulação.
 4. Capacidade de cruzar terreno que o Huben não cruzava: pântano, floresta rala, areia e pedra.
 5. Motor de combustão a diesel, trocável inteiro em campo, com peças em comum com a maquinaria pesada civil da Confederação.
@@ -74,7 +76,7 @@ O quinto item revelava a origem do projeto. A Ceres Metals não era só fabrican
 A equipe da engenheira-chefe Wen Lijuan, da divisão de veículos pesados da Ceres, reconhece três fontes [INVENÇÃO]:
 
 - **Os tratores de pântano da própria Ceres.** As minas de aluvião da Confederação usam há séculos tratores de quatro lagartas, com o chassi alto e a suspensão articulada, para arrastar minério por várzeas e turfeiras. Wen Lijuan começou a carreira projetando esses tratores. O Sixiang é, na sua arquitetura, um trator de pântano blindado com uma torre em cima.
-- **O Huben HBN-4L.** O tanque médio padrão da CCAF, também da Ceres [INVENÇÃO; ver TM-08], deu a experiência com o autocanhão da classe AC/5, com o lança-chamas e os SRMs de apoio à infantaria, e uma lista de defeitos a evitar, a começar pela lentidão em terreno ruim.
+- **O Huben HBN-4L.** O tanque médio padrão da CCAF, também da Ceres [INVENÇÃO; ver TM-08], deu a experiência com o canhão médio, com o lança-chamas e com os foguetes de apoio à infantaria, e uma lista de defeitos a evitar, a começar pela lentidão em terreno ruim.
 - **Os veículos de engenharia das outras Casas.** O lança-pontes Hashi do Combine, o veículo de engenharia Sapper da Federação e o Bergepanzer lyrano [INVENÇÃO; ver BV-19, BV-15 e BV-16] eram o que a CCAF não tinha dinheiro para copiar um a um. A Ceres estudou os três, capturados ou comprados por intermediários, e desenhou módulos que fizessem o essencial do trabalho de cada um sobre o chassi do Sixiang.
 
 ### 2.4 Protótipos e a primeira versão (3004–3016)
@@ -89,7 +91,7 @@ O **SXG-5L**, de 3017, é o modelo atual e o desta ficha [INVENÇÃO]. Trouxe tr
 
 - **O anel de troca rápida**, com doze travas de engate, conectores elétricos e hidráulicos de acoplamento direto e guias de encaixe. Um módulo sai e outro entra em quatro horas no campo, com o guindaste do próprio módulo de recuperação de outro Sixiang.
 - **A suspensão hidropneumática ajustável**, que levanta o casco até 0,75 m do chão para atravessar pântano e pedra e o abaixa até 0,45 m para esconder o tanque atrás de uma elevação ou para atirar com mais estabilidade.
-- **O lançador de foguetes dividido em dois blocos de quatro tubos**, que podem levar ogivas diferentes e disparar separadamente.
+- **O lançador Xuanwu dividido em dois blocos de quatro tubos**, *Gui* e *She*, que podem levar ogivas diferentes e disparar separadamente.
 
 A Ceres fabrica o Sixiang em Capella [INVENÇÃO]. Até março de 3026 terão saído da linha cerca de 2.400 chassis, somando o SXG-4L e o SXG-5L, e perto de 1.800 continuam em serviço. A CCAF compra os módulos em proporção fixa: para cada dez chassis, dez módulos de combate, dois lança-pontes, dois de recuperação e três kits de desminagem. Como os módulos se trocam, uma companhia escolhe a configuração de cada veículo de acordo com a missão.
 
@@ -103,13 +105,13 @@ A Confederação começou a exportar o Sixiang depois da Concórdia de Kapteyn, 
 
 A CCAF ensina o Sixiang como "um tanque, quatro guardiões" [INVENÇÃO]. Cada papel tem a sua configuração e a sua tática.
 
-**Tanque principal (o Tigre).** Em unidades de segunda linha e em milícias, o Sixiang com o AC/5 de 75 mm é o tanque de batalha. Não enfrenta de frente um tanque pesado nem um 'Mech de assalto; luta em grupo, de posições abrigadas, usando a suspensão rebaixada para mostrar só a torre.
+**Tanque principal (o Tigre).** Em unidades de segunda linha e em milícias, o Sixiang com o Baihu de 75 mm, o canhão que leva o nome do Tigre Branco, é o tanque de batalha. Não enfrenta de frente um tanque pesado nem um 'Mech de assalto; luta em grupo, de posições abrigadas, usando a suspensão rebaixada para mostrar só a torre.
 
-**Apoio de fogo (a Tartaruga).** Ao lado de infantaria e de tanques mais pesados, o Sixiang dá o fogo que os outros não dão: os foguetes de fragmentação contra infantaria entrincheirada, os foguetes de demolição contra casamatas e prédios, as metralhadoras contra quem tenta chegar perto, o autocanhão contra veículos leves e helicópteros.
+**Apoio de fogo (a Tartaruga).** Ao lado de infantaria e de tanques mais pesados, o Sixiang dá o fogo que os outros não dão: os foguetes termobáricos do bloco *Gui* contra casamatas, prédios e trincheiras; os de fragmentação do bloco *She* contra a infantaria a descoberto; as metralhadoras *Heng* e *Ha* contra quem tenta chegar perto; o explosivo programável do Baihu contra a infantaria atrás de muro e contra helicópteros.
 
-**Tanque leve (o Pássaro).** Com o AC/5 de 50 mm, de perfil rápido, ou com um AC/2, o Sixiang faz reconhecimento em força, escolta de comboios e patrulha em terreno onde os tanques leves comuns, sobre rodas ou de lagartas estreitas, não andam. Não é rápido como um tanque leve; chega aonde ele não chega.
+**Tanque leve (o Pássaro).** Com o Zhuque de 50 mm, o canhão que leva o nome do Pássaro Vermelho, ou com um dos canhões antiaéreos, o Sixiang faz reconhecimento em força, escolta de comboios e patrulha em terreno onde os tanques leves comuns, sobre rodas ou de lagartas estreitas, não andam. Não é rápido como um tanque leve; chega aonde ele não chega.
 
-**Engenharia (o Dragão).** Sem a torre de combate, o Sixiang lança pontes, abre corredores em campos minados e reboca máquinas avariadas para fora da zona de combate ou para as oficinas.
+**Engenharia (o Dragão).** Sem a torre de combate, o Sixiang lança pontes, abre corredores em campos minados e reboca máquinas avariadas para fora da zona de combate ou para as oficinas. Com o kit de lâmina, de qualquer configuração, cava as posições de que a defesa capelã precisa.
 
 ### 3.2 Organização
 
@@ -117,7 +119,19 @@ A CCAF ensina o Sixiang como "um tanque, quatro guardiões" [INVENÇÃO]. Cada p
 - **Companhia:** três pelotões, mais um Sixiang de comando e um de recuperação permanente, que acompanha a companhia e faz as trocas de módulo no campo.
 - **Batalhão de engenharia:** usa os mesmos chassis com módulos de engenharia permanentes, e guarda módulos de combate de reserva para defender as próprias pontes.
 
-### 3.3 A conta econômica
+### 3.3 Manobras de doutrina [INVENÇÃO: escolha do narrador, a pedido do jogador]
+
+O modelo permite três das quatro manobras de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2. A quarta, disparar e sair, é de obus e de morteiro. A doutrina capelã é de defesa em profundidade e de posições preparadas, e a doutrina dos quatro papéis treina as tripulações de Sixiang da CCAF nas três: fazem sem rolar.
+
+| Manobra | O que o Sixiang tem para ela | No Sixiang |
+|---|---|---|
+| **Casco abaixo** | Torre; suspensão que inclina o casco para a frente, para o canhão ganhar depressão atrás de uma crista | Só a torre fica exposta: todo acerto vai para ela; +1 para ser acertado. Parado, com a suspensão rebaixada, soma mais +1 (seção 2.15 de `../Regras_de_Combate.md`): +2 |
+| **Vigilância** | Mira térmica estabilizada Yingyan | Parado e sem ter disparado, guarda o tiro e dispara contra o primeiro inimigo que se mostrar no movimento dele, antes que termine, sem o +1, por ser de doutrina |
+| **Supressão** | Arma de cadência: as ISM 12,7-RD *Heng* e *Ha* | As metralhadoras disparam no hexágono, sem rolar e sem dano; no turno seguinte, quem está nele leva +1 em todos os ataques; a infantaria, +2, e não avança. O canhão e os foguetes continuam livres para o atirador |
+
+As tripulações da Liga, do Combine e as mercenárias cuja ficha de unidade não traga a manobra rolam pela regra da seção 13.2: 8 ou mais em 2D6 para tripulação comum, 7 para veterana, 6 para elite.
+
+### 3.4 A conta econômica
 
 É aqui que o projeto se justifica [INVENÇÃO]. Uma companhia equipada com Sixiangs tem, com quatorze chassis, o que uma companhia da Federação tem com quatorze tanques mais dois lança-pontes, dois desminadores e dois veículos de recuperação: menos tripulações, um só tipo de peça, um só curso de mecânico, uma só cadeia de suprimento. O preço é que, quando o lança-pontes está montado, aquele veículo não é tanque; e quando quatro tanques precisam de ponte e de desminagem ao mesmo tempo, a companhia descobre que tem menos tanques do que imaginava.
 
@@ -135,8 +149,8 @@ A CCAF ensina o Sixiang como "um tanque, quatro guardiões" [INVENÇÃO]. Cada p
 | Altura livre do solo | 0,45 m (rebaixada), 0,60 m (normal), 0,75 m (elevada) | [JOGADOR; ESTIMATIVA] |
 | Unidades de rodagem | Quatro, idênticas, com 3,10 m de comprimento, esteira de 0,75 m de largura e cinco rodas cada | [ESTIMATIVA; imagem] |
 | Peso em ordem de combate, com o módulo de combate | 55,0 t | [ESTIMATIVA] |
-| Peso do chassi sem módulo | 39,1 t | [ESTIMATIVA] |
-| Peso do módulo de combate | 15,9 t | [ESTIMATIVA] |
+| Peso do chassi sem módulo | 37,9 t | [ESTIMATIVA] |
+| Peso do módulo de combate | 17,1 t | [ESTIMATIVA] |
 | Pressão sobre o solo | cerca de 0,6 kg/cm², uns dois terços da de um tanque comum de mesmo peso | [ESTIMATIVA] |
 
 A largura de 3,85 m é o preço das quatro lagartas. O Sixiang cabe nas baias de veículo das DropShips e nas estradas comuns, mas passa justo em pontes estreitas e em ruas de cidades antigas [INVENÇÃO].
@@ -154,7 +168,7 @@ O Sixiang é um casco central, em forma de caixa de bordas chanfradas, apoiado e
 3. **Popa:** o motor, a transmissão, os radiadores e os filtros, num grupo motor-transmissão que sai inteiro pela tampa traseira do teto.
 4. **Nos cantos:** as quatro unidades de rodagem, presas ao casco por pivôs e pela suspensão hidropneumática. Cada unidade recebe força do eixo de transmissão por um redutor próprio.
 
-O combustível fica em dois tanques blindados de 500 litros, embutidos nas laterais do casco entre as unidades de rodagem, longe da tripulação [INVENÇÃO].
+O combustível fica em dois tanques blindados de 650 litros, embutidos nas laterais do casco entre as unidades de rodagem, longe da tripulação [INVENÇÃO].
 
 ### 5.2 O anel modular
 
@@ -180,23 +194,27 @@ O anel do Sixiang é uma peça de engenharia mais importante que a própria torr
 
 Como no Aegis da Liga, a blindagem externa é feita de placas aparafusadas, chanfradas e intercambiáveis [imagem; INVENÇÃO]. As das quatro unidades de rodagem são iguais entre si, o que reduz o estoque de peças: uma placa que serve no Dragão serve no Tigre.
 
+Na regra, é a blindagem modular de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.1 [INVENÇÃO: escolha do narrador, a pedido do jogador]: grau de veículo, 16 pontos por tonelada, 6.000 C-bills por tonelada. Uma face inteira se troca no campo em 1 hora, com o guindaste do módulo de recuperação de outro Sixiang.
+
 ---
 
 ## 6. Proteção
 
 ### 6.1 A blindagem
 
-O Sixiang leva 208 pontos de blindagem padrão, um pouco abaixo do máximo do chassi de 55 toneladas, que é de 232 [ESTIMATIVA]. A diferença foi para os foguetes e as metralhadoras.
+O Sixiang leva 184 pontos de blindagem modular, abaixo do máximo do chassi de 55 toneladas, que é de 232 [ESTIMATIVA]. A diferença foi para as duas estações remotas, para o paiol isolado e para os foguetes [INVENÇÃO: escolha do narrador, a pedido do jogador].
 
 | Local | Pontos | O que isso significa no campo |
 |---|---|---|
-| Frente | 60 | Aguenta fogo prolongado de autocanhões leves e médios; dois acertos de AC/20 não a atravessam, três a abrem. |
-| Flanco esquerdo | 42 | Aguenta metralhadoras e autocanhões leves indefinidamente e alguns acertos de AC/10. |
-| Flanco direito | 42 | Igual ao esquerdo. |
-| Traseira | 26 | O ponto fraco, sobre o motor. |
-| Torre | 38 | Protege o canhão, a munição pronta e os dois tripulantes da torre. |
+| Frente | 53 | Aguenta fogo prolongado de canhões automáticos; dois acertos de Tank Gun pesada não a atravessam, três a abrem. |
+| Flanco esquerdo | 37 | Aguenta metralhadoras e canhões automáticos leves indefinidamente, e três acertos de Tank Gun média. |
+| Flanco direito | 37 | Igual ao esquerdo. |
+| Traseira | 23 | O ponto fraco, sobre o motor. |
+| Torre | 34 | Protege o canhão, o paiol e os dois tripulantes da torre. |
 
 Os módulos de engenharia têm a sua própria blindagem, mais leve que a da torre de combate: 20 pontos no lança-pontes e 26 no módulo de recuperação [ESTIMATIVA].
+
+O Sixiang não leva blindagem reativa: a explosiva fere a infantaria que trabalha colada a ele, e a não explosiva pesaria 1 t por face, que a Ceres preferiu deixar na blindagem comum [INVENÇÃO: escolha do narrador, a pedido do jogador].
 
 ### 6.2 As quatro lagartas como proteção
 
@@ -213,12 +231,12 @@ O casco alto afasta o fundo da explosão. Com a suspensão elevada, uma mina ant
 
 - **Tanques de combustível** nas laterais, longe da tripulação, com revestimento autosselante. Veículos de motor de combustão estão sujeitos ao acerto crítico no tanque de combustível [CÂNONE, fonte secundária; ver o registro do Aegis].
 - **Extinção automática** no compartimento do motor e no casco, com acionamento manual pelo motorista e pelo comandante.
-- **Munição do autocanhão** no cesto da torre, separada da proa por uma antepara; a dos foguetes, nos próprios tubos, fora do casco.
+- **Paiol isolado** no cesto da torre, com painéis de alívio no teto e uma antepara entre ele e a proa (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.5) [INVENÇÃO: escolha do narrador, a pedido do jogador]. Num crítico de munição, a explosão sai pelo teto: perde-se o paiol e a munição, o Baihu fica sem disparar até o reparo, e a tripulação vive. Os foguetes ficam nos próprios tubos, fora do casco; um bloco atingido perde os seus foguetes e não fere ninguém lá dentro.
 - **Sobrepressão e filtragem** contra fumaça e poeira; aquecimento e ventilação, sem ar-condicionado no modelo básico. As tripulações capelãs de mundos quentes compram ventiladores extras por conta própria.
 
 ### 6.5 O que a blindagem não resolve
 
-O Sixiang é largo, alto quando a suspensão está elevada e barulhento, com o ronco das quatro esteiras. É fácil de ver e de ouvir. Contra um tanque pesado ou um 'Mech que o pegue de flanco, os 42 pontos laterais duram pouco. A doutrina capelã responde com terreno: o Sixiang luta onde os outros não chegam, e evita lutar onde os outros são mais fortes.
+O Sixiang é largo, alto quando a suspensão está elevada e barulhento, com o ronco das quatro esteiras. É fácil de ver e de ouvir. Contra um tanque pesado ou um 'Mech que o pegue de flanco, os 37 pontos laterais duram pouco. A doutrina capelã responde com terreno: o Sixiang luta onde os outros não chegam, e evita lutar onde os outros são mais fortes.
 
 ---
 
@@ -243,27 +261,31 @@ O CMD-960 é um motor simples e pesado, sem o refinamento do motor do Aegis, e m
 
 O Sixiang usa diesel [JOGADOR]. O sistema de injeção aceita também, com perda de potência, combustíveis próximos do diesel; não aceita gasolina nem álcool [INVENÇÃO].
 
-| Combustível | Consumo em estrada | Potência | Observações |
+| Combustível | Autonomia em estrada | Potência | Observações |
 |---|---|---|---|
-| Diesel militar ou civil | 0,9 km/L | 100% | Padrão |
-| Querosene e combustível de aviação | 0,85 km/L | 95% | Pede aditivo lubrificante em uso prolongado |
-| Biodiesel | 0,8 km/L | 93% | Engrossa no frio |
+| Diesel militar ou civil | 450 km | 100% | Padrão |
+| Querosene e combustível de aviação | 425 km | 95% | Pede aditivo lubrificante em uso prolongado |
+| Biodiesel | 400 km | 93% | Engrossa no frio |
 | Gasolina, álcool | — | — | Não usar: danifica a bomba injetora |
 
-[ESTIMATIVA]
+[RETCON quanto ao diesel; ESTIMATIVA quanto aos outros]
 
 ### 7.3 Consumo e autonomia
 
-| Situação | Consumo | Autonomia com 1.000 litros |
-|---|---|---|
-| Estrada | 0,9 km/L | cerca de 900 km |
-| Percurso misto | 0,55 km/L | cerca de 550 km |
-| Pântano, areia fofa, neve funda | 0,35 km/L | cerca de 350 km |
-| Motor em marcha lenta | 8 L/h | cerca de 125 horas |
+O combustível segue a regra dos blindados a combustão (`../Combustivel_e_Propulsao_3026.md`, seção 10) [RETCON]:
 
-[ESTIMATIVA]
+| Item | Valor |
+|---|---|
+| Tanques | Dois, blindados, nas laterais: 1,1 t de diesel (2% da massa), uns 1.300 litros, dentro do peso do motor |
+| Estrada | 450 km |
+| Fora de estrada, terra firme | 225 km |
+| Pântano, areia fofa, neve funda | Cerca de 150 km: as quatro esteiras puxam mais [ESTIMATIVA] |
+| Parado, com o motor ligado | 1% do tanque por hora |
+| Dia de combate | Cerca de 60% do tanque |
+| Tambores externos | +20% de autonomia; um tambor atingido pega fogo |
+| Preço | Diesel a 300 C-bills por tonelada: 330 por tanque cheio |
 
-O Sixiang não tem unidade auxiliar de energia no modelo básico; para manter rádios e miras ligados com o motor parado, gasta as baterias, que duram cerca de seis horas [INVENÇÃO]. É uma economia de projeto de que as tripulações reclamam desde 3008.
+O Sixiang não tem unidade auxiliar de energia no modelo básico; para manter rádios e miras ligados com o motor parado, gasta as baterias, que duram cerca de seis horas, ou liga o motor e gasta o 1% por hora [INVENÇÃO]. É uma economia de projeto de que as tripulações reclamam desde 3008. Só o SXG-5L-C tem a unidade auxiliar (seção 17).
 
 ### 7.4 Transmissão
 
@@ -330,89 +352,135 @@ O Sixiang gira por diferença de velocidade entre as esteiras dos dois lados, co
 
 ## 8. Armamento
 
-### 8.1 O canhão padrão
+Desde 19/12/2026, as armas do Sixiang são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O jogador deixou ao narrador as escolhas e os nomes. Os engenheiros da Ceres batizaram cada arma com uma figura da tradição chinesa ligada aos Quatro Símbolos, como o próprio tanque [INVENÇÃO: escolha do narrador, a pedido do jogador].
+
+| Arma | Designação | O que a designação diz | Nome |
+|---|---|---|---|
+| Canhão principal | **TG 75-LA** | Tank Gun, 75 mm, classe leve, automático | *Baihu*, o Tigre Branco |
+| Lançador de foguetes | **TL 120-LD** | Thermobaric Launcher, 120 mm, classe leve, de ogiva dupla | *Xuanwu*, o Guerreiro Negro; os blocos, *Gui* e *She* |
+| Metralhadoras | **ISM 12,7-RD** | ISM Gun, 12,7 mm, remota, dupla | *Heng* e *Ha*, os generais da porta |
+| Canhão alternativo, tanque leve | **SG-50S** | Storm Gun, 50 mm, Standard | *Zhuque*, o Pássaro Vermelho |
+| Canhão alternativo, antiaéreo médio | **RG 40-A** | Rapid Gun, 40 mm, antiaéreo | *Hushi*, o Arco e Flecha |
+| Canhão alternativo, antiaéreo leve | **LG 30-A** | Light Gun, 30 mm, antiaéreo | *Tiangou*, o Cão Celeste |
+
+[JOGADOR quanto ao padrão de designação; INVENÇÃO quanto aos modelos, aos códigos e aos nomes, escolha do narrador a pedido do jogador]
+
+LG, de Light Gun, é código novo; os outros estão na ficha do Dreadnought, seção 17, e na do Centrella.
+
+### 8.1 O canhão principal: TG 75-LA *Baihu*
 
 | Item | Dado | Marca |
 |---|---|---|
-| Arma | Autocanhão de 75 mm Ceres *Leiting* | [INVENÇÃO] |
-| Classe e perfil | AC/5, perfil padrão (75 mm está na faixa de 65 a 79 mm) | [JOGADOR; RETCON] |
+| Arma | Ceres **TG 75-LA**, chamada de *Baihu* | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| O nome | O Tigre Branco, guardião do oeste, ligado ao metal e à guerra entre os Quatro Símbolos. É também o nome da unidade de rodagem traseira esquerda, e as tripulações brincam com isso: quando o Baihu dispara, "o Tigre falou" | [INVENÇÃO] |
+| Família e classe | Tank Gun leve, padrão. Os 75 mm ficam abaixo da faixa da classe, de 90 a 105 mm; o projétil de hipervelocidade e a munição telescópica entregam os números dela | [RETCON quanto à família; INVENÇÃO quanto ao desenho] |
+| Calibre | 75 mm, alma lisa, alta pressão | [JOGADOR quanto ao calibre] |
+| Carregamento | Automático, por duas fitas que saem do paiol isolado; o atirador escolhe a fita a cada disparo e troca de munição sem perder o turno | [INVENÇÃO] |
 | Montagem | Berço universal no módulo de combate, que aceita canhões de 30 a 90 mm | [JOGADOR; INVENÇÃO] |
 | Elevação | De −8° a +30° pela torre; de −14° a +36° com a inclinação da suspensão | [INVENÇÃO] |
-| Alimentação | Dupla, por duas fitas, escolhidas pelo atirador | [INVENÇÃO] |
-| Peso | 8 t | [CÂNONE] |
-| Dano por acerto | 5 | [CÂNONE] |
-| Alcance mínimo | 3 hexágonos (90 m) | [CÂNONE] |
-| Alcance curto, médio e longo | até 6, 12 e 18 hexágonos (180, 360 e 540 m) | [CÂNONE] |
-| Munição | 2 t, 40 disparos (20 por tonelada) | [CÂNONE quanto aos 20 por tonelada] |
-| Preço da arma | 125.000 C-bills | [CÂNONE] |
-| Preço da munição padrão | 4.500 C-bills por tonelada | [CÂNONE] |
+| Dano | 5; contra blindagem de grau de 'Mech, um quarto: 1 por acerto | [RETCON] |
+| Alcance | 1.000, 2.000 e 3.000 m (33, 67 e 100 hexágonos); faixas +0, +2 e +4 | [RETCON] |
+| Cadência | 1 disparo por turno. **Rajada curta:** uma vez a cada 3 turnos, dois disparos no mesmo turno contra o mesmo alvo, cada um com a sua rolagem, gastando 2 disparos | [INVENÇÃO: o traço A do modelo] |
+| Munição | 2 t, 40 disparos (20 por tonelada) | [RETCON quanto aos 20 por tonelada] |
+| Peso | 8 t | [RETCON] |
+| Preço | 65.000 C-bills | [ESTIMATIVA: 1,3 vez uma Tank Gun leve, pelo carregador automático] |
+| Munições | Alto explosivo, 2.700 C-bills por tonelada; munição perfurante, 4.050; carga oca, 3.240; explosivo programável, 5.400 | [RETCON] |
 
-Na narrativa do roleplay, cada disparo de regra do Leiting é uma rajada de três tiros de 75 mm [INVENÇÃO]; os 40 disparos são 120 cartuchos.
+A Ceres desenhou o Baihu para o Sixiang [INVENÇÃO]. A ideia era tirar de um calibre que coubesse na torre de um tanque médio o desempenho de um canhão de 105 mm: um projétil de flecha muito rápido, numa munição telescópica curta, e um carregador automático que dispara rajadas para acertar a blindagem duas vezes no mesmo lugar. Pesa o mesmo que um canhão leve de tanque comum e dispara mais depressa que ele. A rajada curta da regra é o que um carregador humano descansado faz a cada três turnos, sem o carregador e sem o cansaço (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.6).
+
+Na narrativa, cada disparo de regra é uma rajada de três tiros de 75 mm; os 40 disparos são 120 cartuchos [INVENÇÃO].
+
+**A configuração da CCAF** [INVENÇÃO]: fita A com munição perfurante, contra blindados; fita B com alto explosivo. Nas companhias que apoiam infantaria, a fita B leva explosivo programável, que ignora a cobertura de trincheira, janela e muro e dá −1 contra helicópteros, VTOLs e drones (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 7.1). A carga oca fica para as casamatas.
+
+**Contra 'Mechs**, o Baihu é uma arma padrão: um quarto do dano, 1 por acerto, e não existe munição anti-'Mech para ele. É por isso que a CCAF manda o Sixiang contra blindados, infantaria e posições, e deixa os 'Mechs para os pelotões anti-'Mech e para a artilharia.
 
 ### 8.2 Os canhões alternativos
 
-O berço universal do módulo de combate aceita outros canhões da Ceres com o mesmo encaixe [JOGADOR; INVENÇÃO]. A troca leva cerca de dez horas numa oficina com guindaste e não exige mudar o módulo.
+O berço universal do módulo de combate aceita outros canhões da Ceres com o mesmo encaixe [JOGADOR; INVENÇÃO]. A troca leva cerca de dez horas numa oficina com guindaste e não exige mudar o módulo. O canhão, a munição e a torre pesam juntos 11,5 t nas quatro configurações: o que o canhão poupa vira munição [INVENÇÃO: escolha do narrador, a pedido do jogador].
 
-| Configuração | Canhão | Classe e perfil | Dano | Alcance (hex) | Alcance (m) | Munição | Uso |
-|---|---|---|---|---|---|---|---|
-| Padrão | Leiting de 75 mm | AC/5, padrão | 5 | 6 / 12 / 18 | 180 / 360 / 540 | 2 t, 40 disparos | Tanque principal e apoio |
-| Rápida | Leiting-K de 50 mm | AC/5, rápido | 4 | 7 / 14 / 21 | 210 / 420 / 630 | 2 t, 48 disparos | Tanque leve, caça de veículos ligeiros a distância |
-| Antiaérea pesada | Fengjian de 40 mm | AC/2, pesado | 3 | 6 / 12 / 18 | 180 / 360 / 540 | 4 t, 144 disparos | Defesa contra helicópteros e VTOLs, com flak |
-| Antiaérea leve | Fengjian-Q de 30 mm | AC/2, padrão | 2 | 8 / 16 / 24 | 240 / 480 / 720 | 4 t, 180 disparos | Escolta de comboios, defesa aérea de longo alcance |
+| Configuração | Canhão | Classe | Dano | Alcance (m) | Alcance (hex) | Peso | Munição | Torre | Uso |
+|---|---|---|---|---|---|---|---|---|---|
+| SXG-5L | *Baihu* TG 75-LA, 75 mm | Tank Gun leve | 5 | 1.000 / 2.000 / 3.000 | 33 / 67 / 100 | 8 t | 2 t, 40 disparos | 1,5 t | Tanque principal e apoio |
+| SXG-5L-Z | *Zhuque* SG-50S, 50 mm | Storm Gun | Tiro a tiro 5, com −1; rajada de 3 projéteis de 3 | 1.200 / 2.500 / 4.000 | 40 / 83 / 133 | 8 t | 2 t, 40 disparos | 1,5 t | Tanque leve: reconhecimento em força, escolta, caça a veículos ligeiros a distância |
+| SXG-5L-K1 | *Hushi* RG 40-A, 40 mm | Rapid Gun, com radar de tiro | Tiro a tiro 3, com −1; rajada de 4 projéteis de 2 | 1.000 / 2.000 / 3.500 | 33 / 67 / 117 | 7,5 t | 3 t, 90 disparos | 1,0 t | Defesa contra helicópteros, VTOLs e drones |
+| SXG-5L-K2 | *Tiangou* LG 30-A, 30 mm | Light Gun, com radar de tiro | Tiro a tiro 2, com −1; rajada de 5 projéteis de 1 | 700 / 1.500 / 2.500 | 23 / 50 / 83 | 6,5 t | 4 t, 180 disparos | 1,0 t | Escolta de comboios, antiaérea barata |
 
-[Perfis: RETCON, `Regras_de_Combate.md`, seção 2.5. Os AC/2 pesam 6 t; as 2 t liberadas viram munição. ESTIMATIVA quanto à munição das configurações alternativas.]
+[RETCON quanto às famílias; INVENÇÃO quanto aos modelos, escolha do narrador a pedido do jogador]
+
+- **O A dos antiaéreos:** radar de tiro leve no berço e elevação até +80°. Contra alvos em voo, −1 para acertar, como o radar de tiro da Flak Gun (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 5.1); +0,5 t e +50% no preço da classe [INVENÇÃO]. Ligado, o radar denuncia o veículo a goniômetros e a mísseis antirradiação a até 20 km, como o radar de vigilância da seção 2.15 de `../Regras_de_Combate.md`.
+- **Munições:** o Zhuque dispara alto explosivo, munição perfurante, traçante e explosivo programável. O Hushi e o Tiangou, alto explosivo, traçante e explosivo programável, que dá mais −1 contra alvos em voo e −2 contra drones (seções 5.1 e 5.4).
+- **Contra caças aeroespaciais e naves:** um quarto, como toda arma padrão.
+- **Preços** [ESTIMATIVA]: Zhuque, 50.000 C-bills; Hushi, 60.000; Tiangou, 45.000.
+
+**Os nomes** [INVENÇÃO]. O *Zhuque* é o Pássaro Vermelho do sul, e serve ao papel do Pássaro. O *Hushi* é o Arco e Flecha, a constelação que, no céu chinês, mira o Lobo Celeste: o canhão que atira para cima. O *Tiangou* é o Cão Celeste, que nas lendas devora o sol e a lua nos eclipses: o canhão que come o que voa.
 
 Cada calibre usa a sua munição [RETCON]. Uma companhia que mistura Sixiangs de 75 mm e de 50 mm precisa levar dois tipos de cartucho, e essa é a razão pela qual a CCAF padroniza o calibre por companhia.
 
-### 8.3 Munição disponível em 3026
-
-Os três tipos de munição de autocanhão existentes em 3026 servem a todos os canhões do Sixiang [CÂNONE]: padrão (HEAP), flak e traçante. Flak e traçante custam 1.500 C-bills por tonelada no AC/2; no AC/5, o preço não foi conferido [NÃO VERIFICADO]. A configuração mais comum do Leiting de 75 mm é a fita A com HEAP e a fita B com flak. Munição perfurante dedicada, flechettes e precisão não existem ainda [CÂNONE].
-
-### 8.4 O lançador de foguetes de oito tubos
+### 8.3 O lançador de foguetes: TL 120-LD *Xuanwu*
 
 | Item | Dado | Marca |
 |---|---|---|
-| Arma | Lançador Ceres *Fengbao* de oito tubos, foguetes de 120 mm | [JOGADOR; INVENÇÃO] |
-| Posição | Caixa blindada na traseira esquerda da torre [imagem] | [imagem] |
-| Organização | Dois blocos de quatro tubos, que disparam separados ou juntos | [INVENÇÃO] |
-| Ogivas | Fragmentação, contra infantaria; alto explosivo de demolição, contra estruturas e fortificações | [JOGADOR; INVENÇÃO] |
-| Nas regras | Cada bloco de quatro foguetes pesados conta como um lançador de foguetes 10: salva única, 1 de dano por foguete de regra, alcances de 5, 11 e 18 hexágonos (150, 330 e 540 m), 0,5 t, 15.000 C-bills | [RETCON; números CÂNONE] |
-| Recarga | Fora de combate, por dois homens, em cerca de 30 minutos por bloco; a recarga de um bloco pesa 0,25 t e custa 3.000 C-bills | [RETCON; INVENÇÃO] |
+| Arma | Ceres **TL 120-LD**, chamado de *Xuanwu* | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| O nome | O Guerreiro Negro, guardião do norte, desenhado como uma tartaruga enlaçada por uma serpente. Os dois blocos são *Gui*, a tartaruga, e *She*, a serpente | [INVENÇÃO] |
+| Família e classe | Thermobaric Launcher leve, padrão: dois lançadores de quatro tubos, com ogiva dupla | [RETCON quanto à família; INVENÇÃO quanto à ogiva dupla] |
+| Posição | Caixa blindada na traseira esquerda da torre, com os dois blocos lado a lado [imagem] | [imagem] |
+| Foguetes | Oito, de 120 mm, quatro por bloco, carregados nos tubos | [JOGADOR quanto aos oito tubos] |
+| Cadência | Cada bloco dispara um foguete por turno. Os dois blocos podem disparar no mesmo turno, contra o mesmo alvo ou contra alvos diferentes (o segundo com o +1 de alvo secundário) | [INVENÇÃO] |
+| Alcance | 200, 600 e 1.000 m (7, 20 e 33 hexágonos) | [RETCON] |
+| Para acertar | Não guiado: +1 | [RETCON] |
+| Contra grau de 'Mech | Um quarto | [RETCON] |
+| Peso | 0,5 t cada bloco; 1 t os dois | [RETCON] |
+| Recarga | Fora de combate, por dois homens, em 30 minutos por bloco; quatro foguetes pesam 0,25 t; não há recarga a bordo | [RETCON quanto ao peso; INVENÇÃO quanto ao resto] |
+| Preço | 15.000 C-bills cada bloco; foguete termobárico, 1.000; de fragmentação, 800 | [RETCON; ESTIMATIVA quanto à fragmentação] |
 
-A configuração normal é um bloco com ogivas de fragmentação e outro com ogivas de demolição. O atirador escolhe qual disparar; contra uma casamata defendida por infantaria, dispara os dois, um depois do outro. Depois disso, o lançador está vazio até a próxima recarga, e o Sixiang não leva recargas a bordo: elas vêm no caminhão de munição do pelotão [INVENÇÃO].
+**As duas ogivas** [INVENÇÃO: o traço D do modelo]:
 
-A equivalência entre os quatro foguetes pesados da narrativa e os dez foguetes da regra é uma convenção desta ficha [INVENÇÃO]: o dano total de uma salva é o mesmo de um lançador de foguetes 10.
+| Bloco | Ogiva | Contra infantaria | Contra blindados | Contra estruturas | Cobertura |
+|---|---|---|---|---|---|
+| *Gui*, a tartaruga | Termobárica | 4D6 no hexágono | 6 | 12 | Ignora a cobertura de prédio fechado, casamata e caverna |
+| *She*, a serpente | Fragmentação | 4D6 no hexágono e 2D6 em cada hexágono vizinho, só contra infantaria a descoberto | 4 | 6 | Não ignora: contra infantaria abrigada, metade |
 
-### 8.5 As metralhadoras
+Qualquer bloco aceita qualquer das duas ogivas; a configuração da CCAF põe a termobárica no *Gui* e a de fragmentação no *She*, e as tripulações chamam o bloco pela ogiva que costuma levar [INVENÇÃO]. Contra uma casamata defendida por infantaria, o *Gui* abre a casamata e o *She* pega quem sai correndo. Depois dos oito foguetes, o lançador está vazio até a próxima recarga, que vem no caminhão de munição do pelotão.
+
+### 8.4 As metralhadoras: ISM 12,7-RD *Heng* e *Ha*
 
 | Item | Dado | Marca |
 |---|---|---|
-| Armas | Duas metralhadoras de 12,7 mm em estações remotas sobre o teto da torre | [JOGADOR; INVENÇÃO quanto ao calibre] |
-| Operação | Pelo operador de sistemas, de dentro do casco; o comandante pode assumir uma delas | [INVENÇÃO] |
-| Estações | Giro de 360°, elevação até +70°, câmera diurna e de baixa luz em cada uma | [INVENÇÃO; imagem] |
-| Dano | 2 | [CÂNONE] |
-| Alcance | 1, 2 e 3 hexágonos (30, 60 e 90 m) | [CÂNONE] |
-| Peso | 0,5 t cada | [CÂNONE] |
-| Munição | 0,5 t, 100 disparos de regra, para as duas | [CÂNONE quanto aos 200 por tonelada] |
-| Preço | 5.000 C-bills cada; munição a 1.000 C-bills por tonelada | [CÂNONE] |
+| Armas | Duas Ceres **ISM 12,7-RD**, em estações remotas sobre o teto da torre: *Heng*, à esquerda, e *Ha*, à direita | [JOGADOR quanto às duas metralhadoras na torre; INVENÇÃO quanto ao resto, escolha do narrador a pedido do jogador] |
+| O nome | Heng e Ha são os dois generais da porta das lendas chinesas, pintados nos portões dos templos: um solta um raio pelo nariz, o outro um sopro pela boca. Guardam o tanque contra quem chega perto | [INVENÇÃO] |
+| O que diz o D | Dupla: as duas estações são um só sistema, comandado de um console pelo operador de sistemas | [INVENÇÃO] |
+| Família e classe | ISM Gun 12,7, média | [RETCON] |
+| Dano | 2; contra infantaria a descoberto, 2D6 | [RETCON] |
+| Alcance | 500, 1.000 e 1.800 m (17, 33 e 60 hexágonos) | [RETCON] |
+| Estações | Giro de 360°, elevação até +70°; cada uma com a mira térmica estabilizada da estação remota; o atirador da estação fica sob blindagem, e as armas de infantaria não o atingem | [RETCON; imagem] |
+| Operação | O operador de sistemas, de dentro do casco, dispara as duas, juntas ou contra alvos diferentes (a segunda com o +1 de alvo secundário); o comandante pode assumir uma delas | [INVENÇÃO] |
+| Peso | 0,5 t cada, mais 0,25 t de cada estação: 1,5 t as duas | [RETCON] |
+| Munição | 0,5 t, 100 rajadas, 50 para cada; comum e traçante | [ESTIMATIVA] |
+| Preço | 2.000 C-bills cada; 25.000 cada estação; munição a 600 por tonelada, a traçante a 900 | [RETCON] |
 
-As estações remotas são o que faz do Sixiang um tanque bom para trabalhar com infantaria: o operador vigia os flancos e a retaguarda com duas armas independentes da torre, sem ninguém exposto na escotilha.
+As estações remotas são o que faz do Sixiang um tanque bom para trabalhar com infantaria: o operador vigia os flancos e a retaguarda com duas armas independentes da torre, sem ninguém exposto na escotilha. Com o operador nas metralhadoras, o canhão e os foguetes ficam com o atirador, e o Sixiang ataca com três armas no mesmo turno sem tirar o comandante da função dele. A traçante, à noite, marca para o pelotão o alvo que *Heng* e *Ha* atacaram: os aliados com visada do rastro levam −1 contra ele.
 
-### 8.6 Os lançadores de granadas de fumaça
+### 8.5 Os lançadores de granadas de fumaça
 
-Dois lançadores de quatro tubos, um de cada lado da frente da torre [JOGADOR; imagem]. Disparados pelo comandante, cobrem o arco da frente com uma cortina de fumaça que turva também a visão térmica por cerca de um minuto [INVENÇÃO]. Não são armas e não têm regra de dano. O motor não tem gerador de fumaça.
+Dois lançadores de quatro tubos, um de cada lado da frente da torre [JOGADOR; imagem]. Na regra, são os lançadores de fumaça da seção 2.15 de `../Regras_de_Combate.md` [RETCON]:
+- duas cortinas por carga, uma por turno, à frente ou num flanco;
+- os dois hexágonos daquele lado ficam com fumaça por 3 turnos: +2 para acertar através dela, também com mira térmica comum;
+- disparados pelo comandante, ou como reação ao receptor de alerta de laser (seção 10), antes do disparo inimigo;
+- recarga de 2 minutos, fora de combate; 8.000 C-bills, e 400 por cortina.
 
-### 8.7 Contra o quê
+A mira Yingyan vê através da fumaça dos próprios lançadores. O motor não tem gerador de fumaça.
+
+### 8.6 Contra o quê
 
 | Alvo | Com o que o Sixiang responde |
 |---|---|
-| Infantaria a céu aberto | Metralhadoras de perto; foguetes de fragmentação; HEAP do 75 mm |
-| Infantaria entrincheirada | Foguetes de fragmentação; flak explodindo por cima |
-| Casamatas e prédios | Foguetes de demolição; HEAP na seteira |
-| Veículos leves e médios | O 75 mm |
-| Tanques pesados | O 75 mm, pelo flanco e pela traseira, em grupo; os foguetes, de perto |
-| Helicópteros e VTOLs | Flak do 75 mm; na configuração de 40 ou 30 mm, é uma arma antiaérea séria |
-| BattleMechs | Um pelotão de Sixiangs desgasta um 'Mech médio; contra 'Mechs pesados, recua para terreno onde eles não o seguem |
+| Infantaria a céu aberto | *Heng* e *Ha*, de perto e de longe; o *She*, de fragmentação; alto explosivo do Baihu |
+| Infantaria entrincheirada ou atrás de muro | Explosivo programável do Baihu, que ignora a cobertura; o *Gui*, termobárico |
+| Casamatas e prédios | O *Gui*, que ignora a cobertura; carga oca do Baihu |
+| Veículos leves e médios | O Baihu, com munição perfurante |
+| Tanques pesados | O Baihu, pelo flanco e pela traseira, em grupo, com a rajada curta; o *Gui*, de perto |
+| Helicópteros e VTOLs | Explosivo programável do Baihu, com −1; nas configurações K1 e K2, uma arma antiaérea séria |
+| BattleMechs | Pouco: o Baihu faz 1 por acerto, os foguetes um quarto. Um pelotão de Sixiangs desgasta devagar um 'Mech leve; contra os outros, chama o pelotão anti-'Mech e a artilharia e recua para terreno onde o 'Mech não o segue |
 
 ---
 
@@ -431,6 +499,7 @@ O Sixiang tem a eletrônica de um tanque capelão: suficiente, robusta e mais si
 | Computador balístico | Distância, tipo de munição, inclinação do casco, temperatura da munição; o vento é inserido à mão |
 | Estabilização | Em dois eixos; precisão útil em movimento até 25 km/h em terreno irregular |
 | Reserva | Luneta óptica de cinco vezes, sem energia |
+| Na regra | Mira térmica estabilizada (`../Regras_de_Combate.md`, seção 2.15): anula o +2 de escuridão e o +1 de névoa, vê através da fumaça dos próprios lançadores e tira 1 do modificador de movimento de quem dispara. Com o veículo frio, o canal térmico leva 12 minutos (72 turnos) para ficar pronto: até lá, vale só o estabilizador. 30.000 C-bills [RETCON; INVENÇÃO quanto ao tempo] |
 
 O computador balístico faz parte do sistema de tiro, como em qualquer tanque da Esfera Interna. Não é o computador de mira das regras, que só existe na Esfera Interna a partir de 3062 [CÂNONE].
 
@@ -438,15 +507,19 @@ O computador balístico faz parte do sistema de tiro, como em qualquer tanque da
 
 Periscópio panorâmico de giro independente, com canal diurno de 2 e de 6 vezes e intensificador de luz, sem canal térmico [INVENÇÃO]. Um botão de designação gira a torre para a linha de visada do comandante, e um punho de comando prioritário permite ao comandante disparar o canhão se o atirador estiver fora de combate.
 
+Na regra, é o caçador-matador (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) [INVENÇÃO: escolha do narrador, a pedido do jogador]: o Sixiang não leva o +1 de alvo secundário e tem −1 contra o alvo que o comandante marcou no turno anterior. Sem canal térmico no periscópio, o comandante só marca alvos no escuro a até 500 m (17 hexágonos), com o intensificador de luz, e não marca através de fumaça. 45.000 C-bills.
+
 ### 9.3 Câmeras
 
-- **Duas câmeras nas estações de metralhadora**, diurnas e de baixa luz, que o operador usa para vigiar e atirar [imagem; INVENÇÃO].
+- **As miras das estações de metralhadora**, térmicas e estabilizadas, que o operador usa para vigiar e atirar [imagem; RETCON quanto à regra da estação remota].
 - **Quatro câmeras de manobra**, uma em cada unidade de rodagem, apontadas para a esteira e para o chão à frente dela. Em pedra e em floresta, o motorista vê onde cada lagarta vai pisar; em pântano, vê se alguma está afundando antes que o tanque atole [INVENÇÃO].
 - **Câmera térmica do motorista**, para dirigir à noite com as escotilhas fechadas.
 
 ### 9.4 Indicadores de terreno
 
 No painel do motorista, quatro indicadores de patinagem mostram quanto cada esteira está escorregando em relação às outras [INVENÇÃO]. É o primeiro aviso de atoleiro: quando a esteira do Pássaro começa a patinar mais que as outras, o motorista eleva a suspensão daquele canto ou muda a trajetória antes que o tanque assente.
+
+Na regra, as câmeras de manobra e os indicadores fazem parte das quatro lagartas e da suspensão ajustável (`../Regras_de_Combate.md`, seção 2.15) [RETCON]: a primeira perda de unidade de rodagem tira 1 PM em vez de imobilizar, e a segunda imobiliza; com a suspensão elevada, o Sixiang ignora o custo extra de um terreno acidentado por turno; rebaixada, com o tanque parado, +1 para ser acertado.
 
 ---
 
@@ -461,6 +534,11 @@ No painel do motorista, quatro indicadores de patinagem mostram quanto cada este
 | Telefone externo | Caixa blindada na traseira, para a infantaria falar com o comandante |
 | Navegação | Bússola giroscópica e odômetro; sem navegação inercial no modelo básico |
 | Receptor de alerta de laser | Quatro sensores na torre, com indicação de quadrante no painel do comandante |
+
+**Na regra** [RETCON; INVENÇÃO: escolha do narrador, a pedido do jogador]:
+- O receptor de alerta de laser é o da seção 2.15 de `../Regras_de_Combate.md` (15.000 C-bills): a tripulação sabe o quadrante e solta a fumaça como reação, uma vez por turno, antes do disparo inimigo, que leva +2.
+- O telefone externo é o telefone de infantaria da mesma tabela (1.000 C-bills): o soldado ao telefone indica alvos, e o Sixiang ignora o +2 de alvo não localizado contra quem ele apontar.
+- A rede de batalha (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) não vem no modelo básico. Custa 20.000 C-bills por veículo e não pesa. Os Sixiangs das companhias de linha da CCAF a têm desde 3018, com o posto de comando no SXG-5L-C; os das milícias e os de exportação, não.
 
 O Sixiang não tem contramedida eletrônica nem sonda ativa; a Guardian ECM só volta à Esfera Interna em 3045 [CÂNONE].
 
@@ -485,8 +563,8 @@ O Sixiang não tem contramedida eletrônica nem sonda ativa; a Guardian ECM só 
 O quarto tripulante é o que mais muda de função conforme o módulo montado [INVENÇÃO].
 
 **Com o módulo de combate:**
-- dois monitores, um por estação de metralhadora, e um punho de controle com gatilho para cada estação;
-- seletor de bloco e de ogiva do lançador de foguetes, com chave de armar sob capa (o disparo é do atirador);
+- o console duplo de *Heng* e *Ha*: dois monitores, um por estação, e um punho de controle com gatilho para cada uma;
+- seletor de bloco do Xuanwu (*Gui* e *She*), com o registro da ogiva carregada em cada um e chave de armar sob capa (o disparo é do atirador);
 - painel de rádio da rede da infantaria;
 - painel de estado do anel modular;
 - periscópio próprio e escotilha.
@@ -498,7 +576,7 @@ O quarto tripulante é o que mais muda de função conforme o módulo montado [I
 ### 11.3 O atirador (módulo de combate, à esquerda)
 
 - **Mira Yingyan**, com ocular e monitor.
-- **Punhos de controle**: pontaria, gatilho do canhão, telêmetro, seletor de fita, seletor de cadência (tiro a tiro ou rajada) e **botão de disparo dos foguetes**, com seletor de bloco.
+- **Punhos de controle**: pontaria, gatilho do canhão, telêmetro, seletor de fita, seletor de cadência (tiro a tiro ou rajada curta) e **botão de disparo dos foguetes**, com seletor de bloco.
 - **Painel do computador balístico**: tipo de munição, temperatura, inclinação, vento manual, liga e desliga da estabilização.
 - **Contadores** de munição das duas fitas e de foguetes restantes por bloco.
 - **Manivelas manuais** de giro e de elevação.
@@ -534,7 +612,7 @@ Tempo: quatro horas no campo, duas numa oficina com guindaste de ponte. Sem um S
 
 ### 12.2 Módulo de combate (SXG-5L)
 
-A torre descrita nas seções 8 e 9: canhão de 75 mm, lançador de foguetes de oito tubos, duas metralhadoras remotas, lançadores de fumaça, miras, munição pronta e os assentos do atirador e do comandante. Pesa 15,9 toneladas [ESTIMATIVA].
+A torre descrita nas seções 8 e 9: o Baihu, o Xuanwu, *Heng* e *Ha*, os lançadores de fumaça, as miras, o paiol isolado e os assentos do atirador e do comandante. Pesa 17,1 toneladas, com os 34 pontos de blindagem da torre [ESTIMATIVA].
 
 ### 12.3 Módulo lança-pontes (SXG-5L-Q)
 
@@ -554,6 +632,8 @@ A torre descrita nas seções 8 e 9: canhão de 75 mm, lançador de foguetes de 
 
 O Sixiang lança a ponte, passa por ela se precisar, e a recolhe pelo outro lado para usá-la de novo no próximo obstáculo. Em combate, a ponte lançada fica para a coluna passar, e o lança-pontes recua para trás dos tanques.
 
+**Na regra** (`../Regras_de_Combate.md`, seção 2.15; `../Armas_de_Veiculos_e_Aeronaves.md`, seção 12.3) [RETCON]: lança em 24 turnos e recolhe em 48; o vão vira estrada para veículos e 'Mechs de até 70 t. Os 'Mechs de assalto e os tanques acima de 70 t pedem o lança-pontes pesado, que o Sixiang não leva.
+
 ### 12.4 Módulo de recuperação e reboque (SXG-5L-T)
 
 *Tuo* é reboque em chinês.
@@ -568,9 +648,11 @@ O Sixiang lança a ponte, passa por ela se precisar, e a recolhe pelo outro lado
 | Oficina | Gerador de solda, compressor, ferramentas pesadas e um conjunto de sapatas de reserva |
 | Peso do módulo | 14,0 t |
 | Tripulação | Motorista, operador (guindaste e guincho), comandante e um mecânico no lugar do atirador |
-| Armamento | Uma das metralhadoras remotas, transferida do módulo de combate |
+| Armamento | A estação *Heng*, transferida do módulo de combate, com 25 rajadas |
 
 O Sixiang de recuperação reboca tanques mais pesados que ele para fora da zona de combate ou para os pátios de oficina [JOGADOR]. Com a pá cravada e as polias, arranca do atoleiro um tanque pesado; com a barra rígida, leva um tanque de 80 toneladas avariado por uma estrada; com o trenó, arrasta um 'Mech médio caído. Um 'Mech pesado ou de assalto exige dois Sixiangs de recuperação ou um veículo de recuperação pesado de verdade.
+
+**Na regra** (`../Regras_de_Combate.md`, seção 2.15) [RETCON]: troca motor, módulo ou unidade de rodagem no campo em 4 horas; tira um veículo ou 'Mech de atoleiro ou barranco em 10 minutos; reboca até 90 t a 20 km/h; o trenó leva um 'Mech caído de até 60 t. Para 'Mechs mais pesados, há o veículo de recuperação de 'Mech (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 12.5), que o Sixiang não substitui.
 
 ### 12.5 Kit de desminagem frontal
 
@@ -580,7 +662,7 @@ O Sixiang de recuperação reboca tanques mais pesados que ele para fora da zona
 | Compatibilidade | Monta-se na frente do casco com qualquer módulo, inclusive o de combate |
 | Faixas limpas | Duas faixas, sob as lagartas do próprio tanque, que os veículos de trás seguem |
 | Velocidade de trabalho | 8 a 12 km/h |
-| Vida útil | De 15 a 30 minas, conforme o tipo, antes de os rolos ficarem inutilizados |
+| Vida útil | De 15 a 30 minas antes de os rolos ficarem inutilizados: 12 + 3D6, rolado quando o kit sai novo ou reformado e anotado na ficha |
 | Reforma | Os discos dos rolos se trocam em campo; cada banco tem oito discos |
 | Peso | 5,0 t |
 | Efeito na mobilidade | A velocidade máxima cai para 55 km/h e o tanque perde parte da capacidade de cruzar valas |
@@ -588,15 +670,42 @@ O Sixiang de recuperação reboca tanques mais pesados que ele para fora da zona
 
 Os rolos detonam as minas à frente do tanque, longe das lagartas, e os braços hidráulicos absorvem o choque [JOGADOR]. Minas antipessoais desgastam pouco os rolos; minas antitanque pesadas destroem discos inteiros, e são elas que definem se o kit aguenta quinze ou trinta detonações.
 
-### 12.6 Tabela de configurações
+**Na regra** [RETCON; INVENÇÃO quanto ao desgaste]:
+- O kit detona as minas do hexágono à frente antes de entrar, e o Sixiang não rola contra elas (`../Regras_de_Combate.md`, seção 2.15).
+- Cada hexágono minado atravessado gasta da vida útil tantas minas quanto a densidade do campo, de 1 a 3 (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 12.1). Um campo só antipessoal gasta a metade, arredondada para cima; minas antitanque de influência, o dobro.
+- Com a vida útil no fim, o kit para de proteger: o Sixiang rola contra as minas do hexágono seguinte, como qualquer veículo.
+- Velocidade máxima de 55 km/h; nas regras de movimento, 1 PM a menos.
+- 40.000 C-bills; o jogo de oito discos de reposição, 6.000.
+
+### 12.6 Kit de lâmina frontal [INVENÇÃO: escolha do narrador, a pedido do jogador]
+
+A doutrina capelã de defesa em profundidade vive de posições preparadas (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2). Desde 3020, a Ceres vende uma lâmina para os mesmos engates do kit de desminagem.
+
+| Item | Dado |
+|---|---|
+| Composição | Lâmina de aço de 3,6 m em dois braços hidráulicos, presa aos engates do kit de desminagem |
+| Compatibilidade | Qualquer módulo; não se monta junto com o kit de desminagem |
+| Na regra | A lâmina de engenharia da seção 2.15 de `../Regras_de_Combate.md`: parado, limpa um hexágono de escombros, barricadas ou carros em 1 turno; derruba um muro ou um prédio leve em 2 turnos; cava uma posição de casco abaixo em 10 minutos, onde o veículo leva +1 para ser acertado e os acertos de movimento não contam |
+| Peso | 1,5 t, somada ao peso do veículo, como o kit de desminagem |
+| Efeito na mobilidade | Nenhum em estrada; a lâmina erguida tira 0,15 m da altura livre na frente |
+| Instalação | Uma hora, com o guindaste do módulo de recuperação |
+| Preço | 25.000 C-bills |
+
+Com a lâmina, um pelotão de Sixiangs cava as próprias posições numa tarde, e o casco abaixo de doutrina (seção 3.3) passa a ter onde acontecer.
+
+### 12.7 Tabela de configurações
 
 | Designação | Configuração | Peso total | Tripulação | Velocidade em estrada |
 |---|---|---|---|---|
-| SXG-5L | Combate, canhão de 75 mm | 55,0 t | 4 | 72 km/h |
-| SXG-5L | Combate, canhão de 50 mm ou AC/2 | 55,0 t | 4 | 72 km/h |
-| SXG-5L-Q | Lança-pontes | 53,6 t | 3 | 72 km/h |
-| SXG-5L-T | Recuperação e reboque | 53,1 t | 4 | 72 km/h; 20 km/h rebocando |
+| SXG-5L | Combate, Baihu de 75 mm | 55,0 t | 4 | 72 km/h |
+| SXG-5L-Z | Combate, Zhuque de 50 mm | 55,0 t | 4 | 72 km/h |
+| SXG-5L-K1 e K2 | Combate, antiaéreo: Hushi de 40 mm ou Tiangou de 30 mm | 55,0 t | 4 | 72 km/h |
+| SXG-5L-H | Combate, caçador de blindados, com o míssil HJ-9 | 55,0 t | 4 | 72 km/h |
+| SXG-5L-C | Comando | 55,0 t | 4 | 72 km/h |
+| SXG-5L-Q | Lança-pontes | 52,4 t | 3 | 72 km/h |
+| SXG-5L-T | Recuperação e reboque | 51,9 t | 4 | 72 km/h; 20 km/h rebocando |
 | qualquer um, com o kit de desminagem | Desminagem | mais 5,0 t | igual | 55 km/h |
+| qualquer um, com o kit de lâmina | Obras de campo | mais 1,5 t | igual | 72 km/h |
 
 [ESTIMATIVA]
 
@@ -660,7 +769,9 @@ O Sixiang precisa de manutenção rigorosa [JOGADOR]. São quatro unidades de ro
 | Peças do motor CMD-960 | Comum | Incomum | Incomum: encontráveis nas instalações da Ceres Metals espalhadas pela Esfera Interna |
 | Esteiras, sapatas, rodas | Comum | Incomum | Incomum |
 | Cilindros e acumuladores da suspensão | Comum | Incomum | Raro |
-| Canhão Leiting e mira Yingyan | Comum | Incomum | Raro |
+| Canhão Baihu e mira Yingyan | Comum | Incomum | Raro |
+| Foguetes do Xuanwu | Comum | Incomum | Raro: qualquer foguete termobárico leve de 120 mm serve, com adaptador |
+| Estações remotas de *Heng* e *Ha* | Comum | Incomum | Incomum: a ISM Gun 12,7 é a metralhadora mais comum da Esfera |
 | Unidades de rodagem completas | Comum | Raro | Raro |
 | Módulos de engenharia | Comum, por encomenda | Raro | Raro |
 
@@ -674,18 +785,23 @@ O Sixiang precisa de manutenção rigorosa [JOGADOR]. São quatro unidades de ro
 
 | Item | Preço [INVENÇÃO] |
 |---|---|
-| Sixiang SXG-5L com módulo de combate, novo, da Ceres | 1.180.000 C-bills |
-| Chassi sem módulo | 660.000 C-bills |
-| Módulo de combate avulso, com o canhão de 75 mm | 520.000 C-bills |
+| Sixiang SXG-5L com módulo de combate, novo, da Ceres | 1.120.000 C-bills |
+| Chassi sem módulo | 615.000 C-bills |
+| Módulo de combate avulso, com o Baihu | 505.000 C-bills |
 | Módulo lança-pontes | 340.000 C-bills |
 | Módulo de recuperação e reboque | 290.000 C-bills |
-| Kit de desminagem | 85.000 C-bills; jogo de oito discos de reposição, 6.000 |
-| Canhão alternativo (50 mm, 40 mm ou 30 mm) | 75.000 a 125.000 C-bills, o preço canônico da classe |
+| Kit de desminagem | 40.000 C-bills; jogo de oito discos de reposição, 6.000 |
+| Kit de lâmina frontal | 25.000 C-bills |
+| Canhão alternativo | Zhuque, 50.000 C-bills; Hushi, 60.000; Tiangou, 45.000 |
+| Rede de batalha | 20.000 C-bills por veículo |
+| Recarga do Xuanwu | 4.000 C-bills o bloco termobárico; 3.200 o de fragmentação |
 | Unidade de rodagem completa de reserva | 70.000 C-bills |
 | Grupo motor-transmissão de reserva | 140.000 C-bills |
-| Usado, revisado, com módulo de combate | 750.000 a 900.000 C-bills |
+| Usado, revisado, com módulo de combate | 720.000 a 860.000 C-bills |
 
-Comprado como sistema, o Sixiang é barato: quatro chassis, três módulos de combate e um de recuperação custam cerca de 4,5 milhões de C-bills e dão a uma companhia quatro tanques, ou três tanques e um veículo de recuperação, conforme o dia.
+[INVENÇÃO quanto aos módulos e às peças; ESTIMATIVA quanto ao veículo, que é o preço antigo menos a diferença do canhão e da blindagem, mais as estações remotas e o paiol; RETCON quanto aos kits, pela tabela da seção 2.15 de `../Regras_de_Combate.md`]
+
+Comprado como sistema, o Sixiang é barato: quatro chassis, três módulos de combate e um de recuperação custam cerca de 4,2 milhões de C-bills e dão a uma companhia quatro tanques, ou três tanques e um veículo de recuperação, conforme o dia.
 
 ### 15.2 Manter
 
@@ -695,19 +811,21 @@ A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor
 
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
-| Manutenção preventiva | 4.130 | 14.160 | 0,35% e 1,2% de 1.180.000 |
+| Manutenção preventiva | 3.920 | 13.440 | 0,35% e 1,2% de 1.120.000 |
 | Sapatas e esteiras (amortização) | 400 | 1.600 | |
-| Combustível | 720 (600 L) | 3.600 (3.000 L) | 1,2 C-bills por litro de diesel, como na ficha do Aegis |
-| Munição do 75 mm | 2.250 (meia tonelada de treino) | 18.000 (4 t) | 4.500 C-bills por tonelada [CÂNONE] |
-| Munição das metralhadoras | 500 | 1.000 | 1.000 C-bills por tonelada [CÂNONE] |
-| Recargas de foguetes | — | 6.000 (duas recargas de bloco) | 3.000 por bloco |
+| Combustível | 150 (0,5 t) | 3.960 (13,2 t) | Diesel a 300 por tonelada; em campanha, 20 dias a 60% do tanque |
+| Munição do Baihu | 1.350 (meia tonelada de alto explosivo, de treino) | 13.500 (4 t, metade perfurante, metade alto explosivo) | 2.700 e 4.050 por tonelada |
+| Munição das metralhadoras | 300 (0,5 t) | 750 (1 t, metade traçante) | 600 e 900 por tonelada |
+| Recargas do Xuanwu | — | 7.200 (um bloco termobárico e um de fragmentação) | 4.000 e 3.200 por bloco |
 | Tripulação de quatro, no padrão da AFFS | 9.800 | 12.740 | sargento e três praças pagos como soldados, com o multiplicador de tripulação de blindado e, em campanha, o adicional de zona de combate |
 | Dois mecânicos | 4.330 | 5.630 | técnico ×1,3, com o adicional em campanha |
-| **Total** | **cerca de 22.100 C-bills** | **cerca de 62.700 C-bills** | |
+| **Total** | **cerca de 20.300 C-bills** | **cerca de 58.800 C-bills** | |
+
+[ESTIMATIVA; preços de munição e combustível RETCON]
 
 Os salários seguem a tabela da AFFS em Pounds, convertida a 1,20 £ por C-bill [ver `Economia_3026.md`]; companhias mercenárias costumam pagar acima disso.
 
-O Sixiang custa o dobro do Aegis para manter em paz e o triplo em campanha, sobretudo por causa da munição do 75 mm e da rodagem. A comparação justa, porém, não é com um VCI: é com o pacote de veículos que ele substitui. Um tanque médio, um lança-pontes e um veículo de recuperação, cada um com a sua tripulação, os seus mecânicos e as suas peças, custam a uma companhia bem mais que três Sixiangs com módulos trocáveis.
+O Sixiang custa quase o dobro do Aegis para manter em paz e o triplo em campanha, sobretudo por causa da munição do Baihu, dos foguetes e da rodagem. A comparação justa, porém, não é com um VCI: é com o pacote de veículos que ele substitui. Um tanque médio, um lança-pontes e um veículo de recuperação, cada um com a sua tripulação, os seus mecânicos e as suas peças, custam a uma companhia bem mais que três Sixiangs com módulos trocáveis.
 
 **Veículo parado esperando peça.** É o risco do Sixiang fora da Confederação: um cilindro de suspensão que não chega deixa o tanque rodando torto ou parado. As companhias mercenárias que o operam longe de Capella guardam uma unidade de rodagem completa de reserva para cada quatro tanques.
 
@@ -732,7 +850,8 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - Em campo aberto contra tanques pesados, é um tanque médio comum, alto e largo demais.
 - A troca de módulos funciona, desde que haja um Sixiang de recuperação por perto.
 - A manutenção não perdoa: tripulações relaxadas perdem lagartas em semanas.
-- O lançador de foguetes é a arma de que a infantaria mais gosta, e o operador das metralhadoras remotas, o tripulante que ela mais procura.
+- O Xuanwu é a arma de que a infantaria mais gosta, e o operador de *Heng* e *Ha*, o tripulante que ela mais procura.
+- Contra 'Mechs, o Baihu arranha a pintura; as tripulações aprenderam a chamar a artilharia em vez de duelar.
 
 ---
 
@@ -741,11 +860,16 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Designação | Ano | O que muda [INVENÇÃO] |
 |---|---|---|
 | **SXG-1L a SXG-3L** | 3004–3006 | Protótipos |
-| **SXG-4L** | 3008 | Primeira série: troca de módulo só em oficina, suspensão de barras de torção de altura fixa, lançador de foguetes de bloco único; quase todos convertidos ao 5L |
-| **SXG-5L** | 3017 | Modelo atual, descrito nesta ficha |
+| **SXG-4L** | 3008 | Primeira série: troca de módulo só em oficina, suspensão de barras de torção de altura fixa, um só bloco Xuanwu de quatro tubos, termobárico; quase todos convertidos ao 5L |
+| **SXG-5L** | 3017 | Modelo atual, descrito nesta ficha: Baihu, Xuanwu de dois blocos, *Heng* e *Ha* |
+| **SXG-5L-Z** | 3017 | Configuração de tanque leve, com o Zhuque de 50 mm |
+| **SXG-5L-K1 e K2** | 3019 | Configurações antiaéreas: o Hushi de 40 mm (90 disparos) ou o Tiangou de 30 mm (180), com radar de tiro; a torre pesa meia tonelada a menos, que vira munição |
+| **SXG-5L-H** | 3021 | Caçador de blindados das companhias de primeira linha: no lugar do Xuanwu, o lançador Wei **HJ-9** *Hongjian* (Lineguide Missile médio, feixe laser, +1 para acertar, míssil a metade do preço; `../Armas_de_Veiculos_e_Aeronaves.md`, seção 14.4), com 12 mísseis em 0,5 t, 2 deles prontos nos tubos; 12 de dano a 4 km, 3 contra grau de 'Mech. Para caber o lançador de 1,5 t e os mísseis, a munição do Baihu cai para 1 t, 20 disparos; cerca de 1.130.000 C-bills |
 | **SXG-5L-Q** | 3017 | Configuração lança-pontes |
 | **SXG-5L-T** | 3017 | Configuração de recuperação e reboque |
-| **SXG-5L-C**, de comando | 3018 | Módulo de combate com rádio HF, segundo rádio VHF de comando, navegação inercial e unidade auxiliar de energia no lugar do bloco direito de foguetes; um por companhia |
+| **SXG-5L-C**, de comando | 3018 | Um por companhia. No lugar do bloco *She* (0,5 t), um conjunto de três iscas infláveis com assinatura térmica e emissor de rádio (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 10), que é o engano da doutrina capelã. No lugar de metade da munição das metralhadoras (0,25 t), a unidade auxiliar de energia: parado, com rádios e miras ligados, gasta 0,2% do tanque por hora, no lugar de 1%. Nos controles, sem peso: rádio HF, segundo rádio VHF de comando, navegação inercial, posto de comando da rede de batalha e drone leve de reconhecimento. Cerca de 1.260.000 C-bills |
+
+[INVENÇÃO; as variantes K1, K2, H e C e os traços delas são escolha do narrador, a pedido do jogador]
 
 ---
 
@@ -771,7 +895,9 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - Perde uma lagarta e continua andando.
 - Casco alto, que afasta o fundo das minas e passa sobre obstáculos.
 - Suspensão ajustável: tanque escondido atrás de crista, casco nivelado em encosta, elevação e depressão extras para o canhão.
-- Armamento variado: autocanhão, foguetes de duas ogivas, duas metralhadoras remotas.
+- Armamento variado: canhão automático de 75 mm com rajada curta, foguetes de duas ogivas, duas metralhadoras remotas operadas por um tripulante próprio.
+- Paiol isolado: a explosão da munição não mata a tripulação.
+- Três manobras de doutrina na CCAF, e o casco abaixo mais difícil de acertar da Esfera Interna, com a suspensão rebaixada.
 - Unidades de rodagem e motor trocáveis inteiros.
 - Barato como sistema.
 
@@ -779,11 +905,12 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 - Manutenção rigorosa e diária.
 - Largo, alto quando elevado, barulhento.
 - Traseira fraca sobre o motor.
-- Um só lançamento de foguetes por recarga, e as recargas não vão a bordo.
+- Oito foguetes, e as recargas não vão a bordo.
+- Armas padrão: contra 'Mechs, um quarto do dano.
 - Motor de combustão com tanques vulneráveis.
 - Sem unidade auxiliar de energia: baterias de seis horas com o motor parado.
 - Troca de módulo depende de um Sixiang de recuperação ou de um guindaste.
-- Eletrônica simples: térmico de primeira geração, sem térmico para o comandante.
+- Eletrônica simples: térmico de primeira geração, que leva 12 minutos para ficar pronto; sem térmico para o comandante; rede de batalha só nas companhias de linha da CCAF.
 - Fora da Confederação, peças de suspensão e unidades de rodagem são raras.
 
 ---
@@ -798,35 +925,43 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Base tecnológica | Esfera Interna, nenhuma peça lostech | [INVENÇÃO] |
 | Tonelagem | 55 t | [ESTIMATIVA] |
 | Movimento | Cruzeiro 4, máximo 6 (43,2 e 64,8 km/h); os 72 km/h de estrada ficam como ganho de pista, a confirmar com a regra de movimento em estrada | [ESTIMATIVA] |
-| Motor | Combustão interna, classificação 220 | [ESTIMATIVA] |
-| Blindagem | Padrão, 208 pontos: frente 60, flancos 42 e 42, traseira 26, torre 38 | [ESTIMATIVA] |
+| Motor | Combustão interna a diesel, classificação 220; 450 km em estrada | [ESTIMATIVA; RETCON quanto à autonomia] |
+| Blindagem | Modular, grau de veículo, 184 pontos: frente 53, flancos 37 e 37, traseira 23, torre 34 | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| Proteção | Paiol isolado; receptor de alerta de laser; lançadores de fumaça | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
 | Estrutura interna | 6 pontos por local | [ESTIMATIVA] |
-| Armas | AC/5 de 75 mm, perfil padrão, na torre; dois lançadores de foguetes 10 (os dois blocos de quatro tubos) na torre; duas metralhadoras na torre | [CÂNONE quanto às armas; RETCON quanto aos foguetes e ao perfil] |
-| Munição | AC/5: 2 t, 40 disparos; metralhadoras: 0,5 t, 100 disparos; foguetes: salva única por bloco | [CÂNONE] |
+| Armas | Tank Gun leve TG 75-LA *Baihu*; dois Thermobaric Launcher leves TL 120-LD *Xuanwu* (*Gui* e *She*); duas ISM Gun 12,7 ISM 12,7-RD *Heng* e *Ha*, em estações remotas; tudo na torre | [RETCON quanto às famílias; INVENÇÃO quanto aos modelos, escolha do narrador a pedido do jogador] |
+| Munição | Baihu: 2 t, 40 disparos; Xuanwu: 8 foguetes, 4 por bloco, sem recarga a bordo; metralhadoras: 0,5 t, 100 rajadas | [RETCON; ESTIMATIVA] |
+| Sensores com regra | Mira térmica estabilizada; caçador-matador; telefone de infantaria; rede de batalha opcional | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
+| Estrutura com regra | Quatro conjuntos de lagartas; suspensão ajustável | [RETCON] |
 | Tripulação | 4 | [ESTIMATIVA] |
+| Manobras de doutrina (CCAF) | Casco abaixo, vigilância e supressão | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
 
 **Distribuição do peso** [ESTIMATIVA; as regras de construção de veículos usadas aqui são as mesmas da ficha do Aegis, aplicadas sem conferência no TechManual nesta sessão — ver NÃO VERIFICADO]:
 
 | Componente | Peso | Cálculo |
 |---|---|---|
 | Estrutura interna | 5,5 t | 10% da tonelagem |
-| Motor de combustão, classificação 220 | 20,0 t | 55 × 4 (veículos de lagartas sem fator de suspensão); o motor de combustão pesa o dobro do de fusão de mesma classificação (10,0 t) |
-| Controles | 3,0 t | 5% da tonelagem, arredondado para cima ao meio ponto |
-| Torre | 1,0 t | 10% das armas da torre (10 t) |
-| AC/5 | 8,0 t | [CÂNONE] |
-| Munição do AC/5 | 2,0 t | 40 disparos |
-| Dois lançadores de foguetes 10 | 1,0 t | [CÂNONE] |
-| Duas metralhadoras | 1,0 t | [CÂNONE] |
-| Munição das metralhadoras | 0,5 t | 100 disparos |
-| Blindagem padrão | 13,0 t | 16 pontos por tonelada = 208; teto do chassi: 3,5 × 55 + 40 = 232 |
+| Motor de combustão, classificação 220 | 20,0 t | 55 × 4 (veículos de lagartas sem fator de suspensão); o motor de combustão pesa o dobro do de fusão de mesma classificação (10,0 t); inclui o tanque de 1,1 t de diesel |
+| Controles | 3,0 t | 5% da tonelagem, arredondado para cima ao meio ponto; leva os itens de 0 t |
+| Torre | 1,5 t | 10% das armas da torre (10,5 t), arredondado para cima ao meio ponto |
+| TG 75-LA *Baihu* | 8,0 t | Tank Gun leve |
+| Munição do Baihu | 2,0 t | 40 disparos |
+| Dois blocos TL 120-LD *Xuanwu* | 1,0 t | 0,5 t cada, com os quatro foguetes nos tubos |
+| Duas ISM 12,7-RD e estações remotas | 1,5 t | 0,75 t cada |
+| Munição das metralhadoras | 0,5 t | 100 rajadas |
+| Paiol isolado | 0,5 t | |
+| Blindagem modular | 11,5 t | 16 pontos por tonelada = 184; teto do chassi: 3,5 × 55 + 40 = 232 |
 | **Total** | **55,0 t** | |
 
 **Pontos de jogo a lembrar:**
+- **Baihu:** 1 disparo por turno; rajada curta de 2 disparos uma vez a cada 3 turnos; troca de munição sem perder o turno; contra grau de 'Mech, 1 por acerto.
+- **Xuanwu:** um foguete por bloco por turno, +1 para acertar; *Gui* termobárico, que ignora a cobertura de prédio fechado, casamata e caverna; *She* de fragmentação, com 2D6 nos hexágonos vizinhos contra infantaria a descoberto; oito foguetes no total.
+- **Heng e Ha:** do operador de sistemas, independentes do atirador; supressão de doutrina; traçante à noite.
+- **Casco abaixo com a suspensão rebaixada, parado:** +2 para ser acertado, e todo acerto vai para a torre.
+- **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
+- **Quatro lagartas:** a primeira perda de unidade de rodagem tira 1 PM; a segunda imobiliza.
 - Veículo de motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
-- O AC/5 sofre penalidade de alcance mínimo abaixo de 3 hexágonos [CÂNONE].
-- Cada bloco de foguetes dispara uma vez por combate; nas regras, é um lançador de foguetes 10 [RETCON].
-- As quatro lagartas, a suspensão ajustável e os módulos de engenharia não têm regra canônica própria; os efeitos de regra estão na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026]: a primeira perda de unidade de rodagem tira 1 PM em vez de imobilizar.
-- As configurações alternativas (canhões de 50, 40 ou 30 mm; módulos de engenharia; kit de desminagem) estão na seção 12.6; nas regras, o kit de desminagem custa 1 PM.
+- As configurações alternativas (Zhuque, Hushi, Tiangou, HJ-9; módulos de engenharia; kits de desminagem e de lâmina) estão nas seções 8.2, 12 e 17; nas regras, o kit de desminagem custa 1 PM.
 - O custo em C-bills é de tabela da ficha, não calculado pela fórmula do TechManual.
 
 ---
@@ -839,34 +974,37 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 |---|---|
 | A Confederação Capelana tinha a menor base militar e industrial entre as Grandes Casas e dependia muito de forças convencionais | https://www.sarna.net/wiki/Besch%C3%BCtzer (página do caça convencional Guardian) |
 | Ceres Metals: um dos conglomerados mais bem-sucedidos da Esfera Interna, com centenas de instalações e operações espalhadas por ela e sede em Capella | https://www.sarna.net/wiki/Ceres_Metals |
-| AC/5: calor 1, dano 5, mínimo 3, alcances 6/12/18, 8 t, 20 tiros por tonelada, 125.000 C-bills, munição a 4.500, disponível desde 2240 | https://cfw.sarna.net/wiki/AC-5 |
+| AC/5: calor 1, dano 5, mínimo 3, alcances 6/12/18, 8 t, 20 tiros por tonelada, 125.000 C-bills, munição a 4.500, disponível desde 2240; desde 19/12/2026, arma de referência da Tank Gun leve, que fica com os 'Mechs | https://cfw.sarna.net/wiki/AC-5 |
 | Calibres dos autocanhões de 25 a 203 mm, classes agrupadas por dano | https://cfw.sarna.net/wiki/AC-5 |
-| Metralhadora: 0,5 t, dano 2, alcances 1/2/3, 200 tiros por tonelada, 5.000 C-bills, munição a 1.000 | https://www.sarna.net/wiki/Johnston_Minigun |
-| Lançador de foguetes 10: salva única, calor 3, alcances 5/11/18, 0,5 t, 15.000 C-bills | https://www.sarna.net/wiki/Rocket_Launcher_10 |
-| Munições de autocanhão de 3026 (padrão, flak, traçante) e as posteriores; computador de mira em 3062; Guardian ECM em 3045 | Ver o registro de `Aegis_AEG-3M.md` e de `../Regras_de_Combate.md` |
+| Metralhadora: 0,5 t, dano 2, alcances 1/2/3, 200 tiros por tonelada, 5.000 C-bills, munição a 1.000; desde 19/12/2026, arma de referência da ISM Gun 12,7, que fica com os 'Mechs | https://www.sarna.net/wiki/Johnston_Minigun |
+| Lançador de foguetes 10: salva única, calor 3, alcances 5/11/18, 0,5 t, 15.000 C-bills; a arma da versão anterior desta ficha, que desde 19/12/2026 fica com os 'Mechs | https://www.sarna.net/wiki/Rocket_Launcher_10 |
+| Computador de mira em 3062; Guardian ECM em 3045; CASE de 2476, extinto em 2840, de volta em 3036 | Ver o registro de `Aegis_AEG-3M.md`, de `../Regras_de_Combate.md` e de `../Armas_de_Veiculos_e_Aeronaves.md` |
 | Nenhum veículo ou unidade canônica chamada Sixiang encontrada no Sarna | Busca de 18/12/2026 |
 
-Do repositório: a Concórdia de Kapteyn (13/10/3022), em `Estado_do_Universo_Marco_3026.md`; os perfis de calibre e os lançadores de foguetes em 3026, RETCON de `Regras_de_Combate.md`, seções 2.4 e 2.5.
+Do repositório: a Concórdia de Kapteyn (13/10/3022), em `Estado_do_Universo_Marco_3026.md`; as famílias de armas de veículos, a proteção, os sensores, a doutrina e o combustível, RETCON de 19/12/2026, em `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md` (seção 2.15) e `../Combustivel_e_Propulsao_3026.md` (seção 10).
 
 ### NÃO VERIFICADO
 
 - As mesmas regras de construção de veículos da ficha do Aegis: estrutura de 10%, controles de 5%, torre de 10% das armas, motor de combustão com o dobro do peso do de fusão, fator de suspensão zero para lagartas, teto de blindagem de 3,5 × tonelagem + 40, tripulação mínima de uma pessoa por 15 toneladas, estrutura interna de um ponto por dez toneladas em cada local.
 - A regra de movimento em estrada, que explicaria os 72 km/h acima do máximo de 6 PM.
-- O preço por tonelada das munições flak e traçante para o AC/5.
 - A capacidade de baia de veículo das DropShips para um veículo de 55 t.
 
 ### ESTIMATIVA
 
-Dimensões, pesos, pressão no solo, desempenho, consumo, autonomia, a distribuição da blindagem e dos pesos, a munição das configurações alternativas, os pesos dos módulos e os custos mensais.
+Dimensões, pesos, pressão no solo, desempenho, autonomia fora da estrada e em pântano, a distribuição da blindagem e dos pesos, a munição das configurações alternativas, os preços das armas, do veículo e das variantes, os pesos dos módulos e os custos mensais.
 
 ### INVENÇÃO
 
-O veículo, o nome e os apelidos, a história do requisito de 3002, os protótipos, a produção, os números fabricados, as exportações, a engenheira Wen Lijuan, os tratores de pântano da Ceres, o motor CMD-960, o canhão Leiting, os canhões Leiting-K e Fengjian, o lançador Fengbao, a mira Yingyan, a doutrina dos quatro papéis, os nomes dos guardiões nas unidades de rodagem, o anel modular, os detalhes dos módulos, os controles, as variantes, os preços e o histórico de serviço.
+O veículo, o nome e os apelidos, a história do requisito de 3002, os protótipos, a produção, os números fabricados, as exportações, a engenheira Wen Lijuan, os tratores de pântano da Ceres, o motor CMD-960, a mira Yingyan, a doutrina dos quatro papéis, os nomes dos guardiões nas unidades de rodagem, o anel modular, os detalhes dos módulos, os controles, as variantes, os preços e o histórico de serviço.
+
+**Da reforma de 19/12/2026, por escolha do narrador, a pedido do jogador:** os modelos de arma e os nomes (TG 75-LA *Baihu*, TL 120-LD *Xuanwu* com os blocos *Gui* e *She*, ISM 12,7-RD *Heng* e *Ha*, SG-50S *Zhuque*, RG 40-A *Hushi*, LG 30-A *Tiangou*) e o significado de cada um; a rajada curta e a alimentação dupla do Baihu; a ogiva de fragmentação do *She*; o radar de tiro das versões antiaéreas; a blindagem modular de 184 pontos; o paiol isolado; o caçador-matador com o limite noturno; o tempo de resfriamento da mira; a rede de batalha opcional; as três manobras de doutrina; o desgaste do kit de desminagem; o kit de lâmina frontal; as variantes Z, K1, K2, H e C.
 
 ### Decisões do jogador [JOGADOR]
 
 Tanque médio de quatro lagartas, com o chassi mais elevado do chão que o normal, desenhado para pântanos, florestas e terrenos arenosos e pedregosos; AC/5 de 75 mm, trocável por um AC/5 de 50 mm ou por canhões da classe AC/2; dois lançadores de granadas de fumaça; lançador de foguetes de oito tubos; duas metralhadoras na torre, da descrição anterior e da ilustração; torre modular, trocável por um lança-pontes de até 20 m ou por um rebocador capaz de mover tanques mais pesados que ele; kit frontal de desminagem com rolos e sistemas hidráulicos, que detona de 15 a 30 minas antes de ficar inutilizado; manutenção rigorosa, com a maioria das peças fáceis de substituir, inclusive o motor; motor de combustão a diesel; 72 km/h em estrada; relação profunda com a Confederação Capelana; conhecido como o tanque médio flexível multitarefa, feito para cumprir o máximo de funções sem depender de outros modelos e para manter um perfil econômico, fazendo o papel de tanque principal, de apoio e de tanque leve com o peso de um tanque médio.
 
+**Da reforma de 19/12/2026:** o jogador pediu a conversão da ficha às armas novas sem perguntas, com as escolhas feitas pelo narrador e nomes novos e criativos para as armas, com significado.
+
 ### Inspirações reais (fora do universo)
 
-As quatro lagartas vêm do soviético **Object 279**, um protótipo dos anos 1950 com quatro lagartas, feito para pântanos e terreno fofo, e dos tratores articulados de duas carrocerias e quatro lagartas usados em neve e pântano. A suspensão hidropneumática ajustável, com o casco inclinável para ganhar elevação e depressão, vem do **Tipo 10** japonês e do **Strv 103** sueco. A ideia do chassi único com módulos de engenharia vem das famílias de veículos derivados de um mesmo tanque, como as do **Leopard 1** e do **M60** (lança-pontes, recuperação, engenharia), e dos kits de desminagem de rolos montados na frente de tanques de combate, como o **KMT** soviético. As estações remotas de metralhadora vêm dos blindados ocidentais atuais.
+As quatro lagartas vêm do soviético **Object 279**, um protótipo dos anos 1950 com quatro lagartas, feito para pântanos e terreno fofo, e dos tratores articulados de duas carrocerias e quatro lagartas usados em neve e pântano. A suspensão hidropneumática ajustável, com o casco inclinável para ganhar elevação e depressão, vem do **Tipo 10** japonês e do **Strv 103** sueco. A ideia do chassi único com módulos de engenharia vem das famílias de veículos derivados de um mesmo tanque, como as do **Leopard 1** e do **M60** (lança-pontes, recuperação, engenharia), e dos kits de desminagem de rolos montados na frente de tanques de combate, como o **KMT** soviético. As estações remotas de metralhadora vêm dos blindados ocidentais atuais. O Baihu vem do canhão automático **ARES XM274** de 75 mm, de alma lisa e hipervelocidade, com carregador automático, montado no protótipo americano **HSTV-L** do fim dos anos 1970 para disparar rajadas curtas de flecha contra a blindagem composta. O Xuanwu vem dos lançadores termobáricos de infantaria, como o **RPO-A Shmel** russo, montados em grupo num veículo. As estações remotas duplas vêm dos blindados atuais com duas armas remotas independentes. Os nomes das armas vêm da tradição chinesa: os Quatro Símbolos, os generais da porta Heng e Ha, a constelação do Arco e Flecha que mira Sírio, o Lobo Celeste, e o Cão Celeste dos eclipses.

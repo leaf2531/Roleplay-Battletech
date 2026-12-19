@@ -168,7 +168,7 @@ Os modelos de cada Casa estão na seção 14.
 
 - O código é o do modelo de arma do veículo original.
 - Uma Casa pode montar outro modelo e criar uma variante.
-- Os códigos de família em uso estão na ficha do Dreadnought, seção 17.
+- Os códigos de família em uso estão na ficha do Dreadnought, seção 17; a do Centrella acrescenta SG (Storm Gun), e a do Sixiang SXG-5L, LG (Light Gun).
 
 ---
 
@@ -187,6 +187,7 @@ Inspirado no L7 de 105 mm, no Rheinmetall de 120 mm L/44 e L/55, no 2A46 de 125 
 - Referência de massa e dano: AC/5, AC/10 e AC/20 [CÂNONE quanto às armas de referência; RETCON quanto ao paralelo].
 - Contra grau de 'Mech: 1, 2 e 5.
 - Munições: alto explosivo, munição perfurante, carga oca, explosivo programável (seção 7.1).
+- Um calibre fora da faixa é possível quando o desenho entrega os números da classe: o *Baihu* TG 75-LA do Sixiang SXG-5L, de 75 mm, com projétil de hipervelocidade e carregador automático, é uma Tank Gun leve [INVENÇÃO].
 
 ### 2.2 Giantslayer Gun — canhão de tanque anti-'Mech
 

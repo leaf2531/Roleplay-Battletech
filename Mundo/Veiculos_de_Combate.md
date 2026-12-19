@@ -167,7 +167,7 @@
 *Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
 
 **TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 880.000 C-bills
-*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; Chain Gun leve de 35 mm (Spatha) em torre remota, Pintle Gun coaxial de 7,62 mm e Pintle Gun de 12,7 mm em estação remota, dois grupos de lançadores de granadas [armas novas desde 19/12/2026].
+*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; Light Gun de 35 mm (Spatha) em torre remota, ISM Gun 7,62 coaxial e ISM Gun 12,7 em estação remota, dois grupos de lançadores de granadas [armas novas desde 19/12/2026].
 *Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
 *Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem modular máxima do chassi, por igual em volta, com teto reforçado; placas reativas não explosivas nos flancos, que não ferem a infantaria; paiol isolado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone designador, radares de vigilância e antidrone, rede de batalha e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
 *Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
@@ -367,8 +367,8 @@
 *Função:* "Qianli Yan" é o olho que enxerga mil léguas. Escuta, interfere e engana rádios inimigos. A Confederação apresentou um novo equipamento de guerra eletrônica em 3025 [CÂNONE, ver Estado do Universo]; o roleplay o põe num veículo como este [INVENÇÃO].
 *Variantes:* nenhuma conhecida fora da Confederação.
 
-**BV-21 · Aegis AEG-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 760.000 C-bills
-*Armas e carga:* um autocanhão de 30 mm da classe AC/2, na torre, e nenhuma outra arma; leva nove, um oficial e oito soldados, além do motorista e do atirador; só o oficial tem a tela das câmeras externas; motor de combustão policarburante de 8 km/L.
+**BV-21 · Aegis AEG-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 780.000 C-bills
+*Armas e carga:* um canhão automático de 30 mm, a Saetta, Light Gun, na torre, e nenhuma outra arma [armas novas desde 19/12/2026]; blindagem modular, placas reativas não explosivas nos flancos, proteção ativa de interferência, paiol isolado, drone leve; leva nove, um oficial e oito soldados, além do motorista e do atirador; só o oficial tem a tela das câmeras externas; motor de combustão policarburante de 8 km/L.
 *Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de um lugar com mira panorâmica e seis lançadores de fumígenos de cada lado.
 *Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
 *Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.

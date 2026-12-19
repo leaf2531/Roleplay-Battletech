@@ -191,15 +191,17 @@ O canhão de alta pressão, de cano longo e reparo reforçado, que as tripulaç�
 - O preço da munição da tabela é o do penetrador pesado. O tandem e a cabeça esmagável custam 1,5 vez a munição do autocanhão de referência (seção 7.2).
 - **A escolha da tripulação:** o canhão padrão vê e mata o blindado a 4 km. O anti-'Mech pesa mais, alcança menos e é o único que fere o 'Mech de verdade.
 
-### 2.3 Chain Gun — canhão automático, padrão
+### 2.3 Light Gun, Rapid Gun e Storm Gun — canhões automáticos, padrão
 
 Inspirado no Bushmaster de 25 e 30 mm, no 2A42, no Bofors de 40 mm e no 57 mm russo. Arma de blindados de combate de infantaria, de veículos leves e de antiaérea.
 
 | Classe | Calibre | Tiro a tiro | Rajada | Alcance (m) | Alcance (hex) | Disparos por tonelada | Peso | Preço | Munição por tonelada |
 |---|---|---|---|---|---|---|---|---|---|
-| Leve | 25 a 30 mm | 2 | 5 projéteis de 1 | 700 / 1.500 / 2.500 | 23 / 50 / 83 | 45 | 6 t | 30.000 | 600 |
-| Média | 35 a 40 mm | 3 | 4 projéteis de 2 | 1.000 / 2.000 / 3.500 | 33 / 67 / 117 | 30 | 7 t | 40.000 | 1.500 |
-| Pesada | 50 a 57 mm | 5 | 3 projéteis de 3 | 1.200 / 2.500 / 4.000 | 40 / 83 / 133 | 20 | 8 t | 50.000 | 2.700 |
+| Light Gun (leve) | 25 a 30 mm | 2 | 5 projéteis de 1 | 700 / 1.500 / 2.500 | 23 / 50 / 83 | 45 | 6 t | 30.000 | 600 |
+| Rapid Gun (média) | 35 a 40 mm | 3 | 4 projéteis de 2 | 1.000 / 2.000 / 3.500 | 33 / 67 / 117 | 30 | 7 t | 40.000 | 1.500 |
+| Storm Gun (pesada) | 50 a 57 mm | 5 | 3 projéteis de 3 | 1.200 / 2.500 / 4.000 | 40 / 83 / 133 | 20 | 8 t | 50.000 | 2.700 |
+
+**Nomes** [JOGADOR, 19/12/2026]: cada classe tem o seu nome. Light Gun é só a leve; a média é a Rapid Gun, e a pesada, a Storm Gun. Um calibre fora da faixa é possível quando o desenho entrega os números da classe: a Spatha da Lilith, de 35 mm com cano curto e carga baixa, é uma Light Gun.
 
 **Dois modos** [JOGADOR]:
 - **Tiro a tiro:** um disparo, dano fixo, −1 para acertar.
@@ -255,16 +257,17 @@ Inspirado no RPG-7, no RPG-29 e no Panzerfaust 3. É o tubo de bazuca montado no
 - A reativa reduz o dano à metade. A proteção ativa de interceção pode derrubar o foguete (8.3).
 - Contra grau de 'Mech: 1, 2 e 3.
 
-### 2.6 Pintle Gun — metralhadoras e estações remotas, padrão
+### 2.6 ISM Gun (Infantry Support Machine Gun) — metralhadoras e estações remotas, padrão
 
 Inspirada na MG3 e na PKT de 7,62 mm, na M2 e na Kord de 12,7 mm e na KPVT de 14,5 mm.
 
 | Classe | Calibre | Dano | Contra infantaria a descoberto | Alcance (m) | Alcance (hex) | Rajadas por tonelada | Peso | Preço |
 |---|---|---|---|---|---|---|---|---|
-| Leve | 7,62 mm | 1 | 1D6 | 300 / 600 / 1.000 | 10 / 20 / 33 | 400 | 0,25 t | 1.000 |
-| Média | 12,7 mm | 2 | 2D6 | 500 / 1.000 / 1.800 | 17 / 33 / 60 | 200 | 0,5 t | 2.000 |
-| Pesada | 14,5 mm | 3 | 3D6 | 600 / 1.200 / 2.000 | 20 / 40 / 67 | 100 | 1 t | 3.000 |
+| ISM Gun 7,62 (leve) | 7,62 mm | 1 | 1D6 | 300 / 600 / 1.000 | 10 / 20 / 33 | 400 | 0,25 t | 1.000 |
+| ISM Gun 12,7 (média) | 12,7 mm | 2 | 2D6 | 500 / 1.000 / 1.800 | 17 / 33 / 60 | 200 | 0,5 t | 2.000 |
+| ISM Gun 14,5 (pesada) | 14,5 mm | 3 | 3D6 | 600 / 1.200 / 2.000 | 20 / 40 / 67 | 100 | 1 t | 3.000 |
 
+- Nome do jogador, 19/12/2026: ISM Gun, com o calibre no nome.
 - A munição custa 600 por tonelada.
 - Referência: a metralhadora de 'Mech, com 0,5 t, dano 2 e 2D6 contra infantaria, para a classe média [CÂNONE quanto à referência].
 - **Estação remota:**
@@ -438,9 +441,9 @@ Inspirado no ZU-23, no Gepard de 35 mm, no Skynex e no Bofors Trinity de 40 mm. 
 
 | Classe | Calibre | Rajada contra alvos em voo | Alcance contra o ar | Teto | Contra o solo | Disparos por tonelada | Peso | Preço |
 |---|---|---|---|---|---|---|---|---|
-| Leve | 23 a 25 mm | 6 projéteis de 1 | 2.500 m (83 hex) | 1.500 m | Como a Chain Gun leve | 40 | 3 t | 30.000 |
-| Média | 30 a 35 mm, dupla | 5 projéteis de 2 | 4.000 m (133 hex) | 3.000 m | Como a Chain Gun média | 25 | 8 t | 120.000 |
-| Pesada | 40 a 57 mm | 3 projéteis de 4 | 8.000 m (até 8 hex navais) | 5.000 m | Como a Chain Gun pesada | 15 | 12 t | 180.000 |
+| Leve | 23 a 25 mm | 6 projéteis de 1 | 2.500 m (83 hex) | 1.500 m | Como a Light Gun | 40 | 3 t | 30.000 |
+| Média | 30 a 35 mm, dupla | 5 projéteis de 2 | 4.000 m (133 hex) | 3.000 m | Como a Rapid Gun | 25 | 8 t | 120.000 |
+| Pesada | 40 a 57 mm | 3 projéteis de 4 | 8.000 m (até 8 hex navais) | 5.000 m | Como a Storm Gun | 15 | 12 t | 180.000 |
 
 - Radar de tiro: −1 para acertar alvos em voo.
 - A munição programável dá mais −1.
@@ -475,7 +478,7 @@ Uma bateria de longo alcance que acerta uma DropShip em descida faz 5 por míssi
 |---|---|---|---|
 | **Radar antidrone** | 0,25 t | Detecta drones pequenos a 5 km. Sem ele, um drone é alvo não localizado (+2) | 15.000 |
 | **Interferidor antidrone** | 0,5 t | Raio de 2 km: cada drone no raio perde o enlace com 6 ou mais em 2D6 e volta para casa ou pousa. Drones dentro da bolha de um Guardian são imunes | 20.000 |
-| **Rajada programável** | Munição | A Chain Gun e a Flak Gun com explosivo programável: −2 contra drones | Munição ×2 |
+| **Rajada programável** | Munição | A Light Gun, a Rapid Gun, a Storm Gun e a Flak Gun com explosivo programável: −2 contra drones | Munição ×2 |
 
 ---
 
@@ -508,7 +511,7 @@ Inspirado no M61 e no M197 de 20 mm, no BK-27 de 27 mm e no GSh-30 e no M230 de 
 | Média | 25 a 27 mm, revólver | 3 | 5 projéteis de 2 | 400 / 1.000 / 1.800 | 13 / 33 / 60 | 40 | 4 t | 40.000 |
 | Pesada | 30 mm | 4 | 4 projéteis de 3 | 500 / 1.200 / 2.000 | 17 / 40 / 67 | 30 | 5 t | 50.000 |
 
-- Dois modos, como a Chain Gun.
+- Dois modos, como a Light Gun.
 - **Gun Pod:** qualquer canhão leve ou médio num casulo externo; +0,25 t e 2 pontos de carga.
 - Munição: 900 por tonelada.
 
@@ -657,9 +660,10 @@ No vácuo, a família nova usa estas faixas do mapa espacial (`Regras_de_Combate
 | Munição | Efeito | Famílias | Preço |
 |---|---|---|---|
 | **Alto explosivo** | O dano da tabela | Todas as de cano | Base |
-| **Flecha perfurante** (inspirada no APFSDS) | Contra blindados, +2 na rolagem de crítico; contra infantaria e estruturas, metade; a reativa tira 2 de dano | Tank Gun, Giantslayer Gun, Chain Gun, canhões de aeronave | ×1,5 |
+| **Flecha perfurante** (inspirada no APFSDS) | Contra blindados, +2 na rolagem de crítico; contra infantaria e estruturas, metade; a reativa tira 2 de dano | Tank Gun, Giantslayer Gun, Light, Rapid e Storm Gun, canhões de aeronave | ×1,5 |
 | **Carga oca** (inspirada no HEAT) | +1 na rolagem de crítico; contra estruturas e casamatas, ×1,5; a reativa reduz à metade | Tank Gun, Assault Gun, Recoilless Rifle | ×1,2 |
-| **Explosivo programável** (inspirado no DM11 e no AHEAD) | Contra infantaria em trincheira, janela ou atrás de muro, ignora a cobertura; contra helicópteros, VTOLs e drones, −1 para acertar; contra blindados, metade | Tank Gun, Chain Gun, Assault Gun, Flak Gun, Grenade Gun pesada | ×2 |
+| **Traçante** [JOGADOR] | À noite ou na escuridão, os aliados com visada do rastro levam −1 contra o alvo que o veículo atacou com traçante naquele turno; dano da tabela | Light, Rapid e Storm Gun, ISM Gun, canhões de aeronave, Flak Gun | ×1,5 |
+| **Explosivo programável** (inspirado no DM11 e no AHEAD) | Contra infantaria em trincheira, janela ou atrás de muro, ignora a cobertura; contra helicópteros, VTOLs e drones, −1 para acertar; contra blindados, metade | Tank Gun, Light, Rapid e Storm Gun, Assault Gun, Flak Gun, Grenade Gun pesada | ×2 |
 
 ### 7.2 Munições anti-'Mech: só nas armas anti-'Mech [JOGADOR]
 
@@ -944,7 +948,7 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 | **Casco abaixo** | Torre, ou canhão de casamata com depressão suficiente, e uma crista ou posição cavada | Só a torre fica exposta: todo acerto vai para a torre (veículo sem torre: para a frente); +1 para ser acertado |
 | **Vigilância** | Mira térmica estabilizada | O veículo parado que não disparou guarda o tiro e dispara contra o primeiro inimigo que se mostrar no movimento dele, antes que termine, com +1 (sem o +1, se a manobra for de doutrina) |
 | **Disparar e sair** | Obus ou morteiro com computador balístico (2.15) | A peça dispara e se move até metade dos PM no mesmo turno; a contrabateria contra ela leva +2 |
-| **Supressão** | Arma de cadência: metralhadora, Chain Gun, Grenade Gun, Flak Gun, artilharia ou morteiro | A arma dispara no hexágono, sem rolar e sem dano. No turno seguinte, quem está nele leva +1 em todos os ataques; a infantaria, +2, e não avança |
+| **Supressão** | Arma de cadência: ISM Gun, Light, Rapid ou Storm Gun, Grenade Gun, Flak Gun, artilharia ou morteiro | A arma dispara no hexágono, sem rolar e sem dano. No turno seguinte, quem está nele leva +1 em todos os ataques; a infantaria, +2, e não avança |
 
 **As doutrinas de cada Casa** [INVENÇÃO sobre o caráter CÂNONE de cada exército]:
 
@@ -961,8 +965,8 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 
 | Tipo | Leva | Armas típicas | Papel |
 |---|---|---|---|
-| **Blindado de combate de infantaria** (inspirado no Bradley, no BMP e no Puma) | Um esquadrão de 7 [CÂNONE quanto ao esquadrão] | Chain Gun e Lineguide Missile | Leva a tropa, a desembarca e luta ao lado dela |
-| **Blindado de transporte de pessoal** (inspirado no M113, no Stryker e no BTR) | 10 a 12: um esquadrão e uma equipe de armas | Pintle Gun, às vezes numa estação remota | Leva a tropa até a linha e recua |
+| **Blindado de combate de infantaria** (inspirado no Bradley, no BMP e no Puma) | Um esquadrão de 7 [CÂNONE quanto ao esquadrão] | Light, Rapid ou Storm Gun e Lineguide Missile | Leva a tropa, a desembarca e luta ao lado dela |
+| **Blindado de transporte de pessoal** (inspirado no M113, no Stryker e no BTR) | 10 a 12: um esquadrão e uma equipe de armas | ISM Gun, às vezes numa estação remota | Leva a tropa até a linha e recua |
 
 **Embarque e desembarque**
 - Leva 1 turno.
@@ -1000,7 +1004,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 | Confederação Capelana | ZPT-125A | Fang Heavy Industries | Tulong | 17 t; carrossel no casco |
 | Liga dos Mundos Livres | Mod. 120/58 | Ferrante Armi | Gigantomachos | Carga oca em tandem como munição de dotação, com +1 disparo por tonelada |
 
-### 14.3 Chain Gun
+### 14.3 Light Gun
 
 | Casa | Designação (leve) | Fabricante | Traço |
 |---|---|---|---|
@@ -1008,7 +1012,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 | Comunidade de Lyran | MK 30-2 | Brandt Waffenwerke | Explosivo programável de dotação |
 | Combine Draconis | Type 09, 30 mm | Kanemitsu Kōgyō | Rajada de 6 projéteis de 1 |
 | Confederação Capelana | ZPT-30, de 2 canos | Fang Heavy Industries | Rajada de 6 projéteis de 1; −1 disparo por tonelada |
-| Liga dos Mundos Livres | Mod. 35/90 | Ferrante Armi | 35 mm na classe leve: alcance da média, peso da leve, 40 disparos por tonelada |
+| Liga dos Mundos Livres | Mod. 35/90 | Ferrante Armi | 35 mm como Light Gun: alcance da Rapid Gun, peso da Light Gun, 40 disparos por tonelada |
 
 ### 14.4 Lineguide Missile
 
@@ -1083,13 +1087,13 @@ O jogador decidiu a ordem: primeiro este documento, depois as perguntas da infan
 
 | Arma do cânone | Vira, conforme o papel do veículo |
 |---|---|
-| AC/2, AC/5 | Chain Gun leve ou pesada; Flak Gun nos antiaéreos |
+| AC/2, AC/5 | Light Gun ou Storm Gun; Flak Gun nos antiaéreos |
 | AC/10, AC/20 | Tank Gun média ou pesada; Giantslayer Gun nos caçadores de 'Mech |
 | LRM | Lineguide Missile; nos veículos de artilharia, Field Mortar |
 | SRM | Lineguide Missile leve, Rocket Tube ou Thermobaric Launcher |
 | Lasers e PPC, em veículo a combustão | Tank Gun ou Lineguide Missile da mesma massa |
 | Lasers e PPC, em veículo de fusão de ponta | Arc Cannon |
-| Metralhadora | Pintle Gun média |
+| Metralhadora | ISM Gun 12,7 |
 | Lança-chamas | Flame Projector |
 | Thumper, Sniper, Long Tom | Field Howitzer da classe do calibre |
 | /AIR, bombas e mísseis ar-terra | As famílias da seção 6 |

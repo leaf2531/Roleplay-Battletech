@@ -1,10 +1,10 @@
 # Aegis AEG-3M — veículo de combate de infantaria sobre rodas
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no mordel.net nesta sessão; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no mordel.net; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Aegis é uma invenção do roleplay. A arma, a munição, o motor de combustão e a blindagem são do catálogo canônico de 3026; nada nele é lostech.
+> O Aegis é uma invenção do roleplay. Desde 19/12/2026, a arma e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada BV-21 e o Hoplon, BV-06), `../Regras_de_Combate.md`, `../Armas_e_Equipamento_de_Infantaria.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Veiculos_de_Combate.md` (entrada BV-21 e o Hoplon, BV-06), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `../Armas_e_Equipamento_de_Infantaria.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Aegis AEG-3M](imagens/Aegis_AEG-3M.png)
 
@@ -22,15 +22,17 @@
 | Licenciado | Ceres Metals (Confederação Capelana), como AEG-3L, desde 3023 | [INVENÇÃO sobre CÂNONE] |
 | Entrada em produção | 3018 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 4.900 (4.550 da Oriente, 350 da Ceres) | [INVENÇÃO] |
-| Preço de tabela, novo, em 3026 | 760.000 C-bills | [INVENÇÃO] |
+| Preço de tabela, novo, em 3026 | 780.000 C-bills | [ESTIMATIVA] |
 | Tripulação | 2: motorista e atirador | [JOGADOR] |
 | Transportados | 9: um oficial e oito soldados equipados. Só o oficial tem acesso à tela das câmeras externas | [JOGADOR] |
-| Armamento | Um autocanhão de 30 mm da classe AC/2, na torre. Nenhuma outra arma | [JOGADOR; arma CÂNONE] |
+| Armamento | Um canhão automático de 30 mm, a Saetta, Light Gun, na torre. Nenhuma outra arma | [JOGADOR; RETCON] |
 | Motor | Combustão interna policarburante de 640 cv | [JOGADOR; INVENÇÃO] |
 | Consumo | 8 km/L em estrada, com diesel | [JOGADOR] |
 | Velocidade | 65 km/h em estrada (limitada); 43 km/h de cruzeiro tático | [ESTIMATIVA] |
-| Autonomia | Cerca de 2.500 km em estrada; 1.100 km em percurso misto | [ESTIMATIVA] |
-| Blindagem | 180 pontos de blindagem padrão, o máximo do chassi | [ESTIMATIVA] |
+| Autonomia | Cerca de 2.500 km em estrada; 1.100 km em percurso misto; traço do desenho, fora da regra geral dos blindados | [JOGADOR; ESTIMATIVA] |
+| Blindagem | Modular, 152 pontos: frente 52, flancos 25 e 25, traseira 22, torre 28 | [JOGADOR; ESTIMATIVA] |
+| Proteção | Placas reativas não explosivas nos flancos; proteção ativa de interferência; paiol isolado | [JOGADOR] |
+| Sensores | Mira Argo, mira panorâmica com caçar e matar, câmeras Panoptes, drone leve de reconhecimento | [JOGADOR] |
 | Raridade | Comum na Liga; incomum, mas fácil de encontrar, no resto da Esfera Interna e na Periferia | [INVENÇÃO] |
 
 ---
@@ -51,12 +53,12 @@ Não é a melhor máquina em nenhuma coisa isolada. O Bastion davionista é mais
 
 ### 2.1 O problema: o Hoplon e a guerra civil (3006–3015)
 
-O Hoplon HPL-2M entrou em serviço em 3006, como o VCI sobre rodas padrão da FWLM: 30 toneladas, seis rodas, placas de blindagem aparafusadas, um AC/5 e uma metralhadora numa torre central, sete soldados atrás [INVENÇÃO; ver `Veiculos_de_Combate.md`, BV-06]. Era rápido, bem armado para o peso e barato. Nas incursões de fronteira com a Comunidade de Lyran, nos últimos anos da Terceira Guerra de Sucessão, funcionou como se esperava.
+O Hoplon HPL-2M entrou em serviço em 3006, como o VCI sobre rodas padrão da FWLM: 30 toneladas, seis rodas, placas de blindagem aparafusadas, um canhão médio e uma metralhadora numa torre central, sete soldados atrás [INVENÇÃO; ver `Veiculos_de_Combate.md`, BV-06]. Era rápido, bem armado para o peso e barato. Nas incursões de fronteira com a Comunidade de Lyran, nos últimos anos da Terceira Guerra de Sucessão, funcionou como se esperava.
 
 A guerra civil mudou o julgamento. De 22 de maio de 3014 a maio de 3015, Janos Marik enfrentou a rebelião do irmão Anton, com apoio secreto de Liao e da ComStar aos rebeldes [CÂNONE; ver `Estado_do_Universo_Marco_3026.md`]. Foi uma guerra de Hoplon contra Hoplon, travada em cidades e estradas da própria Liga, e as fraquezas do veículo apareceram todas de uma vez [INVENÇÃO]:
 
-- **A blindagem cedia.** As placas do Hoplon resistiam a armas de infantaria e a metralhadoras, mas um AC/5 inimigo, com o qual o próprio Hoplon andava armado, abria o flanco em poucos acertos. Num combate entre dois Hoplons, quem atirava primeiro geralmente vencia, e os sete soldados de dentro do perdedor morriam junto.
-- **A munição ficava no casco.** O AC/5 era alimentado por cofres sob o piso do compartimento de tropa. Um acerto ali incendiava a munição no meio dos soldados.
+- **A blindagem cedia.** As placas do Hoplon resistiam a armas de infantaria e a metralhadoras, mas um canhão médio inimigo, como o que o próprio Hoplon levava, abria o flanco em poucos acertos. Num combate entre dois Hoplons, quem atirava primeiro geralmente vencia, e os sete soldados de dentro do perdedor morriam junto.
+- **A munição ficava no casco.** O canhão era alimentado por cofres sob o piso do compartimento de tropa. Um acerto ali incendiava a munição no meio dos soldados.
 - **Sete lugares não bastavam.** Um esquadrão de sete enchia o veículo. Não sobrava lugar para o oficial que comandava o grupo, nem para o enfermeiro, e muito menos para um ferido.
 - **A ambulância não chegava.** A doutrina da FWLM mandava os feridos para trás nas ambulâncias Asklepios ASK-1M, de 20 toneladas [INVENÇÃO; BV-17]. Havia poucas, eram pouco blindadas e não podiam entrar onde os Hoplons estavam sendo destruídos. Os relatórios da guerra civil contam feridos que morreram esperando horas a cem metros de um Hoplon intacto, que não tinha onde colocá-los.
 - **O motor exigia oficina.** O Hoplon usava um motor de alta rotação, potente para o peso e ruim de manter, que pedia revisões frequentes e peças que só a Oriente fazia. Nas campanhas longas da guerra civil, com as linhas de suprimento cortadas pelos dois lados, unidades inteiras pararam por falta de filtro e de injetor.
@@ -79,7 +81,7 @@ O sétimo item foi o que mais pesou. O requisito não pedia o melhor VCI possív
 
 Três empresas responderam [INVENÇÃO]. O Arsenal de Atreus, fabricante da Asklepios, propôs blindar e armar a ambulância, o que deu um veículo de 26 toneladas, bem protegido para os feridos e fraco em todo o resto. Uma segunda proposta, de um consórcio da Comunalidade de Stewart, oferecia um VCI sobre lagartas, melhor fora de estrada e caro demais. A Oriente Mezzi Corazzati, dona do Hoplon e com mais a perder, apresentou o projeto do engenheiro-chefe Corrado Vescovi.
 
-Vescovi partiu de uma ideia simples: em vez de tirar peso do Hoplon para ganhar desempenho, pôr peso no Hoplon para ganhar sobrevivência, e pagar esse peso com velocidade. O Aegis ficou dez toneladas mais pesado que o antecessor, perdeu cerca de vinte quilômetros por hora de velocidade máxima e trocou o AC/5 por um autocanhão de 30 milímetros mais leve, cuja munição cabia na torre, longe dos soldados. O peso economizado na arma foi todo para a blindagem e para o compartimento de tropa.
+Vescovi partiu de uma ideia simples: em vez de tirar peso do Hoplon para ganhar desempenho, pôr peso no Hoplon para ganhar sobrevivência, e pagar esse peso com velocidade. O Aegis ficou dez toneladas mais pesado que o antecessor, perdeu cerca de vinte quilômetros por hora de velocidade máxima e trocou o canhão médio do Hoplon por um de 30 milímetros mais leve, cuja munição cabia num paiol isolado na torre, longe dos soldados. O peso economizado na arma foi para a blindagem e para o compartimento de tropa. Nos flancos, onde a guerra civil tinha mostrado os foguetes de infantaria entrando, Vescovi preferiu placas reativas que não explodem a mais aço: a tropa desce ao lado do casco, e nada nele pode estourar em cima dela. Pagou-as com espessura dos próprios flancos [JOGADOR quanto à escolha; INVENÇÃO quanto à história].
 
 A segunda ideia de Vescovi foi industrial. Em vez de desenhar um motor militar, a Oriente militarizou o motor diesel MV-700 da Motori Valcamonica, um V12 de uso civil que já movia caminhões de mineração, tratores, geradores e barcaças fluviais em toda a Liga e era exportado para a Periferia e para as outras Casas. Os pneus seguiram uma medida civil de caminhão pesado, fabricada em quase todo mundo que tem indústria de borracha. Os eixos, os freios e a suspensão foram desenhados para usar rolamentos, retentores e molas de medidas comerciais. A Oriente vendeu essa escolha ao comando da FWLM com uma frase que os engenheiros da empresa repetem até hoje: o Hoplon protege a infantaria; o Aegis a traz de volta, e volta também [INVENÇÃO].
 
@@ -94,7 +96,7 @@ O Aegis não nasceu do nada. Dentro do universo, os engenheiros da Oriente recon
 
 ### 2.5 Protótipos e testes (3016–3017)
 
-O **AEG-1M** foi o primeiro protótipo, montado à mão em 3016 [INVENÇÃO]. Usava ainda o AC/5 do Hoplon e pesava 42 toneladas. Reprovou nos testes de lama: o peso sobre seis rodas afundava o veículo em terreno que o Hoplon atravessava. A Oriente trocou a arma pelo 30 mm, redistribuiu a blindagem e acrescentou o sistema de calibragem central dos pneus.
+O **AEG-1M** foi o primeiro protótipo, montado à mão em 3016 [INVENÇÃO]. Usava ainda o canhão médio do Hoplon e pesava 42 toneladas. Reprovou nos testes de lama: o peso sobre seis rodas afundava o veículo em terreno que o Hoplon atravessava. A Oriente trocou a arma pelo 30 mm, redistribuiu a blindagem e acrescentou o sistema de calibragem central dos pneus.
 
 O **AEG-2M**, de 3017, já tinha 40 toneladas, a torre definitiva e o sistema de câmeras Panoptes [INVENÇÃO]. Três unidades fizeram doze mil quilômetros de testes em Oriente, em desertos, pântanos e na neve de montanha, com motoristas recrutados entre caminhoneiros civis sem experiência militar. Os relatórios de teste registram duas exigências que entraram no modelo de série: o assento suspenso do teto, depois que um protótipo passou sobre uma carga de demolição enterrada e quebrou as pernas de quatro soldados de teste sentados em bancos presos ao piso; e as persianas blindadas dos para-brisas acionadas também do assento do oficial, depois que um motorista ferido não conseguiu fechá-las sozinho.
 
@@ -147,6 +149,18 @@ O esquadrão de infantaria da Esfera Interna tem sete soldados, e o pelotão tem
 - **Por pelotão:** quatro Aegis levam os quatro esquadrões do pelotão, os 28 soldados, mais quatro especialistas e quatro oficiais. O mais antigo comanda o pelotão; os outros três comandam cada um o seu grupo. As unidades que usam o Aegis têm, por isso, mais oficiais na infantaria do que o pelotão comum. A FWLM achou que valia o custo, porque é o oficial quem vê o campo pelas câmeras e decide o desembarque.
 - **Por companhia:** doze veículos em três pelotões, mais um de comando (AEG-3M-C) e, nas unidades mais ricas, um de recuperação pesado de outro modelo.
 
+### 3.4 Manobras de doutrina [JOGADOR]
+
+O modelo permite as três manobras de blindado de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2: tem torre, mira estabilizada e arma de cadência. As tripulações de Aegis da FWLM treinam as três e as fazem sem rolar:
+
+| Manobra | No Aegis |
+|---|---|
+| **Supressão** | O canhão atira no hexágono enquanto o grupo desembarca: quem está nele leva +1 nos ataques; a infantaria, +2, e não avança |
+| **Vigilância** | Na posição de tiro coberta, depois do desembarque, o atirador guarda o tiro para o primeiro inimigo que se mostrar |
+| **Casco abaixo** | Atrás de uma crista, só a torre fica exposta: todo acerto vai para a torre; +1 para ser acertado |
+
+As tripulações de outras forças, inclusive as milícias que compram o Aegis de segunda mão, rolam pela regra da seção 13.2.
+
 ---
 
 ## 4. Dimensões e pesos
@@ -198,7 +212,7 @@ Uma antepara blindada separa o compartimento de tropa do cesto da torre e do mot
 
 Toda a blindagem externa é feita de módulos aparafusados sobre o casco estrutural, como no Hoplon [imagem; INVENÇÃO]. São 64 placas de oito formatos diferentes, intercambiáveis entre veículos e entre os dois lados quando o formato é simétrico. Uma placa estragada se troca com uma chave de impacto, um macaco de placa e, nas maiores, um guindaste leve; uma equipe de três troca uma placa lateral em menos de uma hora. A Oriente vende as placas avulsas, e as oficinas de mundos com siderurgia podem fabricá-las pelo desenho, que a empresa fornece aos compradores.
 
-Nas regras do jogo, isso não muda nada: blindagem perdida se repõe por ponto, ao preço canônico. Na narrativa, muda o tempo de oficina e a facilidade de achar a peça.
+Na regra, é a blindagem modular (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.1) [RETCON]: 16 pontos por tonelada, grau de veículo, 6.000 C-bills por tonelada, e uma face inteira trocada no campo em 1 hora com um guindaste leve.
 
 ---
 
@@ -206,17 +220,17 @@ Nas regras do jogo, isso não muda nada: blindagem perdida se repõe por ponto, 
 
 ### 6.1 A blindagem
 
-O Aegis leva o máximo de blindagem que o chassi de 40 toneladas aceita, 180 pontos de blindagem padrão, distribuídos assim [ESTIMATIVA]:
+O Aegis leva 152 pontos de blindagem modular, em 9,5 toneladas [JOGADOR; ESTIMATIVA]. Os flancos são mais finos que a frente e a torre, porque levam por fora as placas reativas não explosivas (6.6), que compensam contra foguete e míssil:
 
 | Local | Pontos | O que isso significa no campo |
 |---|---|---|
-| Frente | 52 | Aguenta fogo prolongado de metralhadora e de autocanhão leve. Um acerto de AC/20 não a atravessa; dois a abrem. |
-| Flanco esquerdo | 38 | Imune a armas de infantaria; aguenta uma rajada de SRM ou alguns acertos de AC/5 antes de expor o casco. |
-| Flanco direito | 38 | Igual ao esquerdo. É o lado do motor. |
-| Traseira | 22 | O ponto fraco. Resiste a armas leves; um laser médio ou um AC/5 a abre depressa. É por isso que a manobra do escudo vira a traseira para longe do inimigo. |
-| Torre | 30 | Protege o canhão, a munição pronta e o atirador. |
+| Frente | 52 | Aguenta fogo prolongado de metralhadora e de canhão automático. Um acerto de Tank Gun pesada não a atravessa; dois a abrem. |
+| Flanco esquerdo | 25, mais as placas reativas | Imune a armas de infantaria. Um foguete ou um míssil anticarro perde 3 de dano nas placas; um canhão de tanque passa como se elas não existissem. |
+| Flanco direito | 25, mais as placas reativas | Igual ao esquerdo. É o lado do motor. |
+| Traseira | 22 | O ponto fraco. Resiste a armas leves; um canhão médio a abre depressa. É por isso que a manobra do escudo vira a traseira para longe do inimigo. |
+| Torre | 28 | Protege o canhão, o paiol e o atirador. |
 
-A comparação com o Hoplon explica a diferença de reputação. O Hoplon tinha 30 toneladas e chassi para no máximo 145 pontos [ESTIMATIVA]; o Aegis tem 180, distribuídos com mais peso na frente e nos flancos, e não leva munição no casco.
+A comparação com o Hoplon explica a diferença de reputação. O Hoplon tinha 30 toneladas e chassi para no máximo 145 pontos [ESTIMATIVA], de aço e sem nada por fora. O Aegis tem a frente mais grossa, placas reativas nos flancos e munição num paiol que estoura para fora.
 
 ### 6.2 Minas e explosivos enterrados
 
@@ -240,11 +254,23 @@ O quarto ponto deixa de valer quando o tanque está cheio de gasolina ou de álc
 - **Forro antiestilhaço** de fibra sintética em todo o interior. Um impacto que não atravessa a blindagem não arranca lascas de aço da parede interna.
 - **Sobrepressão e filtragem de ar** contra fumaça, poeira e agentes químicos simples. Não é vedação para vácuo nem para atmosfera tóxica de verdade; para isso, o veículo precisa de vedação ambiental, que não tem.
 - **Ar-condicionado e aquecimento** para quinze pessoas fechadas numa caixa de aço. Sem eles, em clima quente, a tropa chegaria ao objetivo desidratada.
-- **A munição pronta** fica na caixa blindada do piso do cesto da torre, separada da tropa pela antepara. A munição de reserva fica em dois cofres blindados nas laterais do cesto. Se a munição da torre explodir, a torre e quem está nela dificilmente sobrevivem; o compartimento de tropa, quase sempre sim.
+- **A munição** fica num paiol isolado no cesto da torre, com painéis de alívio no teto da torre, separado da tropa pela antepara (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.5) [JOGADOR]. Num crítico de munição, a explosão sai pelo teto: perde-se o paiol e a munição, e o atirador e a tropa vivem. O Aegis fica sem canhão até o reparo.
+
+### 6.6 Placas reativas não explosivas e interferência [JOGADOR]
+
+- **Placas reativas não explosivas nos dois flancos** (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.7):
+  - 0,5 t por face, 1 t no total.
+  - Carga oca, míssil e foguete padrão perdem 3 de dano por acerto no flanco, com mínimo de 1; a flecha perfurante perde 1.
+  - Não se gastam e não ferem os soldados que descem ao lado.
+- **Proteção ativa de interferência** (seção 8.4):
+  - 0,5 t.
+  - Contra mísseis guiados por fio, +2 para acertar.
+  - Contra feixe laser e designação laser, os fumígenos da torre (10.3) disparam sozinhos, uma vez por turno, antes do disparo inimigo: +2.
+  - Incorpora o receptor de alerta de laser (10.2).
 
 ### 6.5 O que a blindagem não resolve
 
-Nove homens numa caixa só é uma escolha com custo. Um acerto que atravesse o compartimento de tropa, uma salva de LRM bem colocada, um AC/20 pela traseira, mata ou fere muita gente de uma vez. As doutrinas que usam o Aegis respondem com distância: o veículo desembarca a tropa cedo, longe do alcance das armas pesadas, e só se aproxima carregado quando a manobra exige.
+Nove homens numa caixa só é uma escolha com custo. Um acerto que atravesse o compartimento de tropa, uma salva de mísseis bem colocada, um canhão de tanque pela traseira, mata ou fere muita gente de uma vez. As doutrinas que usam o Aegis respondem com distância: o veículo desembarca a tropa cedo, longe do alcance das armas pesadas, e só se aproxima carregado quando a manobra exige.
 
 ---
 
@@ -293,6 +319,8 @@ O sistema de combustível tem dois filtros em série, um separador de água com 
 | Unidade auxiliar de energia, motor desligado | 1,2 L/h | cerca de 260 horas |
 
 [ESTIMATIVA, sobre o consumo de 8 km/L fixado pelo jogador]
+
+**Fora da regra geral** [JOGADOR, 19/12/2026]: a regra dos blindados a combustão dá 450 km de estrada (`../Combustivel_e_Propulsao_3026.md`, seção 10). O Aegis fica com os números desta seção como traço do desenho: o motor de caminhão de câmaras cerâmicas, o turbocompound e o limitador são a razão de ele existir. O combustível segue os preços daquele documento: diesel a 300 C-bills por tonelada.
 
 A unidade auxiliar de energia é um pequeno gerador a diesel de 10 kW, que alimenta rádios, câmeras, miras, ar-condicionado e o carregamento das baterias com o motor principal desligado [INVENÇÃO]. Numa posição de vigia, o Aegis fica dias com os sensores ligados, fazendo menos barulho que um caminhão parado e gastando um décimo do combustível do motor em marcha lenta.
 
@@ -343,62 +371,61 @@ O limitador de 65 km/h é a escolha mais discutida do projeto. Os críticos lemb
 
 | Item | Dado | Marca |
 |---|---|---|
-| Arma | Autocanhão de 30 mm Castelmarte CM-30 *Saetta* | [INVENÇÃO] |
-| Classe nas regras | AC/2 | [JOGADOR; regra CÂNONE] |
+| Arma | Canhão automático de 30 mm Castelmarte CM-30 *Saetta* | [INVENÇÃO] |
+| Família e classe | Light Gun, padrão (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 2.3) | [JOGADOR; RETCON] |
 | Fabricante | Fonderia Castelmarte, fornecedora da Oriente | [INVENÇÃO] |
 | Montagem | Torre de um lugar, giro de 360° | [INVENÇÃO] |
 | Elevação | de −8° a +60° | [INVENÇÃO] |
 | Velocidade de giro da torre | 30° por segundo, motorizada elétrica; manivela manual de reserva | [INVENÇÃO] |
-| Modos de tiro | Tiro único; rajada curta; rajada contínua | [CÂNONE: o AC/2 dispara um a um ou em rajadas] |
+| Tiro a tiro | 2 de dano; −1 para acertar | [RETCON] |
+| Rajada | 5 projéteis de 1, pela tabela de salvas de 5; gasta 5 disparos | [RETCON] |
+| Alcance | 700, 1.500 e 2.500 m (23, 50 e 83 hexágonos); sem alcance mínimo | [RETCON] |
 | Alimentação | Dupla, por duas fitas; o atirador escolhe a fita A ou a B no punho | [INVENÇÃO] |
+| Munição | 2 t, 90 disparos, no paiol isolado | [JOGADOR] |
 | Vida útil do cano | cerca de 10.000 tiros | [INVENÇÃO] |
-| Peso | 6 t | [CÂNONE] |
-| Calor | 1 | [CÂNONE] |
-| Dano por acerto | 2 | [CÂNONE] |
-| Alcance mínimo | 4 hexágonos (120 m) | [CÂNONE] |
-| Alcance curto, médio e longo | até 8, 16 e 24 hexágonos (240, 480 e 720 m) | [CÂNONE] |
-| Preço da arma | 75.000 C-bills | [CÂNONE] |
+| Peso | 6 t | [RETCON] |
+| Preço da arma | 30.000 C-bills | [RETCON] |
 
-O AC/2 é a família de autocanhões mais leve da Esfera Interna e dispara projéteis HEAP, explosivos e perfurantes, um a um ou em rajadas [CÂNONE]. O CM-30 usa a mesma culatra básica e o mesmo sistema de recuo do padrão AC/2 fabricado em toda a Esfera Interna; o carregador duplo e a montagem na torre são próprios da Castelmarte [INVENÇÃO]. Na prática, um cano de AC/2 de outro fabricante entra no CM-30 com um adaptador de boca e um ajuste do mecanismo de recuo, coisa de meio dia de oficina.
+O CM-30 é um canhão de linha de montagem, feito em massa pela Castelmarte para a Oriente e vendido a quem tiver uma torre que o aceite [INVENÇÃO]. Não tem parentesco com o autocanhão de 'Mech: as armas do cânone ficaram com os 'Mechs.
+
+Como arma padrão, faz um quarto do dano contra blindagem de grau de 'Mech: 'Mechs, caças aeroespaciais e naves (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.1).
 
 ### 8.2 Alcances, na prosa e nas regras
 
-Nas regras, o AC/2 tem o maior alcance entre os autocanhões, 720 metros [CÂNONE]. Na narrativa, isso quer dizer que o Aegis engaja um alvo antes de a maioria das armas leves alcançá-lo, e que um tanque com AC/10 ou um 'Mech com laser grande o alcança praticamente na mesma distância.
+O CM-30 alcança 2,5 km. Na narrativa, isso quer dizer que o Aegis engaja infantaria e veículos leves muito antes de as armas deles o alcançarem, e que só um canhão de tanque ou um míssil anticarro o ameaça na mesma distância. Um 'Mech com laser grande precisa chegar a 450 metros.
 
-O alcance mínimo de 120 metros não significa que o canhão não atira perto. Significa que, perto demais, a pontaria piora: o computador balístico e a mira de alta ampliação foram calibrados para distância, o alvo atravessa o campo de visão mais depressa do que o atirador consegue acompanhar no aumento de dez vezes, e ele tem de passar para a ampliação baixa e atirar quase a olho. Contra infantaria que chega a menos de cem metros do veículo, quem defende o Aegis é a infantaria dele.
+O canhão novo não tem alcance mínimo. A mira Argo passa da ampliação alta para a baixa com um botão, e o computador balístico corrige a pontaria a curta distância. Mesmo assim, contra infantaria que chega a menos de cem metros, quem defende melhor o Aegis é a infantaria dele: a torre gira a 30 graus por segundo, e um soldado com granada corre mais.
 
-### 8.3 Munição disponível em 3026
+### 8.3 Munição
 
-O catálogo canônico de munições especiais de autocanhão é quase todo posterior a 3050. Em março de 3026, o 30 mm do Aegis pode carregar só três tipos [CÂNONE]:
+As munições do Aegis são as da família de veículos (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 7.1) [JOGADOR]:
 
-| Tipo | Disparos por tonelada (regra) | Preço por tonelada | Desde | Uso no Aegis |
-|---|---|---|---|---|
-| Padrão, HEAP (alto explosivo perfurante) | 45 | 1.000 C-bills | 2300 | A munição de todo dia: infantaria, veículos, seteiras, prédios leves |
-| Flak (espoleta de proximidade, explode no ar) | 45 | 1.500 C-bills | c. 2310 | Contra helicópteros e VTOLs. Na narrativa, as tripulações também a usam por cima de trincheiras [INVENÇÃO quanto a esse uso] |
-| Traçante | 45 | 1.500 C-bills | c. 2300 | Coordenação de fogo à noite: o rastro mostra à infantaria e às outras viaturas para onde o Aegis está atirando |
+| Tipo | Efeito | Preço por tonelada | Uso no Aegis |
+|---|---|---|---|
+| Alto explosivo | O dano da tabela | 600 C-bills | A munição de todo dia: infantaria, veículos, seteiras, prédios leves |
+| Explosivo programável | Contra infantaria em trincheira, janela ou atrás de muro, ignora a cobertura; contra helicópteros, VTOLs e drones, −1 para acertar; contra blindados, metade | 1.200 C-bills | No lugar do antigo flak: contra helicópteros e por cima de trincheiras |
+| Traçante | À noite ou na escuridão, os aliados com visada do rastro levam −1 contra o alvo que o Aegis atacou com traçante naquele turno | 900 C-bills | Coordenação de fogo à noite: o rastro mostra à infantaria e às outras viaturas para onde o Aegis está atirando |
 
-**Não existem ainda**, e não aparecem no Aegis de 3026: a munição perfurante dedicada (protótipo em 3053, produção em 3059), a de flechettes (3055), a de precisão (3062) e a sem estojo (3079) [CÂNONE].
+**O que é um disparo.** Nas regras, uma tonelada de munição de Light Gun rende 45 disparos [RETCON]. Na narrativa, cada disparo de regra é uma rajada curta de cinco cartuchos de 30 mm, o tiro a tiro da regra. O modo rajada da regra, de 5 disparos, é a rajada longa, de 25 cartuchos [INVENÇÃO]. As duas toneladas do Aegis são 90 disparos, ou 450 cartuchos.
 
-**O que é um disparo.** Nas regras, uma tonelada de munição de AC/2 rende 45 disparos [CÂNONE]. Na narrativa do roleplay, cada disparo de regra é uma rajada curta de cinco cartuchos de 30 mm [INVENÇÃO]. As duas toneladas do Aegis são, portanto, 90 disparos, ou 450 cartuchos.
+**Onde ficam.** Trezentos cartuchos estão prontos nas duas caixas de alimentação do paiol, fita A e fita B; os outros 150 ficam nos cofres de reserva do mesmo paiol [INVENÇÃO]. A tripulação da torre os passa para as caixas em cerca de quinze minutos, com o veículo parado e coberto. A configuração mais comum é a fita A com alto explosivo e a fita B com programável. Em operações noturnas, a fita B leva traçantes, ou uma fita mista.
 
-**Onde ficam.** Trezentos cartuchos estão prontos nas duas caixas de alimentação sob a torre, fita A e fita B; os outros 150 ficam nos cofres de reserva do cesto, e a tripulação da torre os passa para as caixas em cerca de quinze minutos, com o veículo parado e coberto [INVENÇÃO]. A configuração mais comum é a fita A com HEAP e a fita B com flak. Em operações noturnas, a fita B leva traçantes, ou uma fita mista.
-
-**Preço por cartucho.** Pelo preço canônico da tonelada, um cartucho de HEAP sai por cerca de 4,4 C-bills, e um de flak ou traçante, por cerca de 6,7 [ESTIMATIVA, pela conversão de 225 cartuchos por tonelada].
+**Preço por cartucho.** Pelo preço da tonelada, um cartucho de alto explosivo sai por cerca de 2,7 C-bills, e um programável, por cerca de 5,3 [ESTIMATIVA, pela conversão de 225 cartuchos por tonelada].
 
 ### 8.4 Contra o quê
 
 | Alvo | O que o 30 mm faz |
 |---|---|
-| Infantaria a céu aberto | É a especialidade da arma. Uma rajada de HEAP dispersa ou destrói um esquadrão exposto. |
-| Infantaria em trincheira ou atrás de muro | A flak explodindo por cima atinge quem está abaixado; o HEAP atravessa muro de tijolo e madeira. |
+| Infantaria a céu aberto | É a especialidade da arma. Uma rajada de alto explosivo dispersa ou destrói um esquadrão exposto. |
+| Infantaria em trincheira ou atrás de muro | O programável explode por cima e ignora a cobertura; o alto explosivo atravessa muro de tijolo e madeira. |
 | Ninho de metralhadora, abrigo de campanha | Rajadas na seteira matam os ocupantes ou os calam. |
 | Casamata de concreto armado | Não derruba; cega a seteira enquanto os sapadores chegam com as cargas. |
 | Carros de reconhecimento, caminhões, aerodeslizadores leves | Destrói. |
 | Outros VCIs, inclusive outro Aegis | Desgasta. Um duelo entre dois Aegis é longo, e quem acerta o flanco ou a traseira primeiro geralmente vence. |
 | Tanques médios e pesados | Arranha a blindagem e procura rodas, lagartas, sensores e antenas. Não é arma antitanque. |
-| BattleMechs | Um 'Mech médio aguenta dezenas de acertos. Contra 'Mechs, o Aegis recua, esconde a infantaria e chama quem pode lutar. |
-| Helicópteros e VTOLs | Com flak, é uma ameaça séria a até 720 metros, e a elevação de 60° permite atirar em aeronaves próximas. |
-| Caças | Só por sorte. |
+| BattleMechs | Faz um quarto do dano. Contra 'Mechs, o Aegis recua, esconde a infantaria e chama quem pode lutar. |
+| Helicópteros e VTOLs | Com o programável, é uma ameaça séria a até 2,5 km, e a elevação de 60° permite atirar em aeronaves próximas. |
+| Caças | Os atmosféricos, só por sorte; os aeroespaciais, quase nada. |
 
 ---
 
@@ -420,7 +447,7 @@ O catálogo canônico de munições especiais de autocanhão é quase todo poste
 
 A Argo é a peça mais cara do Aegis depois do motor e a mais difícil de encontrar fora da Liga (seção 14). É também o motivo pelo qual um atirador de Aegis bem treinado acerta veículos em movimento a setecentos metros, à noite, com o próprio veículo andando.
 
-O computador balístico é parte da mira e do sistema de tiro, como em qualquer tanque da Esfera Interna. Não é o computador de mira das regras de BattleTech, que a Esfera Interna só vai ter em 3062, quando a Federação dos Sóis desenvolver o seu [CÂNONE]. O efeito do sistema de tiro do Aegis já está contido na perícia de artilharia da tripulação.
+O computador balístico é parte da mira e do sistema de tiro, como em qualquer tanque da Esfera Interna. Não é o computador de mira das regras de BattleTech, que a Esfera Interna só vai ter em 3062, quando a Federação dos Sóis desenvolver o seu [CÂNONE]. Na regra, a Argo é a mira térmica estabilizada (`../Regras_de_Combate.md`, seção 2.15, e `../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) [RETCON]: anula o +2 de escuridão e o +1 de névoa, e o modificador de movimento de quem dispara cai 1.
 
 ### 9.2 A mira panorâmica do oficial
 
@@ -435,6 +462,8 @@ O computador balístico é parte da mira e do sistema de tiro, como em qualquer 
 
 O par das duas miras permite o que as tripulações chamam de caçar e matar: o oficial procura o próximo alvo com a panorâmica enquanto o atirador destrói o atual; quando o atirador termina, o oficial entrega o novo alvo com um toque, e a torre gira até ele. Quando o oficial desembarca, a panorâmica fica parada, e o atirador luta só com a Argo.
 
+Na regra, é o caçador-matador (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 9), e vale só com o oficial embarcado [JOGADOR]: o Aegis não leva o +1 de alvo secundário e tem −1 contra o alvo que o oficial marcou no turno anterior. Com o oficial fora, nenhum dos dois efeitos vale.
+
 ### 9.3 O sistema de câmeras Panoptes
 
 É o equipamento que torna o Aegis diferente dos VCIs de 3026 com o mesmo canhão [JOGADOR; detalhes INVENÇÃO]. Argos Panoptes, o gigante de cem olhos da mitologia grega, dá o nome ao sistema, também da Ottica Arcangeli.
@@ -448,6 +477,17 @@ O par das duas miras permite o que as tripulações chamam de caçar e matar: o 
 Com as câmeras, o oficial vê o campo de batalha antes de mandar a tropa descer: onde está o muro que vai servir de abrigo, de onde vem o fogo, para onde vai cada soldado. Ele passa as ordens pelo alto-falante do compartimento de tropa e pelos fones dos chefes de equipe, e os soldados descem sabendo o que vão encontrar. A Oriente chegou a instalar monitores para a tropa no AEG-2M e os tirou no modelo de série, a pedido da FWLM: o comando preferiu oito soldados ouvindo um oficial que viu tudo a oito soldados olhando oito imagens diferentes e tirando oito conclusões. Os oficiais que comandam grupos de Aegis costumam dizer que perderam o hábito de desembarcar às cegas e que não conseguem mais trabalhar de outro jeito.
 
 O Aegis não tem seteiras de tiro para os soldados atirarem de dentro, como alguns VCIs mais antigos. A Oriente preferiu o casco inteiro e as câmeras.
+
+Na regra, o Panoptes é o conjunto de câmeras 360° da seção 2.15 de `../Regras_de_Combate.md` [RETCON]: infantaria a até 3 hexágonos é sempre vista, e quem ataca o Aegis de surpresa não ganha o −1 de emboscada. Como só o oficial vê a tela, o efeito vale só com ele embarcado [JOGADOR quanto à tela; DEDUÇÃO quanto ao efeito].
+
+### 9.5 O drone leve de reconhecimento [JOGADOR]
+
+- Drone de quatro rotores, guardado num estojo no compartimento de tropa.
+- Um soldado o lança por uma das escotilhas do teto, com o veículo parado; o oficial o pilota da tela Panoptes.
+- 30 a 40 minutos de voo, enlace de 5 km.
+- Dá linha de visada sobre o ponto de desembarque antes de a tropa descer e serve de observador para fogo indireto (`../Regras_de_Combate.md`, seção 2.15).
+- Cai com qualquer acerto.
+- 0 t; 15.000 C-bills; bateria de reserva, 500.
 
 ### 9.4 Visão do motorista e operação noturna
 
@@ -474,20 +514,27 @@ As antenas que aparecem na ilustração são as do TR-44 duplo, a do TR-12 e o m
 
 ### 10.2 Guerra eletrônica: o que o Aegis tem
 
-- **Receptor de alerta de laser** [INVENÇÃO]: quatro sensores nos cantos da torre detectam quando um telêmetro ou um designador a laser ilumina o veículo. Os painéis do oficial e do atirador acendem o quadrante de onde veio o feixe e soa um alarme no intercomunicador.
-- **Modo de silêncio eletrônico** [INVENÇÃO]: uma chave do oficial, repetida no painel do atirador, corta as transmissões de rádio e os faróis e deixa só os receptores ligados. É o modo de vigia e de aproximação.
-- **Disciplina de emissão** [INVENÇÃO]: transmissão em rajada e salto de frequência dificultam a localização do veículo por goniometria inimiga, sem torná-la impossível.
+| Sistema | Efeito de regra |
+|---|---|
+| **Receptor de alerta de laser** | Quatro sensores nos cantos da torre detectam quando um telêmetro ou um designador a laser ilumina o veículo; os painéis do oficial e do atirador acendem o quadrante [INVENÇÃO]. Na regra, faz parte da proteção ativa de interferência (6.6) [RETCON] |
+| **Modo de silêncio eletrônico** | Uma chave do oficial, repetida no painel do atirador, corta as transmissões de rádio e os faróis e deixa só os receptores ligados [INVENÇÃO]. Enquanto ligado, a goniometria inimiga não acha o Aegis; o veículo também não fala pelo rádio nem pilota o drone [RETCON; ESTIMATIVA] |
+| **Disciplina de emissão** | Transmissão em rajada e salto de frequência [INVENÇÃO]. A goniometria inimiga precisa de dois turnos de escuta para localizar o Aegis, em vez de um [RETCON; ESTIMATIVA] |
 
 ### 10.3 Fumaça
 
-- **Doze lançadores de fumígenos**, seis em cada lado da torre, em duas fileiras de três [imagem]. As granadas de fumaça carregam partículas que turvam também a visão térmica por cerca de um minuto [INVENÇÃO]. O oficial ou o atirador dispara salvas pela esquerda, pela direita, pelas duas ou para a frente.
-- **Gerador de fumaça do motor**: injeta combustível no escapamento quente e solta uma nuvem densa enquanto o veículo anda [INVENÇÃO]. Gasta cerca de dois litros por minuto.
+- **Doze lançadores de fumígenos**, seis em cada lado da torre, em duas fileiras de três [imagem]. As granadas de fumaça carregam partículas que turvam também a visão térmica por cerca de um minuto [INVENÇÃO].
+  - Na regra, são os lançadores de fumaça da seção 2.15 de `../Regras_de_Combate.md`, com três cortinas por carga, no lugar das duas dos grupos de quatro tubos.
+  - Cada cortina dá +2 para acertar através dela, também com mira térmica comum.
+  - A proteção ativa de interferência os dispara sozinha contra laser (6.6).
+- **Gerador de fumaça do motor:** injeta combustível no escapamento quente e solta uma nuvem densa enquanto o veículo anda [INVENÇÃO]. Na regra, é o da seção 2.15: em movimento, deixa fumaça no hexágono de onde sai e no seguinte por 2 turnos (+1 para acertar através dela). Gasta cerca de dois litros por minuto.
 
-Os lançadores não são armas: não ferem ninguém e não têm regra de dano. Servem para esconder o veículo e, na manobra do escudo, os feridos.
+Os lançadores não ferem ninguém. Servem para esconder o veículo e, na manobra do escudo, os feridos.
 
 ### 10.4 O que o Aegis não tem
 
-Não tem contramedida eletrônica do tipo Guardian, que a Esfera Interna perdeu em 2845 e só recupera em 3045 [CÂNONE]. Não tem sonda ativa nem qualquer equipamento eletrônico de batalha das regras de BattleTech. Os sistemas desta seção são equipamentos de serviço, sem peso nem efeito de regra; o que eles fazem aparece na narrativa e na perícia da tripulação.
+- Não tem contramedida eletrônica do tipo Guardian, que a Esfera Interna perdeu em 2845 e só recupera em 3045 [CÂNONE].
+- Não tem interferidores nem sonda ativa.
+- Não tem rede de batalha: o pedido de fogo do oficial vai por rádio, em 3 turnos (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 4.4). O posto de comando da rede fica no AEG-3M-C (seção 17).
 
 ---
 
@@ -655,7 +702,7 @@ Pela escala de disponibilidade da economia do roleplay [ver `Economia_3026.md`, 
 | Peças do motor MV-640P | Comum | Comum | Comum a incomum: o MV-700 civil foi exportado para toda parte, e há quem o conheça em metade dos mundos com indústria |
 | Transmissão, eixos, suspensão | Comum | Comum | Incomum: semanas |
 | Placas de blindagem | Comum | Comum | Incomum; fabricáveis em oficina com siderurgia, pelo desenho da Oriente |
-| Peças do canhão CM-30 | Comum | Comum | Incomum; o cano e o recuo do padrão AC/2 servem com adaptador |
+| Peças do canhão CM-30 | Comum | Comum | Incomum; canos e recuos de outros canhões de 30 mm servem com adaptador |
 | Mira Argo, panorâmica, câmeras Panoptes | Comum | Incomum: semanas | Rara: meses, salvo em salvado ou de corretor especializado |
 | Módulo de criptografia da FWLM | Só para a FWLM | Indisponível | Indisponível |
 
@@ -667,37 +714,44 @@ O ponto fraco da logística do Aegis fora da Liga é a eletrônica da torre. Os 
 
 ### 15.1 Comprar
 
-| Origem | Preço aproximado [INVENÇÃO] |
+| Origem | Preço aproximado [ESTIMATIVA] |
 |---|---|
-| Novo, da Oriente, preço de tabela em 3026 | 760.000 C-bills; fila de entrega de dois a quatro meses |
-| Novo, AEG-3L da Ceres Metals, na Confederação | 800.000 C-bills |
-| Usado e revisado, de corretor em Galatea | 520.000 a 650.000 C-bills |
-| Usado no estado em que está (lote de milícia, salvado reparado) | 350.000 a 480.000 C-bills, mais a reforma |
+| Novo, da Oriente, preço de tabela em 3026 | 780.000 C-bills; fila de entrega de dois a quatro meses |
+| Novo, AEG-3L da Ceres Metals, na Confederação | 820.000 C-bills |
+| Usado e revisado, de corretor em Galatea | 530.000 a 660.000 C-bills |
+| Usado no estado em que está (lote de milícia, salvado reparado) | 360.000 a 490.000 C-bills, mais a reforma |
 | Grupo motor-transmissão de reserva | 95.000 C-bills |
 | Mira Argo de reserva | 60.000 C-bills |
-| Kit de conversão para veículo de comando | 60.000 C-bills |
+| Kit de conversão para veículo de comando | 170.000 C-bills, com os sistemas novos do AEG-3M-C |
+
+**Como o preço mudou com as armas novas:**
+- Saíram o AC/2 (75.000) e a blindagem padrão a 10.000 por tonelada.
+- Entraram o CM-30 (30.000) e a blindagem modular a 6.000 por tonelada.
+- Entraram também as placas reativas dos flancos, a proteção ativa de interferência, o paiol isolado e o drone leve.
+
+O saldo é de cerca de 20.000 a mais que os 760.000 da ficha antiga.
 
 ### 15.2 Manter
 
-A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor em tempo de paz e em 1% em campanha [ver `Economia_3026.md`, seção 6]. O Aegis foi feito para gastar menos: **0,2% em paz e 0,6% em campanha** [INVENÇÃO]. O preço do combustível não está nas tabelas da economia; a ficha propõe 1,2 C-bills por litro de diesel num mundo médio, até 4 C-bills na Periferia ou num mundo sitiado [ESTIMATIVA].
+A economia do roleplay estima a manutenção mensal de um 'Mech em 0,3% do valor em tempo de paz e em 1% em campanha [ver `Economia_3026.md`, seção 6]. O Aegis foi feito para gastar menos: **0,2% em paz e 0,6% em campanha** [INVENÇÃO]. O combustível segue `../Combustivel_e_Propulsao_3026.md`: diesel a 300 C-bills por tonelada, cerca de 0,25 por litro; mais caro na Periferia e em mundos sitiados.
 
 **Custo mensal de um Aegis** [ESTIMATIVA]:
 
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
-| Manutenção preventiva | 1.520 | 4.560 | 0,2% e 0,6% de 760.000 |
+| Manutenção preventiva | 1.560 | 4.680 | 0,2% e 0,6% de 780.000 |
 | Pneus (amortização) | 150 | 600 | |
-| Combustível | 300 (250 L) | 1.200 (1.000 L) | 1,2 C-bills por litro |
-| Munição de 30 mm | 500 (meia tonelada de treino) | 3.000 (3 t de HEAP e flak) | preço canônico da tonelada |
+| Combustível | 60 (250 L) | 250 (1.000 L) | Diesel a 300 por tonelada |
+| Munição de 30 mm | 300 (meia tonelada de treino) | 2.700 (3 t de alto explosivo e programável) | 600 e 1.200 por tonelada |
 | Tripulação de dois, no padrão da AFFS | 5.800 | 7.540 | sargento (atirador) e soldado (motorista), com o multiplicador de tripulação de blindado e, em campanha, o adicional de zona de combate; o oficial e os soldados são da infantaria e não entram na conta |
 | Mecânico, mais um quarto do técnico de eletrônica | 2.700 | 3.510 | técnico ×1,3, com o adicional em campanha |
-| **Total por veículo** | **cerca de 11.000 C-bills** | **cerca de 20.400 C-bills** | |
+| **Total por veículo** | **cerca de 10.600 C-bills** | **cerca de 19.300 C-bills** | |
 
 Os salários seguem a tabela da AFFS em Pounds, convertida ao câmbio de 1,20 £ por C-bill [ver `Economia_3026.md`, seções 2 e 4.2]. Companhias mercenárias costumam pagar acima disso; a tabela serve de piso.
 
-**Um pelotão de quatro Aegis** custa, portanto, cerca de 44.000 C-bills por mês em paz e 82.000 em campanha, sem contar a infantaria que ele leva. Para comparação, só a manutenção de um Centurion em tempo de paz, sem a equipe técnica, passa de 10.000 C-bills por mês [ver `Economia_3026.md`, seção 6]. Um mês de um pelotão inteiro de Aegis em paz custa o mesmo que pouco mais de quatro meses de peças de consumo de um Centurion.
+**Um pelotão de quatro Aegis** custa, portanto, cerca de 42.000 C-bills por mês em paz e 77.000 em campanha, sem contar a infantaria que ele leva. Para comparação, só a manutenção de um Centurion em tempo de paz, sem a equipe técnica, passa de 10.000 C-bills por mês [ver `Economia_3026.md`, seção 6]. Um mês de um pelotão inteiro de Aegis em paz custa o mesmo que pouco mais de quatro meses de peças de consumo de um Centurion.
 
-**Reparo de combate.** Placas, estrutura, rodas, eixos e eletrônica destruídos em combate não entram na manutenção mensal; pagam-se pelo preço canônico de cada item, consultado na hora, como manda a economia do roleplay.
+**Reparo de combate.** Placas, estrutura, rodas, eixos e eletrônica destruídos em combate não entram na manutenção mensal. As placas modulares custam 6.000 C-bills por tonelada; o resto se paga pelo preço de cada item, consultado na hora, como manda a economia do roleplay.
 
 **Veículo parado esperando peça.** Continua custando a tripulação e o mecânico. É a razão pela qual as companhias mercenárias que operam Aegis guardam um conjunto motor-transmissão de reserva para cada quatro veículos e uma Argo de reserva para a companhia.
 
@@ -711,7 +765,7 @@ Todo este histórico é [INVENÇÃO], salvo os acontecimentos marcados.
 
 **3019.** As primeiras exportações para companhias mercenárias e Estados da Periferia. A Oriente monta um pequeno serviço de assistência técnica em Galatea.
 
-**3020–3024.** Nas incursões lyranas contra mundos de fronteira da Liga, o Aegis é posto à prova. O episódio que fez a sua reputação aconteceu em 3021, num mundo de fronteira da Comunalidade de Stewart: três Aegis de um pelotão de infantaria da FWLM, sob o comando da tenente Ilaria Dragoumis, retiraram em duas viagens trinta e um feridos de um posto de socorro cercado por infantaria e blindados lyranos. Um dos três voltou com onze acertos de AC/5 e de SRM na blindagem e uma roda arrancada, rodando sobre cinco. Nenhum soldado de dentro dele morreu. As fotografias do veículo esburacado circularam pelos jornais militares da Liga, e a FWLM aumentou a encomenda.
+**3020–3024.** Nas incursões lyranas contra mundos de fronteira da Liga, o Aegis é posto à prova. O episódio que fez a sua reputação aconteceu em 3021, num mundo de fronteira da Comunalidade de Stewart: três Aegis de um pelotão de infantaria da FWLM, sob o comando da tenente Ilaria Dragoumis, retiraram em duas viagens trinta e um feridos de um posto de socorro cercado por infantaria e blindados lyranos. Um dos três voltou com onze acertos de canhão e de foguete na blindagem e uma roda arrancada, rodando sobre cinco. Nenhum soldado de dentro dele morreu. As fotografias do veículo esburacado circularam pelos jornais militares da Liga, e a FWLM aumentou a encomenda.
 
 **3021.** A segunda linha de produção, em Valmadera, entra em funcionamento.
 
@@ -734,18 +788,29 @@ Todo este histórico é [INVENÇÃO], salvo os acontecimentos marcados.
 
 | Designação | Ano | O que muda [INVENÇÃO] |
 |---|---|---|
-| **AEG-1M** | 3016 | Protótipo; AC/5, 42 t; reprovado na lama |
+| **AEG-1M** | 3016 | Protótipo; canhão médio do Hoplon, 42 t; reprovado na lama |
 | **AEG-2M** | 3017 | Pré-série de três unidades, já com o 30 mm e o Panoptes |
 | **AEG-3M** | 3018 | Modelo de série, descrito nesta ficha |
-| **AEG-3M-C**, de comando | 3020 | Quatro lugares de tropa em vez de oito; no lugar dos outros quatro, uma mesa de mapas, um terceiro TR-44, um segundo rádio HF, um gerador auxiliar maior, uma segunda tela de câmeras para o comandante da companhia e o canal térmico na panorâmica. Mesmo canhão. Um por companhia |
+| **AEG-3M-C**, de comando | 3020 | Ver abaixo. Quatro lugares de tropa em vez de oito; no lugar dos outros quatro, uma mesa de mapas, um terceiro TR-44, um segundo rádio HF, um gerador auxiliar maior, uma segunda tela de câmeras para o comandante da companhia e o canal térmico na panorâmica. Mesmo canhão. Um por companhia |
 | **AEG-3L** | 3024 | Licença capelã da Ceres Metals: rádios capelães, assentos e kit médico de padrão da CCAF, o motor MV-640P fabricado sob licença; o resto igual |
 | **AEG-3M (exportação)** | desde 3019 | Igual ao AEG-3M, com módulo de criptografia comercial |
 
-**Não existem**, e a Oriente recusou fazer, versões com outra arma na torre. O anel da torre e o cesto foram dimensionados para o canhão da classe AC/2, e trocar a arma significaria refazer a torre inteira. Quem precisa de um VCI com míssil antitanque compra o Hoplon HPL-2M-A.
+**AEG-3M-C: o que as regras novas acrescentam** [JOGADOR quanto aos sistemas; ESTIMATIVA quanto aos pesos]. O peso sai dos quatro lugares de tropa a menos (0,5 t do compartimento) e de 0,5 t de carga.
+
+| Sistema | Peso | Efeito | Preço |
+|---|---|---|---|
+| **Posto de comando da rede de batalha** | 0 t | Coordena a rede da companhia e das unidades que a tenham, como a bateria de artilharia e os blindados anexos; com ele, o pedido de fogo cai a 2 turnos. Os Aegis comuns não têm terminal de rede | 60.000 |
+| **Kit de quartel-general** | 0,5 t | Monta um posto de comando em 30 minutos; enquanto funciona, o lado tem +1 na iniciativa, para uma força de até um batalhão (seção 2.15 de `../Regras_de_Combate.md`) | 15.000 |
+| **Caçador-matador permanente** | 0 t | O canal térmico na panorâmica e um segundo operador no posto do oficial mantêm o efeito mesmo com o comandante da companhia fora do veículo | 45.000 |
+| **Goniometria** | 0,5 t | Localiza emissores inimigos (rádio, radar, interferidor) a até 30 km; com um segundo veículo que cruze a marcação, a artilharia dispara contra a posição sem observador, com +1 | 50.000 |
+
+O AEG-3M-C custa cerca de 950.000 C-bills [ESTIMATIVA].
+
+**Não existem**, e a Oriente recusou fazer, versões com outra arma na torre. O anel da torre, o cesto e o paiol foram dimensionados para o CM-30, e trocar a arma significaria refazer a torre inteira. Quem precisa de um VCI com míssil antitanque compra o Hoplon HPL-2M-A.
 
 **Modificações de campo comuns** [INVENÇÃO]:
 - Desativação do limitador de velocidade, à custa de pneus e freios.
-- Grades de aço ou trilhos soldados na traseira, para segurar um pouco melhor estilhaços e foguetes de infantaria. Pesam, e não mudam nada contra autocanhões.
+- Placas reativas não explosivas na traseira, compradas avulsas da Oriente: 0,5 t, tiradas da carga; foguete e míssil na traseira perdem 3 de dano (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.7) [ESTIMATIVA].
 - Bagageiros extras no teto para campanhas longas: água, pneus de reserva, combustível em galões (os manuais proíbem galões no teto em combate; as tripulações os levam assim mesmo e os jogam fora antes do contato).
 - Pintura e camuflagem locais, que os mercenários trocam a cada contrato.
 
@@ -770,11 +835,13 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 ## 19. Pontos fortes e fracos
 
 **Fortes**
-- Blindagem máxima do chassi, muito acima de qualquer transporte de infantaria comum.
+- Frente grossa, flancos com placas reativas que não ferem a tropa, blindagem modular trocada no campo.
 - Nove lugares: um oficial, um esquadrão inteiro e um especialista, com espaço de sobra para feridos.
 - Evacuação sob fogo prevista no projeto, não improvisada.
 - Câmeras que mostram o campo de batalha ao oficial antes do desembarque.
-- Mira estabilizada com canal térmico e computador balístico; acerta à noite e em movimento.
+- Mira estabilizada com canal térmico e computador balístico; acerta à noite e em movimento; caçar e matar com o oficial a bordo.
+- Paiol isolado: um crítico de munição não mata ninguém.
+- Canhão de 2,5 km, sem alcance mínimo.
 - Motor policarburante, consumo baixo, autonomia de campanha.
 - Manutenção barata, peças civis, conjunto motor-transmissão de troca rápida, placas aparafusadas.
 - Fácil de dirigir; treino curto para motoristas de caminhão.
@@ -785,11 +852,11 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 - Pesado demais para seis rodas em lama, areia fofa e pântano; não entra em floresta.
 - Traseira fraca, justamente onde fica a rampa.
 - Motor de combustão: tanque de combustível vulnerável, risco de incêndio maior com combustíveis leves.
-- Uma única arma, inútil contra 'Mechs e fraca contra tanques.
-- Alcance mínimo do canhão: perto demais, a pontaria piora, e a defesa do veículo é a própria infantaria.
+- Uma única arma: um quarto do dano contra 'Mechs e fraca contra tanques; nenhum míssil anticarro.
+- Flancos finos contra canhão: as placas reativas só seguram foguete e míssil.
 - Silhueta alta, de 3,30 metros, difícil de esconder.
 - Nove homens numa caixa: um acerto que atravesse o compartimento de tropa causa muitas baixas de uma vez.
-- Quando o oficial desembarca, o veículo perde a tela das câmeras e a mira panorâmica; o atirador fica sozinho com a Argo.
+- Quando o oficial desembarca, o veículo perde a tela das câmeras, o caçar e matar e o drone; o atirador fica sozinho com a Argo.
 - Eletrônica da torre difícil de encontrar fora da Liga.
 
 ---
@@ -805,36 +872,44 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 | Tonelagem | 40 t | [ESTIMATIVA] |
 | Movimento | Cruzeiro 4, máximo 6 (43,2 e 64,8 km/h) | [ESTIMATIVA] |
 | Motor | Combustão interna, classificação 140 | [ESTIMATIVA] |
-| Blindagem | Padrão, 180 pontos: frente 52, flancos 38 e 38, traseira 22, torre 30 | [ESTIMATIVA] |
+| Blindagem | Modular, grau de veículo, 152 pontos: frente 52, flancos 25 e 25, traseira 22, torre 28 | [JOGADOR; ESTIMATIVA] |
+| Proteção | Reativa não explosiva nos dois flancos; proteção ativa de interferência; paiol isolado | [JOGADOR] |
 | Estrutura interna | 4 pontos por local | [ESTIMATIVA] |
-| Arma | AC/2 na torre (calor 1, dano 2, alcances 4/8/16/24) | [CÂNONE] |
-| Munição | 2 t, 90 disparos | [CÂNONE quanto aos 45 por tonelada] |
+| Arma | Light Gun de 30 mm (CM-30 Saetta) na torre, padrão | [JOGADOR; RETCON] |
+| Munição | 2 t, 90 disparos: alto explosivo, programável e traçante | [JOGADOR] |
+| Sensores com regra | Mira térmica estabilizada; caçador-matador e câmeras 360° com o oficial a bordo; drone leve | [JOGADOR; RETCON] |
 | Infantaria | Compartimento para 9 (um oficial e oito soldados) | [JOGADOR] |
 | Carga | 2,5 t | [ESTIMATIVA] |
 | Tripulação | 2 (ver abaixo) | [JOGADOR] |
+| Manobras de doutrina (FWLM) | Supressão, vigilância, casco abaixo | [JOGADOR] |
 
 **Distribuição do peso** [ESTIMATIVA; as regras de construção de veículos usadas aqui são do TechManual, aplicadas sem conferência na sessão — ver NÃO VERIFICADO]:
 
 | Componente | Peso | Cálculo |
 |---|---|---|
 | Estrutura interna | 4,0 t | 10% da tonelagem |
-| Motor de combustão, classificação 140 | 10,0 t | 40 × 4 − 20 (fator de suspensão dos veículos de rodas); o motor de combustão pesa o dobro do motor de fusão de mesma classificação (5,0 t) |
+| Motor de combustão, classificação 140 | 10,0 t | 40 × 4 − 20 (fator de suspensão dos veículos de rodas); o motor de combustão pesa o dobro do motor de fusão de mesma classificação (5,0 t); inclui os tanques |
 | Controles | 2,0 t | 5% da tonelagem |
 | Torre | 1,0 t | 10% das armas da torre, arredondado para cima ao meio ponto |
-| AC/2 | 6,0 t | [CÂNONE] |
-| Munição do AC/2 | 2,0 t | 90 disparos |
+| Light Gun CM-30 | 6,0 t | [RETCON] |
+| Munição | 2,0 t | 90 disparos |
+| Paiol isolado | 0,5 t | |
 | Compartimento de infantaria | 1,0 t | Nove soldados a pé; um pelotão de 28 tem peso de transporte de 3 t [CÂNONE], o que dá cerca de 0,96 t para nove, arredondado |
-| Blindagem padrão | 11,5 t | 16 pontos por tonelada, limitada ao teto do chassi, 3,5 × 40 + 40 = 180 pontos |
+| Blindagem modular | 9,5 t | 16 pontos por tonelada: 152 pontos |
+| Reativa não explosiva nos flancos | 1,0 t | 0,5 t por face |
+| Proteção ativa de interferência | 0,5 t | |
 | Carga | 2,5 t | Macas, kit médico, armário de demolição, água, rações, ferramentas |
 | **Total** | **40,0 t** | |
 
 **Pontos de jogo a lembrar:**
-- Tripulação: se a regra de tripulação mínima for a de uma pessoa por 15 toneladas [NÃO VERIFICADO], um veículo de 40 t pede três. Na mesa, trate o oficial embarcado como o terceiro tripulante, o comandante; com ele desembarcado, o Aegis opera com tripulação reduzida.
-- Veículo de motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE].
-- O AC/2 sofre penalidade de alcance mínimo abaixo de 4 hexágonos [CÂNONE].
-- A munição flak tem efeito reduzido contra alvos de solo e é feita para alvos aéreos [CÂNONE quanto à função].
-- Câmeras, receptor de alerta de laser, fumígenos e gerador de fumaça têm efeito de regra na tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
-- O custo em C-bills é de tabela da ficha, não calculado pela fórmula de custo do TechManual.
+- **Tripulação:** se a regra de tripulação mínima for a de uma pessoa por 15 toneladas [NÃO VERIFICADO], um veículo de 40 t pede três. Na mesa, trate o oficial embarcado como o terceiro tripulante, o comandante; com ele desembarcado, o Aegis opera com tripulação reduzida e perde o caçador-matador, as câmeras e o drone.
+- **Light Gun:** tiro a tiro com −1 ou rajada de 5 pela tabela de salvas; contra blindagem de 'Mech, um quarto.
+- **Flancos:** carga oca, míssil e foguete padrão, −3; flecha, −1.
+- **Interferência:** +2 contra mísseis por fio; fumaça automática contra laser.
+- **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
+- **Motor de combustão:** sujeito ao acerto crítico no tanque de combustível [CÂNONE].
+- **Fumígenos e gerador de fumaça:** tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15).
+- **Custo:** o valor em C-bills é de tabela da ficha, não calculado pela fórmula de custo do TechManual.
 
 ---
 
@@ -844,7 +919,7 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 
 | Fato | Fonte |
 |---|---|
-| AC/2: Esfera Interna, disponível desde 2290; calor 1, dano 2, alcance mínimo 4; dispara projéteis HEAP um a um ou em rajadas | https://www.sarna.net/wiki/AC-2 |
+| AC/2 (a arma da ficha antiga, hoje só dos 'Mechs): Esfera Interna, disponível desde 2290; calor 1, dano 2, alcance mínimo 4; dispara projéteis HEAP um a um ou em rajadas | https://www.sarna.net/wiki/AC-2 |
 | AC/2: 6 t, 45 disparos por tonelada, alcances 4/8/16/24, 75.000 C-bills; munição padrão a 1.000 C-bills por tonelada, produção desde 2300 (TechManual, p. 208) | https://www.mordel.net/equipment.php?a=ve&id=20 |
 | Munições de autocanhão: flak (c. 2310) e traçante (c. 2300), 45 por tonelada, 1.500 C-bills por tonelada; perfurante 3055/3059, sem estojo 3056/3079, flechette 3053/3055, precisão 3058/3062 | https://www.mordel.net/equipment.php?a=ve&id=20 |
 | Flak: desenvolvida pela Hegemonia Terrana por volta de 2310, para unidades antiaéreas, com cargas de proximidade que detonam no ar | https://www.sarna.net/wiki/Flak |
@@ -867,7 +942,7 @@ Do repositório, já registrados como cânone: a guerra civil de Marik (22/05/30
 
 ### ESTIMATIVA
 
-Dimensões, pesos, desempenho, consumo por combustível, autonomia, a distribuição da blindagem, a conversão de um disparo de regra em cinco cartuchos, o preço do combustível e os custos mensais.
+Dimensões, pesos, desempenho, consumo por combustível, autonomia, a distribuição da blindagem, a conversão de um disparo de regra em cinco cartuchos, os efeitos de regra do silêncio eletrônico e da disciplina de emissão, os pesos do AEG-3M-C, os preços e os custos mensais.
 
 ### INVENÇÃO
 
@@ -876,6 +951,18 @@ O veículo, o apelido, a história do requisito de 3016, os protótipos, a produ
 ### Decisões do jogador [JOGADOR]
 
 Nome Aegis AEG-3M; VCI sobre rodas com torre, baseado na ilustração; tripulação de dois, motorista e atirador; nove transportados, um oficial e oito soldados, com o oficial como parte do grupo; só o oficial tem acesso à tela das câmeras externas; um único canhão de 30 mm; blindagem bem mais robusta que a do Hoplon; mira avançada operada por um atirador; câmeras no casco para observar o campo de batalha; motor de combustão interna policarburante, de 8 km/L; pouca manutenção, ideal para campanhas longas; fabricado em massa, sem lostech, relativamente comum na Esfera Interna, boa opção para milícias; origem inventada pelo narrador.
+
+**Da reforma de 19/12/2026, com as armas novas:**
+- Canhão Light Gun de 30 mm; nenhuma outra arma.
+- Munições: alto explosivo, programável e traçante.
+- Nomes das famílias: Light Gun (leve), Rapid Gun (média), Storm Gun (pesada); ISM Gun para as metralhadoras.
+- Blindagem modular; os acréscimos saem da blindagem, tirados dos flancos: 152 pontos.
+- Reativa não explosiva nos flancos; proteção ativa de interferência; paiol isolado.
+- Drone leve de reconhecimento.
+- Caçador-matador só com o oficial embarcado.
+- Combustível de 8 km/L e autonomia longa mantidos como traço do desenho.
+- AEG-3M-C com posto de comando da rede, kit de quartel-general, caçador-matador permanente e goniometria.
+- Manobras de doutrina da FWLM: supressão, vigilância e casco abaixo.
 
 ### Inspirações reais (fora do universo)
 

@@ -163,6 +163,32 @@ Peso, calor, alcance mínimo, preço da arma e preço da tonelada de munição s
 
 **Alcance da regra.** Vale só para os autocanhões padrão; lasers, PPC, mísseis, metralhadoras e lançadores de foguetes não mudam. Vale para 'Mechs, veículos e aeronaves, daqui para a frente: as fichas antigas recebem calibre e perfil quando entrarem em cena. Exemplo: o canhão de 30 mm do Aegis AEG-3M é um AC/2 de perfil padrão.
 
+### 2.6 Calibres da artilharia de tubo [RETCON]
+
+Decisão do jogador, 18/12/2026.
+
+**O que diz o cânone.** A artilharia de tubo das Guerras de Sucessão tem três peças, sem calibre definido [CÂNONE]:
+
+| Peça | Peso | Dano (alvo / vizinhos) | Alcance | Disparos por tonelada | Preço | Munição por tonelada |
+|---|---|---|---|---|---|---|
+| Thumper | 15 t | 15 / 5 | 21 mapas (cerca de 10,5 km) | 20 | 187.500 | 4.500 |
+| Sniper | 20 t | 20 / 10 | 18 mapas (cerca de 9 km) | 10 | 300.000 | 6.000 |
+| Long Tom | 30 t | 25 / 15 / 5 | 30 mapas (cerca de 15 km) | 5 | 450.000 | 10.000 |
+
+[CÂNONE; os 15 km do Long Tom são DEDUÇÃO, a partir dos cerca de 500 m por mapa das outras duas.] Os canhões de artilharia, versões curtas dessas peças, aparecem em 3012 como armas experimentais e só existem em protótipos [CÂNONE].
+
+**A regra.** Todo obus do roleplay tem calibre em milímetros, e o calibre define a peça das regras:
+
+| Calibre | Peça nas regras | Obuses do repositório |
+|---|---|---|
+| 105 a 130 mm | Thumper | Feldhaubitze FH-105S, Thunderclap TCL-105D, Hellbringer HBG-40 |
+| 150 a 175 mm | Sniper | Thunderclap TCL-155D, Hellbringer HBG-80 |
+| 200 a 210 mm | Long Tom | Ōzutsu ŌZT-2K e o obus de 203 mm da Casamata Gibraltar |
+
+Calibres fora dessas faixas: a definir pelo jogador quando aparecerem. Como nos autocanhões, a munição só serve a peças do mesmo calibre.
+
+**Munições em 3026.** Além do explosivo comum, as três peças disparam granadas de fumaça, de iluminação, de fragmentação e de flechette [CÂNONE]. O cânone consultado não dá data para elas; pela regra da seção 2.4, existem em 3026 [RETCON]. A flechette foi proibida pela Liga Estelar e é de uso comum nos Estados Sucessores [CÂNONE]. As granadas de minas (Thunder) e as guiadas a laser (Copperhead) só voltam à Esfera Interna em 3051, pela Confederação Capelense, e não existem em 3026 [CÂNONE].
+
 ---
 
 ## 3. Calor
@@ -357,6 +383,9 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Lançador de foguetes 15: calor 4, 1 por foguete, alcances 4/9/15, 1 t, 30.000 C-bills — https://www.sarna.net/wiki/Rocket_Launcher-15
 - AMS: produção encerrada até 2835, redescoberto pela Federated Commonwealth em 3040; Garret D2j do Rifleman — https://cfw.sarna.net/wiki/AMS e https://www.sarna.net/news/?p=8418
 - Lançador de foguetes 20: salva única, calor 5, 1 por foguete, alcances 3/7/12, 1,5 t, 45.000 C-bills — https://cfw.sarna.net/wiki/Rocket_Launcher_20
+- Peças de artilharia: Thumper (15 t, 15/5, 21 mapas, 20 por tonelada, 187.500, munição a 4.500, 10,5 km), Sniper (20 t, 20/10, 18 mapas, 10 por tonelada, 300.000, munição a 6.000, 9 km), Long Tom (2445, 30 t, 25/15/5, 30 mapas, 5 por tonelada, 450.000, munição a 10.000) — https://cfw.sarna.net/wiki/Thumper_artillery_piece , https://www.sarna.net/wiki/Sniper_Artillery_Piece e https://www.sarna.net/wiki/Long_Tom_Artillery_Piece
+- Canhões de artilharia: 3012, experimentais, só em protótipos — https://www.sarna.net/wiki/Artillery_Cannon e https://www.sarna.net/wiki/Long_Tom_Artillery_Cannon
+- Granadas de artilharia: fumaça, iluminação, fragmentação e flechette nas três peças, sem data; flechette proibida pela Liga Estelar e comum nos Estados Sucessores; Thunder (2621) e Copperhead (2645) recuperadas pela Confederação Capelense em 3051 — https://www.sarna.net/wiki/Artillery_Munitions e páginas de cada granada
 - Guardian ECM extinta em 2845 e reintroduzida em 3045; munição perfurante de autocanhão em 3059; computador de mira da Esfera Interna em 3062 — https://cfw.sarna.net/wiki/Guardian_ECM , https://www.sarna.net/wiki/Armor-Piercing e https://cfw.sarna.net/wiki/Targeting_Module
 
 ### Fonte secundária
@@ -373,6 +402,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).
 - Sistema de defesa de ponto Igel, cópia lyrana primitiva do AMS em serviço desde 2966 (decisão do jogador, 18/12/2026; seção 2.4).
+- Calibres em milímetros para os obuses: 105 a 130 mm valem Thumper, 150 a 175 mm valem Sniper, 200 a 210 mm valem Long Tom (decisão do jogador, 18/12/2026; seção 2.6).
 - Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
 
 ### Pendências

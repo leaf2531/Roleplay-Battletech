@@ -378,7 +378,7 @@
 *Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
 
 ---
-## 6. Artilharia (10)
+## 6. Artilharia (11)
 
 **ART-01 · LRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell · 2470 · 1.872.000 C-bills
 *Motor e armas* [CÂNONE]: combustão InterComBust 180; 54 km/h; tripulação de 4; três LRM-20 voltados para a frente.
@@ -439,6 +439,12 @@
 *Aparência:* caminhão de seis rodas sem blindagem, com o lançador atrás. Fabricado aos milhares.
 *Função:* "Grad" é granizo. É a artilharia das forças provinciais da Liga, das milícias e dos mercenários pobres.
 *Variantes:* **GRD-20M**, versão de vinte tubos sobre um caminhão leve.
+
+**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 980.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 KHV-155 (classe Sniper), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa.
+*Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
+*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem só na cabine.
+*Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
 
 ---
 
@@ -812,7 +818,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

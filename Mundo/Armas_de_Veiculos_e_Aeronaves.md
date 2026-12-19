@@ -729,7 +729,7 @@ O CASE do cânone existe desde 2476, está extinto desde 2840 e volta em 3036 [C
 
 | Desenho | Peso | Crítico de munição |
 |---|---|---|
-| **Paiol isolado com painéis de alívio** | +0,5 t | A explosão sai pelo teto: perde-se o paiol e a munição, e a tripulação vive; o veículo fica sem aquela arma até o reparo |
+| **Paiol isolado com painéis de alívio** | +0,5 t; 15.000 | A explosão sai pelo teto: perde-se o paiol e a munição, e a tripulação vive; o veículo fica sem aquela arma até o reparo |
 | **Carrossel no casco** | Sem peso extra | A munição restante explode: o veículo é destruído e a tripulação morre, como na regra canônica |
 
 ### 8.6 Carregador [JOGADOR]
@@ -738,6 +738,18 @@ O CASE do cânone existe desde 2476, está extinto desde 2840 e volta em 3036 [C
 |---|---|---|
 | **Automático** | Um a menos | Fixa: 1 disparo por turno |
 | **Humano** | Mais um | Descansado e ileso: 1 disparo por turno e, a cada 3 turnos, um disparo a mais. Cansado (depois de 30 disparos sem pausa) ou ferido: 1 a cada 2 turnos |
+
+### 8.7 Blindagem reativa não explosiva [JOGADOR quanto a existir; ESTIMATIVA quanto aos números]
+
+Inspirada nas placas de camadas que não explodem, como as do Puma e do Merkava. Nasceu do pedido do jogador por uma proteção que não ponha em risco a infantaria que luta ao lado do veículo, a partir da Lilith LTH-2.
+
+- **Peso por face:** 0,5 t em veículos de até 40 t; 1 t até 70 t; 1,5 t acima. É a metade da reativa explosiva.
+- **Efeito na face coberta:**
+  - Carga oca, míssil e foguete padrão perdem 3 de dano por acerto, com mínimo de 1.
+  - A flecha perfurante perde 1.
+  - Tandem e armas anti-'Mech: nenhum efeito.
+- **Não se gasta e não fere ninguém:** a infantaria pode andar colada ao casco. Uma placa destruída se repõe como blindagem modular.
+- **Preço:** 15.000 por face.
 
 ---
 

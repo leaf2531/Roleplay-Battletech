@@ -166,10 +166,10 @@
 *Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kit frontal de desminagem; canhão trocável por AC/5 de 50 mm ou por AC/2. Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
 *Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
 
-**TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 820.000 C-bills
-*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; AC/2 de 35 mm (perfil padrão) em torre remota, metralhadora coaxial e metralhadora em estação remota, dois grupos de lançadores de granadas.
+**TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 880.000 C-bills
+*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; Chain Gun leve de 35 mm (Spatha) em torre remota, Pintle Gun coaxial de 7,62 mm e Pintle Gun de 12,7 mm em estação remota, dois grupos de lançadores de granadas [armas novas desde 19/12/2026].
 *Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
-*Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem máxima do chassi, por igual em volta, com teto reforçado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone, radar e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
+*Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem modular máxima do chassi, por igual em volta, com teto reforçado; placas reativas não explosivas nos flancos, que não ferem a infantaria; paiol isolado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone designador, radares de vigilância e antidrone, rede de batalha e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
 *Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
 
 ---

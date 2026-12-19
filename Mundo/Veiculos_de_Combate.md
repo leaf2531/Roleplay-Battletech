@@ -164,6 +164,12 @@
 *Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kit frontal de desminagem; canhão trocável por AC/5 de 50 mm ou por AC/2. Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
 *Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
 
+**TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 820.000 C-bills
+*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; AC/2 de 35 mm (perfil padrão) em torre remota, metralhadora coaxial e metralhadora em estação remota, dois grupos de lançadores de granadas.
+*Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
+*Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem máxima do chassi, por igual em volta, com teto reforçado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone, radar e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
+*Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
+
 ---
 ## 4. Tanques leves (até 35 toneladas)
 
@@ -372,7 +378,7 @@
 *Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
 
 ---
-## 6. Artilharia (10)
+## 6. Artilharia (11)
 
 **ART-01 · LRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell · 2470 · 1.872.000 C-bills
 *Motor e armas* [CÂNONE]: combustão InterComBust 180; 54 km/h; tripulação de 4; três LRM-20 voltados para a frente.
@@ -433,6 +439,12 @@
 *Aparência:* caminhão de seis rodas sem blindagem, com o lançador atrás. Fabricado aos milhares.
 *Função:* "Grad" é granizo. É a artilharia das forças provinciais da Liga, das milícias e dos mercenários pobres.
 *Variantes:* **GRD-20M**, versão de vinte tubos sobre um caminhão leve.
+
+**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Kathil Heavy Vehicles · 2980 (HBG-40 em 2940) · 980.000 C-bills
+*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 KHV-155 (classe Sniper), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa.
+*Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
+*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem só na cabine.
+*Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
 
 ---
 
@@ -532,7 +544,7 @@
 *Variantes:* **STG-1M-P**, versão de luxo para os comandantes provinciais, com sala de reuniões.
 
 ---
-## 9. Caças atmosféricos (10)
+## 9. Caças atmosféricos (11)
 
 Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroespacial e são o grosso da força aérea de qualquer planeta [INVENÇÃO sobre CÂNONE].
 
@@ -592,6 +604,12 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Aparência:* monomotor de asa em delta, simples e numeroso.
 *Função:* "Jianji" quer dizer caça. A Confederação o fabrica em grandes lotes para as forças planetárias.
 *Variantes:* **JJ-9L-J**, de treino.
+
+**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 4.800.000 C-bills
+*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; laser grande no nariz, dois SRM-4 nas asas e oito mísseis ar-ar em baias retráteis (quatro de curto alcance, infravermelhos, e quatro de médio, por radar).
+*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a ótica do laser brilha em azul no nariz.
+*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
+*Ficha completa:* `Veiculos/Morder_MRD-16.md`.
 
 ---
 
@@ -806,11 +824,11 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
-| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar e Sturmvogel |
+| **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hotspur e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
-| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
+| **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Lilith (TM-12), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
 | **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Centrella (TL-11, do Magistrado de Canopus, comum na Periferia e em milícias e mercenários), Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 
 ---

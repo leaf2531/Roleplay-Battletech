@@ -227,6 +227,12 @@
 *Função e história:* os vélites eram a infantaria ligeira de Roma. Reconhecimento e escolta de comboios da FWLM.
 *Variantes:* **VLT-1M-E**, de escolta, com duas metralhadoras em vez do laser.
 
+**TL-11 · Centrella CTL-6A** [INVENÇÃO] · 30 t · lagartas · Crimson Vehicle Works, Canopus IV (Magistrado de Canopus) · 2996 (CTL-1A em 2926) · 480.000 C-bills
+*Motor e armas:* combustão a diesel de 150, na frente do casco; 86 km/h; tripulação de 2, no casco; AC/5 de 57 mm (perfil rápido) e duas metralhadoras numa torre remota.
+*Aparência:* casco baixo e chanfrado, de 2,1 m de altura, cinco rodas grandes de cada lado, torre pequena sem tripulantes com estação remota de metralhadora e mastro de radar atrás.
+*Função e história:* caçador de flanco. Um dos poucos tanques padronizados da Periferia, em serviço há cem anos no Magistrado e há trinta na Esfera Interna, barato e comum em milícias e mercenários; blindagem de carro de reconhecimento (48 pontos), radar de vigilância, drone e mira térmica estabilizada. O nome é o da casa reinante do Magistrado.
+*Ficha completa:* `Veiculos/Centrella_CTL-6A.md`.
+
 ---
 
 ## 5. Blindados variados (22)
@@ -805,7 +811,7 @@ Todos os dez são canônicos e estão em serviço em 3026. Os dados técnicos s�
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |
 | **Liga dos Mundos Livres (FWLM)** | Bogatyr (TP-10), Condottiere (TM-09), Galleon (TL-02), Hoplon (BV-06), Aegis (BV-21), Delfino (TR-10), Bombarda (ART-07), Strategos (QG-05); caças Stingray e Cheetah; Angel e Mosquito na aviação; Akrida | Strelec (TM-10), Velite (TL-10), Doru (BV-14), Asklepios (BV-17), Grad (ART-10), Albatros, Riever e Perun |
-| **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
+| **Todos (multinacionais)** | Vedette (TM-01), Scorpion (TL-01), Hover APC e Heavy Hover APC (TR-01 e TR-02), LRM Carrier e SRM Carrier, Warrior H-7 | Centrella (TL-11, do Magistrado de Canopus, comum na Periferia e em milícias e mercenários), Behemoth e Demolisher (Aldis), Maxim, Saladin, Hetzer, Long Tom móvel e de casamata, Von Luckner (raros, herdados da Liga Estelar) |
 
 ---
 

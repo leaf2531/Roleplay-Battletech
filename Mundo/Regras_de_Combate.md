@@ -111,12 +111,14 @@ Peso 1,5 t; calor 1; munição a 100 disparos por tonelada, 1.000 C-bills por to
 
 **RETCON: o canhão Shuanglian e a postura de escudo.** No cânone, o Ultra AC/5 está extinto na Esfera Interna desde 2915 e só volta em 3035, e o AMS só volta em 3040 [CÂNONE]. No roleplay, a Confederação Capelana fabrica desde 3014 o Shuanglian, uma cópia primitiva do UAC/5 que consegue a cadência dupla com quatro canos rotativos, e o usa num tiro antimíssil manual que protege a formação (decisão do jogador, 18/12/2026). Em 3026, os dois equipam o blindado antiaéreo Tiedun (`Veiculos/Tiedun_TD-2L.md`).
 
+**RETCON de 19/12/2026:** como arma de veículo, a cópia do Ultra passa à família Storm Gun (`Armas_de_Veiculos_e_Aeronaves.md`, seção 2.3), no modelo SG 57-RA *Houyi*. A cadência dupla vira a rajada longa: 4 projéteis de 3, gastando 4 disparos, com o mesmo emperramento em 2 ou 3. A postura de escudo continua, com os números abaixo, e passa a engajar também um míssil guiado único (Lineguide, míssil ar-terra), que é destruído com o mesmo resultado que tira metade de uma salva. As duas primeiras linhas da tabela abaixo ficam substituídas.
+
 | Regra | Efeito [INVENÇÃO] |
 |---|---|
-| Shuanglian, tiro normal | Como um AC/5 do calibre e do perfil da arma (no Tiedun, 57 mm, perfil rápido); 8 t; munição de AC/5 |
-| Shuanglian, cadência dupla | Gasta dois disparos; uma jogada para acertar; se acertar, um dado: de 1 a 3, um projétil atinge; de 4 a 6, dois. Com 2 ou 3 nos dados da jogada para acertar, o canhão emperra até o fim do combate |
+| Shuanglian, tiro normal (substituída em 19/12/2026) | Como um AC/5 do calibre e do perfil da arma (no Tiedun, 57 mm, perfil rápido); 8 t; munição de AC/5. Hoje: o tiro a tiro e a rajada da Storm Gun |
+| Shuanglian, cadência dupla (substituída em 19/12/2026 pela rajada longa) | Gasta dois disparos; uma jogada para acertar; se acertar, um dado: de 1 a 3, um projétil atinge; de 4 a 6, dois. Com 2 ou 3 nos dados da jogada para acertar, o canhão emperra até o fim do combate |
 | Postura de escudo | Declarada no início do turno; os canhões não atacam outros alvos. Cada canhão engaja uma salva de LRM, de SRM ou de foguetes contra o próprio veículo ou contra uma unidade amiga a até 3 hexágonos (90 m) |
-| Postura de escudo, efeito | Tiro normal: gasta um disparo; com 4 a 6 num dado, a salva perde metade dos mísseis que acertariam (arredondado para baixo). Cadência dupla: gasta dois disparos; com 3 a 6, o mesmo efeito; com 1, o canhão emperra. +1 no dado com um operador de radar no posto |
+| Postura de escudo, efeito | Tiro normal: gasta um disparo; com 4 a 6 num dado, a salva perde metade dos mísseis que acertariam (arredondado para baixo), ou o míssil guiado é destruído. Rajada longa (antes, cadência dupla): gasta quatro disparos (antes, dois); com 3 a 6, o mesmo efeito; com 1, o canhão emperra. +1 no dado com um operador de radar no posto |
 
 ### 2.5 Calibres e perfis dos autocanhões [RETCON]
 

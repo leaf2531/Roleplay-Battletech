@@ -373,10 +373,10 @@
 *Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
 *Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
 
-**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.150.000 C-bills
-*Armas:* dois canhões Shuanglian de 57 mm, cópias capelãs primitivas do UAC/5 com quatro canos rotativos (RETCON), e dois LRM-5 numa caixa de dez tubos; motor de combustão; 54 km/h; tripulação de 3.
-*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa de mísseis no teto e uma cabeça de sensores entre os canhões.
-*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
+**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.240.000 C-bills
+*Armas:* dois canhões rotativos de 57 mm SG 57-RA *Houyi*, Storm Gun antiaérea, cópias capelãs primitivas do UAC/5 com quatro canos rotativos e rajada longa (RETCON), e um lançador quádruplo do míssil superfície-ar Tiebi, com 8 mísseis de recarga [armas novas desde 19/12/2026]; blindagem compósita de 88 pontos, paiol isolado, rede de batalha; motor de combustão; 54 km/h; tripulação de 3.
+*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa do lançador de mísseis no teto e uma cabeça de sensores entre os canhões.
+*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual contra salvas de foguetes e mísseis guiados, que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
 *Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
 
 ---

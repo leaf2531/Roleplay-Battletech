@@ -300,7 +300,7 @@ O canhão novo não tem o alcance mínimo de 120 metros do AC/2 antigo. A Lilith
 | Munição | 0,5 t, 200 rajadas | 0,25 t, 50 rajadas |
 | Preço | 1.000 | 2.000; a estação, 25.000 |
 
-[JOGADOR quanto às armas e à munição da coaxial; ESTIMATIVA quanto à munição da 12,7 mm; RETCON quanto aos números da família]
+[JOGADOR quanto às armas e à munição; RETCON quanto aos números da família]
 
 A estação remota sobe até +80° [imagem], para os telhados e os andares altos. Quem a opera é o comandante, sob blindagem: as armas de infantaria não o atingem. Ela leva a mira térmica estabilizada própria.
 
@@ -488,7 +488,7 @@ Entram:
 | Proteção | Reativa não explosiva nos dois flancos; paiol isolado | [JOGADOR] |
 | Estrutura interna | 5 pontos por local | [ESTIMATIVA] |
 | Armas | Chain Gun leve de 35 mm (Spatha); Pintle Gun leve coaxial; Pintle Gun média em estação remota; todas na torre, todas padrão | [JOGADOR; RETCON] |
-| Munição | Spatha: 0,5 t, 22 disparos; coaxial: 0,5 t, 200 rajadas; 12,7 mm: 0,25 t, 50 rajadas | [JOGADOR; ESTIMATIVA] |
+| Munição | Spatha: 0,5 t, 22 disparos; coaxial: 0,5 t, 200 rajadas; 12,7 mm: 0,25 t, 50 rajadas | [JOGADOR] |
 | Infantaria | Compartimento para 7 soldados | [JOGADOR; INVENÇÃO] |
 | Tripulação | 3 | [JOGADOR] |
 | Manobras de doutrina (FWLM) | Supressão, vigilância, casco abaixo | [JOGADOR] |
@@ -543,7 +543,6 @@ Entram:
 ### ESTIMATIVA
 
 - Dimensões, desempenho, blindagem e pesos.
-- A munição da 12,7 mm.
 - O preço e os custos mensais.
 
 ### INVENÇÃO

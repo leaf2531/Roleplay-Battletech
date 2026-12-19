@@ -8,7 +8,7 @@
 
 ## 0. A decisão [JOGADOR]
 
-- **As armas do cânone ficam só com os BattleMechs** [RETCON]: PPC, autocanhões, LRM, SRM, lasers e metralhadoras. Veículos e aeronaves também ganharão famílias próprias, numa etapa seguinte; até lá, as fichas deles ficam como estão.
+- **As armas do cânone ficam só com os BattleMechs** [RETCON]: PPC, autocanhões, LRM, SRM, lasers e metralhadoras. Veículos e aeronaves têm famílias próprias em `Armas_de_Veiculos_e_Aeronaves.md`; as fichas antigas ficam como estão até a conversão.
 - **As naves levam duas famílias:** as armas de nave, que só funcionam no vácuo (`Regras_de_Combate_Espacial.md`), e as armas atmosféricas de nave, deste documento, que só funcionam na atmosfera. A proporção entre as duas é livre por modelo.
 - **O triplo do poder das armas de 'Mech** [JOGADOR]. O motivo do jogador: atacar uma Union, ou uma nave maior, depende de estratégia e de armas combinadas: aviação, infantaria mecanizada e Line Ships que descem. Uma DropShip pousada é uma fortaleza.
 - **Navios oceânicos** grandes também as usam, junto com os canhões navais (`Regras_de_Combate_Naval.md`, seção 3).
@@ -92,21 +92,21 @@ O míssil de cruzeiro voa rasante, com navegação inercial e câmera no fim do 
 
 ### 2.7 Siege Battery — artilharia de casco
 
-| Classe | Calibre | Alcance | No hexágono / vizinhos / a dois | Salvas por tonelada | Peso | Preço | Munição por tonelada |
+| Classe | Calibre | Alcance (com propulsão adicional) | No hexágono / vizinhos / a dois | Salvas por tonelada | Peso | Preço | Munição por tonelada |
 |---|---|---|---|---|---|---|---|
-| Leve | 175 a 203 mm | 8 km | 45 / 15 / — | 7 | 45 t | 560.000 | 13.500 |
-| Média | 230 a 260 mm | 14 km | 60 / 30 / — | 3 | 60 t | 900.000 | 18.000 |
-| Pesada | 280 a 356 mm | 20 km | 75 / 45 / 15 | 2 | 90 t | 1.350.000 | 30.000 |
+| Leve | 175 a 203 mm | 30 km (40 km) | 45 / 15 / — | 7 | 45 t | 560.000 | 13.500 |
+| Média | 230 a 260 mm | 38 km (50 km) | 60 / 30 / — | 3 | 60 t | 900.000 | 18.000 |
+| Pesada | 280 a 356 mm | 45 km (60 km) | 75 / 45 / 15 | 2 | 90 t | 1.350.000 | 30.000 |
 
-Fogo indireto, com observador, de 1 km até o alcance máximo; fogo direto até 30 hexágonos (900 m). Dano em área na escala de solo, o triplo das peças Thumper, Sniper e Long Tom (`Regras_de_Combate.md`, registro).
+Alcances realistas desde 19/12/2026, para acompanhar a artilharia de veículo (`Armas_de_Veiculos_e_Aeronaves.md`, seção 4.1); entre parênteses, com a munição de propulsão adicional, que faz 20% menos dano [JOGADOR quanto a subir; ESTIMATIVA quanto aos números]. Fogo indireto, com observador, de 1 km até o alcance máximo; fogo direto até 30 hexágonos (900 m). Dano em área na escala de solo, o triplo das peças Thumper, Sniper e Long Tom (`Regras_de_Combate.md`, registro).
 
 ### 2.8 Siege Mortar — morteiro pesado de casco
 
-| Classe | Calibre | Alcance | Mínimo | No hexágono / vizinhos | Cadência | Salvas por tonelada | Peso | Preço |
+| Classe | Calibre | Alcance (com propulsão adicional) | Mínimo | No hexágono / vizinhos | Cadência | Salvas por tonelada | Peso | Preço |
 |---|---|---|---|---|---|---|---|---|
-| Leve | 160 mm | 1,5 km | 150 m | 30 / 10 | 2 por turno | 8 | 10 t | 120.000 |
-| Médio | 240 mm | 3 km | 200 m | 45 / 15 | 1 por turno | 4 | 18 t | 250.000 |
-| Pesado | 320 mm | 5 km | 300 m | 60 / 20 | 1 a cada 2 turnos | 2 | 30 t | 450.000 |
+| Leve | 160 mm | 8 km | 150 m | 30 / 10 | 2 por turno | 8 | 10 t | 120.000 |
+| Médio | 240 mm | 10 km (13 km) | 200 m | 45 / 15 | 1 por turno | 4 | 18 t | 250.000 |
+| Pesado | 320 mm | 12 km (16 km) | 300 m | 60 / 20 | 1 a cada 2 turnos | 2 | 30 t | 450.000 |
 
 Tiro curvo: alcança quem se esconde atrás de prédios e cristas; a cobertura não conta contra ele.
 
@@ -151,7 +151,7 @@ Os Sky Battery usam espoleta de proximidade; os mísseis, as ogivas das tabelas.
 
 ## 4. O que isso faz com a guerra [INVENÇÃO]
 
-- Uma Union pousada com artilharia de casco atinge qualquer coisa a 20 km. Um batalhão que se aproxima a pé morre antes de ver a nave.
+- Uma Union pousada com artilharia de casco atinge qualquer coisa a 45 km. Um batalhão que se aproxima a pé morre antes de ver a nave.
 - O atacante precisa de armas combinadas: caças contra as baterias antiaéreas, artilharia própria contra a artilharia de casco, infantaria mecanizada que chega perto entre as nuvens de fumaça, e Line Ships que descem para duelar com a DropShip.
 - Os 'Mechs continuam reis do campo de batalha aberto; diante de uma DropShip pousada, são mais uma peça do assalto.
 
@@ -162,6 +162,8 @@ Os Sky Battery usam espoleta de proximidade; os mísseis, as ogivas das tabelas.
 ### RETCON e decisões do jogador (19/12/2026)
 
 Armas do cânone só nos BattleMechs; veículos e aeronaves com famílias próprias numa etapa seguinte, inclusive os canônicos; naves com armas de nave, só no vácuo, e armas atmosféricas de nave, só na atmosfera, em proporção livre por modelo; o triplo do poder das armas de 'Mech; leve, média e pesada; artilharia de 20 km, canhões antitanque, torretas antipessoal, armas antiaéreas, mísseis, lasers de nave, morteiros pesados, lançadores de minas e bombas de descida e canhões de apoio; munições de alto explosivo, perfurante, antipessoal, incendiária, fumaça e iluminação; nome genérico e modelo por Casa; navios oceânicos com as mesmas armas.
+
+Alcances da Siege Battery e do Siege Mortar subiram para valores realistas, com propulsão adicional, para acompanhar a artilharia de veículo (decisão do jogador, 19/12/2026).
 
 ### ESTIMATIVA
 

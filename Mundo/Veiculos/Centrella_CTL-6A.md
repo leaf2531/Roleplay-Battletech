@@ -1,10 +1,10 @@
-# Centrella CTL-6A — tanque leve caçador de flanco
+# Centrella CTL-6A — tanque leve caçador de flanco e de rotas de fuga
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou no battletech.com nesta sessão, ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Centrella é uma invenção do roleplay. O AC/5, as metralhadoras, o motor de combustão e a blindagem são do catálogo canônico de 3026; o calibre de 57 mm segue a regra de perfis de `../Regras_de_Combate.md`, seção 2.5. Nada nele é lostech.
+> O Centrella é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada TL-11), `../Regras_de_Combate.md`, `../Economia_3026.md`.
+> Relacionados: `../Veiculos_de_Combate.md` (entrada TL-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `../Economia_3026.md`.
 
 ![Centrella CTL-6A](imagens/Centrella_CTL-6A.png)
 
@@ -15,21 +15,22 @@
 | Campo | Dado | Marca |
 |---|---|---|
 | Nome e designação | Centrella CTL-6A | [JOGADOR] |
-| Tipo | Tanque leve de lagartas, caçador de flanco | [JOGADOR] |
+| Tipo | Tanque leve de lagartas, de flanqueamento e de corte de rotas de fuga | [JOGADOR] |
 | Classe de peso | Leve (30 t) | [JOGADOR] |
 | Origem | Magistrado de Canopus | [JOGADOR] |
 | Fabricante | Crimson Vehicle Works, Crimson, Canopus IV | [INVENÇÃO sobre CÂNONE quanto à cidade] |
 | Em serviço | Desde 2926 na Periferia (CTL-1A); desde cerca de 2996 na Esfera Interna (CTL-6A) | [JOGADOR] |
 | Unidades fabricadas | Cerca de 7.000 em cem anos, todas as versões; perto de 3.500 em serviço em 3026 | [INVENÇÃO] |
 | Raridade | Antigo e comum: na Periferia inteira e em milícias e mercenários da Esfera Interna | [JOGADOR] |
-| Preço de tabela em 3026 | 480.000 C-bills | [ESTIMATIVA] |
+| Preço de tabela em 3026 | 520.000 C-bills | [ESTIMATIVA] |
 | Tripulação | 2: comandante-atirador e motorista, ambos no casco | [JOGADOR] |
 | Torre | Remota, sem tripulantes | [JOGADOR] |
-| Armamento | AC/5 de 57 mm (perfil rápido), metralhadora coaxial e metralhadora em estação remota | [JOGADOR; RETCON] |
+| Armamento | Storm Gun SG-57P *Halberd*, de 57 mm; ISM 7,62-C coaxial; ISM 12,7-R em estação remota | [JOGADOR; RETCON] |
 | Motor | Combustão interna a diesel, na frente do casco | [JOGADOR] |
 | Velocidade | 86 km/h de máxima; 54 km/h de cruzeiro | [JOGADOR] |
-| Blindagem | 48 pontos, a de um carro de reconhecimento | [JOGADOR; ESTIMATIVA] |
-| Eletrônica | Mira térmica estabilizada, radar de vigilância, drone de reconhecimento | [JOGADOR] |
+| Blindagem | Compósita, 36 pontos, abaixo da de um carro de reconhecimento | [JOGADOR; ESTIMATIVA] |
+| Proteção | Proteção ativa de interferência; paiol isolado | [JOGADOR] |
+| Eletrônica | Mira térmica estabilizada, radar de vigilância, drone de reconhecimento, rede de batalha | [JOGADOR] |
 | Defesa | Lançadores de fumaça e receptor de alerta de laser | [JOGADOR] |
 
 ---
@@ -38,7 +39,7 @@
 
 O Centrella é o tanque que a Periferia conhece de cor. Há cem anos, o Magistrado de Canopus o fabrica em Crimson, a capital, e há cem anos ele aparece onde a Periferia luta: nas forças do Magistrado, nas milícias dos mundos pequenos, nos esquadrões de piratas que o roubam, nos mercenários que o compram barato. Numa região onde quase nenhum exército tem dois tanques iguais, o Centrella é um dos poucos modelos padronizados, com peças que servem de um mundo a outro. Há trinta anos ele cruzou a fronteira e passou a ser vendido também na Esfera Interna, onde milícias e mercenários o encontram nos corretores por menos da metade do preço de um tanque leve novo das Casas.
 
-É um tanque pequeno, baixo e rápido, feito para um único trabalho: chegar ao flanco do inimigo antes de ser visto, acertar onde a blindagem é fina e sumir antes da resposta. Não aguenta luta de frente. Tem 48 pontos de blindagem, o que um carro de reconhecimento tem, e a tripulação sabe disso; o Centrella sobrevive pela velocidade, pelo perfil baixo e pela disciplina de nunca ficar parado onde já atirou.
+É um tanque pequeno, baixo e rápido, feito para dois trabalhos: chegar ao flanco do inimigo antes de ser visto, acertar onde a blindagem é fina e sumir antes da resposta; e chegar antes do inimigo ao caminho por onde ele vai fugir, e fechá-lo [JOGADOR]. Não aguenta luta de frente. Tem 36 pontos de blindagem, menos que um carro de reconhecimento, e a tripulação sabe disso; o Centrella sobrevive pela velocidade, pelo perfil baixo e pela disciplina de nunca ficar parado onde já atirou.
 
 O nome é o da casa reinante do Magistrado, a Casa Centrella, fundada em 2530 [CÂNONE]. Dar ao tanque padrão o nome da família da Magestrix foi, em 2926, uma declaração política: o Magistrado não ia mais depender de restos da Liga Estelar e de compras nas Casas para armar os seus exércitos [INVENÇÃO].
 
@@ -66,10 +67,10 @@ A Crimson Vehicle Works respondeu com um desenho que não tentava ser moderno [I
 
 | Designação | Ano | O que mudou [INVENÇÃO] |
 |---|---|---|
-| CTL-1A | 2926 | Primeira série: AC/2 e uma metralhadora coaxial, mira óptica |
-| CTL-3A | 2955 | AC/5 de 75 mm no lugar do AC/2; motor mais forte |
+| CTL-1A | 2926 | Primeira série: canhão automático leve e uma metralhadora coaxial, mira óptica |
+| CTL-3A | 2955 | Canhão de 75 mm de baixa pressão no lugar do automático; motor mais forte |
 | CTL-5A | 2981 | Radar de vigilância no mastro; estação remota de metralhadora |
-| CTL-6A | 2996 | O modelo atual e o de exportação: AC/5 de 57 mm, de perfil rápido; mira térmica estabilizada; drone de reconhecimento; receptor de alerta de laser |
+| CTL-6A | 2996 | O modelo atual e o de exportação: a Storm Gun SG-57P de 57 mm; mira térmica estabilizada; drone de reconhecimento; receptor de alerta de laser; mais tarde, a proteção de interferência, o paiol isolado e a rede de batalha |
 
 O CTL-6A nasceu para a exportação [INVENÇÃO]. O Magistrado precisava de divisas, e as milícias de fronteira da Liga e da Confederação precisavam de um tanque leve barato. A partir de 2996, os corretores canopianos passaram a vender o Centrella na Esfera Interna, e ele se espalhou pelos mesmos caminhos que os produtos e as trupes de entretenimento do Magistrado.
 
@@ -83,21 +84,35 @@ A Crimson Vehicle Works fabrica o Centrella em Canopus IV; oficinas licenciadas 
 
 ### 3.1 A ideia
 
-O Centrella não procura o inimigo de frente [JOGADOR]. O manual de 2926, revisto a cada versão, resume a doutrina em quatro verbos: ver, contornar, acertar, sumir [INVENÇÃO].
+O Centrella não procura o inimigo de frente [JOGADOR]. É um tanque de flanqueamento e de corte de rotas de fuga [JOGADOR]. O manual de 2926, revisto a cada versão, resume a doutrina em quatro verbos: ver, contornar, acertar, sumir [INVENÇÃO].
 
-1. **Ver.** O radar e o drone localizam o inimigo antes que ele localize o Centrella.
-2. **Contornar.** Com 86 km/h e um perfil de 2,1 metros, o tanque dá a volta pelo terreno coberto até o flanco ou a traseira do alvo.
-3. **Acertar.** O AC/5 de 57 mm alcança 630 metros; a mira estabilizada acerta em movimento. A traseira e os flancos de um tanque ou de um 'Mech são onde a blindagem é fina, e é ali que o Centrella atira.
+1. **Ver.** O radar e o drone localizam o inimigo antes que ele localize o Centrella. A rede de batalha passa ao par o que um dos dois viu.
+2. **Contornar.** Com 86 km/h e um perfil de 2,1 metros, o tanque dá a volta pelo terreno coberto até o flanco ou a traseira do alvo, ou até a estrada, o vau ou a passagem por onde ele terá de sair.
+3. **Acertar.** A SG-57P alcança 2 km sem perder velocidade, e a mira estabilizada acerta em movimento. A traseira e os flancos de um tanque ou de um 'Mech são onde a blindagem é fina, e é ali que o Centrella atira.
 4. **Sumir.** Depois de duas ou três rajadas, fumaça, ré e outra posição. Um Centrella que atira duas vezes do mesmo lugar morre.
+
+**Cortar a rota de fuga** [JOGADOR; INVENÇÃO quanto ao procedimento]. Quando o inimigo recua, o par de Centrellas corre na frente dele pelo terreno coberto e se posta na saída. Um tanque fica em casco abaixo atrás de uma crista, em vigilância; o outro prende a coluna com supressão. Quem tenta passar leva o primeiro tiro do Centrella que esperava.
+
+**Manobras de doutrina** (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2) [JOGADOR]:
+- O modelo permite as três manobras de blindado: tem torre, mira estabilizada e armas de cadência.
+- As tripulações de Centrella das Forças Armadas do Magistrado treinam as três e as fazem sem rolar:
+
+| Manobra | No Centrella |
+|---|---|
+| **Vigilância** | Parado no flanco ou na saída, guarda o tiro para quando o alvo se mostrar |
+| **Casco abaixo** | Atrás de uma crista, só a torre baixa fica exposta: todo acerto vai para ela; +1 para ser acertado |
+| **Supressão** | A SG-57P ou a ISM 12,7-R atiram no hexágono enquanto o par contorna: +1 nos ataques de quem está nele; a infantaria, +2 |
+
+As tripulações de milícias e mercenários que compram o Centrella rolam pela regra da seção 13.2.
 
 ### 3.2 Contra quem funciona
 
 | Alvo | Como o Centrella o enfrenta [INVENÇÃO] |
 |---|---|
 | Tanques médios e pesados | Pelo flanco e pela traseira, em dupla ou em lança, enquanto outros prendem a atenção do alvo pela frente |
-| BattleMechs | Pela traseira, onde a blindagem de um 'Mech é a mais fina; nunca de frente |
+| BattleMechs | Pela traseira, onde a blindagem de um 'Mech é a mais fina; nunca de frente. A SG-57P faz metade do dano contra 'Mechs, o dobro de uma arma padrão comum |
 | Veículos leves e infantaria | De frente mesmo; é o alvo natural do canhão e das metralhadoras |
-| VTOLs e helicópteros | Com flak no AC/5, de passagem |
+| VTOLs e helicópteros | Com a ISM 12,7-R, de passagem |
 
 ### 3.3 Organização
 
@@ -129,8 +144,8 @@ Da frente para trás [JOGADOR quanto ao motor; INVENÇÃO quanto ao resto; image
 
 1. **Proa:** o motor diesel e a transmissão, sob as placas inclinadas da frente, com a roda motriz das lagartas na dianteira. Faróis de dois elementos nas quinas da proa [imagem].
 2. **Centro:** o compartimento da tripulação, com o motorista à esquerda e o comandante-atirador à direita, sentados lado a lado sob a torre.
-3. **Torre remota:** sobre o compartimento da tripulação, com o AC/5, a metralhadora coaxial, o carregador automático, a estação remota de metralhadora no teto, a cabeça da mira, os lançadores de fumaça e o mastro do radar atrás [imagem].
-4. **Popa:** o paiol da munição, o compartimento do drone e uma porta de fuga para a tripulação.
+3. **Torre remota:** sobre o compartimento da tripulação, com a SG-57P, a metralhadora coaxial, o carregador automático, a estação remota de metralhadora no teto, a cabeça da mira, os lançadores de fumaça e o mastro do radar atrás [imagem].
+4. **Popa:** o paiol isolado da munição, com painéis de alívio no teto, o compartimento do drone e uma porta de fuga para a tripulação.
 
 ### 5.2 Acessos
 
@@ -147,20 +162,24 @@ Da frente para trás [JOGADOR quanto ao motor; INVENÇÃO quanto ao resto; image
 
 | Local | Pontos | O que isso significa no campo |
 |---|---|---|
-| Frente | 18 | Aguenta armas de infantaria e metralhadoras; o motor, atrás dela, é a segunda camada |
-| Flanco esquerdo | 10 | Pouco mais que uma chapa contra fogo de fuzil |
-| Flanco direito | 10 | Igual ao esquerdo |
-| Traseira | 4 | Praticamente nada |
-| Torre | 6 | Protege o canhão das armas leves |
-| **Total** | **48** | [ESTIMATIVA] |
+| Frente | 14 | Aguenta armas de infantaria e metralhadoras; o motor, atrás dela, é a segunda camada |
+| Flanco esquerdo | 8 | Pouco mais que uma chapa contra fogo de fuzil |
+| Flanco direito | 8 | Igual ao esquerdo |
+| Traseira | 2 | Praticamente nada |
+| Torre | 4 | Protege o canhão das armas leves |
+| **Total** | **36** | [ESTIMATIVA] |
 
-A blindagem é fina por escolha [JOGADOR]. A proteção do Centrella está em outros lugares [INVENÇÃO]:
+A blindagem é compósita, de grau de veículo, e fina por escolha [JOGADOR]. A proteção de interferência e o paiol isolado saíram dela: 48 pontos viraram 36 [JOGADOR]. A proteção do Centrella está em outros lugares [INVENÇÃO]:
 
 - **o perfil baixo**, de 2,1 metros, que o esconde atrás de muros, cristas e vegetação;
 - **o motor na frente**, entre a tripulação e quem atira de frente;
 - **a tripulação no casco**, longe da torre, que é a parte mais exposta;
 - **a velocidade**, que o tira de onde acabou de atirar;
-- **a fumaça e o alerta de laser** (seção 9.4).
+- **a proteção ativa de interferência** (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.4) [JOGADOR]:
+  - 0,5 t; incorpora o receptor de alerta de laser.
+  - Contra mísseis guiados por fio, +2 para acertar.
+  - Contra feixe e designação laser, os lançadores de fumaça disparam sozinhos, uma vez por turno, antes do disparo inimigo: +2.
+- **o paiol isolado** na popa (seção 8.5 do mesmo documento) [JOGADOR]: um crítico de munição perde o paiol, e os dois tripulantes vivem.
 
 Motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNONE, fonte secundária]. Extinção automática no motor [INVENÇÃO].
 
@@ -175,8 +194,9 @@ Motor de combustão: sujeito ao acerto crítico no tanque de combustível [CÂNO
 | Velocidade máxima | 86 km/h | [JOGADOR; regra: 8 PM] |
 | Cruzeiro | 54 km/h | [ESTIMATIVA; regra: 5 PM] |
 | Fora de estrada, terra firme | 55 a 65 km/h | [ESTIMATIVA] |
-| Consumo | 1,8 km/L em estrada; 1,0 km/L em percurso misto | [ESTIMATIVA] |
-| Tanques | 450 L: cerca de 810 km em estrada, 450 km em percurso misto | [ESTIMATIVA] |
+| Tanque | 0,6 t de diesel (2% da massa), uns 715 litros, dentro do peso do motor | [RETCON: `../Combustivel_e_Propulsao_3026.md`, seção 10] |
+| Autonomia | 450 km em estrada; 225 km fora dela | [RETCON] |
+| Parado, com o motor ligado | 1% do tanque por hora | [RETCON] |
 | Suspensão | Barras de torção, cinco rodas grandes de cada lado | [imagem; INVENÇÃO] |
 | Vau, vala, degrau | 1,2 m; 2,2 m; 0,8 m | [ESTIMATIVA] |
 
@@ -186,33 +206,50 @@ As rodas grandes, poucas por lado, dão ao Centrella um rodar suave em velocidad
 
 ## 8. Armamento
 
-### 8.1 O canhão
+### 8.1 O canhão: SG-57P
 
 | Item | Dado | Marca |
 |---|---|---|
-| Arma | Autocanhão de 57 mm Crimson *Halberd* | [JOGADOR quanto ao calibre; INVENÇÃO quanto ao nome] |
-| Classe e perfil | AC/5, perfil rápido (57 mm está na faixa de 50 a 64 mm) | [JOGADOR; RETCON] |
-| Dano por acerto | 4 | [RETCON] |
-| Alcance mínimo | 3 hexágonos (90 m) | [CÂNONE quanto ao AC/5] |
-| Alcance curto, médio e longo | até 7, 14 e 21 hexágonos (210, 420 e 630 m) | [RETCON] |
-| Munição | 1 t, 24 disparos | [RETCON] |
-| Carregamento | Automático, a partir do paiol da popa | [INVENÇÃO] |
-| Peso | 8 t | [CÂNONE quanto ao AC/5] |
-| Preço | 125.000 C-bills; munição a 4.500 por tonelada | [CÂNONE quanto ao AC/5] |
+| Arma | Crimson **SG-57P**, chamada de *Halberd* | [JOGADOR quanto à designação; INVENÇÃO quanto ao apelido] |
+| O que a designação diz | SG: Storm Gun; 57: calibre de 57 mm; P: Penetrator | [JOGADOR] |
+| Família e classe | Storm Gun, padrão, com o traço Penetrator | [JOGADOR; RETCON] |
+| O Penetrator | Desenhada para uma velocidade de boca extrema; um sistema interno do cano mantém a velocidade do projétil até o alvo, sem queda no voo | [JOGADOR] |
+| Tiro a tiro | 5 de dano; −1 para acertar | [RETCON] |
+| Rajada | 3 projéteis de 3, pela tabela de salvas de 3; gasta 3 disparos | [RETCON] |
+| Contra blindagem de grau de 'Mech | Metade do dano, no lugar do um quarto das armas padrão | [JOGADOR] |
+| Alcance | 700, 1.400 e 2.000 m (23, 47 e 67 hexágonos): menos que os 4 km de uma Storm Gun comum | [JOGADOR] |
+| Faixas | +0, +1 e +2, no lugar de +0, +2 e +4: a trajetória é plana até os 2 km | [JOGADOR] |
+| Munição | 1 t, 20 disparos | [JOGADOR] |
+| Carregamento | Automático, a partir do paiol isolado da popa | [INVENÇÃO] |
+| Peso | 8 t | [RETCON] |
+| Preço | 70.000 C-bills | [ESTIMATIVA: 1,4 vez uma Storm Gun comum, pelo cano] |
+| Munições | Alto explosivo, 2.700 por tonelada; munição perfurante, 4.050; traçante, 4.050 | [JOGADOR quanto aos tipos; RETCON quanto aos preços] |
 
-Na narrativa, cada disparo de regra é uma rajada de três tiros de 57 mm; os 24 disparos são 72 cartuchos [INVENÇÃO]. É pouca munição, e a doutrina conta com isso: o Centrella não fica no combate tempo bastante para gastar mais. As munições de 3026 servem: padrão (HEAP), flak e traçante [CÂNONE].
+A SG-57P é uma Storm Gun que a Crimson Vehicle Works desenhou para o Centrella [JOGADOR]. Ela troca metade do alcance de uma Storm Gun comum por uma velocidade que o projétil não perde até o fim. A 2 km, o projétil chega como saiu e faz o mesmo dano que a poucos metros, e é letal contra blindagens que as Storm Guns comuns não penetram. Há um limite: contra a blindagem de um 'Mech, faz metade do dano, não o dano cheio de uma arma anti-'Mech.
 
-O perfil rápido é a razão do calibre: o projétil de 57 mm, mais leve e mais veloz que o de 75 mm das versões anteriores, alcança mais longe e acerta melhor em movimento, o que importa mais para um caçador de flanco que um ponto a mais de dano.
+Na narrativa, cada disparo de regra é uma rajada curta de três tiros de 57 mm [INVENÇÃO]. É pouca munição, e a doutrina conta com isso: o Centrella não fica no combate tempo bastante para gastar mais.
+
+**Munições** [JOGADOR] (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 7.1):
+- **Munição perfurante**, a flecha de tungstênio que a SG-57P foi feita para disparar: +2 na rolagem de crítico contra blindados; contra infantaria e estruturas, metade.
+- **Alto explosivo**, contra infantaria, veículos leves e estruturas.
+- **Traçante**: à noite, os aliados com visada do rastro levam −1 contra o alvo que o Centrella marcou. É assim que o par divide o alvo no escuro.
 
 ### 8.2 As metralhadoras
 
-| Item | Dado | Marca |
+| Item | Coaxial | Estação remota |
 |---|---|---|
-| Armas | Uma metralhadora coaxial, ao lado do canhão, e uma em estação remota no teto da torre, de giro independente [imagem] | [JOGADOR] |
-| Dano | 2 | [CÂNONE] |
-| Alcance | 1, 2 e 3 hexágonos (30, 60 e 90 m) | [CÂNONE] |
-| Peso | 0,5 t cada | [CÂNONE] |
-| Munição | 0,5 t, 100 disparos, para as duas | [CÂNONE quanto aos 200 por tonelada] |
+| Designação | **ISM 7,62-C**: ISM Gun, 7,62 mm, coaxial | **ISM 12,7-R**: ISM Gun, 12,7 mm, remota |
+| Família e classe | ISM Gun 7,62, leve | ISM Gun 12,7, média |
+| Dano | 1 | 2 |
+| Contra infantaria a descoberto | 1D6 | 2D6 |
+| Alcance | 300, 600 e 1.000 m (10, 20 e 33 hex) | 500, 1.000 e 1.800 m (17, 33 e 60 hex) |
+| Peso | 0,25 t | 0,5 t, mais 0,25 t da estação |
+| Munição | 0,125 t, 50 rajadas | 0,125 t, 25 rajadas |
+| Preço | 1.000 | 2.000; a estação, 25.000 |
+
+[JOGADOR quanto às armas e à munição; INVENÇÃO quanto às designações, a pedido do jogador; RETCON quanto aos números da família]
+
+A estação remota gira sozinha [imagem] e tem a mira térmica estabilizada própria. O comandante a opera sob blindagem.
 
 ---
 
@@ -227,7 +264,7 @@ O perfil rápido é a razão do calibre: o projétil de 57 mm, mais leve e mais 
 | Computador balístico | Distância, munição, inclinação e velocidade do próprio tanque |
 | Estabilização | Em dois eixos; precisão útil em movimento até 40 km/h em terreno irregular |
 
-Não é o computador de mira das regras, que só existe na Esfera Interna a partir de 3062 [CÂNONE].
+Não é o computador de mira das regras, que só existe na Esfera Interna a partir de 3062 [CÂNONE]. Na regra, é a mira térmica estabilizada (`../Regras_de_Combate.md`, seção 2.15, e `../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) [RETCON]: anula o +2 de escuridão e o +1 de névoa, e o modificador de movimento de quem dispara cai 1. O Centrella não tem caçador-matador: o comandante é também o atirador.
 
 ### 9.2 O radar de vigilância
 
@@ -251,9 +288,16 @@ Não é o computador de mira das regras, que só existe na Esfera Interna a part
 
 ### 9.4 A defesa
 
-- **Receptor de alerta de laser**: quatro sensores na torre; acende o quadrante de onde vem um telêmetro ou um designador inimigo [JOGADOR; INVENÇÃO quanto aos detalhes].
+- **Receptor de alerta de laser**: quatro sensores na torre; acende o quadrante de onde vem um telêmetro ou um designador inimigo [JOGADOR; INVENÇÃO quanto aos detalhes]. Hoje faz parte da proteção ativa de interferência (seção 6).
 - **Lançadores de fumaça**: dois grupos de quatro tubos, um de cada lado da torre [JOGADOR; imagem]. O alerta de laser e a fumaça trabalham juntos: quando o alerta soa, o comandante solta a fumaça e o motorista sai da posição.
-- Os dois têm efeito de regra (`../Regras_de_Combate.md`, seção 2.15): quando o alerta soa, a tripulação solta a fumaça como reação, antes do disparo inimigo, que leva +2 [RETCON, 19/12/2026].
+- Os dois têm efeito de regra (`../Regras_de_Combate.md`, seção 2.15): quando o alerta soa, a fumaça sai sozinha, antes do disparo inimigo, que leva +2 [RETCON, 19/12/2026].
+
+### 9.5 A rede de batalha [JOGADOR]
+
+- Terminal no posto do comandante; 0 t; 20.000 C-bills (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 9).
+- O alvo que um membro da rede vê vale para todos: o Centrella que vigia com o drone e o radar passa o alvo ao que ataca, sem que este precise se expor para olhar.
+- A artilharia da rede dispara sem observador próprio no turno seguinte.
+- Cai com interferidor de comunicações e dentro da bolha de um Guardian inimigo.
 
 ---
 
@@ -261,7 +305,7 @@ Não é o computador de mira das regras, que só existe na Esfera Interna a part
 
 | Posto | Patente típica | Função |
 |---|---|---|
-| Comandante-atirador | Sargento | Comanda o tanque e opera a torre remota, as duas metralhadoras, o radar e o drone |
+| Comandante-atirador | Sargento | Comanda o tanque e opera a torre remota, as duas metralhadoras, o radar, o drone e a rede |
 | Motorista | Soldado | Dirige, escolhe o caminho coberto, ergue o mastro e lança o drone com o tanque parado |
 
 [JOGADOR quanto à tripulação de dois; INVENÇÃO quanto às patentes e às funções]
@@ -286,7 +330,7 @@ O Centrella é simples de manter, e as peças são as mais fáceis de achar da P
 | Peça | Na Periferia | Na Liga e na Confederação | No resto da Esfera Interna |
 |---|---|---|---|
 | Motor, lagartas, rodas, filtros | Comum | Comum | Incomum |
-| Canhão de 57 mm e carregador | Comum | Incomum | Incomum |
+| SG-57P e carregador | Comum | Incomum | Raro: o cano Penetrator só sai de Crimson |
 | Mira, radar, drone | Incomum | Incomum | Raro |
 
 A munição de 57 mm só serve a canhões de 57 mm [RETCON]. Fora da Periferia e das fronteiras da Liga e da Confederação, ela pode faltar antes das peças.
@@ -297,21 +341,29 @@ A munição de 57 mm só serve a canhões de 57 mm [RETCON]. Fora da Periferia e
 
 | Item | Preço [ESTIMATIVA] |
 |---|---|
-| Centrella CTL-6A novo, de Crimson | 480.000 C-bills |
-| Usado, revisado | 280.000 a 380.000 C-bills |
+| Centrella CTL-6A novo, de Crimson | 520.000 C-bills |
+| Usado, revisado | 300.000 a 410.000 C-bills |
 | Drone de reserva | 8.000 C-bills |
+
+**Como o preço mudou com as armas novas** [ESTIMATIVA]:
+- O AC/5 (125.000) virou a SG-57P (70.000).
+- As metralhadoras ganharam a estação remota com regra.
+- A blindagem padrão virou compósita, mais barata.
+- Entraram a proteção de interferência, o paiol isolado e a rede de batalha.
+
+O saldo é de cerca de 40.000 a mais que os 480.000 da ficha antiga.
 
 **Custo mensal** (manutenção a 0,25% em paz e a 0,8% em campanha) [ESTIMATIVA]:
 
 | Item | Paz | Campanha | Base |
 |---|---|---|---|
-| Manutenção preventiva | 1.200 | 3.840 | 0,25% e 0,8% de 480.000 |
-| Combustível | 360 (300 L) | 1.800 (1.500 L) | 1,2 C-bills por litro |
-| Munição do canhão | 1.130 (um quarto de tonelada) | 9.000 (2 t) | 4.500 por tonelada [CÂNONE] |
-| Munição das metralhadoras | 250 | 500 | 1.000 por tonelada [CÂNONE] |
+| Manutenção preventiva | 1.300 | 4.160 | 0,25% e 0,8% de 520.000 |
+| Combustível | 90 (0,3 t) | 2.160 (7,2 t) | Diesel a 300 por tonelada; em campanha, 20 dias a 60% do tanque |
+| Munição do canhão | 675 (um quarto de tonelada) | 6.800 (2 t de perfurante e de alto explosivo) | 2.700 a 4.050 por tonelada |
+| Munição das metralhadoras | 75 | 300 | 600 por tonelada |
 | Tripulação de dois, no padrão da AFFS | 5.800 | 7.540 | sargento e soldado, com o multiplicador de tripulação de blindado |
 | Meio técnico (um para cada dois tanques) | 1.080 | 1.410 | |
-| **Total** | **cerca de 9.800 C-bills** | **cerca de 24.100 C-bills** | |
+| **Total** | **cerca de 9.000 C-bills** | **cerca de 22.400 C-bills** | |
 
 É o veículo de combate mais barato de manter entre as fichas avançadas do repositório.
 
@@ -337,13 +389,15 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 
 ## 14. Variantes em serviço em 3026
 
-| Designação | O que muda [INVENÇÃO] |
+| Designação | O que muda [INVENÇÃO; JOGADOR quanto às armas] |
 |---|---|
 | **CTL-6A** | O modelo padrão, descrito nesta ficha |
-| **CTL-6A-S** | SRM-4 no lugar da estação remota de metralhadora; mais dano de perto, para emboscada |
-| **CTL-6A-R** | Reconhecimento: AC/2 de 40 mm no lugar do AC/5, radar de alcance maior e um segundo drone; o peso economizado vira blindagem |
-| **CTL-5A** | A versão anterior, ainda comum na Periferia: AC/5 de 75 mm, sem drone e sem mira térmica |
+| **CTL-6A-S** | Emboscada: Lineguide Missile leve **LML-S** (Lineguide Missile leve, Standard) no lugar da estação remota: 0,5 t, 1 pronto, e 0,25 t de mísseis (8); 8 de dano a 2 km, guiado por fio |
+| **CTL-6A-R** | Reconhecimento: Rapid Gun **RG-40R** (Rapid Gun, 40 mm, de reconhecimento) no lugar da SG-57P, 7 t; radar de alcance maior e um segundo drone; a tonelada poupada vira blindagem |
+| **CTL-5A** | A versão anterior, ainda comum na Periferia: Assault Gun leve **AG-73L** (Assault Gun, 73 mm, leve), de baixa pressão, 3 t; as 5 t poupadas viram blindagem; sem drone e sem mira térmica |
 | **Cópias piratas** | Montadas em oficinas da Periferia com peças de várias origens; qualidade imprevisível |
+
+[As designações LML-S, RG-40R e AG-73L são INVENÇÃO no padrão do jogador.]
 
 ---
 
@@ -364,13 +418,14 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 **Fortes**
 - Rápido: 86 km/h.
 - Baixo: 2,1 metros, fácil de esconder.
-- Canhão de 57 mm de perfil rápido, com alcance de 630 metros e mira estabilizada.
-- Radar e drone para ver antes de ser visto.
+- SG-57P: metade do dano contra 'Mechs, o dobro de uma arma padrão; trajetória plana até 2 km; mira estabilizada.
+- Radar, drone e rede de batalha para ver antes de ser visto e dividir o alvo.
+- Paiol isolado e proteção de interferência.
 - Tripulação no casco, atrás do motor.
 - Barato de comprar e de manter; peças por toda a Periferia.
 
 **Fracos**
-- Blindagem de carro de reconhecimento: 48 pontos.
+- Blindagem abaixo da de um carro de reconhecimento: 36 pontos.
 - Pouca munição para o canhão.
 - Dois tripulantes para tudo.
 - O radar denuncia quem o liga demais.
@@ -388,32 +443,40 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Tonelagem | 30 t | [JOGADOR] |
 | Movimento | Cruzeiro 5, máximo 8 (54 e 86,4 km/h) | [JOGADOR] |
 | Motor | Combustão interna, classificação 150 | [ESTIMATIVA] |
-| Blindagem | Padrão, 48 pontos: frente 18, flancos 10 e 10, traseira 4, torre 6 | [ESTIMATIVA] |
+| Blindagem | Compósita, grau de veículo, 36 pontos: frente 14, flancos 8 e 8, traseira 2, torre 4 | [JOGADOR; ESTIMATIVA] |
+| Proteção | Proteção ativa de interferência; paiol isolado | [JOGADOR] |
 | Estrutura interna | 3 pontos por local | [ESTIMATIVA] |
-| Armas | AC/5 de 57 mm, perfil rápido; duas metralhadoras; todas na torre | [CÂNONE; RETCON] |
-| Munição | AC/5: 1 t, 24 disparos; metralhadoras: 0,5 t, 100 | [RETCON; CÂNONE] |
+| Armas | SG-57P (Storm Gun, Penetrator); ISM 7,62-C coaxial; ISM 12,7-R em estação remota; todas na torre | [JOGADOR; RETCON] |
+| Munição | SG-57P: 1 t, 20 disparos; ISM 7,62-C: 50 rajadas; ISM 12,7-R: 25 rajadas | [JOGADOR] |
+| Sensores com regra | Mira térmica estabilizada; radar de vigilância; drone leve; rede de batalha | [JOGADOR; RETCON] |
 | Tripulação | 2 | [JOGADOR] |
+| Manobras de doutrina (Magistrado) | Vigilância, casco abaixo, supressão | [JOGADOR] |
 
 **Distribuição do peso** [ESTIMATIVA; regras de construção aplicadas sem conferência no TechManual nesta sessão]:
 
 | Componente | Peso | Cálculo |
 |---|---|---|
 | Estrutura interna | 3,0 t | 10% |
-| Motor de combustão 150 | 11,0 t | 30 × 5; fusão de 150 = 5,5 t; combustão pesa o dobro |
+| Motor de combustão 150 | 11,0 t | 30 × 5; fusão de 150 = 5,5 t; combustão pesa o dobro; inclui o tanque |
 | Controles | 1,5 t | 5%, arredondado para cima ao meio ponto |
 | Torre | 1,0 t | 10% das armas da torre (9 t) |
-| AC/5 | 8,0 t | [CÂNONE] |
-| Munição do AC/5 | 1,0 t | 24 disparos no perfil rápido |
-| Duas metralhadoras | 1,0 t | [CÂNONE] |
-| Munição das metralhadoras | 0,5 t | 100 disparos |
-| Blindagem padrão | 3,0 t | 48 pontos |
+| SG-57P | 8,0 t | Storm Gun |
+| Munição da SG-57P | 1,0 t | 20 disparos |
+| ISM 7,62-C | 0,25 t | |
+| ISM 12,7-R e estação remota | 0,75 t | |
+| Munição das metralhadoras | 0,25 t | 50 e 25 rajadas |
+| Proteção ativa de interferência | 0,5 t | |
+| Paiol isolado | 0,5 t | |
+| Blindagem compósita | 2,25 t | 36 pontos |
 | **Total** | **30,0 t** | |
 
 **Pontos de jogo a lembrar:**
-- AC/5 de perfil rápido: dano 4, alcances 7/14/21, mínimo 3 [RETCON; CÂNONE].
-- Tripulação de dois: compatível com a tripulação mínima de uma pessoa por 15 toneladas, se for essa a regra [NÃO VERIFICADO].
-- Radar, drone, fumaça e alerta de laser: tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
-- Motor de combustão: acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
+- **SG-57P:** tiro a tiro com −1 ou rajada de 3 de 3; faixas +0, +1, +2 até 2 km; contra blindagem de grau de 'Mech, metade (a soma do ataque dividida por 2) [JOGADOR].
+- **Interferência:** +2 contra mísseis por fio; fumaça automática contra laser.
+- **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
+- **Tripulação de dois:** compatível com a tripulação mínima de uma pessoa por 15 toneladas, se for essa a regra [NÃO VERIFICADO].
+- **Radar, drone e fumaça:** tabela de equipamentos de veículos de solo (`../Regras_de_Combate.md`, seção 2.15) [RETCON, 19/12/2026].
+- **Motor de combustão:** acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 
 ---
 
@@ -428,7 +491,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | Magistrado: monarquia matriarcal; capital Crimson, em Canopus IV; inglês oficial, mais espanhol, grego e romeno (perfil de 3075) | https://www.battletech.com/?p=2911 |
 | Guerra civil do Alcance Auriga de 3022 a 3026, com o envolvimento do Magistrado | https://cfw.sarna.net/wiki/History_of_the_Magistracy_of_Canopus |
 | Ana Maria Centrella, ligação com a Restauração Arano entre cerca de 3022 e 3026 | https://cfw.sarna.net/wiki/Ana_Maria_Centrella |
-| AC/5, metralhadora e munições de 3026 | Registro de `../Regras_de_Combate.md` |
+| AC/5 e metralhadora, armas de referência | Registro de `../Regras_de_Combate.md` |
 
 ### NÃO VERIFICADO
 
@@ -436,15 +499,26 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 
 ### ESTIMATIVA
 
-Dimensões, desempenho, consumo, blindagem e pesos, preço e custos mensais.
+Dimensões, desempenho, blindagem e pesos, o preço da SG-57P, preço e custos mensais.
 
 ### INVENÇÃO
 
-A Crimson Vehicle Works, a história do requisito de 2919, as versões, os números de produção, o canhão Halberd, os números dos sensores e do drone, a doutrina, as variantes, os preços e o histórico, salvo o que estiver marcado como cânone.
+A Crimson Vehicle Works, a história do requisito de 2919, as versões, os números de produção, o apelido Halberd, as designações das metralhadoras e das variantes, os números dos sensores e do drone, a doutrina, as variantes, os preços e o histórico, salvo o que estiver marcado como cânone.
 
 ### Decisões do jogador [JOGADOR]
 
 Nome Centrella CTL-6A; tanque leve caçador de flanco, de 30 toneladas, com o chassi da ilustração; AC/5 de 57 mm, perfil rápido; metralhadoras como armas secundárias; torre remota; tripulação de dois; motor de combustão a diesel, na frente do casco; 86 km/h de máxima; blindagem fina aceita; desenvolvido e produzido pelo Magistrado de Canopus, cem anos em serviço na Periferia como um dos poucos tanques padronizados e trinta anos na Esfera Interna; antigo e comum; mira térmica estabilizada, drone de reconhecimento e radar de vigilância; fumaça e alerta de laser.
+
+**Da reforma de 19/12/2026, com as armas novas:**
+- Papel: flanqueamento e corte de rotas de fuga.
+- Canhão Storm Gun **SG-57P**: 57 mm, Penetrator, de velocidade de boca extrema e sem queda no voo; alcance efetivo de 2 km; faixas +0, +1, +2; metade do dano contra blindagem de grau de 'Mech.
+- Munições: alto explosivo, munição perfurante (nome do jogador para a antiga flecha perfurante) e traçante.
+- ISM Gun 7,62 coaxial e ISM Gun 12,7 na estação remota, com nomes dados pelo narrador.
+- Blindagem compósita; proteção ativa de interferência; paiol isolado; rede de batalha.
+- O peso sai da munição das metralhadoras e da blindagem; o radar antidrone ficou de fora.
+- Combustível pela regra nova.
+- Manobras de doutrina do Magistrado: vigilância, casco abaixo e supressão.
+- Variantes: CTL-6A-S com Lineguide leve; CTL-6A-R com Rapid Gun de 40 mm; CTL-5A com Assault Gun leve de 73 mm.
 
 ### Inspirações reais (fora do universo)
 

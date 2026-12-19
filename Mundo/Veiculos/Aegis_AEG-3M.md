@@ -260,7 +260,7 @@ O quarto ponto deixa de valer quando o tanque está cheio de gasolina ou de álc
 
 - **Placas reativas não explosivas nos dois flancos** (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.7):
   - 0,5 t por face, 1 t no total.
-  - Carga oca, míssil e foguete padrão perdem 3 de dano por acerto no flanco, com mínimo de 1; a flecha perfurante perde 1.
+  - Carga oca, míssil e foguete padrão perdem 3 de dano por acerto no flanco, com mínimo de 1; a munição perfurante perde 1.
   - Não se gastam e não ferem os soldados que descem ao lado.
 - **Proteção ativa de interferência** (seção 8.4):
   - 0,5 t.
@@ -904,7 +904,7 @@ Para um comprador fora da Liga, encontrar um Aegis leva semanas; encontrar um lo
 **Pontos de jogo a lembrar:**
 - **Tripulação:** se a regra de tripulação mínima for a de uma pessoa por 15 toneladas [NÃO VERIFICADO], um veículo de 40 t pede três. Na mesa, trate o oficial embarcado como o terceiro tripulante, o comandante; com ele desembarcado, o Aegis opera com tripulação reduzida e perde o caçador-matador, as câmeras e o drone.
 - **Light Gun:** tiro a tiro com −1 ou rajada de 5 pela tabela de salvas; contra blindagem de 'Mech, um quarto.
-- **Flancos:** carga oca, míssil e foguete padrão, −3; flecha, −1.
+- **Flancos:** carga oca, míssil e foguete padrão, −3; munição perfurante, −1.
 - **Interferência:** +2 contra mísseis por fio; fumaça automática contra laser.
 - **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
 - **Motor de combustão:** sujeito ao acerto crítico no tanque de combustível [CÂNONE].

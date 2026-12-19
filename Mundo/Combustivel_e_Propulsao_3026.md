@@ -174,7 +174,29 @@ O reator da nave pode recarregar o motor de salto em até uma hora, e qualquer r
 
 ---
 
-## 10. Registro
+## 10. Blindados e veículos de solo [JOGADOR quanto à autonomia realista; ESTIMATIVA quanto aos números]
+
+A maioria dos tanques de 3026 tem motor a combustão; o motor de fusão fica com exceções caras, como o Dreadnought (`Armas_de_Veiculos_e_Aeronaves.md`, seção 0) [JOGADOR].
+
+| Motor | Tanque | Autonomia em estrada | Fora de estrada | Parado, com o motor ligado | Combustível | Preço |
+|---|---|---|---|---|---|---|
+| **Diesel** | 2% da massa do veículo | 450 km | 225 km | 1% do tanque por hora | Óleo diesel | 300 C-bills por tonelada |
+| **Turbina a gás** (inspirada no Abrams) | 2,5% da massa | 400 km | 200 km | 4% do tanque por hora: a turbina bebe parada | Combustível de turbina | 350 |
+| **Fusão** | Hidrogênio, quase nada | Sem limite prático | — | — | Hidrogênio | — |
+
+- **Exemplo:** um tanque de 60 t a diesel leva cerca de 1,2 t de combustível, uns 1.400 litros. Encher custa 360 C-bills.
+- **Dia de combate:** um blindado gasta cerca de 60% do tanque, entre movimento, espera com o motor ligado e manobra.
+- **Reabastecimento:**
+  - Em operação, todo dia.
+  - Um caminhão-tanque com 10 t de combustível abastece dois pelotões de tanques de linha, a 20 minutos por veículo.
+  - Um blindado pode levar tambores externos, com +20% de autonomia; um tambor atingido pega fogo.
+- **Reserva de 10% e pane seca:** valem como nas naves. Sem combustível, o blindado fica imóvel, mas continua atirando.
+- **Os 'Mechs** são de fusão e não entram nesta conta.
+- **As aeronaves atmosféricas a turbina** ficam para uma etapa seguinte.
+
+---
+
+## 11. Registro
 
 ### CÂNONE verificado (19/12/2026)
 
@@ -192,6 +214,8 @@ O reator da nave pode recarregar o motor de salto em até uma hora, e qualquer r
 ### RETCON e decisões do jogador (19/12/2026)
 
 Três motores: fusão como padrão; fissão rara, cara, muito eficiente e que poupa peso; combustão química barata, que gasta muito e é pouco eficiente. Uma nave pode ter mais de um tipo de motor, conforme o orçamento do modelo. Fissão mais cara, fusão mediana, química barata. Gasto proporcional ao G. Autonomia das naves de fusão por papel. Só os caças gastam combustível em batalha. Caças com 10% do peso em combustível duram 1 dia de combate e 14 dias fora dele. Reserva de 10% e deriva. Reabastecimento em estações e estaleiros, por navios-tanque da frota e por compra no planeta, sem coleta própria. Recarga do motor de salto conforme o cânone. Navios oceânicos com o pacote realista.
+
+Blindados a combustão, com autonomia realista: de 400 a 500 km de estrada, metade fora dela, e reabastecimento todo dia em operação; motor de fusão só nas exceções caras (seção 10).
 
 ### ESTIMATIVA
 

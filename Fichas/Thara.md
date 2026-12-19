@@ -63,7 +63,7 @@ Comparação com a Union do cânone, para quem conhece a classe. O verbete do Sa
 | Passageiros de projeto | não informado | **216**: 8 MechWarriors, até 17 da ala aérea, 30 guarnições de veículo, 8 do estado-maior, 20 da segurança, 84 de infantaria, 48 Marines e 1 comandante [RETCON] |
 | Leitos | não informado | **327** [RETCON; ver 9.5] |
 | Cápsulas de fuga / botes | 7 / 0 | **12 / 0** [INVENÇÃO] |
-| Armamento | 3 PPC, 6 AC/5, 6 LRM-20, 12 lasers médios, lasers grandes (5 no quadro, 6 no texto do Sarna) | **Armas de nave** (Line Gun leve, AMS de nave, mísseis de defesa de área, interferência) e **armas atmosféricas de nave** (artilharia de 20 km, canhões antitanque, lasers de casco, torretas antipessoal, antiaérea, mísseis, morteiro, lançador de descida e canhão de apoio) [RETCON; ver 6] |
+| Armamento | 3 PPC, 6 AC/5, 6 LRM-20, 12 lasers médios, lasers grandes (5 no quadro, 6 no texto do Sarna) | **Armas de nave** (Line Gun leve, AMS de nave, mísseis de defesa de área, interferência) e **armas atmosféricas de nave** (artilharia de 45 km, canhões antitanque, lasers de casco, torretas antipessoal, antiaérea, mísseis, morteiro, lançador de descida e canhão de apoio) [RETCON; ver 6] |
 | 'Mechs | 12 (baias de 4 e de 8) | **8**, numa baia só, em anel, com um elevador cada [JOGADOR; RETCON de 19/12/2026: eram 12] |
 | Veículos | — | **10** (4 vagas pesadas e 6 leves) [JOGADOR; INVENÇÃO quanto à divisão] |
 | Caças | 2 | **Oito cubículos, em três configurações:** um caça de transporte pesado, dois médios e quatro leves; ou o caça de transporte e doze caças de célula compacta; ou uma Boarding Craft e seis caças. Hoje, vazios [JOGADOR; RETCON; ver 8.4] |
@@ -256,14 +256,14 @@ As armas do cânone ficaram para os BattleMechs [JOGADOR]. A *Thara* leva duas f
 
 | Arma | Quantas | Onde | Dano | Alcance | Peso | Munição |
 |---|---|---|---|---|---|---|
-| Siege Battery pesada, 320 mm | 1 | Torre de artilharia no flanco de cima, entre o equador e a cúpula, de giro de 360° | 75 no hexágono, 45 nos vizinhos, 15 a dois | 20 km | 90 t | 18 t: 36 salvas |
+| Siege Battery pesada, 320 mm | 1 | Torre de artilharia no flanco de cima, entre o equador e a cúpula, de giro de 360° | 75 no hexágono, 45 nos vizinhos, 15 a dois | 45 km; 60 com propulsão adicional | 90 t | 18 t: 36 salvas |
 | Breaker Cannon médio, 140 mm | 2 | Torres no hemisfério de baixo, uma em cada flanco, que alcançam o chão com a nave pousada | 30 | 6 / 12 / 18 hex | 72 t | 15 t: 45 disparos |
 | Hull Laser médio | 2 | A torre dupla do equador [CAP. 4 quanto à torre] | 24 cada; calor 24 cada | 6 / 12 / 18 hex | 30 t | — |
 | Sweeper Turret média | 4 | Popa, sobre as pernas e as rampas | 10 em cada unidade de infantaria do hexágono; 3 contra veículos e 'Mechs | 4 / 8 / 12 hex | 12 t | 2 t: 120 disparos |
 | Sky Battery média | 2 | Equador, uma de cada lado | 12; contra alvos em voo, −1 para acertar e +1 de dano | 10 / 20 / 30 hex | 54 t | 8 t: 120 disparos |
 | Sky Lance médio | 1 | Células verticais da cúpula | 40 | 2 a 30 km; teto de 20.000 m | 15 t | 12 mísseis: 12 t |
 | Strike Missile médio, antitanque | 1 | Células verticais da cúpula | 36 num só local | 8 / 16 / 24 hex; até 3 km | 10 t | 14 mísseis: 7 t |
-| Siege Mortar médio, 240 mm | 1 | Poço no flanco de cima | 45 no hexágono, 15 nos vizinhos | 3 km; mínimo de 200 m | 18 t | 10 t: 40 salvas |
+| Siege Mortar médio, 240 mm | 1 | Poço no flanco de cima | 45 no hexágono, 15 nos vizinhos | 10 km; 13 com propulsão adicional; mínimo de 200 m | 18 t | 10 t: 40 salvas |
 | Drop Rack médio | 1 | Fundo, junto das calhas de queda | 20 bombas de descida de 30, ou 2 campos de minas | Na descida | 24 t | Incluída |
 | Support Gun médio | 1 | Flanco de cima | Fumaça, iluminação, cortina térmica | 6 km | 10 t | 2 t: 10 salvas |
 
@@ -286,7 +286,7 @@ Numa esferoide, o "nariz" é o topo e a "popa" é o fundo.
 ### 6.4 Controle de tiro [INVENÇÃO]
 - Dezoito estações de artilharia (duas na ponte, dezesseis nos postos das torres e das células) para uma tripulação completa.
 - O computador da Liga permite disparar o armamento inteiro de uma estação só, com menos precisão: +2 para acertar em todas as armas, e uma arma por turno com a precisão normal. Foi assim, com a tripulação reduzida, que a nave disparou a salva de Waycross [CAP. 5 quanto à salva; ver divergência 12].
-- As baterias de casco trazem computador balístico embutido; os quatro drones e o radar de mapeamento da superfície servem de observadores para a artilharia de 20 km (7.2 e 7.3).
+- As baterias de casco trazem computador balístico embutido; os quatro drones e o radar de mapeamento da superfície servem de observadores para a artilharia de 45 km (7.2 e 7.3).
 
 ### 6.5 Na escala do combate espacial [RETCON; ESTIMATIVA quanto aos números da nave]
 
@@ -306,7 +306,7 @@ Para comparar: uma fragata tem de 1.200 a 2.400 pontos de blindagem e uma bateri
 
 ### 6.6 Na atmosfera e no chão [RETCON; ESTIMATIVA]
 - **Pousada**, ocupa cerca de quatro hexágonos de solo de diâmetro; ataques contra ela levam −3 para acertar (alvo enorme e parado).
-- **O alcance da fortaleza:** a artilharia cobre um círculo de 20 km; os mísseis antiaéreos, 30 km de raio e 20.000 m de altura; os canhões antitanque e os lasers, 540 m; as torretas antipessoal, 360 m em volta das pernas e das rampas.
+- **O alcance da fortaleza:** a artilharia cobre um círculo de 45 km, ou 60 com propulsão adicional; os mísseis antiaéreos, 30 km de raio e 20.000 m de altura; os canhões antitanque e os lasers, 540 m; as torretas antipessoal, 360 m em volta das pernas e das rampas.
 - **Na descida:** o Drop Rack solta bombas e minas sobre a zona de pouso; o Support Gun cobre a descida com fumaça e cortina térmica; os Sky Battery e o Sky Lance respondem às baterias superfície-ar e aos caças.
 - **O que a ameaça:** caças contra as torres antiaéreas, artilharia contra a artilharia dela, infantaria mecanizada que chega perto na fumaça, Line Ships que descem, e baterias superfície-ar de longo alcance na descida (ver 16).
 
@@ -936,6 +936,7 @@ A massa de 4.800 t e as dimensões; o motor V300; combustível, blindagem, integ
 - Defesa contra abordagem por seção.
 - Custos: valor pelas regras, manutenção de 1% e 3%, combustível, JumpShip e taxas de porto.
 - Divergências novas com os capítulos: 12 a 15.
+- Alcance da Siege Battery (45 km; 60 com propulsão adicional) e do Siege Mortar (10 km; 13) atualizados com a artilharia realista de `../Mundo/Armas_de_Veiculos_e_Aeronaves.md`, seção 4.
 
 ### A imagem de referência
 O corte de Union que o jogador mandou é arte oficial de BattleTech, de terceiros. O repositório é público, então a imagem não foi copiada para ele; a seção 4.3 e a nota do alto descrevem o que ela mostra.

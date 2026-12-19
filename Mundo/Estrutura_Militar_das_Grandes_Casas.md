@@ -31,7 +31,7 @@
 - **Batalhão:** 3 ou 4 companhias [INVENÇÃO]. **Regimento:** 3 ou 4 batalhões, mais apoio, de 1.500 a 2.000 soldados [INVENÇÃO].
 
 ### 1.3 Os blindados [INVENÇÃO]
-Seguem a lógica dos 'Mechs com outros nomes: pelotão de 4 veículos, companhia de 3 ou 4 pelotões, batalhão de 3 companhias. Na prática, cada Casa e cada regimento faz como pode.
+Seguem a lógica dos 'Mechs com outros nomes: pelotão de 4 veículos, companhia de 3 ou 4 pelotões, batalhão de 3 companhias. Na prática, cada Casa e cada regimento faz como pode. Grupos de armas combinadas, proporção entre formações com e sem 'Mechs e doutrina de cada Casa: `Armas_de_Veiculos_e_Aeronaves.md`, seção 13.
 
 ### 1.4 A aviação [CÂNONE]
 **Não há padrão.** Cada Casa organiza os caças do seu jeito:

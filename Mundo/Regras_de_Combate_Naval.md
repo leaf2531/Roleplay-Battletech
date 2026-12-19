@@ -2,7 +2,7 @@
 
 > Regras do roleplay para navios e submarinos no oceano. Marcas: **[CÂNONE]** conferido no Sarna.net ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão.
 >
-> Os navios e as classes estão em `Forcas_Navais.md`. As armas de solo, os /AIR, os mísseis superfície-ar e os equipamentos estão em `Regras_de_Combate.md`; a economia dos navios, em `Economia_das_Frotas_3026.md`. As armas de nave espacial só funcionam no vácuo (`Regras_de_Combate_Espacial.md`, seção 2) e não existem no mar. Os navios grandes usam as armas atmosféricas de nave (`Armas_Atmosfericas_de_Nave.md`), junto com os canhões navais; as armas do cânone ficaram para os BattleMechs, e as armas de solo dos navios pequenos seguem as de veículo até a família própria delas [RETCON de 19/12/2026].
+> Os navios e as classes estão em `Forcas_Navais.md`. As armas de solo e de aeronave estão em `Armas_de_Veiculos_e_Aeronaves.md`; os mísseis superfície-ar e os equipamentos, em `Regras_de_Combate.md`; a economia dos navios, em `Economia_das_Frotas_3026.md`. As armas de nave espacial só funcionam no vácuo (`Regras_de_Combate_Espacial.md`, seção 2) e não existem no mar. Os navios grandes usam as armas atmosféricas de nave (`Armas_Atmosfericas_de_Nave.md`), junto com os canhões navais; as armas do cânone ficaram para os BattleMechs, e as armas de solo dos navios pequenos são as da família de veículo de `Armas_de_Veiculos_e_Aeronaves.md` [RETCON de 19/12/2026].
 
 ---
 
@@ -114,6 +114,8 @@ Armas de longo curso, de um torpedo por tubo, que viajam vários turnos até o a
 |---|---|---|---|---|---|---|---|
 | **Antinavio de superfície** | Caixa de 2, 4 t, em navio ou bateria costeira | 15 hex por turno (cerca de 900 km/h, rasante) | 60 km | 25 num só local, acima da linha d'água | Radar ativo terminal | 1 t por míssil | 70.000 |
 | **Antinavio de aeronave** | Ponto de carga: 2 pontos | 15 hex por turno | 40 km | 20 num só local | Radar ativo terminal | 1 t | 60.000 |
+
+Desde 19/12/2026, o antinavio de aeronave é a classe média do Antiship Missile, uma arma anti-'Mech de `Armas_de_Veiculos_e_Aeronaves.md` (seção 6.7), com dano cheio também contra DropShips [JOGADOR].
 
 - O míssil rasante só é visto pelo radar do alvo nos últimos 15 km; a defesa tem um turno naval para reagir: AC/2 antiaéreos, munição antiaérea de proximidade, mísseis superfície-ar e iscas de radar (palha metálica lançada do navio: +2 contra mísseis de radar; 0,5 t por 6 cargas; 3.000 C-bills cada).
 - **Ordem na chegada:** primeiro a defesa antiaérea do navio, depois as iscas, depois a rolagem para acertar, como no combate espacial.

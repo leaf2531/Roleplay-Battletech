@@ -28,7 +28,7 @@ Todas as armas usam a **escala padrão**, a mesma de 'Mechs, veículos e caças,
 
 No BattleSpace, cada hexágono é a distância que uma nave percorre num turno de 1 minuto depois de acelerar a meia gravidade por um minuto [CÂNONE].
 
-**Armas de solo e de caça no espaço** [RETCON]: a faixa de uma arma de solo, de caça ou /AIR no mapa espacial sai do alcance longo dela em hexágonos de 30 m:
+**Armas de solo e de caça no espaço** [RETCON]: a faixa de uma arma de solo, de caça ou /AIR no mapa espacial sai do alcance longo dela em hexágonos de 30 m. As armas de aeronave da família nova usam a tabela própria de `Armas_de_Veiculos_e_Aeronaves.md`, seção 6.12 [RETCON de 19/12/2026]:
 
 | Alcance longo em escala de solo | Faixa no espaço | Exemplos |
 |---|---|---|

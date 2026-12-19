@@ -8,7 +8,7 @@
 
 ## 0. Como ler as fichas
 
-- **RETCON de 19/12/2026:** as armas do cânone ficaram só para os BattleMechs. Os veículos e as aeronaves deste catálogo, inclusive os canônicos, vão receber armas de famílias próprias, numa etapa seguinte; até lá, as armas listadas aqui valem como estão.
+- **RETCON de 19/12/2026:** as armas do cânone ficaram só para os BattleMechs. As famílias próprias dos veículos e das aeronaves estão em `Armas_de_Veiculos_e_Aeronaves.md`. A conversão deste catálogo, inclusive dos canônicos, vem numa etapa seguinte, peso por peso (seção 15 daquele documento); até lá, as armas listadas aqui valem como estão.
 
 - **Cada ficha** traz código, nome e designação, peso, locomoção, fabricante, ano de entrada em produção e, quando o cânone dá, o custo. Depois vêm aparência, função, história e variantes.
 - **Nos veículos canônicos**, os números de peso, motor, velocidade, armas, ano, fabricante e custo são do cânone; aparência e variantes marcadas [INVENÇÃO] são do roleplay e não contradizem o cânone.

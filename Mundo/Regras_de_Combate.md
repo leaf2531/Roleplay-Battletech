@@ -185,11 +185,15 @@ Decisão do jogador, 18/12/2026.
 | 150 a 175 mm | Sniper | Thunderclap TCL-155D, Hellbringer HBG-80 |
 | 200 a 210 mm | Long Tom | Ōzutsu ŌZT-2K e o obus de 203 mm da Casamata Gibraltar |
 
-Calibres fora dessas faixas: a definir pelo jogador quando aparecerem. Como nos autocanhões, a munição só serve a peças do mesmo calibre.
+Calibres fora dessas faixas: a definir pelo jogador quando aparecerem.
+
+**RETCON de 19/12/2026:** o Thumper, o Sniper e o Long Tom são armas do cânone e ficam com os 'Mechs. Os obuses de veículo passam ao Field Howitzer (`Armas_de_Veiculos_e_Aeronaves.md`, seção 4.1), com as mesmas faixas de calibre: de 105 a 130 mm, leve; de 150 a 175 mm, média; de 200 a 210 mm, pesada. Como nos autocanhões, a munição só serve a peças do mesmo calibre.
 
 **Munições em 3026.** Além do explosivo comum, as três peças disparam granadas de fumaça, de iluminação, de fragmentação e de flechette [CÂNONE]. O cânone consultado não dá data para elas; pela regra da seção 2.4, existem em 3026 [RETCON]. A flechette foi proibida pela Liga Estelar e é de uso comum nos Estados Sucessores [CÂNONE]. As granadas de minas (Thunder) e as guiadas a laser (Copperhead) só voltam à Esfera Interna em 3051, pela Confederação Capelense, e não existem em 3026 [CÂNONE].
 
 ### 2.7 Lançadores de mísseis para aeronaves (/AIR) e contramedidas [RETCON]
+
+> **Substituída em 19/12/2026** pela família de aeronave de `Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [JOGADOR]. Continuam valendo as contramedidas desta seção (sinalizadores e manobra evasiva). Os nomes de fabricante passaram aos modelos novos (seção 14 daquele documento). As fichas que usam /AIR serão reequipadas na conversão.
 
 Decisão do jogador, 18/12/2026: regra própria do roleplay, no lugar dos mísseis ar-ar do cânone. No cânone, o primeiro míssil ar-ar leve aparece em 3072, na Liga dos Mundos Livres, com meia tonelada e um ponto de carga externa [CÂNONE]. No roleplay, as aeronaves de 3026 usam três famílias de lançadores próprios: LRM/AIR, SRM/AIR e MRM/Aerospace (míssil multialcance) [RETCON; números do narrador]. Elas substituem os mísseis ar-ar de tiro único que esta seção trazia antes.
 
@@ -229,6 +233,8 @@ Decisão do jogador, 18/12/2026: regra própria do roleplay, no lugar dos mísse
 [RETCON; números do narrador. A manobra evasiva do combate aeroespacial canônico tem regra própria, NÃO VERIFICADO; esta tabela vale para os mísseis /AIR.]
 
 ### 2.8 Armas ar-terra e bombas [RETCON]
+
+> **Substituída em 19/12/2026** pela família de aeronave de `Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [JOGADOR]. A bomba comum vira a Iron Bomb pesada, a Swarm vira a Cluster Bomb, e a regra de carga externa (item 4) continua. Os mísseis desta tabela viraram modelos das famílias novas.
 
 Decisão do jogador, 18/12/2026, para os bombardeiros e para qualquer aeronave com pontos de carga [RETCON; números do narrador, salvo onde marcado]:
 
@@ -288,6 +294,8 @@ Decisão do jogador, 18/12/2026: todo equipamento de aeronave do roleplay tem ef
 A decolagem vertical de caças convencionais existe no cânone desde antes de 3026; o Guardian, de 2831, tem bocais orientáveis [CÂNONE]. Os números acima são do roleplay.
 
 ### 2.11 Munições de mísseis aéreos [RETCON]
+
+> **Substituída em 19/12/2026** pela família de aeronave de `Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [JOGADOR]. Os nomes que couberam passaram aos mísseis ar-ar, ar-terra, antirradiação e antinave (seção 14.7 daquele documento).
 
 Decisão do jogador, 18/12/2026: quem decide a guiagem é a munição. Munição melhor custa mais. Cada munição leva o nome do fabricante da Casa que a desenvolveu [INVENÇÃO]; todas se vendem em toda a Esfera Interna, mais caras fora da Casa de origem. O +1 de dano da espoleta de proximidade (seção 2.7) vale para todas, salvo indicação.
 
@@ -368,6 +376,8 @@ Decisão do jogador, 19/12/2026, com o Starscream SCR-1 (`Veiculos/Starscream_SC
 
 ### 2.14 Mísseis superfície-ar [RETCON]
 
+> **RETCON de 19/12/2026:** estes mísseis entram, como estão, na família de defesa aérea de `Armas_de_Veiculos_e_Aeronaves.md` (seção 5.3). São armas padrão: contra caças aeroespaciais e naves, fazem um quarto do dano.
+
 Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para terra e para navios, com a guiagem decidida pela munição e um modelo de cada Casa, como os /AIR [números do narrador].
 
 **Regras gerais.**
@@ -414,7 +424,7 @@ Decisão do jogador, 19/12/2026: os sistemas das fichas de veículos que ficaram
 | **Receptor de alerta de laser** | 0 t | Quando um inimigo mede a distância ou designa o veículo com laser (toda arma de fogo direto de veículo e de 'Mech tem telêmetro), a tripulação sabe o quadrante e pode soltar a fumaça como reação, antes do disparo, uma vez por turno: o disparo leva +2 | 15.000 |
 | **Câmeras 360°** | 0 t | Sem pontos cegos: infantaria a até 3 hexágonos é sempre vista, também em janelas e telhados; quem ataca o veículo de surpresa não ganha o −1 de emboscada | 20.000 |
 | **Detector de atiradores** | 0 t | Localiza no mesmo instante a origem de qualquer disparo a até 10 hexágonos (300 m): o atirador deixa de ser alvo não localizado no turno seguinte; a torre pode girar para lá sozinha | 12.000 |
-| **Mira térmica estabilizada** | 0 t | Anula o +2 de escuridão e o +1 de névoa; vê através da fumaça dos próprios lançadores (cortinas inimigas continuam valendo). Não dá bônus para acertar: isso é do computador de mira, que só existe na Esfera Interna a partir de 3062 [CÂNONE] | 30.000 |
+| **Mira térmica estabilizada** | 0 t | Anula o +2 de escuridão e o +1 de névoa; vê através da fumaça dos próprios lançadores (cortinas inimigas continuam valendo). O estabilizador reduz em 1 o modificador de movimento de quem dispara, com mínimo de 0 [RETCON de 19/12/2026]. Não dá outro bônus para acertar: isso é do computador de mira, que só existe na Esfera Interna a partir de 3062 [CÂNONE] | 30.000 |
 | **Radar de vigilância em mastro** | 0 t; 0,5 t nos modelos de longo alcance | Detecta veículos em movimento a 10 km e helicópteros e VTOLs a 15 km (o de longo alcance, a 20 e 30 km); com o mastro erguido, vê por cima de uma crista sem expor o casco; serve de observador para fogo indireto; ligado, denuncia o veículo a goniômetros e a mísseis antirradiação a até 20 km | 50.000; longo alcance, 120.000 |
 | **Drone leve de reconhecimento** | 0 t: na carga da tripulação | Quatro rotores, 30 a 40 minutos de voo, enlace de 5 km: dá linha de visada para observar e serve de observador para fogo indireto e para LRM; lançado com o veículo parado; cai com qualquer acerto | 15.000; bateria de reserva, 500 |
 | **Drone com compartimento** | 1 t | Como o leve, com 2 horas de voo e enlace de 15 km; pousa e recarrega no compartimento | 60.000 |
@@ -436,6 +446,28 @@ Decisão do jogador, 19/12/2026: os sistemas das fichas de veículos que ficaram
 | **Reator como usina** | Exige reator de fusão | Parado, fornece até 2 MW contínuos a uma base, um hospital de campanha ou um posto de comando, sem gastar combustível: poupa cerca de 3.000 C-bills por dia de gerador a diesel | — |
 | **Suporte de vida vedado** | 0 t | A tripulação opera sem máscara em atmosfera tóxica, contaminada ou rarefeita, e contra gás e fumaça tóxica: 72 horas; com reciclagem de água e ar, semanas | 25.000 |
 | **Kit de quartel-general** (tenda, cabos, mastro) | 0,5 t | Monta um posto de comando em 30 minutos; enquanto ele funciona, o lado tem +1 na rolagem de iniciativa, para uma força de até um batalhão | 15.000 |
+
+### 2.16 O Guardian reforçado [RETCON]
+
+Decisão do jogador, 19/12/2026: com a guerra eletrônica moderna comum em 3026 (`Armas_de_Veiculos_e_Aeronaves.md`, seção 10), a contramedida Guardian precisa ficar muito superior a ela. O Centurion de André leva uma.
+
+**O que diz o cânone.**
+- Introduzida pela Johnston Industries, da Hegemonia Terrana, em 2595 ou 2597: a página do Sarna dá as duas datas [CÂNONE].
+- Extinta na Esfera Interna em 2845; volta em 3045, pela Confederação Capelana [CÂNONE].
+- Pesa 1,5 t, custa 200.000 C-bills e tem alcance de 6 hexágonos, ou 180 m [CÂNONE].
+- Embaralha armas guiadas, o Artemis IV, as redes C3 e o Narc, e interfere nas sondas ativas, sem afetar as comunicações amigas [CÂNONE].
+- Em 3026, é lostech: só as peças recuperadas da Liga Estelar.
+
+**O reforço** [RETCON; ESTIMATIVA quanto aos números]:
+
+| Efeito | Regra |
+|---|---|
+| **Bolha ampliada** | Raio de 20 hexágonos (600 m), no lugar dos 6 do cânone. Peso e preço não mudam |
+| **Anula a guiagem moderna** | Armas e munições guiadas contra unidades dentro da bolha disparam como não guiadas. Valem a guiagem a laser, inercial, por radar, por infravermelho de imagem, por comando de rádio, por fio e por feixe laser. Perdem os modificadores de guiagem e levam +2. A artilharia guiada vira comum; o míssil guiado até o impacto usa as faixas comuns (+0, +2, +4) |
+| **Imune à interferência moderna** | A unidade e os aliados na bolha mantêm rádio, enlace e radar sob qualquer interferidor de 3026 |
+| **Esconde da rede e dos drones** | Drones, radares, goniometria e redes de batalha não travam nem passam a posição de quem está na bolha. Só a observação direta de quem vê com os próprios olhos ou com a própria mira serve: a artilharia contra a bolha exige um observador humano com visada, e o radar de contrabateria não acompanha projéteis que saem dela |
+| **Os efeitos do cânone** | Continuam: Artemis IV, C3, Narc, sondas ativas |
+| **Dois Guardians** | Onde duas bolhas inimigas se cruzam, uma anula a outra naquela área [INVENÇÃO] |
 
 ---
 
@@ -542,7 +574,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 - **Caças aeroespaciais.** Dominam o céu e o espaço próximo; acompanham as DropShips (a Union leva dois). [CÂNONE quanto à Union]
 - **Frotas espaciais.** As Line Ships, as naves-mãe e as NT-Ships lutam pela órbita antes de qualquer pouso: regras em `Regras_de_Combate_Espacial.md`, naves em `Frota_Espacial_3026.md`, abordagem em `Marines_3026.md` [RETCON de 19/12/2026].
 - **Navios e submarinos.** Regras em `Regras_de_Combate_Naval.md`; classes em `Forcas_Navais.md`.
-- **Armas do cânone só nos BattleMechs** [RETCON de 19/12/2026]. As naves levam armas de nave, só no vácuo, e armas atmosféricas de nave, só na atmosfera (`Armas_Atmosfericas_de_Nave.md`); veículos e aeronaves ganharão famílias próprias numa etapa seguinte, e até lá as fichas deles ficam como estão.
+- **Armas do cânone só nos BattleMechs** [RETCON de 19/12/2026]. As naves levam armas de nave, só no vácuo, e armas atmosféricas de nave, só na atmosfera (`Armas_Atmosfericas_de_Nave.md`); veículos e aeronaves têm famílias próprias em `Armas_de_Veiculos_e_Aeronaves.md`, com dois graus, padrão e anti-'Mech; as fichas antigas ficam como estão até a conversão.
 - **Infantaria.** Toma e segura terreno, guarda instalações, faz o trabalho que um 'Mech não faz dentro de um prédio. Em 3026, a infantaria convencional não tem armadura de combate motorizada; usa capacete, colete e placas [INVENÇÃO]. Armas e proteção em `Armas_e_Equipamento_de_Infantaria.md`; veículos e aeronaves em `Veiculos_de_Combate.md`; navios em `Forcas_Navais.md`; organização em `Estrutura_Militar_das_Grandes_Casas.md`.
 
 ---
@@ -645,6 +677,11 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Caças convencionais: de 10 a 50 t, turbina ou fusão, com decolagem vertical possível; Guardian de 2831 com bocais orientáveis; sensor básico em toda unidade de combate desde 2439 — https://cfw.sarna.net/wiki/Conventional_Fighter , https://www.sarna.net/wiki/Besch%C3%BCtzer e https://www.sarna.net/wiki/ON-6
 - Guardian ECM extinta em 2845 e reintroduzida em 3045; munição perfurante de autocanhão em 3059; computador de mira da Esfera Interna em 3062 — https://cfw.sarna.net/wiki/Guardian_ECM , https://www.sarna.net/wiki/Armor-Piercing e https://cfw.sarna.net/wiki/Targeting_Module
 
+### CÂNONE verificado (19/12/2026)
+- Guardian ECM: Johnston Industries, Hegemonia Terrana, 2595 no quadro e 2597 no texto; extinta em 2845; de volta em 3045 pela Confederação Capelana; 1,5 t; 200.000; alcance de 6 hexágonos (180 m); afeta armas guiadas, Artemis IV, C3 e Narc; interfere nas sondas ativas; não afeta as comunicações amigas — https://cfw.sarna.net/wiki/Guardian_ECM
+- CASE: produção em 2476, extinto em 2840, recuperado em 3036 — https://www.mordel.net/equipment.php?a=ve&id=50
+- Convenções de Ares: 13/6/2412; renegadas no começo da Primeira Guerra de Sucessão; não falam de drones — https://cfw.sarna.net/wiki/Ares_Convention
+
 ### Fonte secundária
 - Calor 7 e dano 20 do AC/20; laser pequeno de 0,5 t; metralhadora sem calor, dano 2, 0,5 t — https://gametechnotes.substack.com/p/battletech-3025-weapon-balance
 
@@ -672,6 +709,8 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Todo equipamento de aeronave tem efeito de regra: radar multimodo, infravermelho passivo, visor no capacete, enlace de dados, decolagem vertical, lançadores retráteis e torreta de queixo (decisão do jogador, 18/12/2026; seção 2.10).
 - Calibres em milímetros para os obuses: 105 a 130 mm valem Thumper, 150 a 175 mm valem Sniper, 200 a 210 mm valem Long Tom (decisão do jogador, 18/12/2026; seção 2.6).
 - Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
+- Armas de veículos e aeronaves inspiradas no século XXI, em dois graus, padrão (um quarto contra blindagem de 'Mech, alcance realista) e anti-'Mech (dano das armas de 'Mech, 50% mais pesada); sem energia nos veículos, salvo o canhão de partículas anti-'Mech nos de fusão; munições, proteção, sensores, guerra eletrônica, drones só de observação, engenharia e doutrina. Substitui as seções 2.7, 2.8 e 2.11 e passa os obuses de veículo ao Field Howitzer (decisão do jogador, 19/12/2026; `Armas_de_Veiculos_e_Aeronaves.md`).
+- Guardian reforçado: bolha de 600 m, anula a guiagem moderna, imune à interferência moderna, esconde da rede e dos drones (decisão do jogador, 19/12/2026; seção 2.16).
 
 ### Pendências
 - Conferir no MUL os 'Mechs que entrarem em cena, um a um, antes de usar.

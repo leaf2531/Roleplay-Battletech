@@ -225,7 +225,7 @@ Na regra (`../Regras_de_Combate.md`, seção 2.15) [RETCON]:
 
 O pedido das tropas de infantaria foi claro: nada no casco pode explodir em cima de quem anda ao lado [JOGADOR]. Por isso a Lilith não leva reativa explosiva nem proteção ativa de interceção, que ferem a infantaria do mesmo hexágono. Leva placas de camadas que não explodem, nos dois flancos, por onde vêm os foguetes das vielas e das janelas baixas (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 8.7):
 - 1 t por flanco, 2 t no total.
-- Carga oca, míssil e foguete padrão perdem 3 de dano por acerto no flanco, com mínimo de 1; a flecha perfurante perde 1.
+- Carga oca, míssil e foguete padrão perdem 3 de dano por acerto no flanco, com mínimo de 1; a munição perfurante perde 1.
 - Não se gastam e não ferem ninguém. O esquadrão anda colado a elas.
 
 ### 6.4 O paiol isolado
@@ -276,7 +276,7 @@ As três armas são de grau padrão: fazem um quarto do dano contra 'Mechs, caç
 | Munição | 0,5 t, 22 disparos, no paiol isolado | [JOGADOR] |
 | Peso | 6 t | [RETCON] |
 | Preço | 30.000 C-bills | [RETCON] |
-| Munições | Alto explosivo, 600 por tonelada; flecha perfurante, 900; explosivo programável, 1.200 | [RETCON] |
+| Munições | Alto explosivo, 600 por tonelada; munição perfurante, 900; explosivo programável, 1.200 | [RETCON] |
 
 O canhão novo não tem o alcance mínimo de 120 metros do AC/2 antigo. A Lilith atira na janela do outro lado da rua.
 
@@ -521,7 +521,7 @@ Entram:
 - **Spatha:** tiro a tiro com −1 ou rajada de 5 pela tabela de salvas; sem alcance mínimo; explosivo programável ignora a cobertura.
 - **Contra blindagem de 'Mech, um quarto:** a soma do ataque dividida por 4.
 - **Teto reforçado:** acertos de cima, −1 de dano.
-- **Flancos:** carga oca, míssil e foguete padrão, −3; flecha, −1.
+- **Flancos:** carga oca, míssil e foguete padrão, −3; munição perfurante, −1.
 - **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
 - **Motor de combustão:** acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 

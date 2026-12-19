@@ -80,7 +80,7 @@
 
 **Arma anti-'Mech**
 - Faz o dano da tabela contra qualquer alvo.
-- Quando dispara munição padrão (alto explosivo, flecha), vale como arma padrão naquele disparo: um quarto contra grau de 'Mech.
+- Quando dispara munição padrão (alto explosivo, munição perfurante), vale como arma padrão naquele disparo: um quarto contra grau de 'Mech.
 - O dano cheio contra 'Mechs vem da munição anti-'Mech (seção 7.2).
 
 **Massa e preço**
@@ -186,7 +186,7 @@ Inspirado no L7 de 105 mm, no Rheinmetall de 120 mm L/44 e L/55, no 2A46 de 125 
 
 - Referência de massa e dano: AC/5, AC/10 e AC/20 [CÂNONE quanto às armas de referência; RETCON quanto ao paralelo].
 - Contra grau de 'Mech: 1, 2 e 5.
-- Munições: alto explosivo, flecha perfurante, carga oca, explosivo programável (seção 7.1).
+- Munições: alto explosivo, munição perfurante, carga oca, explosivo programável (seção 7.1).
 
 ### 2.2 Giantslayer Gun — canhão de tanque anti-'Mech
 
@@ -222,7 +222,7 @@ Inspirado no Bushmaster de 25 e 30 mm, no 2A42, no Bofors de 40 mm e no 57 mm ru
   - Sem modificador.
   - Uma rolagem para acertar; se acertar, a tabela de salvas da coluna do número de projéteis diz quantos atingem.
 
-Referência: AC/2 e AC/5 [CÂNONE quanto à referência]. Contra aeronaves, valem as regras da antiaérea (5.1). Munições: alto explosivo, flecha perfurante, explosivo programável.
+Referência: AC/2 e AC/5 [CÂNONE quanto à referência]. Contra aeronaves, valem as regras da antiaérea (5.1). Munições: alto explosivo, munição perfurante, explosivo programável.
 
 ### 2.4 Lineguide Missile — míssil anticarro guiado, padrão
 
@@ -314,7 +314,7 @@ Inspirado no 2A28 Grom de 73 mm, no 2A70 de 100 mm e no canhão-morteiro 2A80 de
 | Pesada | 120 mm, canhão-morteiro | 12 | 700 / 1.500 / 2.500 | 23 / 50 / 83 | 8 | 7 t | 60.000 | 3.000 |
 
 - O alto explosivo faz 1,5 vez o dano contra estruturas.
-- Munições: alto explosivo, carga oca, explosivo programável; sem flecha.
+- Munições: alto explosivo, carga oca, explosivo programável; sem munição perfurante.
 - **A pesada dispara também como morteiro de 120 mm:** até 8,8 km, ou 13 km com propulsão adicional; 10 no hexágono e 4 nos vizinhos.
 - Contra grau de 'Mech: 1, 2 e 3.
 
@@ -686,7 +686,7 @@ No vácuo, a família nova usa estas faixas do mapa espacial (`Regras_de_Combate
 | Munição | Efeito | Famílias | Preço |
 |---|---|---|---|
 | **Alto explosivo** | O dano da tabela | Todas as de cano | Base |
-| **Flecha perfurante** (inspirada no APFSDS) | Contra blindados, +2 na rolagem de crítico; contra infantaria e estruturas, metade; a reativa tira 2 de dano | Tank Gun, Giantslayer Gun, Light, Rapid e Storm Gun, canhões de aeronave | ×1,5 |
+| **Munição perfurante**, de flecha (inspirada no APFSDS) [nome do JOGADOR] | Contra blindados, +2 na rolagem de crítico; contra infantaria e estruturas, metade; a reativa tira 2 de dano | Tank Gun, Giantslayer Gun, Light, Rapid e Storm Gun, canhões de aeronave | ×1,5 |
 | **Carga oca** (inspirada no HEAT) | +1 na rolagem de crítico; contra estruturas e casamatas, ×1,5; a reativa reduz à metade | Tank Gun, Assault Gun, Recoilless Rifle | ×1,2 |
 | **Traçante** [JOGADOR] | À noite ou na escuridão, os aliados com visada do rastro levam −1 contra o alvo que o veículo atacou com traçante naquele turno; dano da tabela | Light, Rapid e Storm Gun, ISM Gun, canhões de aeronave, Flak Gun | ×1,5 |
 | **Explosivo programável** (inspirado no DM11 e no AHEAD) | Contra infantaria em trincheira, janela ou atrás de muro, ignora a cobertura; contra helicópteros, VTOLs e drones, −1 para acertar; contra blindados, metade | Tank Gun, Light, Rapid e Storm Gun, Assault Gun, Flak Gun, Grenade Gun pesada | ×2 |
@@ -726,7 +726,7 @@ Inspirada na Kontakt-5 e na Relikt. Blocos que estouram no impacto.
 - **Efeito:**
   - Cada face tem 6 blocos.
   - Cada acerto de carga oca, míssil ou foguete padrão naquela face gasta um bloco e faz metade do dano.
-  - A flecha perfurante perde 2.
+  - A munição perfurante perde 2.
   - Tandem e armas anti-'Mech: nenhum efeito.
 - **Perigo:** infantaria amiga no mesmo hexágono leva 2 de dano por bloco que estoura.
 - **Preço:** 20.000 por face; repor um bloco custa 2.000 e leva 10 minutos.
@@ -776,7 +776,7 @@ Inspirada nas placas de camadas que não explodem, como as do Puma e do Merkava.
 - **Peso por face:** 0,5 t em veículos de até 40 t; 1 t até 70 t; 1,5 t acima. É a metade da reativa explosiva.
 - **Efeito na face coberta:**
   - Carga oca, míssil e foguete padrão perdem 3 de dano por acerto, com mínimo de 1.
-  - A flecha perfurante perde 1.
+  - A munição perfurante perde 1.
   - Tandem e armas anti-'Mech: nenhum efeito.
 - **Não se gasta e não fere ninguém:** a infantaria pode andar colada ao casco. Uma placa destruída se repõe como blindagem modular.
 - **Preço:** 15.000 por face.
@@ -1180,7 +1180,7 @@ O jogador decidiu a ordem: primeiro este documento, depois as perguntas da infan
   - Ar-ar realista na atmosfera e menor no vácuo.
   - As regras aéreas antigas (2.7, 2.8, 2.11) substituídas.
 - **Munições e proteção:**
-  - Munições padrão: carga oca, flecha e programável.
+  - Munições padrão: carga oca, munição perfurante e programável.
   - Munições anti-'Mech: penetrador pesado, tandem, cabeça esmagável.
   - Reativa, ativa de interceção e ativa de interferência.
   - Três blindagens.

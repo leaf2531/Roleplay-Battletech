@@ -235,10 +235,10 @@
 *Função e história:* os vélites eram a infantaria ligeira de Roma. Reconhecimento e escolta de comboios da FWLM.
 *Variantes:* **VLT-1M-E**, de escolta, com duas metralhadoras em vez do laser.
 
-**TL-11 · Centrella CTL-6A** [INVENÇÃO] · 30 t · lagartas · Crimson Vehicle Works, Canopus IV (Magistrado de Canopus) · 2996 (CTL-1A em 2926) · 480.000 C-bills
-*Motor e armas:* combustão a diesel de 150, na frente do casco; 86 km/h; tripulação de 2, no casco; AC/5 de 57 mm (perfil rápido) e duas metralhadoras numa torre remota.
+**TL-11 · Centrella CTL-6A** [INVENÇÃO] · 30 t · lagartas · Crimson Vehicle Works, Canopus IV (Magistrado de Canopus) · 2996 (CTL-1A em 2926) · 520.000 C-bills
+*Motor e armas:* combustão a diesel de 150, na frente do casco; 86 km/h; tripulação de 2, no casco; Storm Gun SG-57P de 57 mm, ISM 7,62-C coaxial e ISM 12,7-R em estação remota, numa torre remota [armas novas desde 19/12/2026]; proteção de interferência, paiol isolado, rede de batalha.
 *Aparência:* casco baixo e chanfrado, de 2,1 m de altura, cinco rodas grandes de cada lado, torre pequena sem tripulantes com estação remota de metralhadora e mastro de radar atrás.
-*Função e história:* caçador de flanco. Um dos poucos tanques padronizados da Periferia, em serviço há cem anos no Magistrado e há trinta na Esfera Interna, barato e comum em milícias e mercenários; blindagem de carro de reconhecimento (48 pontos), radar de vigilância, drone e mira térmica estabilizada. O nome é o da casa reinante do Magistrado.
+*Função e história:* flanqueamento e corte de rotas de fuga. Um dos poucos tanques padronizados da Periferia, em serviço há cem anos no Magistrado e há trinta na Esfera Interna, barato e comum em milícias e mercenários; blindagem compósita fina (36 pontos), radar de vigilância, drone e mira térmica estabilizada. O nome é o da casa reinante do Magistrado.
 *Ficha completa:* `Veiculos/Centrella_CTL-6A.md`.
 
 ---

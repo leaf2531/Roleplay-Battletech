@@ -1,12 +1,18 @@
 # Magnatar MAG-01 — corveta de uso geral da Aerospace Heavy Works
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados de outras categorias; **[NÃO VERIFICADO]** dado canônico usado sem conferência na sessão; **[a definir]** fica para o jogador ou para outra ficha.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados de outras categorias; **[NÃO VERIFICADO]** dado canônico usado sem conferência na sessão; **[imagem]** tirado das ilustrações do jogador; **[a definir]** fica para o jogador ou para outra ficha.
 >
 > A Magnatar é uma invenção do roleplay: uma Line Ship da subclasse corveta, uma Combat Ship com colar de acoplamento (`../Frota_Espacial_3026.md`, seção 3). Todas as armas são das famílias da casa: armas de nave, que só funcionam no vácuo (`../Regras_de_Combate_Espacial.md`), e armas atmosféricas de nave, que só funcionam na atmosfera (`../Armas_Atmosfericas_de_Nave.md`). O jogador definiu a função, o porte, a forma, o fabricante, a história de alto nível, as capacidades, as cinco variantes principais e as luzes, em oito rodadas de perguntas, e pediu ao narrador uma família de armas para a fabricante. Todo equipamento tem efeito de regra.
 >
 > É um modelo de mercado, sem dono definido no roleplay.
 >
 > Relacionados: `../Frota_Espacial_3026.md`, `../Regras_de_Combate_Espacial.md`, `../Armas_Atmosfericas_de_Nave.md`, `../Combustivel_e_Propulsao_3026.md`, `../Economia_das_Frotas_3026.md`, `../Marines_3026.md`, `../Regras_de_Combate_Naval.md` (a variante submarina) e `../Regras_de_Combate.md` (caças, decolagem e célula compacta).
+
+![Magnatar MAG-01 em voo, com as armas recolhidas](imagens/Magnatar_MAG-01_voo.png)
+
+![Magnatar MAG-01, prancha técnica](imagens/Magnatar_MAG-01_prancha.png)
+
+As outras imagens, com a descrição de cada cena, estão na seção 21.
 
 ---
 
@@ -894,6 +900,7 @@ Todas mantêm o casco, os 100 m, as 3.500 t, o motor, o empuxo de 5 / 8 e a trip
 - **Papel:** troca a capacidade de DropShip pela de submarino. Entra na atmosfera, pousa no oceano, mergulha e opera debaixo d'água [JOGADOR]. Esconde-se e espera; ataca navios; desembarca tropas; lança mísseis de cruzeiro; lança lanchas de ataque [JOGADOR].
 - **Profundidade máxima:** 600 m [JOGADOR].
 - **O que a distingue de longe:** o casco mais grosso e liso, as fileiras de válvulas de lastro nos flancos, o mastro de periscópio rebatível atrás da ponte, a doca alagável no lugar da rampa [INVENÇÃO].
+- **Imagem:** a *Narwhal* atracada num porto, na seção 21.8.
 
 **O que muda:**
 - **Casco de pressão:** anteparas e longarinas reforçadas para 600 m.
@@ -1127,11 +1134,78 @@ As outras nove variantes somam 142 naves e ficam para fichas futuras [JOGADOR qu
 
 ---
 
-## 21. Referência para imagem [INVENÇÃO]
+## 21. Imagens [imagem]
 
-Prompt em inglês para gerar a nave no estilo realista, com as medidas que dão a escala:
+Ilustrações do jogador, geradas por IA em 20/12/2026. Onde uma imagem diverge dos números da ficha, valem os números (seção 21.9).
 
-> Realistic military science-fiction concept art of a 100-meter naval corvette spacecraft, the "Magnatar". Elongated, flattened wedge-shaped lifting-body hull with no wings, narrow truncated nose widening in straight lines to a 36 m wide stern. Low-profile bridge superstructure at the very stern, only 4 m tall, with a single narrow slit of fourteen small armored windows (each about 1 m wide), lit warm yellow from inside. A long flat dorsal flight deck (58 m) with deck markings, a centerline of lights and a magnetic landing grid, a large flush dorsal hatch for one fighter, and a small helipad at the aft end in front of the bridge. Near the bow, a single dorsal gun turret about 6 m wide with one 7.5 m barrel, shown half-raised from a two-leaf armored hatch (all weapons retract flush into the hull). Six smaller engine nozzles clustered in two rows of three on the stern face, each about 6 m across. A blunt docking collar ring at the nose tip. Ventral: one retractable gun turret and four small pop-up machine-gun turrets, a ventral ramp under the bridge. Tricycle landing gear down, the ship standing on a concrete runway, with a 15 m aerospace fighter parked on the deck and ground crew as tiny figures for scale. Flat naval grey paint with no markings or insignia, worn panel lines, weld seams, small access hatches about 1 m wide. Navigation lights: red on the port side, green on the starboard side, white at the stern. No antennas, no dishes: sensors are flush panels. Believable proportions, heavy industrial naval engineering, overcast daylight, photographic realism, wide shot that shows the full length of the ship.
+### 21.1 Prancha técnica
+
+![Magnatar MAG-01, prancha técnica](imagens/Magnatar_MAG-01_prancha.png)
+
+A nave em três vistas, com as medidas da ficha:
+- **De cima:** a cunha que se alarga do bico até a popa de 36 m, o colar duplo de 8 m no nariz, o convés de voo de 58 × 18 m e a ponte baixa encostada na popa.
+- **De lado:** pousada sobre o trem, com as duas rodas do nariz e os dois trens principais de seis rodas; a torre da *Starquake* aberta na proa; a ponte baixa de 14 janelas blindadas; a rampa ventral sob a popa. Altura de 19 m sem o trem e de 23 m com ele.
+- **De frente e de popa:** o colar no bico e, na face da popa, as seis câmaras de empuxo em duas fileiras de três.
+
+### 21.2 Em voo, com as armas recolhidas
+
+![Magnatar MAG-01 em voo, com as armas recolhidas](imagens/Magnatar_MAG-01_voo.png)
+
+A Magnatar sobrevoa um litoral ao pôr do sol com o perfil limpo: todas as armas recolhidas, só as costuras das escotilhas blindadas no casco. Dois caças voam ao lado, na mesma distância da câmera, e dão a escala. Dos motores, vê-se só o brilho atrás da popa. A luz vermelha de bombordo acende no flanco esquerdo.
+
+### 21.3 Em voo, com as armas expostas
+
+![Magnatar MAG-01 em voo, com as armas expostas](imagens/Magnatar_MAG-01_voo_armas_expostas.png)
+
+A mesma passagem, com todas as armas abertas: a torre da *Starquake* erguida na proa; a caixa da *Perseid* levantada atrás dela; o módulo da *Bowshock* à frente da ponte; o *Van Allen* esquerdo fora do nicho do flanco; o domo do AMS no teto da ponte; o *Bolide* pendurado sob a proa. O heliponto aparece no fim do convés de voo.
+
+### 21.4 Acoplada a uma estação orbital
+
+![Magnatar MAG-01 acoplada a uma estação orbital](imagens/Magnatar_MAG-01_estacao.png)
+
+A Magnatar presa pelo colar do nariz ao braço de acoplamento de uma estação, perpendicular à estrutura da estação, com o túnel pressurizado entre as duas. Trabalhadores em traje, presos por cabos, e dois casulos de trabalho cuidam do acoplamento. Os motores estão desligados e as armas recolhidas.
+
+### 21.5 Pousada numa base aérea
+
+![Magnatar MAG-01 pousada numa base aérea](imagens/Magnatar_MAG-01_base.png)
+
+A nave sobre o trem, no pátio molhado de uma base, ao amanhecer, com os motores desligados. Um tanque estacionado debaixo do nariz cabe sob o ventre com folga. Ao lado, um caminhão-tanque reabastece, uma escada móvel leva a uma escotilha lateral e um caça espera no pátio. Dois técnicos trabalham sobre o dorso.
+
+### 21.6 Desembarcando as tropas
+
+![Magnatar MAG-01 desembarcando as tropas](imagens/Magnatar_MAG-01_desembarque.png)
+
+A Magnatar pousada num campo, ao amanhecer, com a rampa ventral baixada sob a popa. Os tanques saem por baixo do ventre, e a companhia de infantaria corre para fora e se espalha pelo campo. A torre da proa e as armas do ventre estão abertas, cobrindo a saída. O helicóptero decola do heliponto.
+
+### 21.7 Em manutenção
+
+![Magnatar MAG-01 em manutenção](imagens/Magnatar_MAG-01_manutencao.png)
+
+A nave num dique seco, à noite, apoiada em berços e cercada de andaimes. Painéis de blindagem retirados do flanco mostram as cavernas, as longarinas e as tubulações. Um guindaste-pórtico iça a torre da *Starquake* para fora do poço, e a caixa da *Perseid* espera no chão do dique. É a retração e a troca de peças da seção 14 em ação.
+
+### 21.8 A *Narwhal* atracada num porto
+
+![MAG-09D Narwhal atracada num porto](imagens/Magnatar_MAG-09D_Narwhal_porto.png)
+
+A variante submarina amarrada ao cais de uma base naval, sob chuva, com o lastro meio cheio e o convés a uns três andares acima da água. Marinheiros andam no convés, um passadiço desce até uma escotilha lateral, duas lanchas *Pilotfish* esperam junto do nariz e um rebocador passa ao fundo. O mastro de periscópio se ergue atrás da ponte; não há heliponto.
+
+### 21.9 O que as imagens não seguem
+
+Pequenos desvios das imagens, sem efeito na ficha:
+- **Prancha técnica:** as vistas de frente e de popa dão ao casco um corte mais arredondado que a cunha facetada das outras imagens.
+- **Armas expostas:** o *Van Allen* do flanco saiu grande, quase uma segunda torre; a ficha dá a ele uma torre de 2 m.
+- **Pousada na base:** há um mastro curto sobre a ponte; a nave não tem antenas.
+- **Desembarque:** o casco saiu mais alto e mais bojudo, e o ventre mostra dois canhões grandes; a ficha tem um *Bolide* e quatro torretas *Leonid* pequenas.
+- **Largura:** nas cenas, a cunha parece mais estreita que os 36 m da prancha. É efeito do ângulo: as cenas veem a nave de frente e de lado.
+
+### 21.10 Notas para gerar novas imagens
+
+O que funcionou nos prompts:
+- **Câmera de frente, de cima ou de lado:** a face da popa não aparece, e o prompt precisa dizer que não há tubeiras no flanco nem no dorso.
+- **Escala por comparação:** gente minúscula sobre a nave, viaturas e caças como frações do comprimento dela, a altura do casco em andares.
+- **Luzes:** só a vermelha, a bombordo, quando a câmera vê o flanco esquerdo.
+- **Referência:** anexar a prancha técnica, com "same ship as the reference image".
+- **Edição:** serve para luzes, pintura e marcações; para mudar a forma, é preciso gerar de novo.
 
 ---
 
@@ -1162,7 +1236,11 @@ A distribuição da massa e as contas das variantes; a estrutura; a dissipação
 
 ### INVENÇÃO
 
-O ano de 2779 e o detalhe do projeto; o motivo do nome; o Bloco I, os 24 cascos e as naves-correio; o Bloco II e as datas da conversão; a planta de tolerâncias de 2801; a família de armas, os nomes e as designações; o colar duplo e as regras de acoplamento e de transferência; as medidas, a disposição, os acessos e as referências de escala; as fraquezas da forma e as adaptações dos críticos; o controle de tiro e as três travas; a seção reduzida de Marines; a divisão da tripulação; a numeração das variantes; os nomes *Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim* e *Pilotfish*; as origens, as datas e o detalhe de cada variante; o histórico de serviço; os pontos fortes e fracos; o prompt de imagem.
+O ano de 2779 e o detalhe do projeto; o motivo do nome; o Bloco I, os 24 cascos e as naves-correio; o Bloco II e as datas da conversão; a planta de tolerâncias de 2801; a família de armas, os nomes e as designações; o colar duplo e as regras de acoplamento e de transferência; as medidas, a disposição, os acessos e as referências de escala; as fraquezas da forma e as adaptações dos críticos; o controle de tiro e as três travas; a seção reduzida de Marines; a divisão da tripulação; a numeração das variantes; os nomes *Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim* e *Pilotfish*; as origens, as datas e o detalhe de cada variante; o histórico de serviço; os pontos fortes e fracos; as notas para gerar imagens.
+
+### Imagens [imagem]
+
+Oito ilustrações do jogador, de 20/12/2026, em `imagens/` (seção 21). Os desvios estão na seção 21.9; onde divergem, valem os números da ficha.
 
 ### Inspirações reais (fora do universo)
 

@@ -156,6 +156,7 @@ Uma cunha alongada e achatada de corpo sustentador: sem asas, a própria fuselag
 
 - **Canhões rotativos de defesa:** um em cada flanco, no meio do casco, em nichos rentes [INVENÇÃO].
 - **Três conveses:** o de cima (convés de voo, hangares, ponte), o do meio (tripulação, tropa, centro de combate, enfermaria) e o de baixo (porão, baia, paióis, tanques). O convés de baixo corre do colar até a baia: é por ele que as viaturas passam de uma nave para outra.
+- **Imagem:** o corte longitudinal, na seção 21.9.
 
 ### 5.3 Acessos [JOGADOR quanto à rampa e à porta dorsal; INVENÇÃO quanto ao resto]
 
@@ -178,6 +179,8 @@ Uma cunha alongada e achatada de corpo sustentador: sem asas, a própria fuselag
 ### 5.5 A ponte [JOGADOR quanto à fenda; INVENÇÃO quanto ao resto]
 
 Uma fenda de catorze janelas pequenas e blindadas, de cerca de 1 m por 40 cm cada, numa faixa contínua na frente da superestrutura baixa. Atrás delas: os dois pilotos, o navegador, o oficial de quarto e o comandante. O combate não se luta dali: o centro de combate fica no meio do casco, longe de qualquer janela, com os consoles de artilharia, de sensores e de controle de avarias.
+
+Imagem: o interior da ponte, na seção 21.10.
 
 ### 5.6 Referências de escala [INVENÇÃO]
 
@@ -1136,7 +1139,7 @@ As outras nove variantes somam 142 naves e ficam para fichas futuras [JOGADOR qu
 
 ## 21. Imagens [imagem]
 
-Ilustrações do jogador, geradas por IA em 20/12/2026. Onde uma imagem diverge dos números da ficha, valem os números (seção 21.9).
+Ilustrações do jogador, geradas por IA em 20/12/2026. Onde uma imagem diverge dos números da ficha, valem os números (seção 21.11).
 
 ### 21.1 Prancha técnica
 
@@ -1189,7 +1192,29 @@ A nave num dique seco, à noite, apoiada em berços e cercada de andaimes. Pain�
 
 A variante submarina amarrada ao cais de uma base naval, sob chuva, com o lastro meio cheio e o convés a uns três andares acima da água. Marinheiros andam no convés, um passadiço desce até uma escotilha lateral, duas lanchas *Pilotfish* esperam junto do nariz e um rebocador passa ao fundo. O mastro de periscópio se ergue atrás da ponte; não há heliponto.
 
-### 21.9 O que as imagens não seguem
+### 21.9 Corte longitudinal
+
+![Magnatar MAG-01, corte longitudinal](imagens/Magnatar_MAG-01_corte.png)
+
+A nave cortada ao meio, de lado, pousada sobre o trem, com os três conveses à mostra, da proa (à esquerda) para a popa:
+- **No bico:** o colar duplo de acoplamento e, logo atrás, o posto dos Marines, com os trajes enfileirados.
+- **Na proa:** a torre da *Starquake* com o cano longo sobre o dorso, o paiol blindado e o lançador da *Perseid*.
+- **No meio do casco:** o hangar do caça no convés de cima, com um caça dentro; o centro de combate, com os consoles sob luz vermelha, e os alojamentos da tripulação e da tropa nos conveses do meio; o porão de carga, cheio de caixotes, no convés de baixo.
+- **Na popa:** o hangar do helicóptero, com o helicóptero de rotor dobrado; a baia de veículos, com dois tanques; a enfermaria, marcada com a cruz vermelha; a ponte no alto; a rampa ventral fechada sob a popa; o reator e as seis câmaras de empuxo.
+- **Embaixo:** a nave vista de cima, com a escala de 100 m, e o quadro de especificações.
+
+### 21.10 O interior da ponte
+
+![Magnatar MAG-01, o interior da ponte](imagens/Magnatar_MAG-01_ponte.png)
+
+A ponte vista de dentro, a partir da fenda de janelas blindadas, com a tripulação de frente para a câmera:
+- **Na frente:** os dois pilotos lado a lado, presos pelos cintos de cinco pontos, com as mãos nos manches.
+- **À esquerda:** o navegador, diante das telas de radar.
+- **À direita:** o oficial de quarto, no console de comunicações e de estado da nave.
+- **No fundo, elevado:** o comandante, falando ao fone.
+- **No chão, entre os pilotos,** a escotilha e a escada que descem ao centro de combate. Atrás, a porta blindada, os capacetes pendurados, o extintor e a caneca presa no suporte.
+
+### 21.11 O que as imagens não seguem
 
 Pequenos desvios das imagens, sem efeito na ficha:
 - **Prancha técnica:** as vistas de frente e de popa dão ao casco um corte mais arredondado que a cunha facetada das outras imagens.
@@ -1197,8 +1222,10 @@ Pequenos desvios das imagens, sem efeito na ficha:
 - **Pousada na base:** há um mastro curto sobre a ponte; a nave não tem antenas.
 - **Desembarque:** o casco saiu mais alto e mais bojudo, e o ventre mostra dois canhões grandes; a ficha tem um *Bolide* e quatro torretas *Leonid* pequenas.
 - **Largura:** nas cenas, a cunha parece mais estreita que os 36 m da prancha. É efeito do ângulo: as cenas veem a nave de frente e de lado.
+- **Corte longitudinal:** o quadro de especificações traz números que não são os da ficha (tripulação de cerca de 1.200, 400 fuzileiros, 8.000 t de carga, 28 m de largura, convés de 100 × 14 m); valem os da seção 0 e da seção 6. Algumas etiquetas saíram com erro de grafia ou apontam para o lugar errado: "Bowshock" aponta para o trem do nariz, a "Torre Bolide" aparece no dorso, perto da ponte, e a *Starquake* está aberta, embora a etiqueta diga recolhida. O desenho mostra quatro pernas de trem; a ficha tem o trem do nariz e dois principais.
+- **Ponte:** saiu em estilo anime, diferente das imagens realistas da nave, e com o pé-direito mais alto e a sala mais funda que os 2,2 m e os 6 m da ficha.
 
-### 21.10 Notas para gerar novas imagens
+### 21.12 Notas para gerar novas imagens
 
 O que funcionou nos prompts:
 - **Câmera de frente, de cima ou de lado:** a face da popa não aparece, e o prompt precisa dizer que não há tubeiras no flanco nem no dorso.
@@ -1240,7 +1267,7 @@ O ano de 2779 e o detalhe do projeto; o motivo do nome; o Bloco I, os 24 cascos 
 
 ### Imagens [imagem]
 
-Oito ilustrações do jogador, de 20/12/2026, em `imagens/` (seção 21). Os desvios estão na seção 21.9; onde divergem, valem os números da ficha.
+Dez ilustrações do jogador, de 20/12/2026, em `imagens/` (seção 21). Os desvios estão na seção 21.11; onde divergem, valem os números da ficha.
 
 ### Inspirações reais (fora do universo)
 

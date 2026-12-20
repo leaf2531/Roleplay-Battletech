@@ -534,6 +534,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Armas_e_Equipamento_de_Infantaria.md:** armas, munição, proteção, loadouts e rações.
 - **Mundo/Veiculos_de_Combate.md**, **Mundo/Forcas_Navais.md** e **Mundo/Estrutura_Militar_das_Grandes_Casas.md:** máquinas, navios, organização, patentes e forças especiais.
 - **Mundo/Veiculos/:** fichas técnicas avançadas de veículos, uma por arquivo (Aegis AEG-3M, Sixiang SXG-5L, Dreadnought DRN-1S, Tiedun TD-2L, Centrella CTL-6A, Lilith LTH-2, Hellbringer HBG-80, Mörder MRD-16, Courier COU-001 e Starscream SCR-1).
+- **Mundo/Naves/:** fichas técnicas avançadas de naves espaciais, uma por arquivo (corveta Magnatar MAG-01, da A.H.W., com as variantes).
 - **Capítulos**, quando existirem: a continuidade narrativa.
 
 **Fontes do cânone:** o **Master Unit List** e o **Sarna.net**. Quando os dois divergem, prevalece o Master Unit List.

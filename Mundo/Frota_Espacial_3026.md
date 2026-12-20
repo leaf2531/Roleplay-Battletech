@@ -119,6 +119,12 @@ No fim da Terceira Guerra de Sucessão, em 3025, as Grandes Casas estão reconst
 
 A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também tem forças navais espaciais [JOGADOR]. A produção que sustenta esses números fica em cerca de 4 a 10 Assault Ships e 20 a 40 Combat Ships por Casa e por ano [ESTIMATIVA].
 
+### 3.6 Modelos com ficha
+
+| Modelo | Subclasse | Fabricante | Ficha |
+|---|---|---|---|
+| **Magnatar MAG-01** e variantes (*Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim*) | Corveta | Aerospace Heavy Works (A.H.W.), Federação dos Sóis | `Naves/Magnatar_MAG-01.md` |
+
 ---
 
 ## 4. Doutrina

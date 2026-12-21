@@ -124,6 +124,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 | Modelo | Subclasse | Fabricante | Ficha |
 |---|---|---|---|
 | **Magnatar MAG-01** e variantes (*Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim*) | Corveta | Aerospace Heavy Works (A.H.W.), Federação dos Sóis | `Naves/Magnatar_MAG-01.md` |
+| **Evelyn Kerensky EVK C-001** (*Evelyn Kerensky*, *Kōtei-ryū*, *Steinadler* e outras cinco) | Cruzador de comando, com Lostech da ComStar | Aerospace Heavy Works (A.H.W.), Federação dos Sóis; vendida só à ComStar | `Naves/Evelyn_Kerensky_EVK_C-001.md` |
 
 ---
 

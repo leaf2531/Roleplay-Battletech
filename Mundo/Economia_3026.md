@@ -53,11 +53,11 @@ O C-bill é a moeda forte: estável, aceito em qualquer estação da ComStar e p
 
 | Referência | Valor | Fonte |
 |---|---|---|
-| Centurion CN9-A, novo | 3.491.500 C-bills ≈ 4,19 milhões de £ | [CÂNONE] |
+| Centurion CN9-A, novo, preço de tabela de 3026 | 12.228.867 C-bills ≈ 14,67 milhões de £ | [RETCON], `Precos_de_BattleMechs_3026.md`; o canônico é 3.491.500 [CÂNONE] |
 | Patente de alferes à venda (Magistratura de Canopus) | 100000 a 150000 C-bills | [CÂNONE] |
 | Posto de major à venda (Magistratura de Canopus) | 240000 a 450000 C-bills | [CÂNONE] |
 
-O que essa escala significa: um MechWarrior das AFFS levaria uns **240 anos de soldo** para comprar um Centurion, e um operário levaria mais de **mil anos**. É por isso que um 'Mech vale como a fortuna de uma família.
+O que essa escala significa: um MechWarrior das AFFS levaria uns **840 anos de soldo** para comprar um Centurion, e um operário levaria mais de **três mil e quinhentos anos**. É por isso que um 'Mech vale como a fortuna de uma família, e por isso a guerra de todo dia é feita com blindados.
 
 ---
 
@@ -236,7 +236,8 @@ Renda mensal, em Pounds:
 
 ## 5. Equipamento
 
-- **Preço de 'Mechs, veículos e armas:** o do MUL e do Sarna, consultado na hora e registrado [CÂNONE].
+- **Preço de BattleMechs, de peças de 'Mech e de armas de 'Mech:** o de `Precos_de_BattleMechs_3026.md` [RETCON de 21/12/2026], montado sobre o preço canônico de cada peça.
+- **Preço de veículos e de outros equipamentos:** o do MUL e do Sarna, consultado na hora e registrado [CÂNONE], ou o do documento do equipamento.
 - **Ágio de 3026** [INVENÇÃO]:
 
 | Situação | Preço em relação ao canônico |
@@ -245,7 +246,7 @@ Renda mensal, em Pounds:
 | Usado | ×0,6 a ×1,1, conforme o estado |
 | Mercado de fronteira | +20% |
 | Mercado negro | +30% a +100% |
-| Lostech | ×3 a ×10, ou simplesmente não está à venda |
+| Lostech | ×3 a ×10, ou simplesmente não está à venda. Para peças de 'Mech, vale o ×18 de `Precos_de_BattleMechs_3026.md`, seção 2.3 |
 
 - **Disponibilidade de peças** [INVENÇÃO]:
   - comum: na hora;
@@ -259,11 +260,12 @@ Renda mensal, em Pounds:
 
 | Custo mensal por 'Mech | Paz | Campanha |
 |---|---|---|
-| Manutenção (peças de consumo e lubrificantes) | 0,3% do valor | 1% do valor |
+| Manutenção (peças de consumo e lubrificantes) | 0,3% do valor de peças | 1% do valor de peças |
 | Equipe técnica (uma por 'Mech) | 4 técnicos × salário | igual |
 
-- **Exemplo:** um Centurion em paz custa cerca de 10.500 C-bills por mês só de manutenção, mais a equipe técnica. **Manter o 'Mech custa mais que o piloto.**
-- **Reparo de combate** (blindagem, estrutura, atuadores) e **munição por tonelada:** preço canônico de cada item, consultado na hora.
+- **Valor de peças de um 'Mech** [RETCON de 21/12/2026]: o chassi a preço de peça, sem o fator de fábrica, mais o equipamento, com a lostech pelo preço de equipamento padrão (`Precos_de_BattleMechs_3026.md`, seção 6.4). Para veículos e outros equipamentos, o valor continua sendo o preço.
+- **Exemplo:** um Centurion tem 4.546.833 de valor de peças. Em paz, custa 13.640 C-bills por mês só de manutenção, mais a equipe técnica. **Manter o 'Mech custa mais que o piloto.**
+- **Reparo de combate** (blindagem, estrutura, atuadores) e **munição por tonelada:** em 'Mechs, os preços de peça de `Precos_de_BattleMechs_3026.md`, seção 2; no resto, o preço canônico de cada item, consultado na hora.
 - **'Mech parado esperando peça:** continua custando a equipe técnica e não rende nada.
 
 ---
@@ -368,6 +370,7 @@ Os verbetes sem endereço foram consultados antes nesta sessão; o endereço exa
 - **Preço de mensagens por HPG:** não verificado; fica fora deste documento até ser conferido.
 
 ### Pendências
+- Recalcular com `Precos_de_BattleMechs_3026.md` o patrimônio do Júnior e a conta de operação da *Thara* (ver a seção 7 daquele documento).
 - Valor da reserva de André.
 - Tempos de salto e de recarga das JumpShips, a conferir no cânone.
 - Se você tiver *Campaign Operations* ou *A Time of War*, os números deles substituem os inventados aqui.

@@ -529,6 +529,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Combustivel_e_Propulsao_3026.md:** motores de fusão, fissão e combustão química, autonomia de naves, caças e navios, reabastecimento, reserva e recarga do motor de salto.
 - **Mundo/Regras_de_Combate_Naval.md:** escalas naval e de solo, canhões navais, torpedos, mísseis antinavio, minas, submarinos e sonar, alagamento, dano e navio contra terra.
 - **Mundo/Economia_3026.md:** moedas, câmbio, salários, preços e contratos.
+- **Mundo/Precos_de_BattleMechs_3026.md:** o preço de cada peça de 'Mech em 3026, o fator de fábrica por tonelagem, a lostech a ×18 e a tabela de 50 modelos, de 3 milhões (Locust) a 54 milhões (Banshee).
 - **Mundo/Planetas_e_Qualidade_de_Vida_3026.md:** classes de mundo, custo de vida e fichas de planetas.
 - **Mundo/Politica_Leis_e_Nobreza_3026.md:** governos planetários, leis, títulos e justiça.
 - **Mundo/Armas_e_Equipamento_de_Infantaria.md:** armas, munição, proteção, loadouts e rações.
@@ -631,7 +632,7 @@ Em batalhas de unidade, o narrador pode produzir um mapa tático, sempre fora da
 
 ## Economia, viagem e realidade material
 
-O C-bill é a moeda forte; as moedas das Casas circulam em seus territórios. Preços, salários, câmbio e custo de vida seguem `Economia_3026.md` e `Planetas_e_Qualidade_de_Vida_3026.md`.
+O C-bill é a moeda forte; as moedas das Casas circulam em seus territórios. Preços, salários, câmbio e custo de vida seguem `Economia_3026.md` e `Planetas_e_Qualidade_de_Vida_3026.md`. O preço de 'Mechs, de peças e de armas de 'Mech segue `Precos_de_BattleMechs_3026.md`: um 'Mech é a peça mais cara e mais rara de um campo de batalha, e a guerra de todo dia é feita com blindados.
 
 Viajar leva tempo e custa dinheiro. Do planeta ao ponto de salto, a recarga da JumpShip, as esperas por conexão e o trânsito até o próximo mundo seguem `Viagem_e_Logistica_Espacial_3026.md`. Uma viagem de três saltos é uma questão de semanas.
 

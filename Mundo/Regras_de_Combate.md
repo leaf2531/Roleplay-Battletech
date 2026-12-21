@@ -30,11 +30,11 @@ Documentos ligados: `Fichas/Andre_Silverseal.md` (corpo e capacidades), `Economi
 
 ### 2.1 Tabela
 
-Alcances: curto, médio e longo, em hexágonos e em metros. Custos em C-bills.
+Alcances: curto, médio e longo, em hexágonos e em metros. Custos em C-bills: os desta tabela são os canônicos. Em 3026, uma arma de 'Mech custa 1,5 vez o canônico, e a de lostech, 18 vezes (`Precos_de_BattleMechs_3026.md`, seção 2).
 
 | Arma | Calor | Dano | Alcance (hex) | Alcance (m) | Mínimo | Peso | Tiros por tonelada | Custo | Munição por tonelada |
 |---|---|---|---|---|---|---|---|---|---|
-| Laser pequeno | 1 | 3 | 1 / 2 / 3 | 30 / 60 / 90 | — | 0,5 t ¹ | — | — | — |
+| Laser pequeno | 1 | 3 | 1 / 2 / 3 | 30 / 60 / 90 | — | 0,5 t ¹ | — | 11.250 | — |
 | Laser médio | 3 | 5 | 3 / 6 / 9 | 90 / 180 / 270 | — | 1 t | — | 40.000 | — |
 | Laser grande | 8 | 8 | 5 / 10 / 15 | 150 / 300 / 450 | — | 5 t | — | 100.000 | — |
 | PPC | 10 | 10 | 6 / 12 / 18 | 180 / 360 / 540 | 3 hex (90 m) | 7 t | — | 200.000 | — |
@@ -44,8 +44,8 @@ Alcances: curto, médio e longo, em hexágonos e em metros. Custos em C-bills.
 | Autocanhão/20 | 7 ¹ | 20 ¹ | 3 / 6 / 9 | 90 / 180 / 270 | — | 14 t | 5 | 300.000 | 10.000 |
 | LRM-10 | 4 | 1 por míssil (10) | 7 / 14 / 21 | 210 / 420 / 630 | 6 hex (180 m) | 5 t | 12 | 100.000 | 30.000 |
 | SRM-4 | 3 | 2 por míssil | 3 / 6 / 9 | 90 / 180 / 270 | — | 2 t | 25 | 60.000 | 27.000 |
-| SRM-6 | 4 | 2 por míssil | 3 / 6 / 9 | 90 / 180 / 270 | — | 3 t | 15 | ² | ² |
-| Metralhadora | 0 ¹ | 2 ¹ | ² | ² | — | 0,5 t ¹ | ² | ² | ² |
+| SRM-6 | 4 | 2 por míssil | 3 / 6 / 9 | 90 / 180 / 270 | — | 3 t | 15 | 80.000 | 27.000 |
+| Metralhadora | 0 ¹ | 2 ¹ | ² | ² | — | 0,5 t ¹ | 200 | 5.000 | 1.000 |
 | Lançador de foguetes 10 ³ | 3 | 1 por foguete (10) | 5 / 11 / 18 | 150 / 330 / 540 | — | 0,5 t | salva única | 15.000 | — |
 | Lançador de foguetes 15 ³ | 4 | 1 por foguete (15) | 4 / 9 / 15 | 120 / 270 / 450 | — | 1 t | salva única | 30.000 | — |
 | Lançador de foguetes 20 ³ | 5 | 1 por foguete (20) | 3 / 7 / 12 | 90 / 210 / 360 | — | 1,5 t | salva única | 45.000 | — |
@@ -658,6 +658,11 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - PPC de apoio da infantaria — https://www.sarna.net/wiki/M-PPC
 - Caixa-preta K-1 em 3027 — https://cfw.sarna.net/wiki/3027
 - Terceira Guerra de Sucessão como guerra de incursões — https://www.sarna.net/wiki/Third_Succession_War
+
+### CÂNONE verificado (21/12/2026)
+- Laser pequeno: 11.250 C-bills — https://www.sarna.net/wiki/Small_Laser
+- SRM-6: 80.000 C-bills, munição a 27.000 — https://www.sarna.net/wiki/SRM_6
+- Metralhadora: 5.000 C-bills, 200 disparos por tonelada, munição a 1.000 — https://www.sarna.net/wiki/Machine_Gun
 - Da habilidade de cânone do projeto: UAC/5 (extinta em 2915, volta em 3035), UAC/10 (Esfera Interna só em 3057), motor XL (sem fábricas desde 2865).
 
 ### CÂNONE verificado (18/12/2026)
@@ -688,7 +693,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Calor 7 e dano 20 do AC/20; laser pequeno de 0,5 t; metralhadora sem calor, dano 2, 0,5 t — https://gametechnotes.substack.com/p/battletech-3025-weapon-balance
 
 ### NÃO VERIFICADO
-- Turno de 10 segundos; faixas de peso das classes de 'Mech; calor e alcance mínimo do AC/2; custo do SRM-6 e de sua munição; alcance e munição da metralhadora; dissipadores (1 ponto cada, 10 no motor) e dissipadores duplos; situação do ER PPC e do Streak em 3026; calor e alcance mínimo do AC/5; modificador de acerto dos lançadores de foguetes e uso da tabela de acertos de salva; seis ferimentos do piloto; limiares de calor com suporte de vida avariado; impedimento médico ao uso do neuro-capacete.
+- Turno de 10 segundos; faixas de peso das classes de 'Mech; calor e alcance mínimo do AC/2; alcance da metralhadora; dissipadores (1 ponto cada, 10 no motor) e dissipadores duplos; situação do ER PPC e do Streak em 3026; calor e alcance mínimo do AC/5; modificador de acerto dos lançadores de foguetes e uso da tabela de acertos de salva; seis ferimentos do piloto; limiares de calor com suporte de vida avariado; impedimento médico ao uso do neuro-capacete.
 
 ### INVENÇÃO
 - Tradução do dano em cena, tempos de reparo, doutrina, método de resolução, registro técnico e tudo o que se refere ao corpo de André em combate.

@@ -451,7 +451,7 @@ Decisão do jogador, 19/12/2026: os sistemas das fichas de veículos que ficaram
 
 ### 2.16 O Guardian reforçado [RETCON]
 
-Decisão do jogador, 19/12/2026: com a guerra eletrônica moderna comum em 3026 (`Armas_de_Veiculos_e_Aeronaves.md`, seção 10), a contramedida Guardian precisa ficar muito superior a ela. O Centurion de André leva uma.
+Decisão do jogador, 19/12/2026: com a guerra eletrônica moderna comum em 3026 (`Armas_de_Veiculos_e_Aeronaves.md`, seção 10), a contramedida Guardian precisa ficar muito superior a ela. O Centurion de André leva uma. No Centurion, o Guardian foi construído como parte dos sistemas de base: não pesa e não pode ser removido (perk da construção integrada, decisão do jogador, 21/12/2026; `Precos_de_BattleMechs_3026.md`, seção 5.5).
 
 **O que diz o cânone.**
 - Introduzida pela Johnston Industries, da Hegemonia Terrana, em 2595 ou 2597: a página do Sarna dá as duas datas [CÂNONE].

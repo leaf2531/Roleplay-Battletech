@@ -317,14 +317,15 @@ Um CN9-A "da Liga", de 50 t, construído inteiro em volta de lostech [JOGADOR]. 
 - dissipadores duplos nos torsos e nas pernas [CAP. 9];
 - o escudo da Liga no braço esquerdo, liga sobre fibra ferrosa [CAP. 9; CAP. 10];
 - o neurocapacete e as luvas de controle da Liga [CAP. 6; CAP. 9];
-- o Guardian reforçado [RETCON de 19/12/2026, `Regras_de_Combate.md`, seção 2.16].
+- o Guardian reforçado [RETCON de 19/12/2026, `Regras_de_Combate.md`, seção 2.16];
+- a construção integrada da Liga, perk único deste Centurion: o Guardian foi construído como parte dos sistemas de base, não pesa e não pode ser removido; os métodos de construção poupam peso no escudo e no miômero (seção 5.5) [JOGADOR, 21/12/2026].
 
 O que a conta supõe:
 - motor de 200, o do CN9-A [DEDUÇÃO];
 - dez dissipadores duplos, o número do CN9-A [ESTIMATIVA];
 - blindagem ferro-fibrosa nas 8,5 t do CN9-A [DEDUÇÃO quanto à tonelagem];
 - o neurocapacete e as luvas da Liga a 50.000 C-bills canônicos, um quarto do cockpit, porque o cânone não lhes dá preço [INVENÇÃO];
-- o escudo fica fora da conta até a ficha dar o peso dele (seção 7).
+- o escudo fica fora do preço até a ficha dar os pontos de blindagem dele (seção 7).
 
 | Parte | Conta | 3026 |
 |---|---|---|
@@ -346,6 +347,32 @@ O que a conta supõe:
 | **Total** | | **70.890.700** |
 
 Cerca de 71 milhões antes do escudo: mais que um Atlas, e quase seis Centurions comuns. Metade do preço é o motor leve. O Júnior pagou onze milhões ao vendedor em 3025, mais os fretes (`../Fichas/Filho_da_Puta_Junior.md`, seção 4.13).
+
+### 5.5 O peso do Centurion de André [JOGADOR quanto ao perk; CÂNONE quanto aos pesos das peças; DEDUÇÃO quanto à conta]
+
+O perk da construção integrada poupa 6,5 t e fecha o Centurion em 50 t sem mudar armamento nem blindagem.
+
+| Peça | Peso |
+|---|---|
+| Estrutura endo-steel | 2,5 t |
+| Motor de fusão leve de 200 | 6,5 t |
+| Giroscópio | 2 t |
+| Cockpit | 3 t |
+| Rifle Gauss com 2 t de munição | 17 t |
+| Dois Streak SRM-6 com 2 t de munição | 11 t |
+| Dois lasers médios de pulso | 4 t |
+| Sistema antimíssil com 1 t de munição | 1,5 t |
+| Blindagem ferro-fibrosa, os 136 pontos do CN9-A | 7,5 t |
+| Dez dissipadores duplos, os do motor | 0 t |
+| Guardian reforçado, parte dos sistemas de base (1,5 t no cânone) | 0 t |
+| Escudo, parte do braço esquerdo | 0 t |
+| Construção integrada da Liga: miômero e escudo | −5 t |
+| **Total** | **50 t** |
+
+**O que o perk faz nas regras:**
+- **Guardian:** não pesa e não sai do 'Mech; não pode ser removido, trocado nem vendido em separado.
+- **Economia de 6,5 t:** 1,5 t do Guardian e 5 t da construção do miômero e do escudo, que entra sem peso próprio.
+- **Único:** o método não se aplica a outro 'Mech nem se copia numa oficina de 3026 [DEDUÇÃO].
 
 ---
 
@@ -395,7 +422,7 @@ Cerca de 71 milhões antes do escudo: mais que um Atlas, e quase seis Centurions
 - `../Fichas/Filho_da_Puta_Junior.md`, seções 4.13 e 8: o patrimônio do Júnior foi feito com os preços canônicos. Com os novos, os 'Mechs dele valem de 4 a 5 vezes mais, e o Centurion da Liga vale cerca de 71 milhões, não de 25 a 35.
 - `../Fichas/Thara.md`, seção 12: a conta de Arthur (cerca de 208 mil por mês de operação) precisa da nova base de manutenção.
 - Veículos: os preços de `Veiculos_de_Combate.md` ficam como estão. Falta decidir se o motor de fusão dos veículos (Manticore, Behemoth e outros) sobe junto com o dos 'Mechs.
-- O Centurion de André ainda não tem ficha. Com os pesos do cânone, a conta é esta: estrutura endo-steel (2,5 t), motor leve de 200 (6,5 t), giroscópio (2 t), cockpit (3 t), Gauss com munição (17 t), dois Streak SRM-6 de 4,5 t com 2 t de munição (11 t), dois lasers médios de pulso (4 t), antimíssil com munição (1,5 t) e Guardian (1,5 t) somam 49 t; os dez dissipadores duplos do motor não pesam. Os 136 pontos de blindagem do CN9-A, em ferro-fibrosa, pedem mais 7,5 t: 56,5 t, sem o escudo. A ficha precisa fechar a conta e dar o peso do escudo; pelo preço de ferro-fibrosa, cada tonelada de escudo soma 360.000.
+- O Centurion de André ainda não tem ficha. O peso está fechado em 50 t (seção 5.5). Falta o escudo: a ficha dá os pontos de blindagem dele, e o preço sai a 360.000 por 17,92 pontos, o que uma tonelada de ferro-fibrosa protege [DEDUÇÃO].
 
 ---
 

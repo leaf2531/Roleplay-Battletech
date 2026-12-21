@@ -154,10 +154,11 @@ O salto entra em hexágonos. Os seis jatos do Phoenix Hawk (45 t, salto 6) custa
 | Estrutura endo-steel | Perdida nas guerras de sucessão [NÃO VERIFICADO quanto às datas] | 1.600 × t | 28.800 × t | — | — |
 | Blindagem ferro-fibrosa, por tonelada | Extinta em 2810; volta em 3040 | 20.000 | 360.000 | — | — |
 | Motor de fusão XL | As últimas fábricas somem até 2865 | 20.000 × motor × t ÷ 75 | 360.000 × motor × t ÷ 75 | — | — |
+| Motor de fusão leve | No cânone, só em 3062; no roleplay, tecnologia da Liga [JOGADOR] (seção 8) | 15.000 × motor × t ÷ 75 | 270.000 × motor × t ÷ 75 | — | — |
 
 - **Lostech no lugar de uma peça padrão.** Tira-se a peça padrão pelo que ela vale no preço (no chassi, com o fator; no equipamento, sem ele) e soma-se a lostech a ×18.
-- **Quanto vale isso:** um motor XL de 200 num 'Mech de 50 t custa 48 milhões, o preço de quatro Centurions comuns.
-- **A calibragem:** abaixo de ×15,7, o Enforcer de lostech fica mais barato que o Griffin (seção 5.2); ×18 o deixa quase 1 milhão acima. Com ×12, o Centurion de André daria 29.537.367, perto dos 28 milhões do jogador, mas o Enforcer de lostech cairia para 16.723.242, abaixo dos 18.243.944 do Griffin.
+- **Quanto vale isso:** um motor XL de 200 num 'Mech de 50 t custa 48 milhões, o preço de quatro Centurions comuns; um motor leve de 200, 36 milhões.
+- **A calibragem:** abaixo de ×15,7, o Enforcer de lostech fica mais barato que o Griffin (seção 5.2); ×18 o deixa quase 1 milhão acima. Com ×12, o Enforcer de lostech cairia para 16.723.242, abaixo dos 18.243.944 do Griffin.
 
 ---
 
@@ -304,8 +305,10 @@ Sem o prêmio de modelo novo, o Hatchetman custaria 12.742.424. O equipamento de
 
 ### 5.4 O Centurion de André
 
-Um CN9-A "da Liga", de 50 t. O que se sabe dele:
+Um CN9-A "da Liga", de 50 t, construído inteiro em volta de lostech [JOGADOR]. O que se sabe dele:
 - estrutura endo-steel [CAP. 1];
+- motor de fusão leve [JOGADOR, 21/12/2026];
+- blindagem ferro-fibrosa [JOGADOR, 21/12/2026; CAP. 9 quanto ao escudo];
 - dois lasers médios de pulso no peito [CAP. 1; CAP. 2];
 - eletrônica da Liga, com o computador de tiro [CAP. 1; CAP. 8];
 - o rifle Gauss no braço direito, com 2 t de munição, dezesseis esferas [CAP. 6; CAP. 8];
@@ -317,15 +320,16 @@ Um CN9-A "da Liga", de 50 t. O que se sabe dele:
 - o Guardian reforçado [RETCON de 19/12/2026, `Regras_de_Combate.md`, seção 2.16].
 
 O que a conta supõe:
-- motor Nissan 200 padrão [DEDUÇÃO: nada nos capítulos diz o contrário];
+- motor de 200, o do CN9-A [DEDUÇÃO];
 - dez dissipadores duplos, o número do CN9-A [ESTIMATIVA];
-- blindagem ferro-fibrosa nas 8,5 t do CN9-A, como a do escudo [DEDUÇÃO];
+- blindagem ferro-fibrosa nas 8,5 t do CN9-A [DEDUÇÃO quanto à tonelagem];
 - o neurocapacete e as luvas da Liga a 50.000 C-bills canônicos, um quarto do cockpit, porque o cânone não lhes dá preço [INVENÇÃO];
 - o escudo fica fora da conta até a ficha dar o peso dele (seção 7).
 
 | Parte | Conta | 3026 |
 |---|---|---|
-| Chassi do CN9-A, sem a estrutura e sem os sensores padrão | (3.747.333 − 40.000 − 200.000) × 3,05 | 10.697.367 |
+| Chassi do CN9-A, sem a estrutura, os sensores e o motor padrão | (3.747.333 − 40.000 − 200.000 − 1.333.333) × 3,05 | 6.630.700 |
+| Motor de fusão leve de 200 | 15.000 × 200 × 50 ÷ 75 × 18 | 36.000.000 |
 | Estrutura endo-steel | 1.600 × 50 × 18 | 1.440.000 |
 | Sensores e computador de tiro da Liga | 2.000 × 50 × 18 | 1.800.000 |
 | Neurocapacete e luvas da Liga | 50.000 × 18 | 900.000 |
@@ -339,9 +343,9 @@ O que a conta supõe:
 | Guardian reforçado | 200.000 × 18 | 3.600.000 |
 | Blindagem ferro-fibrosa, 8,5 t | 20.000 × 8,5 × 18 | 3.060.000 |
 | Dez dissipadores duplos | 6.000 × 10 × 18 | 1.080.000 |
-| **Total** | | **38.957.367** |
+| **Total** | | **70.890.700** |
 
-Cerca de 39 milhões antes do escudo, mais que três Centurions comuns. O Júnior pagou onze milhões ao vendedor em 3025, mais os fretes (`../Fichas/Filho_da_Puta_Junior.md`, seção 4.13).
+Cerca de 71 milhões antes do escudo: mais que um Atlas, e quase seis Centurions comuns. Metade do preço é o motor leve. O Júnior pagou onze milhões ao vendedor em 3025, mais os fretes (`../Fichas/Filho_da_Puta_Junior.md`, seção 4.13).
 
 ---
 
@@ -371,7 +375,7 @@ Cerca de 39 milhões antes do escudo, mais que três Centurions comuns. O Júnio
 
 - Os percentuais de `Economia_3026.md`, seção 6 (0,3% ao mês em paz, 1% em campanha), incidem sobre o **valor de peças**: o chassi a preço de peça, sem fator, mais o equipamento. A lostech entra pelo preço de equipamento padrão, o canônico × 1,5, porque o que se gasta é lubrificante, fluido e filtro, não raridade.
 - **Centurion CN9-A:** valor de peças 4.546.833; 13.640 por mês em paz e 45.468 em campanha. Antes eram 10.475 e 34.915.
-- **O Centurion de André:** valor de peças 5.862.333; 17.587 por mês em paz e 58.623 em campanha.
+- **O Centurion de André:** valor de peças 7.529.000; 22.587 por mês em paz e 75.290 em campanha.
 
 ### 6.5 Salvamento
 
@@ -388,10 +392,10 @@ Cerca de 39 milhões antes do escudo, mais que três Centurions comuns. O Júnio
 - `Protocolo_Geral_de_Roleplay_BattleTech.md`: o ponteiro para cá.
 
 **Pendentes:**
-- `../Fichas/Filho_da_Puta_Junior.md`, seções 4.13 e 8: o patrimônio do Júnior foi feito com os preços canônicos. Com os novos, os 'Mechs dele valem de 4 a 5 vezes mais, e o Centurion da Liga vale cerca de 39 milhões, não de 25 a 35.
+- `../Fichas/Filho_da_Puta_Junior.md`, seções 4.13 e 8: o patrimônio do Júnior foi feito com os preços canônicos. Com os novos, os 'Mechs dele valem de 4 a 5 vezes mais, e o Centurion da Liga vale cerca de 71 milhões, não de 25 a 35.
 - `../Fichas/Thara.md`, seção 12: a conta de Arthur (cerca de 208 mil por mês de operação) precisa da nova base de manutenção.
 - Veículos: os preços de `Veiculos_de_Combate.md` ficam como estão. Falta decidir se o motor de fusão dos veículos (Manticore, Behemoth e outros) sobe junto com o dos 'Mechs.
-- O Centurion de André ainda não tem ficha. Com motor padrão, a configuração dos capítulos passa das 50 t: estrutura endo-steel (2,5 t), motor 200 (8,5 t), giroscópio (2 t), cockpit (3 t), 8,5 t de blindagem, Gauss com munição (17 t), dois Streak SRM-6 de 4,5 t com 2 t de munição (11 t), dois lasers médios de pulso (4 t), antimíssil com munição (1,5 t) e Guardian (1,5 t) somam 59,5 t, sem o escudo. A ficha precisa fechar essa conta e dar o peso do escudo; pelo preço de ferro-fibrosa, cada tonelada de escudo soma 360.000.
+- O Centurion de André ainda não tem ficha. Com os pesos do cânone, a conta é esta: estrutura endo-steel (2,5 t), motor leve de 200 (6,5 t), giroscópio (2 t), cockpit (3 t), Gauss com munição (17 t), dois Streak SRM-6 de 4,5 t com 2 t de munição (11 t), dois lasers médios de pulso (4 t), antimíssil com munição (1,5 t) e Guardian (1,5 t) somam 49 t; os dez dissipadores duplos do motor não pesam. Os 136 pontos de blindagem do CN9-A, em ferro-fibrosa, pedem mais 7,5 t: 56,5 t, sem o escudo. A ficha precisa fechar a conta e dar o peso do escudo; pelo preço de ferro-fibrosa, cada tonelada de escudo soma 360.000.
 
 ---
 
@@ -420,6 +424,7 @@ Cerca de 39 milhões antes do escudo, mais que três Centurions comuns. O Júnio
 | Blindagem ferro-fibrosa: recriada pelo Combine em 3040 | https://www.sarna.net/wiki/Ferro-fibrous_armor |
 | Dissipador duplo: praticamente extinto depois de 2865 | https://www.sarna.net/wiki/DHS |
 | Escudo de 'Mech: introduzido em 3067, em Solaris VII | https://cfw.sarna.net/wiki/Shield |
+| Motor de fusão leve: 75% do peso do padrão; Aliança Lirana, 3062 | https://www.sarna.net/wiki/Light_fusion_engine |
 
 ### DEDUÇÃO e fontes secundárias
 
@@ -431,11 +436,13 @@ Cerca de 39 milhões antes do escudo, mais que três Centurions comuns. O Júnio
 | Blindagem ferro-fibrosa: 20.000 por tonelada; extinta em 2810 | https://www.mordel.net/equipment.php?a=ve&id=128 |
 | Munição do antimíssil: 2.000 por tonelada | https://www.mordel.net/equipment.php?a=ve&id=6 |
 | Dissipador duplo: volta em 3040 | https://www.mordel.net/equipment.php?a=ve&id=70 |
+| Motor de fusão leve: 15.000 × motor × t ÷ 75 | https://www.mordel.net/equipment.php?a=ve&id=250&fltr= |
 
 ### Divergências
 
 - **Ostsol OTL-4D:** 5.032.960 no MUL e 5.017.600 no Sarna. Vale o MUL.
 - **Streak SRM-6:** no cânone, só chega à Esfera Interna em 3058; os Clãs o têm desde 2826. Os dois do lote 41 já estão nos capítulos [CAP. 6]. A origem deles fica com o jogador.
+- **Motor de fusão leve:** no cânone, pesa 75% de um motor padrão e foi introduzido pela Aliança Lirana em 3062, a partir de tecnologia dos Wolf's Dragoons e da Blackwell Corporation. No roleplay, o do Centurion é tecnologia da Liga [JOGADOR, 21/12/2026].
 - **Escudo:** no cânone, o escudo de 'Mech só aparece em 3067, em Solaris VII. O do Centurion é da Liga, do roleplay [CAP. 9].
 - **Computador de tiro:** no cânone, o *Targeting Computer* é dos Clãs (2860) e só chega à Esfera Interna em 3062. O computador de tiro da Liga do Centurion é tratado aqui como o sistema de sensores e de mira que todo 'Mech tem, e não como *Targeting Computer*.
 

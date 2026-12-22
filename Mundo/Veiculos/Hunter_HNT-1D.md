@@ -66,6 +66,10 @@ A Huntress está a bordo desde o primeiro bloco: a IA é de 2796 [JOGADOR]. Esta
 
 ## 3. Fuselagem e sobrevivência
 
+![Corte interno do Hunter HNT-1D](imagens/Hunter_HNT-1D_corte.png)
+
+*Na prancha, três linhas de etiqueta param na peça errada. O canhão é a arma sob o nariz; a divisória balística fica entre os dois assentos; o compartimento de munição é o vão com os cartuchos, à frente da asa curta.*
+
 ### 3.1 As três seções [JOGADOR]
 
 | Seção | O que leva |
@@ -385,10 +389,14 @@ O Vigie procura a luz ultravioleta que o motor de um míssil emite, na faixa de 
 
 ### 11.1 Canhão M-680E1 [JOGADOR quanto à arma; INVENÇÃO quanto à classe]
 
+![Canhão automático M-680E1](imagens/Hunter_HNT-1D_canhao.png)
+
 Canhão automático de 30 mm, da Delacroix Armaments, montado entre as rodas principais e movido por um motor elétrico externo. A munição não tem elos: vem por uma esteira do carregador sob a transmissão. Os estojos vazios caem para fora.
 
 | Item | Dado |
 |---|---|
+| Dimensões | 1,70 m de comprimento; cartucho de 20 cm [INVENÇÃO; imagem] |
+| Acionamento | O motor elétrico gira uma corrente em circuito retangular, que leva o ferrolho para a frente e para trás. Um cartucho que falha é jogado fora sem parar a arma [INVENÇÃO; imagem] |
 | Cadência | 1.200 tiros por minuto |
 | Munição | 3.200 cartuchos (1,12 t), ou 1.600 com o tanque auxiliar |
 | Giro da torre | 86° para cada lado |
@@ -407,7 +415,9 @@ Canhão automático de 30 mm, da Delacroix Armaments, montado entre as rodas pri
 
 ### 11.2 Bodkin AGM-163 [JOGADOR quanto ao míssil, ao grau e ao nome]
 
-O *bodkin* era a ponta de flecha comprida e estreita que os arqueiros medievais usavam para furar armadura. O míssil faz o mesmo com um tanque. É da Delacroix Armaments, pesa 50 kg e mede 1,6 m.
+![Míssil AGM-163 Bodkin](imagens/Hunter_HNT-1D_Bodkin.png)
+
+O *bodkin* era a ponta de flecha comprida e estreita que os arqueiros medievais usavam para furar armadura. O míssil faz o mesmo com um tanque. É da Delacroix Armaments, pesa 50 kg e mede 1,6 m, com 18 cm de diâmetro [INVENÇÃO quanto ao diâmetro]. O corpo é verde-oliva, com uma faixa amarela, quatro aletas estabilizadoras no meio e quatro de controle na traseira [imagem].
 
 **A ogiva.** Atrás da cabeça de busca vai uma carga pequena, a precursora, que detona a blindagem reativa e abre caminho. A carga principal vem em seguida: o explosivo esmaga um cone de cobre e o transforma num jato a 8 km/s, que atravessa a blindagem.
 
@@ -425,7 +435,11 @@ O *bodkin* era a ponta de flecha comprida e estreita que os arqueiros medievais 
 
 ### 11.3 Quiver M-216 [JOGADOR quanto ao casulo; INVENÇÃO quanto ao nome e à regra]
 
-*Quiver* é a aljava. Casulo de 16 tubos para foguetes FFAR-80, de 80 mm (3,14 polegadas), de aletas dobráveis e sem guiagem.
+![Lançador M-216 Quiver e foguete FFAR-80](imagens/Hunter_HNT-1D_Quiver.png)
+
+*A vista frontal da prancha mostra 18 tubos; o casulo tem 16.*
+
+*Quiver* é a aljava. Casulo de 16 tubos para foguetes FFAR-80, de 80 mm (3,14 polegadas), de aletas dobráveis e sem guiagem. O casulo mede 1,70 m por 41 cm; o foguete, 1,55 m [INVENÇÃO; imagem].
 
 | Foguetes | Dano | Alcance (m) | Alcance (hex) | Peso carregado | Preço | Recarga |
 |---|---|---|---|---|---|---|
@@ -708,7 +722,7 @@ A linha de massa para as Milícias e os helicópteros navais da Royal Dockyards 
 
 - **O texto técnico completo:** fuselagem em três seções, blindagem, cortadores de cabo, trem de pouso, alertas e contramedidas, radar do mastro, torre do nariz, canhão, foguetes, mísseis, motor, transmissão, rotores, comandos, combustível, cabine, visor, Huntress, partida, decolagem, pouso, doutrina e citações.
 - **Correções combinadas:** velocidade da ponta da pá de 790 km/h, no lugar de 900; jato da carga oca em km/s; o que inclina 25° é o estabilizador; os 680 e os 970 L são a soma de cada par de células; a margem de emergência curta é proposital; o tanque auxiliar corta a munição pela metade e é a preferência da AFFS.
-- **Decisões desta ficha:** 12 t com canhão de classe própria; Bodkin em grau padrão, com carga dupla que ignora a reativa; nome Bodkin; letreiros das pranchas corrigidos; só três imagens.
+- **Decisões desta ficha:** 12 t com canhão de classe própria; Bodkin em grau padrão, com carga dupla que ignora a reativa; nome Bodkin; letreiros das pranchas corrigidos; primeiro três imagens e, depois, mais quatro (corte interno, canhão, Bodkin e Quiver).
 
 ### Nomes trocados do texto original
 

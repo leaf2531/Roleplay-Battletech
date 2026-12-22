@@ -687,11 +687,12 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Função e história:* comum em toda a Esfera Interna [CÂNONE]. Acompanha colunas blindadas e caça veículos leves.
 *Variantes:* **H-7C** [CÂNONE]: troca o canhão por um LRM-10 com 2 toneladas de recarga.
 
-**HE-02 · Hunter HNT-1D** [JOGADOR] · helicóptero de ataque (AH) · Royal Ordnance (ROF Robinson) · projeto de 2966 · preço na ficha própria
-*Armas:* canhão de 30 mm sob o nariz, mísseis anticarro de guiagem a laser ou por radar milimétrico e casulos de foguetes de 80 mm nas asas curtas.
-*Aparência:* cabine blindada em tandem, artilheiro na frente e piloto atrás e acima; radar no topo do mastro do rotor; torre óptica no nariz.
-*Função:* helicóptero de ataque de elite das AFFS, com a IA Huntress. Ficha própria pendente.
-*Variantes:* a definir na ficha. O Hotspur HSP-2D, que ocupava este código, saiu do catálogo [JOGADOR, 22/12/2026].
+**HE-02 · Hunter HNT-1D** [JOGADOR] · helicóptero de ataque (AH) · 12 t · Royal Ordnance (ROF Robinson) · 2966 · 3.500.000 C-bills, já em valor de 3026
+*Armas:* canhão M-680E1 de 30 mm sob o nariz; até 16 mísseis AGM-163 Bodkin, guiados por laser ou por radar; casulos Quiver de foguetes de 80 mm.
+*Aparência:* cabine blindada em tandem, artilheiro na frente e piloto atrás e acima; cúpula do radar no topo do mastro do rotor; torre óptica no nariz; rotor de cauda em tesoura.
+*Função:* helicóptero de ataque de elite das AFFS, com a IA Huntress; 300 km/h, 3 horas de voo.
+*Variantes:* sem a cúpula do radar, por 3.130.000; **HNT-1D-T**, de instrução. O Hotspur HSP-2D, que ocupava este código, saiu do catálogo [JOGADOR, 22/12/2026].
+*Ficha completa:* `Veiculos/Hunter_HNT-1D.md`.
 
 **HE-03 · Pelican PLC-6D** [INVENÇÃO] · helicóptero de transporte · Royal Ordnance (ROF Robinson) · 2978 · 420.000 C-bills
 *Carga:* um esquadrão ou 3 toneladas; duas metralhadoras nas portas.

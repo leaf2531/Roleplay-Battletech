@@ -538,11 +538,13 @@ Inspirado no M61 e no M197 de 20 mm, no BK-27 de 27 mm e no GSh-30 e no M230 de 
 
 | Classe | Calibre | Tiro a tiro | Rajada | Alcance (m) | Alcance (hex) | Disparos por tonelada | Peso | Preço |
 |---|---|---|---|---|---|---|---|---|
+| De helicóptero | 30 mm, de baixa pressão | 3 | 4 projéteis de 2 | 400 / 900 / 1.500 | 13 / 30 / 50 | 143 | 0,5 t | 45.000 |
 | Leve | 20 mm, rotativo | 2 | 6 projéteis de 1 | 300 / 800 / 1.500 | 10 / 27 / 50 | 60 | 3 t | 30.000 |
 | Média | 25 a 27 mm, revólver | 3 | 5 projéteis de 2 | 400 / 1.000 / 1.800 | 13 / 33 / 60 | 40 | 4 t | 40.000 |
 | Pesada | 30 mm | 4 | 4 projéteis de 3 | 500 / 1.200 / 2.000 | 17 / 40 / 67 | 30 | 5 t | 50.000 |
 
 - Dois modos, como a Light Gun.
+- **Classe de helicóptero** [JOGADOR, 22/12/2026]: torre sob o nariz de helicópteros e VTOLs, com a munição num carregador interno. O cartucho curto tem pouco recuo, e por isso a arma é leve. Modelo da Federação: M-680E1, da Delacroix (`Veiculos/Hunter_HNT-1D.md`, seção 11.1).
 - **Gun Pod:** qualquer canhão leve ou médio num casulo externo; +0,25 t e 2 pontos de carga.
 - Munição: 900 por tonelada.
 
@@ -587,6 +589,7 @@ Inspirado no Hellfire, no Brimstone, no Maverick e no Kh-29.
 - Ataca unidades e construções no solo ou na água, com linha de visada ou designação.
 - O laser semiativo exige um designador: a própria aeronave, outra aeronave, um drone ou um observador.
 - Contra grau de 'Mech, um quarto. A reativa reduz o dano à metade.
+- **Exceção** [JOGADOR, 22/12/2026]: o AGM-163 Bodkin, da Federação, tem carga dupla e ignora a reativa, mas continua em um quarto contra grau de 'Mech.
 
 ### 6.6 Heavy Attack Missile — míssil ar-terra pesado, anti-'Mech
 
@@ -640,6 +643,7 @@ Inspirado no Hydra de 70 mm, no S-8 de 80 mm e no S-13 de 122 mm.
 | Classe | Foguetes | Dano | Alcance (m) | Alcance (hex) | Peso carregado | Pontos de carga | Preço |
 |---|---|---|---|---|---|---|---|
 | Leve | 7 de 70 mm | Salva de 7 de 1 | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,25 t | 1 | 6.000 |
+| Leve, Quiver | 16 de 80 mm | Salva de 16 de 1, pela coluna de 15; três zonas de 8, 4 e 4 tubos, com foguetes diferentes (`Veiculos/Hunter_HNT-1D.md`, seção 11.3) | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,35 t | 1 | 12.000 |
 | Média | 19 de 70 mm | Salva de 19 de 1, pela coluna de 20 | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,6 t | 1 | 14.000 |
 | Pesada | 5 de 122 mm | Salva de 5 de 3 | 600 / 3.000 / 6.000 | 20 / 100 / 200 | 0,5 t | 1 | 10.000 |
 
@@ -1082,7 +1086,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Air-to-Air leve | Air-to-Air médio | Air-to-Air pesado | Ground Attack | Heavy Attack (anti-'Mech) | Antirradiação | Antinave |
 |---|---|---|---|---|---|---|---|
-| Federação dos Sóis | Gadfly: infravermelho de cauda; +1 para acertar se no arco frontal do alvo | Highreach: radar semiativo | Farcaster: radar ativo | Lookdown (médio): TV | — | — | Gimlet (leve): perfurante, +1 no crítico |
+| Federação dos Sóis | Gadfly: infravermelho de cauda; +1 para acertar se no arco frontal do alvo | Highreach: radar semiativo | Farcaster: radar ativo | Lookdown (médio): TV; AGM-163 Bodkin (leve): laser ou radar milimétrico, carga dupla | — | — | Gimlet (leve): perfurante, +1 no crítico |
 | Comunidade de Lyran | Rundblick: infravermelho de todos os aspectos | Fernblick: radar ativo | Fernspeer: estatorreator, +20 km | Nachtjäger (médio): infravermelho, ignora escuro e fumaça | — | — | — |
 | Combine Draconis | Kitsunebi: infravermelho de imagem; sinalizadores só +1 | Mimizuku: infravermelho de imagem passivo | — | Tobi (leve): laser semiativo | Kabutowari (médio): tandem; infravermelho de imagem | — | Kiri (médio): dispara e esquece |
 | Confederação Capelana | Shiliu: fragmentação; +2 de dano contra aeronaves | Lianhuan: haste contínua; +1 de dano | — | Shenjian (leve): radar milimétrico, dispara e esquece | — | Tingfeng (leve) | — |

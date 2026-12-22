@@ -234,7 +234,6 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 
 - **A Achernar Arms & Munitions** (`../../../Armas_e_Equipamento_de_Infantaria.md`) tem a fábrica em Achernar, que não é mundo da Federação em 3026: decidir onde ela fica.
 - **O documento de preços dos veículos de 3026,** com o fator ×1,5 aplicado ao catálogo.
-- **A ficha do Hunter HNT-1D,** com as correções já combinadas (rotor, carga oca, estabilizador, combustível, margem de emergência e tanque auxiliar).
 - **A ficha da Federated-Boeing civil,** com a história refeita.
 - **Os produtos das três Royals a projetar:** o tanque principal, o veículo de combate de infantaria, a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.

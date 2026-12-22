@@ -127,14 +127,16 @@ Designação militar mais nome comercial [JOGADOR]:
 
 ### 5.2 O conjunto do Hunter [JOGADOR quanto ao fornecimento; INVENÇÃO quanto aos números]
 
-A Huntress funde os quatro (`Royal_Aircraft_Works.md`, seção 5.2).
+Ficha do helicóptero: `../../../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os sensores (`Royal_Aircraft_Works.md`, seção 5.2).
 
 | Designação | Nome | O que é | Efeito de regra | Peso | Preço em 3026 |
 |---|---|---|---|---|---|
 | FS/AAQ-31 | **Hulotte** (coruja-do-mato) | Sistema de aquisição e designação de alvos na torre do nariz: câmera térmica, câmera de TV, telêmetro e designador laser | Mira térmica estabilizada (`../../../Regras_de_Combate.md`, seção 2.15) para as armas do helicóptero; designador laser que guia munição laser própria e de aliados, como o drone designador (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 11) | 0,25 t | 150.000 |
-| FS/APG-78 | **Grand-Duc** (bufo-real) | Radar de ondas milimétricas no mastro do rotor | Detecta veículos em movimento a 8 km, parados a 6 km e helicópteros a 10 km, e classifica até 16 alvos por varredura. Com o helicóptero pairando atrás de árvores ou de uma crista, só o mastro aparece: contra quem não tem radar, o helicóptero é alvo não localizado (+2). Ligado, denuncia o helicóptero à goniometria a 20 km | 0,3 t | 280.000 |
+| FS/APG-84 | **Grand-Duc** LG-200 (bufo-real) | Radar de ondas milimétricas no mastro do rotor; acompanha até 256 alvos | Detecta veículos em movimento a 8 km, parados a 6 km e helicópteros a 10 km, e mostra os 16 mais perigosos. Com o helicóptero pairando atrás de árvores ou de uma crista, só o mastro aparece: contra quem não tem radar, o helicóptero é alvo não localizado (+2). Ligado, denuncia o helicóptero à goniometria a 20 km | 0,3 t | 280.000 |
 | FS/AVS-12 | **Chevêche** (mocho-galego) | Visor no capacete do piloto e do atirador | O visor no capacete (`../../../Regras_de_Combate.md`, seção 2.10). No helicóptero, a torreta de queixo segue a cabeça do atirador: atira em qualquer arco, pairando ou em voo baixo, sem gastar o giro | 0 t | 35.000 |
-| FS/APR-48 | **Engoulevent** (bacurau) | Receptor de alerta de radar e de laser | O receptor de alerta de laser (`../../../Regras_de_Combate.md`, seção 2.15), também contra travas de radar: a tripulação sabe o quadrante e solta sinalizadores e chaff como reação, uma vez por turno: o míssil guiado por radar ou por laser leva +2 | 0 t | 40.000 |
+| FS/APR-75 e FS/AVR-16 | **Engoulevent** (bacurau) | Receptor de alerta de radar e de laser | O receptor de alerta de laser (`../../../Regras_de_Combate.md`, seção 2.15), também contra travas de radar: a tripulação sabe o quadrante e solta sinalizadores e chaff como reação, uma vez por turno: o míssil guiado por radar ou por laser leva +2 | 0 t | 40.000 |
+| FS/AAR-80 | **Vigie** (vigia) | Alerta ultravioleta de mísseis, com quatro sensores | Vê em 360° um míssil com o motor aceso a até 5 km e solta os sinalizadores no mesmo turno; precisa ser calibrado para cada mundo (`../../../Veiculos/Hunter_HNT-1D.md`, seção 10) | 0,02 t | 45.000 |
+| FS/ALQ-36 | **Frouée** (a caça em que se imita o pio da coruja para atrair as aves) | Interferidor aéreo de radar e de infravermelho | Ligado, +1 para acertar a aeronave com armas guiadas por radar ou por infravermelho; denuncia-a à goniometria a 20 km | 0,08 t | 90.000 |
 
 ### 5.3 Sensores e controle de tiro de veículos e de navios
 

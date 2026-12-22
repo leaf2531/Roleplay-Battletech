@@ -104,7 +104,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 3013 | Musketeer MSK-1D, aerodeslizador | [INVENÇÃO, já no catálogo] |
 | 3014 | Heron HRN-2D, rotor inclinável | [INVENÇÃO, já no catálogo] |
 
-Os anos do catálogo são os de entrada em produção. O Hunter tem ficha própria pendente.
+Os anos do catálogo são os de entrada em produção. A ficha do Hunter é `../../../Veiculos/Hunter_HNT-1D.md`.
 
 ---
 
@@ -209,7 +209,8 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 - **Designação:** Hunter HNT-1D; tipo AH (*attack helicopter*); projeto de 2966.
 - **Linha:** de elite. Usa a IA **Huntress**, da Royal Aircraft Works (`Royal_Aircraft_Works.md`, seção 5.2).
 - **Configuração preferida das AFFS:** o tanque auxiliar no compartimento de munição, que aumenta o tempo de voo e corta a munição do canhão pela metade.
-- **Ficha própria:** pendente, com as correções combinadas (rotor, carga oca, estabilizador, combustível, margem de emergência).
+- **Preço em 3026:** 3.500.000 C-bills.
+- **Ficha própria:** `../../../Veiculos/Hunter_HNT-1D.md`.
 
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 

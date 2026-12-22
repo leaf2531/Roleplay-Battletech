@@ -240,7 +240,7 @@ Valem só para veículos cuja ficha declara um motor Beaumont daquela geração.
 
 ### 6.2 A turbina do Hunter [JOGADOR quanto aos números da turbina; INVENÇÃO quanto à história]
 
-**Mistral T9000-BP-900C.** Os números de potência e de temperatura são os do texto do jogador e não mudam: 2.500 shp e os três limites de temperatura dos gases, de 810, 890 e 896 °C, cujo sentido fica na ficha do Hunter. A evolução desde a T9000 original de 2966 aparece só em três coisas [JOGADOR]:
+**Mistral T9000-BP-900C.** Os números de potência e de temperatura são os do texto do jogador e não mudam: 2.500 shp e os três limites de temperatura dos gases, de 810, 890 e 896 °C, explicados em `../../../Veiculos/Hunter_HNT-1D.md`, seção 4.2. A evolução desde a T9000 original de 2966 aparece só em três coisas [JOGADOR]:
 
 | Versão | Ano | Massa | Revisão geral | Consumo específico |
 |---|---|---|---|---|
@@ -248,7 +248,7 @@ Valem só para veículos cuja ficha declara um motor Beaumont daquela geração.
 | T9000-BP-900B | 2988 | 195 kg | 4.000 horas | 0,279 kg por kWh |
 | **T9000-BP-900C** | 3012 | **185 kg** | **5.000 horas** | **0,273 kg por kWh** |
 
-Massa e consumo entram na ficha do Hunter quando ela for escrita. O consumo 4% menor que o da 900A rende uns 4% a mais de tempo de voo com o mesmo combustível [DEDUÇÃO].
+O consumo 4% menor que o da 900A rende uns 4% a mais de tempo de voo com o mesmo combustível [DEDUÇÃO].
 
 ### 6.3 Garantia, peças e disponibilidade
 

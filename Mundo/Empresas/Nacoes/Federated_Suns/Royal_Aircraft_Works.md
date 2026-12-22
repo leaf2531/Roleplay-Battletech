@@ -201,7 +201,7 @@ O jogador estabeleceu que bombardeiros e aparelhos mais pesados dependem de outr
 | IAs de bordo | Huntress | Chatelaine | Galax | [JOGADOR; INVENÇÃO] |
 | Civil | Controle aéreo e radares de porto espacial | — | Albion | [INVENÇÃO] |
 
-Os blindados de vácuo precisam de motor que não dependa do ar: fusão ou células de combustível com oxidante a bordo. Os motores vêm da futura empresa privada de motores [DEDUÇÃO].
+Os blindados de vácuo precisam de motor que não dependa do ar: fusão ou células de combustível com oxidante a bordo. Os motores vêm da Beaumont Propulsion: fusão Alnitak ou célula de combustível da Cartago Electric (`Beaumont_Propulsion.md`, seção 5) [DEDUÇÃO].
 
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 
@@ -220,11 +220,11 @@ O Boeing Jump Bomber não tem preço no catálogo.
 | Sistema | Fornecedor em 3026 | Marca |
 |---|---|---|
 | Célula, asas, blindagem e integração | A própria Works; parte das estruturas vem da Federated-Boeing | [JOGADOR] |
-| Motores a jato e turbinas | Hoje, a GM e a New Avalon Fusion Products; amanhã, a empresa privada de motores | [CÂNONE quanto às duas; INVENÇÃO quanto ao fornecimento] |
+| Motores a jato e turbinas | Beaumont Propulsion (turbofan Autan, turbinas Mistral), a fornecedora principal; a GM e a New Avalon Fusion Products no resto | [CÂNONE quanto às duas; JOGADOR quanto à Beaumont] |
 | Canhões de aeronave e mísseis | Ashcombe Ordnance e Delacroix Armaments | [INVENÇÃO] |
-| Radares de bordo, sensores e miras | Por definir, com a empresa privada de armas e sensores; os radares terrestres de área são da própria Works | [JOGADOR] |
-| Núcleos de processamento das IAs | Feitos em Galax | [INVENÇÃO] |
-| Ligas leves, compósitos, vidro de cabine | Fornecedores das três Marcas, a detalhar | [INVENÇÃO] |
+| Radares de bordo, sensores e miras | Corbeau Systems: os sensores que a Huntress funde (`Corbeau_Systems.md`, seção 5.2); os radares terrestres de área são da própria Works | [JOGADOR] |
+| Núcleos de processamento das IAs | Montados em Galax, com processadores da Garrow Microelectronics, de Cartago, de que a Works tem 15% | [INVENÇÃO] |
+| Ligas leves, compósitos, vidro de cabine, óleos de turbina | Pelletier Polymers e Stanhope Fuels (`Ecossistema_Industrial_Federated_Suns.md`) | [INVENÇÃO] |
 
 ---
 

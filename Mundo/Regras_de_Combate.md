@@ -94,6 +94,8 @@ Decisão do jogador, 18/12/2026.
 
 **RETCON: IA de bordo no ramo motorizado** (decisão do jogador, 22/12/2026). Depois da Queda da Liga, a guerra motorizada evoluiu por um ramo próprio da árvore tecnológica, e nele a IA de apoio é comum: a Huntress, desde 2796, nas aeronaves leves de combate e nos helicópteros; um modelo mais caro nos bombardeiros e aparelhos pesados. Blindados não têm IA. Nenhuma IA de bordo dá o bônus de computador de mira, decide sozinha ou invade sistemas. Efeitos de regra, peso e preço: `Empresas/Nacoes/Federated_Suns/Royal_Aircraft_Works.md`, seção 5.2.
 
+**RETCON: o teto do ramo motorizado** (decisão do jogador, 22/12/2026). Em relação ao século XXI real, os motores, os materiais e os sensores dos veículos, aeronaves e navios de 3026 são de 30 a 50% melhores em peso, vida, consumo e alcance, por um século de evolução lenta depois da Queda da Liga. O ganho já está nos números do catálogo e dos produtos das empresas (`Empresas/Nacoes/Federated_Suns/`), e fica sempre abaixo dos 'Mechs: nada do que o cânone data depois de 3026 entra por esse caminho. Os motores Beaumont de terceira e de quarta geração são o exemplo com números (`Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md`, seção 6).
+
 **RETCON: lançadores de foguetes.** No cânone, o lançador de foguetes moderno surge em 3064, na Marian Hegemony, adaptado dos lançadores portáteis de infantaria como substituto simples e rústico de outras armas, e só se espalha pela Esfera Interna por volta de 3067; a antiga Aliança Terrana já fabricava versões rudimentares [CÂNONE]. No roleplay, o lançador existe em 3026: o foguete não guiado nunca deixou de ser fabricado, era só a arma barata que ficava à sombra dos SRMs e dos LRMs. Pode equipar veículos, 'Mechs e aeronaves. Os números estão na tabela da seção 2.1.
 
 - **Salva única.** O lançador dispara todos os foguetes de uma vez e fica vazio [CÂNONE].
@@ -702,6 +704,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 
 ### RETCON
 - IA de bordo comum nas aeronaves e helicópteros do ramo motorizado; blindados sem IA; nenhuma IA dá bônus de computador de mira (decisão do jogador, 22/12/2026; seção 2.4).
+- Teto do ramo motorizado: de 30 a 50% melhor que o século XXI real, abaixo dos 'Mechs e sem nada que o cânone date depois de 3026 (decisão do jogador, 22/12/2026; seção 2.4).
 - Toda arma de infantaria é balística; armas de energia portáteis não existem no roleplay (decisão do jogador, 23/11/2026).
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).

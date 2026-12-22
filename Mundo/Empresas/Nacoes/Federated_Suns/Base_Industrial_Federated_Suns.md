@@ -25,9 +25,11 @@ A parte mecânica de cada máquina (motores, transmissões, sensores, materiais)
 | **Royal Ordnance** | Estatal, capital misto | Exército: blindados, artilharia, veículos táticos, helicópteros, defesa antiaérea móvel, logística, engenharia e munição | Ficha: `Royal_Ordnance.md` |
 | **Royal Dockyards** | Estatal, capital misto | Marinha: navios, submarinos, helicópteros navais, veículos anfíbios, defesa costeira e navios civis | Ficha: `Royal_Dockyards.md` |
 | **Royal Aircraft Works** | Estatal, capital misto | Aviação atmosférica, defesa antiaérea de área, radares, veículos de pista, blindados de vácuo e as IAs de bordo | Ficha: `Royal_Aircraft_Works.md` |
-| Empresa de motores e transmissões | Privada | De reatores de fissão para naves a motores de caminhão e de carro civil, transmissões e outras peças mecânicas | Pendente |
-| Empresa de armas e sensores | Privada | Armas leves e pesadas, sensores e sistemas de mira | Pendente |
-| Empresa paramilitar | Privada | Arma própria, vendida em quantidade limitada às AFFS, dentro dos limites da lei da Federação | Pendente |
+| **Beaumont Propulsion** | Privada, de capital aberto, controlada pela família | Motores e transmissões: turbinas, diesels, fusão de veículos e naves, núcleo leve de salto, fissão, propulsão naval, motores civis | Ficha: `Beaumont_Propulsion.md` |
+| **Corbeau Systems** | Privada, de capital fechado | Sistemas integrados: sensores, miras, controle de tiro, guerra eletrônica, drones, mísseis guiados e armas | Ficha: `Corbeau_Systems.md` |
+| **Du Val's Division** | Privada, da família do coronel fundador | Paramilitar: segurança, escolta, treinamento de milícias, contratos de combate e armas próprias, vendidas em pouca quantidade às AFFS, dentro do *Private Armed Establishments Act* | Ficha: `Du_Vals_Division.md` |
+
+Os catorze fornecedores das seis, os materiais do século XXXI e a regra da perda de fornecedor estão em `Ecossistema_Industrial_Federated_Suns.md`.
 
 As três estatais são chamadas, juntas, de **"the Royals"** [INVENÇÃO]; neste texto, "as três Royals". Cada uma faz terra e ar dentro do seu nicho [JOGADOR]: a do Exército tem helicópteros; a da Marinha tem helicópteros navais e veículos anfíbios; a Aeroespacial tem radares, mísseis antiaéreos e veículos em terra.
 
@@ -114,7 +116,7 @@ O planeta não é pouco povoado, mas o continente é; e o campo fica a um voo do
 
 ### 3.6 O que as estatais fabricam e o que compram [JOGADOR]
 
-Fazem a estrutura (casco, célula, blindagem), a integração e alguns sistemas críticos. Motores, transmissões, armas e sensores vêm das empresas privadas e dos fornecedores. As empresas privadas de motores e de armas e sensores entram nas próximas etapas.
+Fazem a estrutura (casco, célula, blindagem), a integração e alguns sistemas críticos. Motores, transmissões, armas e sensores vêm das empresas privadas e dos fornecedores: os motores e as transmissões, sobretudo da Beaumont Propulsion; os sensores e as miras, sobretudo da Corbeau Systems; as placas de blindagem compósita, da Bastide Armour.
 
 ### 3.7 Contratos com mercenários [JOGADOR quanto à existência; INVENÇÃO quanto às tabelas]
 
@@ -191,10 +193,10 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 |---|---|---|---|
 | **General Motors** (sede em District City, Kathil) | Maior fabricante de veículos civis e militares da Esfera Interna e maior contratada da Federação. Faz 'Mechs, motores de fusão e de combustão (como a turbina GM 30) e veículos | A maior licenciada da Royal Ordnance: fabrica sob licença boa parte dos blindados e caminhões estatais. Fica com os 'Mechs, os veículos civis, os motores e os modelos próprios | [CÂNONE quanto à empresa; JOGADOR quanto à licença] |
 | **Federated-Boeing Interstellar** | No cânone, o ramo de Galax da Boeing Interstellar, nacionalizado por Paul Davion em 2788; maior fabricante de DropShips da Esfera Interna, também faz aviões convencionais | **Só civil** [RETCON]. A parte militar tomada em Galax virou a Royal Aircraft Works; o resto, civil, foi vendido a particulares. A história completa dela será refeita na ficha própria. Fornece estruturas aeronáuticas às Royals e fabrica as versões civis sob licença | [CÂNONE quanto ao cânone; RETCON; JOGADOR] |
-| **Achernar BattleMechs** (Ith, New Avalon) | O fabricante de 'Mechs mais antigo e respeitado da Federação; três quartos do faturamento vêm de quatro outras divisões, entre elas a **New Avalon Fusion Products**, que faz motores de fusão e convencionais | Fornecedora de eletrônica e de motores. A futura empresa privada de motores terá de conviver com a New Avalon Fusion Products | [CÂNONE] |
+| **Achernar BattleMechs** (Ith, New Avalon) | O fabricante de 'Mechs mais antigo e respeitado da Federação; três quartos do faturamento vêm de quatro outras divisões, entre elas a **New Avalon Fusion Products**, que faz motores de fusão e convencionais | Fornecedora de eletrônica e de motores. A New Avalon Fusion Products concorre com a Beaumont Propulsion nos motores de fusão de veículos | [CÂNONE; JOGADOR quanto à concorrência] |
 | **Jalastar Aerospace** (Panpour) | Fez o primeiro caça aeroespacial da Federação, em 2430; um dos grandes fabricantes de caças aeroespaciais | Fica com os caças aeroespaciais. Os aviões convencionais inventados que o catálogo lhe dava (Tempest, Vengeance) passam para a Royal Aircraft Works | [CÂNONE; JOGADOR] |
 | **Cal-Boeing of Dorwinion** (Belladonna) | Fundada em 2899; o VTOL de reconhecimento Ferret, de 2901, rendeu um contrato de seis mil unidades às AFFS; o Marten veio em 3021 | Concorrente privada da Royal Ordnance nos helicópteros leves | [CÂNONE; INVENÇÃO quanto à rivalidade] |
-| **Federated Industries** | A maior fabricante de armas leves e pessoais da Federação | Relação a definir com a futura empresa privada de armas e sensores | [CÂNONE] |
+| **Federated Industries** | A maior fabricante de armas leves e pessoais da Federação | Independente; em guerra aberta com a Corbeau Systems pelo novo fuzil das AFFS (`Corbeau_Systems.md`, seção 6) | [CÂNONE; JOGADOR quanto à rivalidade] |
 | **Robinson Standard BattleWorks** (Robinson) | Fabricante de 'Mechs em Robinson | Vizinha de sede da Royal Ordnance; disputa mão de obra qualificada em Robinson | [CÂNONE quanto à empresa; INVENÇÃO quanto à disputa] |
 
 ### 6.2 Do repositório
@@ -202,7 +204,7 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 | Empresa | O que faz | Relação | Marca |
 |---|---|---|---|
 | **Aerospace Heavy Works (A.H.W.)** | Megacorporação naval privada; Magnatar e Evelyn Kerensky | Desde 2852, fabrica as DropShips militares da Federação (Union, Leopard, Overlord e as outras que o cânone põe em Galax) no Megaplex de Galax, arrendado pela Coroa. Parceira da Royal Dockyards e da Royal Aircraft Works | [JOGADOR; INVENÇÃO quanto à data] |
-| **Ashcombe Ordnance** e **Delacroix Armaments** | Canhões e artilharia; mísseis e armas de aeronave (`../../../Armas_de_Veiculos_e_Aeronaves.md`) | Fornecedoras de armas das três Royals. Relação com a futura empresa privada de armas e sensores a definir | [INVENÇÃO] |
+| **Ashcombe Ordnance** e **Delacroix Armaments** | Canhões e artilharia; mísseis e armas de aeronave (`../../../Armas_de_Veiculos_e_Aeronaves.md`) | Fornecedoras de armas das três Royals. Continuam independentes; a Delacroix concorre com a Corbeau Systems nos mísseis anticarro | [INVENÇÃO; JOGADOR quanto à independência] |
 | **Kathil Ordnance Works** | Armas de infantaria em Kathil (`../../../Armas_e_Equipamento_de_Infantaria.md`) | Sem ligação com a Royal Ordnance, apesar do nome parecido | [INVENÇÃO] |
 | **Corrigan Aerospace** (Robinson) e **Vantwerp & Cole Orbital** | Fabricantes do Starscream e do Courier | Ficam como estão: as duas máquinas são aeroespaciais e ficam fora do ramo das Royals | [INVENÇÃO] |
 
@@ -230,7 +232,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 
 ## 8. Pendências
 
-- **As três empresas privadas:** motores e transmissões; armas e sensores; a paramilitar.
+- **A Achernar Arms & Munitions** (`../../../Armas_e_Equipamento_de_Infantaria.md`) tem a fábrica em Achernar, que não é mundo da Federação em 3026: decidir onde ela fica.
 - **O documento de preços dos veículos de 3026,** com o fator ×1,5 aplicado ao catálogo.
 - **A ficha do Hunter HNT-1D,** com as correções já combinadas (rotor, carga oca, estabilizador, combustível, margem de emergência e tanque auxiliar).
 - **A ficha da Federated-Boeing civil,** com a história refeita.
@@ -261,7 +263,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 
 ### JOGADOR (22/12/2026)
 
-Seis empresas principais, três estatais (Exército, Marinha, Aeroespacial) e três privadas; Marinha = Armada de Superfície; Aeroespacial = aviação atmosférica com a parte terrestre das bases, defesa antiaérea de área, radares e blindados de vácuo; helicópteros do Exército na Royal Ordnance; helicópteros navais na Royal Dockyards e aviões embarcados na Royal Aircraft Works; Federated-Boeing só civil; as DropShips militares com a A.H.W., no Megaplex arrendado pela Coroa; capital misto; papéis divididos; padrão estatal com privadas nos nichos; GM como licenciada; clientes sem exportação; cultura de cada ramo; cooperação estreita; centro comum de engenharia em New Avalon; campo de provas comum; poucas fábricas grandes e muita licença; oficinas nos depósitos do Intendente e equipes móveis; filosofia em duas linhas por família; fazem a estrutura e compram os sistemas; designação do catálogo; nomes por tradição de cada estatal; margem regulada; licenças de 3 a 5%; pesquisa de 8 a 12%; prazo de 8 a 12 anos; produtos 10 a 20% mais caros; dividendos modestos; fator ×1,5 no material; frota de 300 mil veículos de combate; preços do catálogo refeitos em documento próprio; inventados do catálogo para as estatais; Hotspur fora do catálogo; nomes Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
+Seis empresas principais, três estatais (Exército, Marinha, Aeroespacial) e três privadas; Marinha = Armada de Superfície; Aeroespacial = aviação atmosférica com a parte terrestre das bases, defesa antiaérea de área, radares e blindados de vácuo; helicópteros do Exército na Royal Ordnance; helicópteros navais na Royal Dockyards e aviões embarcados na Royal Aircraft Works; Federated-Boeing só civil; as DropShips militares com a A.H.W., no Megaplex arrendado pela Coroa; capital misto; papéis divididos; padrão estatal com privadas nos nichos; GM como licenciada; clientes sem exportação; cultura de cada ramo; cooperação estreita; centro comum de engenharia em New Avalon; campo de provas comum; poucas fábricas grandes e muita licença; oficinas nos depósitos do Intendente e equipes móveis; filosofia em duas linhas por família; fazem a estrutura e compram os sistemas; designação do catálogo; nomes por tradição de cada estatal; margem regulada; licenças de 3 a 5%; pesquisa de 8 a 12%; prazo de 8 a 12 anos; produtos 10 a 20% mais caros; dividendos modestos; fator ×1,5 no material; frota de 300 mil veículos de combate; as três privadas, Beaumont Propulsion, Corbeau Systems e Du Val's Division, e de 12 a 15 fornecedores com efeito de regra (fichas próprias); preços do catálogo refeitos em documento próprio; inventados do catálogo para as estatais; Hotspur fora do catálogo; nomes Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
 
 ### RETCON
 

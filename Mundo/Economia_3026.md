@@ -370,6 +370,7 @@ Os verbetes sem endereço foram consultados antes nesta sessão; o endereço exa
 - **Preço de mensagens por HPG:** não verificado; fica fora deste documento até ser conferido.
 
 ### Pendências
+- Documento de preços dos veículos de 3026, com o fator ×1,5 decidido em 22/12/2026 (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5). As empresas de defesa da Federação, com pessoal, salários e faturamento, estão na mesma pasta.
 - Recalcular com `Precos_de_BattleMechs_3026.md` o patrimônio do Júnior e a conta de operação da *Thara* (ver a seção 7 daquele documento).
 - Valor da reserva de André.
 - Tempos de salto e de recarga das JumpShips, a conferir no cânone.

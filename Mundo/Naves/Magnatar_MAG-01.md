@@ -62,6 +62,7 @@ Duzentos e trinta e seis anos depois do primeiro casco, 255 Magnatars voam em 15
 
 - **O que é:** megacorporação naval da Federação dos Sóis, dedicada à construção de naves espaciais e de navios, civis e militares [JOGADOR].
 - **Fundação:** nos anos finais da Liga Estelar [JOGADOR]. O ano, a sede e os estaleiros ficam para a ficha própria da megacorporação [a definir].
+- **DropShips militares da Federação:** desde 2852, a A.H.W. arrenda da Coroa o Megaplex de Galax e fabrica ali as DropShips militares que o cânone põe em Galax [JOGADOR; INVENÇÃO quanto ao ano]. Ver `../Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`.
 - **Clientes:** muitos; na década de 3020, o principal é a ComStar. A A.H.W. também recebe encomendas de modelos novos e faz pesquisa e desenvolvimento para a Comunidade Lirana e para a Federação dos Sóis [JOGADOR].
 - **A Magnatar:** o primeiro projeto de nave militar da empresa [JOGADOR].
 - **A marca da casa:** armas retráteis. Toda nave militar da A.H.W. recolhe as armas para dentro do casco, para facilitar a manutenção, proteger as armas e limpar o perfil aerodinâmico [JOGADOR].

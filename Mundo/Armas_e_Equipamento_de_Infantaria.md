@@ -164,6 +164,16 @@ Arsenal da Hegemonia Terrana, Terra · 2702 · 5 mm sem estojo SL · carregador 
 *Aparência:* corpo inteiriço de compósito cinza-azulado, sem parafusos aparentes, com o carregador deitado sobre o cano. A insígnia da Liga Estelar foi raspada da maioria dos exemplares que sobraram, por prudência política.
 *Uso:* fuzil de serviço da SLDF. Hoje é relíquia: as poucas unidades em operação pertencem a mercenários veteranos, a guardas de nobres e a colecionadores. A munição sem estojo não é mais fabricada, então cada tiro gasta um pedaço de história.
 
+**AR-21 · Corbeau FC-27 "Mousquet"**
+Corbeau Systems, Marlette · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,4 kg com a mira · 1.450 C-bills nas provas; 950 prometidos em série
+*Aparência:* corpo de polímero preto com guarda-mão de fibra de carbono, coronha regulável e uma mira de 1 a 6× fundida ao receptor, com telêmetro laser e retículo balístico; um corvo pequeno gravado no lado direito.
+*Uso:* o candidato da Corbeau a novo fuzil das AFFS (`Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md`, seção 6). **Regra:** com a mira integrada, −1 no modificador de alcance longo; com a mira térmica Prunelle na frente da óptica, ignora o +2 de escuridão e o +1 de névoa. A bateria do telêmetro dura uns três dias de campanha.
+
+**AR-22 · FI M-47E "Ranger"**
+Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,6 kg · 380 C-bills
+*Aparência:* o Ranger de sempre, com trilho contínuo em cima, guarda-mão com trilhos laterais e coronha de polímero mais curta.
+*Uso:* a resposta da Federated Industries ao Mousquet: o fuzil que a tropa conhece, com as peças e os carregadores que já estão nos depósitos. Sem efeito de regra além da mira que se montar.
+
 ### Comunidade de Lyran
 
 **AR-06 · Tharkad Waffenwerke G-14 "Wolfshund"**
@@ -306,6 +316,11 @@ Zbrojovka Stewart, Stewart · 3005 · 7,62×51 mm Terrano · carregador de 20 ·
 Arsenal da Hegemonia Terrana, Terra · 2750 · 5 mm sem estojo SL · carregador de 60 · 2,8 kg · sem preço oficial; 10.000 C-bills ou mais
 *Aparência:* carabina de compósito cinza, com supressor integral e mira óptica com retícula iluminada que ainda funciona depois de três séculos.
 *Uso:* arma das forças especiais da Liga Estelar. Lostech. Quem tem uma não a mostra.
+
+**FT-11 · Du Val DV-R7 "Tirailleur"**
+Du Val's Division, Sirdar · 3014 · 7,62×51 mm Terrano · carregador de 20 · semiautomático · 4,4 kg · 720 C-bills
+*Aparência:* fuzil de cano pesado com freio de boca curto, coronha de madeira laminada verde e luneta de 3 a 9× da Verrier, montada sobre um trilho de aço. O lírio dourado dos Du Val vem estampado no carregador.
+*Uso:* fuzil de atirador designado dos Tirailleurs da Divisão, vendido a milícias, polícias planetárias e a algumas unidades das AFFS na Marca Capelana. Concorre com o FI M-52 Paladin, mais barato; a Divisão diz que o dela foi testado em combate. Sem efeito de regra além da luneta.
 
 ---
 ## 7. Submetralhadoras [INVENÇÃO]
@@ -647,6 +662,21 @@ Fabbrica d'Armi di Irece, Irece · 2990 · míssil filoguiado de 130 mm · lanç
 *Aparência:* caixa de mira com ocular e manetes sobre um tripé baixo; o míssil sai do tubo desenrolando um fio fino que leva as correções do atirador.
 *Uso:* arma de equipe de três da FWLM para emboscadas de longo alcance contra blindados. O atirador precisa manter a mira no alvo até o impacto, o que o deixa exposto.
 
+**AC-06 · Du Val DV-M3 "Arbalétrier"**
+Du Val's Division, Sirdar · 2998 · míssil filoguiado de 120 mm · lançador em tripé com mira óptica, mísseis em tubos · 20 kg o lançador, 14 kg cada míssil · 12.000 C-bills o lançador, 2.400 cada míssil, os preços do Lineguide leve do veículo menos 20%
+*Aparência:* caixa de mira verde sobre um tripé curto, com o lírio dourado dos Du Val no tubo.
+*Uso:* equipe de dois. A arma anticarro das milícias da Marca Capelana, mais barata que o Basilisco. **Regra:** contra veículos, é o Lineguide leve de fio (`Armas_de_Veiculos_e_Aeronaves.md`, seção 2.4); feito em oficina, com 2 nos dados da jogada para acertar, o fio parte e o míssil erra.
+
+**AC-07 · Corbeau FGM-93 "Affût"**
+Corbeau Systems, Marlette · 3018 · míssil de 115 mm guiado por feixe laser · posto de tiro com mira térmica e mísseis em tubos · 17 kg o posto, 13 kg cada míssil · 18.000 C-bills o posto, 3.600 cada míssil, os mesmos do lançador veicular
+*Aparência:* posto de tiro compacto, preto, com a ocular de uma mira térmica e um corvo no tubo.
+*Uso:* equipe de dois, nas AFFS e nos mercenários que podem pagar. **Regra:** contra veículos, é o Lineguide leve de feixe laser: imune ao interferidor infravermelho, vulnerável ao alerta de laser e à fumaça. O lançamento suave deixa disparar de dentro de prédios e de abrigos fechados sem ferir o atirador. A mira térmica do posto ignora o +2 de escuridão.
+
+**AC-08 · Du Val DV-84 "Canonnier"**
+Du Val's Division, Sirdar · 3006 · canhão sem recuo de 84 mm · reutilizável, carregado pela culatra · 8,2 kg · 1.100 C-bills, 80 a 150 cada tiro
+*Aparência:* tubo de compósito com cinta de aço, bocal em funil atrás e punho dianteiro; parecido com o Yari do Combine, mais leve.
+*Uso:* arma versátil do esquadrão dos Tirailleurs e de muitas milícias: carga oca contra veículos leves, alto-explosivo contra infantaria e posições, fumaça, iluminação e flechette. Equipe de dois.
+
 ---
 
 ## 14. Armas anti-BattleMech de infantaria
@@ -733,6 +763,11 @@ Montado sobretudo pela LCAF e pela AFFS · N4 no tronco, N3 no rosto com visor b
 Fabricado por todas as Casas; o modelo da Federação é o mais comum nas Marcas · N1 · 7 kg, mais 1,5 kg de filtros para três dias · 600 C-bills
 *Inclui:* macacão selado, máscara facial com dois filtros rosqueáveis, luvas e botas vedadas, capuz e um pequeno reservatório de ar para quinze minutos de emergência.
 *Uso:* mundos de atmosfera contaminada e áreas com agentes químicos ou radiação. **Para o roleplay:** em Schedar II, cuja poeira mineral fere os pulmões [CÂNONE], é o equipamento que permite a uma tropa lutar ao ar livre por dias. Os filtros entopem em tempestade de poeira e precisam ser trocados com mais frequência.
+
+**PC-11 · Du Val "Garde"**
+Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 nos ombros · 12 kg · 1.250 C-bills
+*Aparência:* colete porta-placas cinza-esverdeado, com placas de cerâmica da Lefèvre sobre suporte de polímero balístico da Pelletier, mais finas que as placas pesadas comuns.
+*Uso:* a proteção da Garde e dos Tirailleurs, vendida à Sirdar Capellan March Militia, a polícias e a empresas de segurança. **Regra:** dá N4 no tronco sem a penalidade do colete pesado (PC-05): quem o veste não anda mais devagar nem se cansa mais depressa que com o porta-placas comum.
 
 ---
 ## 16. Loadouts das Grandes Casas [INVENÇÃO sobre CÂNONE]

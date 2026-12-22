@@ -228,17 +228,18 @@ Fator ×1,5 sobre o catálogo, até o documento de preços dos veículos. Exempl
 
 ## 6. Cadeia de fornecimento [JOGADOR quanto à divisão; INVENÇÃO quanto aos fornecedores]
 
-A Royal Ordnance faz o casco, a blindagem, a torre, a integração e a munição. Compra o resto:
+A Royal Ordnance faz o casco, a blindagem de aço, a torre, a integração e a munição. Compra o resto (`Ecossistema_Industrial_Federated_Suns.md`):
 
 | Sistema | Fornecedor em 3026 | Marca |
 |---|---|---|
-| Motores e transmissões | Hoje, a GM e a New Avalon Fusion Products, divisão da Achernar BattleMechs; amanhã, a empresa privada de motores, ainda a criar | [CÂNONE quanto às duas; INVENÇÃO quanto ao fornecimento] |
+| Motores e transmissões | Beaumont Propulsion, a fornecedora principal; a GM e a New Avalon Fusion Products, divisão da Achernar BattleMechs, no resto | [CÂNONE quanto às duas; JOGADOR quanto à Beaumont] |
 | Canhões, artilharia e mísseis | Ashcombe Ordnance e Delacroix Armaments | [INVENÇÃO, já no repositório] |
-| Sensores e miras | Por definir, com a empresa privada de armas e sensores | [JOGADOR] |
+| Sensores e miras | Corbeau Systems: as miras dos blindados, a artilharia e o conjunto do Hunter (`Corbeau_Systems.md`, seção 5) | [JOGADOR] |
 | Rádios e eletrônica | Achernar Defense Technologies, outra divisão da Achernar BattleMechs, que faz comunicações e eletrônica militares | [CÂNONE quanto à divisão; INVENÇÃO quanto ao fornecimento] |
 | IA de bordo dos helicópteros | Royal Aircraft Works (Huntress) | [JOGADOR] |
 | Rotores e transmissões de helicóptero | Feitos em Robinson e compartilhados com os helicópteros navais da Royal Dockyards | [INVENÇÃO] |
-| Aço de blindagem, borracha, vidro balístico, pólvora | Fornecedores das três Marcas, a detalhar com o ecossistema industrial | [INVENÇÃO] |
+| Módulos de blindagem compósita, modular e reativa | Bastide Armour, New Syrtis | [JOGADOR quanto ao fornecedor especializado; INVENÇÃO quanto à empresa] |
+| Aço de blindagem, pneus e lagartas, vidro balístico, pólvora e explosivos, engrenagens dos rotores | Talon Metallurgical, Duquesne Tyre & Track, Pelletier Polymers, Jesup Powder Works e Hollis Precision | [INVENÇÃO] |
 
 ---
 

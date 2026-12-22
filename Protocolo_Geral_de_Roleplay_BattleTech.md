@@ -536,7 +536,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Veiculos_de_Combate.md**, **Mundo/Forcas_Navais.md** e **Mundo/Estrutura_Militar_das_Grandes_Casas.md:** máquinas, navios, organização, patentes e forças especiais.
 - **Mundo/Veiculos/:** fichas técnicas avançadas de veículos, uma por arquivo (Aegis AEG-3M, Sixiang SXG-5L, Dreadnought DRN-1S, Tiedun TD-2L, Centrella CTL-6A, Lilith LTH-2, Hellbringer HBG-80, Mörder MRD-16, Courier COU-001 e Starscream SCR-1).
 - **Mundo/Naves/:** fichas técnicas avançadas de naves espaciais, uma por arquivo (corveta Magnatar MAG-01, da A.H.W., com as variantes; cruzador de comando Evelyn Kerensky EVK C-001, da A.H.W., com Lostech da ComStar). As ilustrações ficam em `Mundo/Naves/imagens/`.
-- **Mundo/Empresas/Nacoes/:** as empresas de defesa de cada Casa, uma pasta por nação. Em `Federated_Suns/`: a base industrial (regras comuns, frota-âncora, gastos anuais e o fator ×1,5 dos preços de 3026) e as três estatais, Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
+- **Mundo/Empresas/Nacoes/:** as empresas de defesa de cada Casa, uma pasta por nação. Em `Federated_Suns/`: a base industrial (regras comuns, frota-âncora, gastos anuais e o fator ×1,5 dos preços de 3026) as três estatais, Royal Ordnance, Royal Dockyards e Royal Aircraft Works; as três privadas, Beaumont Propulsion (motores e transmissões), Corbeau Systems (armas, sensores e controle de tiro) e Du Val's Division (paramilitar); e o ecossistema dos catorze fornecedores, com a regra da perda de fornecedor.
 - **Capítulos**, quando existirem: a continuidade narrativa.
 
 **Fontes do cânone:** o **Master Unit List** e o **Sarna.net**. Quando os dois divergem, prevalece o Master Unit List.

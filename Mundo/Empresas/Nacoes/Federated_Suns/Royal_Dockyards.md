@@ -183,12 +183,12 @@ Os navios das Armadas planetárias são, em média, mais velhos e mais leves que
 | Sistema | Fornecedor em 3026 | Marca |
 |---|---|---|
 | Casco, blindagem e superestrutura | A própria Royal Dockyards | [JOGADOR] |
-| Turbinas, motores a diesel, células de combustível e reatores dos navios grandes | Hoje, a GM e a New Avalon Fusion Products; amanhã, a empresa privada de motores, ainda a criar | [CÂNONE quanto às duas; INVENÇÃO quanto ao fornecimento] |
+| Turbinas, motores a diesel, células de combustível e reatores dos navios grandes | Beaumont Propulsion (Harmattan, Shannon, Hatysa, da Kathil Marine Works), a fornecedora principal; a GM e a New Avalon Fusion Products no resto | [CÂNONE quanto às duas; JOGADOR quanto à Beaumont] |
 | Canhões navais, mísseis antinavio e torpedos | Ashcombe Ordnance e Delacroix Armaments | [INVENÇÃO] |
-| Sonar, radar e sistemas de combate | Por definir, com a empresa privada de armas e sensores | [JOGADOR] |
+| Sonar, radar e sistemas de combate | Corbeau Systems: sonar Bihoreau, radar Harfang N e sistema de combate Regard (`Corbeau_Systems.md`, seção 5.3) | [JOGADOR] |
 | Rotores e transmissões dos helicópteros navais | Royal Ordnance, em Robinson | [INVENÇÃO] |
 | IA dos navios grandes | Royal Aircraft Works (Chatelaine) | [INVENÇÃO] |
-| Aço naval, cabos, tintas, hélices | Fornecedores das três Marcas, a detalhar | [INVENÇÃO] |
+| Aço naval, eixos de hélice, módulos de blindagem dos anfíbios | Talon Metallurgical, Mercier Forge & Foundry e Bastide Armour (`Ecossistema_Industrial_Federated_Suns.md`) | [INVENÇÃO] |
 
 ---
 

@@ -794,7 +794,7 @@ Inspirada nas placas de camadas que não explodem, como as do Puma e do Merkava.
 |---|---|---|---|
 | **Mira térmica estabilizada** | 0 t | A da seção 2.15 de `Regras_de_Combate.md` e mais o estabilizador: o modificador de movimento de quem dispara cai 1 (mínimo 0). Não é computador de mira, que só existe em 3062 [CÂNONE] | 30.000 |
 | **Caçador-matador** | 0 t; exige a mira térmica estabilizada | O comandante tem mira própria. O veículo não leva o +1 de alvo secundário e tem −1 contra o alvo que o comandante marcou no turno anterior | 45.000 |
-| **Radar de contrabateria** | 1 t | O da seção 2.15 | 120.000 |
+| **Radar de contrabateria** | 1 t | O da seção 2.15 | 250.000 |
 | **Rede de batalha** | 0 t | O alvo visto por um membro deixa de ser não localizado para todos; a artilharia e os morteiros da rede disparam no turno seguinte sem observador próprio; o tempo de pedido de fogo cai a 2 turnos (4.4). Cai com o interferidor de comunicações e dentro da bolha de um Guardian inimigo | 20.000 por veículo; 60.000 o posto de comando |
 
 ---
@@ -1050,6 +1050,9 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 | Casa | Designação (média) | Fabricante | Nome | Guiagem e traço |
 |---|---|---|---|---|
 | Federação dos Sóis | FGM-71 | Delacroix Armaments | Lancer | Fio; lançador duplo de 1,5 t |
+| Federação dos Sóis (leve) | FGM-93 | Corbeau Systems | Affût | Feixe laser; lançamento suave, dispara de dentro de prédios; míssil a 3.600 |
+| Federação dos Sóis (pesada) | FGM-102 | Corbeau Systems | Hallali | Feixe laser; dano 20 |
+| Federação dos Sóis (leve) | DV-M3 | Du Val's Division | Arbalétrier | Fio; 20% mais barato; com 2 nos dados da jogada para acertar, o fio parte e o míssil erra |
 | Comunidade de Lyran | LFK 3 | Kessler Rüstung | Spieß | Fio; ogiva de 13 |
 | Combine Draconis | Type 16 FGM | Kanemitsu Kōgyō | Hachi | Feixe laser; voo mais rápido: até 3 km no mesmo turno |
 | Confederação Capelana | HJ-9 | Wei Arsenal | Hongjian | Feixe laser; metade do preço do míssil; +1 para acertar |

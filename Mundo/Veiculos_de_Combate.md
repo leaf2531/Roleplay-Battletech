@@ -65,7 +65,7 @@
 **TP-06 · Agincourt AGN-3D** [INVENÇÃO] · 70 t · lagartas · Royal Ordnance (ROF Ith, New Avalon) · 2988 · 1.950.000 C-bills
 *Motor e armas:* combustão de 280; 54 km/h; tripulação de 5; AC/10, LRM-10, duas metralhadoras.
 *Aparência:* torre angulosa e baixa, casco alto com o sol Davion pintado na frente e grades de aço na traseira para proteger o motor.
-*Função e história:* criado para dar às Marcas Capelana e Draconis um tanque pesado barato e fabricado dentro da Federação. O nome lembra uma batalha antiga da Terra, vencida por arqueiros contra cavaleiros: os davionenses gostam de vencer quem tem mais nobreza.
+*Função e história:* obsoleto; substituído pelo Churchill (TM-13) nas unidades de linha, fora de produção desde 3012, serve nas milícias e com mercenários [JOGADOR, 22/12/2026]. Foi criado para dar às Marcas Capelana e Draconis um tanque pesado barato e fabricado dentro da Federação. O nome lembra uma batalha antiga da Terra, vencida por arqueiros contra cavaleiros: os davionenses gostam de vencer quem tem mais nobreza.
 *Variantes:* **AGN-3D-L**, troca o AC/10 por dois LRM-15 para apoio de fogo; **AGN-3D-E**, versão de engenharia com lâmina e guincho.
 
 **TP-07 · Hagen HGN-2S** [INVENÇÃO] · 85 t · lagartas · Alarion Panzerwerke, Alarion · 3002 · 2.700.000 C-bills
@@ -123,7 +123,7 @@
 **TM-04 · Rochambeau RCB-2D** [INVENÇÃO] · 50 t · lagartas · Royal Ordnance (ROF Kathil) · 2996 · 1.400.000 C-bills
 *Motor e armas:* combustão de 250; 64 km/h; tripulação de 4; AC/10 e SRM-4.
 *Aparência:* torre arredondada e comprida, casco liso com placas laterais removíveis, pintura de camuflagem em manchas.
-*Função e história:* o tanque médio padrão da AFFS. Batizado em honra de um general francês da Terra antiga, como manda a tradição da Federação.
+*Função e história:* o tanque médio padrão da AFFS até ser substituído pelo Churchill (TM-13), a partir de 3008. O último saiu em 3014; em 3026, serve nas milícias e com mercenários [JOGADOR, 22/12/2026]. Batizado em honra de um general francês da Terra antiga, como manda a tradição da Federação.
 *Variantes:* **RCB-2D-M**, porta-morteiro de 120 mm; **RCB-2D-A**, antiaéreo com dois AC/2.
 
 **TM-05 · Musketeer MSK-1D** [INVENÇÃO] · 45 t · aerodeslizador · Royal Ordnance (ROF Kathil) · 3013 · 1.100.000 C-bills
@@ -173,6 +173,13 @@
 *Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
 *Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem modular máxima do chassi, por igual em volta, com teto reforçado; placas reativas não explosivas nos flancos, que não ferem a infantaria; paiol isolado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone designador, radares de vigilância e antidrone, rede de batalha e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
 *Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
+
+**TM-13 · Churchill CHL-1D** [JOGADOR] · 55 t · lagartas · Royal Ordnance (ROF Ith e ROF Kathil) e General Motors, sob licença · 3008 · 2.400.000 C-bills, já em valor de 3026
+*Motor e armas:* diesel Medway de 1.200 cv; 65 km/h; tripulação de 4; Tank Gun M-118A1 de 115 mm, ISM Gun 7,62 coaxial e ISM Gun 12,7 em estação remota.
+*Aparência:* frente longa e muito inclinada, torre angulosa com paiol saliente atrás, cano grosso com freio de boca, saias laterais, seis rodas de cada lado; camuflagem verde, cinza e bege.
+*Função e história:* o tanque de batalha principal das AFFS, apelidado de *Bulldog*. Duas miras térmicas, paiol úmido, motor trocado em uma hora. Substituiu o Rochambeau e o Agincourt nas unidades de linha.
+*Variantes:* **CHL-1D-G**, anti-'Mech, 60 t; **CHL-1D-F**, antiaéreo com a IA Falconer; **CHL-1D-R**, recuperação; **CHL-1D-P**, lança-pontes; **CHL-1D-E**, engenharia; **CHL-1D-C**, comando.
+*Ficha completa:* `Veiculos/Churchill_CHL-1D.md`.
 
 ---
 ## 4. Tanques leves (até 35 toneladas)
@@ -841,7 +848,7 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Rochambeau (TM-04), Agincourt (TP-06), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Musketeer (TM-05), Condor na variante Davion (TM-02), Fusilier nas milícias (TL-06), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

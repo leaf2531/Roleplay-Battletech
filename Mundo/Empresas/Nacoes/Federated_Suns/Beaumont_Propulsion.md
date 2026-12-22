@@ -133,7 +133,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 |---|---|---|---|
 | **Sede e Marcus Turbine Works** | Marcus, Edwards, Crofton | Sede, centro de projeto, turbinas de eixo e turbofans (Mistral, Tramontane, Bise, Autan) | 22.000 |
 | **Marlette Transmission Works** | Marlette (Marca Crucis) | Transmissões de lagartas e de rodas, redutores, eixos de saída | 17.500 |
-| **Syrtis Engine Works** | New Syrtis (Marca Capelana) | Diesels militares e de caminhão pesado (Severn, Loire, Trent) | 19.500 |
+| **Syrtis Engine Works** | New Syrtis (Marca Capelana) | Diesels militares e de caminhão pesado (Severn, Medway, Loire, Trent) | 19.500 |
 | **Solomon Motor Works** | Continente de Solomon, Robinson (Marca Draconis) | Motores civis de carro, caminhão leve e trator (Garonne); a maior fábrica da empresa | 62.000 |
 | **Cartago Electric** | Cartago (Marca Draconis) | Motores elétricos, geradores, células de combustível e baterias | 20.500 |
 | **Kathil Marine Works** | Muran, Kathil (Marca Capelana) | Turbinas e diesels navais (Harmattan, Shannon), reatores de fissão (Hatysa), vizinha do estaleiro da Royal Dockyards | 8.800 |
@@ -179,6 +179,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 | Família | Designação atual | O que é | Potência | Preço em 3026 |
 |---|---|---|---|---|
 | **Severn** | D1500-BP-150B | V12 para tanques pesados e veículos de engenharia | 1.200 a 1.500 cv | 80.000 |
+| **Medway** | D1200-BP-120C | V12 em bloco único com a transmissão CD-1500, feito para o Churchill (`../../../Veiculos/Churchill_CHL-1D.md`, seção 6) | 1.200 cv | 90.000 |
 | **Loire** | D800-BP-80C | V8 para tanques médios, veículos de combate de infantaria e obuses sobre rodas | 600 a 900 cv | 40.000 |
 | **Trent** | D400-BP-40B | Seis em linha para caminhões, carros blindados e veículos leves | 300 a 500 cv | 14.000 |
 | **Shannon** | — (civil e naval) | Diesels marítimos para lanchas, patrulheiros e mercantes | 2.000 a 12.000 cv | 200.000 a 1.200.000 |
@@ -253,7 +254,7 @@ O consumo 4% menor que o da 900A rende uns 4% a mais de tempo de voo com o mesmo
 ### 6.3 Garantia, peças e disponibilidade
 
 - **Garantia militar:** a Beaumont repõe sem custo o motor que falhar antes da primeira revisão geral, salvo dano de combate.
-- **Peças:** os motores da lista de peças comuns (Mistral, Tramontane, Severn, Loire, Trent e as transmissões CD e AT) estão em qualquer depósito do Intendente: disponibilidade comum (`../../../Economia_3026.md`, seção 5). Os outros, incomum.
+- **Peças:** os motores da lista de peças comuns (Mistral, Tramontane, Severn, Medway, Loire, Trent e as transmissões CD e AT) estão em qualquer depósito do Intendente: disponibilidade comum (`../../../Economia_3026.md`, seção 5). Os outros, incomum.
 - **Fora da Federação:** os motores militares só saem com licença da Coroa (3.3). Um Mistral à venda fora da Federação é contrabando ou salvado.
 
 ---
@@ -336,7 +337,7 @@ Com previdência, saúde e férias, cada empregado custa 25% a mais: em média, 
 |---|---|
 | Mistral (militar e naval) | 420, mais 300 civis |
 | Tramontane | 1.000 |
-| Severn e Loire | 4.000 |
+| Severn, Medway e Loire | 4.000, dos quais 1.500 Medway |
 | Trent | 30.000, metade para caminhões militares |
 | Transmissões CD e AT | 9.000 |
 | Garonne e outros civis | cerca de 2 milhões |

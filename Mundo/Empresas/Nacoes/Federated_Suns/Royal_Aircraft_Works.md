@@ -185,6 +185,10 @@ O jogador estabeleceu que bombardeiros e aparelhos mais pesados dependem de outr
 | Preço em 3026 | 900.000 C-bills, mais 25.000 por ano de suporte |
 | Efeitos | Os da Huntress, para até oito postos de tripulação ao mesmo tempo. Num navio, coordena também o controle de avarias, que passa a agir no mesmo turno do dano |
 
+**Falconer AD/AI-9** [JOGADOR quanto à IA num blindado antiaéreo; INVENÇÃO quanto ao nome e aos números]
+
+A exceção à regra dos blindados: equipa só a variante antiaérea do Churchill, o CHL-1D-F. Liga o veículo às aeronaves aliadas a até 50 km e ordena as ameaças. 0,1 t; 220.000 C-bills. Efeitos: `../../../Veiculos/Churchill_CHL-1D.md`, seção 18.2.
+
 ### 5.3 Famílias e modelos
 
 | Família | Linha de massa | Linha de elite | Instalação | Marca |

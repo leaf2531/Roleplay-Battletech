@@ -1023,7 +1023,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|---|
-| Federação dos Sóis | M-118, 115 mm L/55 | Ashcombe Ordnance | Longarm | Cano longo: +10% de alcance; 9 disparos por tonelada |
+| Federação dos Sóis | M-118, 115 mm L/55 | Ashcombe Ordnance | Longarm | Cano longo: +10% de alcance; 9 disparos por tonelada. O M-118A1, do Churchill, tem freio de boca e pesa 11 t |
 | Comunidade de Lyran | KwK 120/55 | Brandt Waffenwerke | — | O padrão de referência da Esfera; munição 10% mais barata |
 | Combine Draconis | Type 14, 120 mm | Kanemitsu Kōgyō | Hayate | Carregador automático de fábrica: tripulação de 3 |
 | Confederação Capelana | ZPT-125 | Fang Heavy Industries | — | Carrossel no casco (8.5) e carregador automático; 11 t |

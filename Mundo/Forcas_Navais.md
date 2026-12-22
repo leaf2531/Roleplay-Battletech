@@ -3,6 +3,8 @@
 > Navios, submarinos e aviação naval dos mares planetários. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[INVENÇÃO]** criação do roleplay; **[NÃO VERIFICADO]** dado do cânone não confirmado. Fontes no Registro, ao final.
 >
 > Relacionados: `Veiculos_de_Combate.md` (caças e bombardeiros), `Armas_e_Equipamento_de_Infantaria.md` (armas de bordo e de abordagem) e `Estrutura_Militar_das_Grandes_Casas.md` (patentes navais).
+>
+> Os navios inventados da Federação dos Sóis são da Royal Dockyards, a estatal da Marinha (`Empresas/Nacoes/Federated_Suns/Royal_Dockyards.md`); o estaleiro que este catálogo chamava de "Estaleiros Reais de Kathil" é a origem dela [JOGADOR, 22/12/2026].
 
 ---
 
@@ -56,7 +58,7 @@ Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espa�
 
 Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um planeta é rico.
 
-**EN-01 · Classe Saint-Louis** [INVENÇÃO] · Federação dos Sóis · Estaleiros Reais de Kathil · 2912 · 2 navios em serviço
+**EN-01 · Classe Saint-Louis** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2912 · 2 navios em serviço
 *Dados:* 28.000 t; 240 m; 52 km/h; propulsão por turbinas a combustível; tripulação de 1.400.
 *Armas:* nove canhões navais de 356 mm em três torres triplas; doze autocanhões AC/10; vinte e quatro AC/2 antiaéreos; oito LRM-20.
 *Aparência:* casco longo e escuro, três torres enormes, uma superestrutura em torre com o sol Davion pintado em ouro.
@@ -128,7 +130,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 ---
 ## 7. Fragatas (3)
 
-**FR-01 · Classe Vigilant** [INVENÇÃO] · Federação dos Sóis · Estaleiros Reais de Kathil · 2975 · 14 navios em serviço
+**FR-01 · Classe Vigilant** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2975 · 14 navios em serviço
 *Dados:* 3.800 t; 115 m; 60 km/h; tripulação de 190.
 *Armas:* um canhão de 127 mm; quatro AC/2; dois LRM-10; tubos de torpedo; um helicóptero Albatros ou Pelican.
 *Aparência:* casco cinza de linhas simples, hangar grande na popa.
@@ -242,7 +244,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Aparência* [INVENÇÃO]: casco largo e chato, convés que se fecha como uma concha antes de mergulhar.
 *Em 3026* [NÃO VERIFICADO]: quantos sobrevivem, e onde. No roleplay [INVENÇÃO], a Liga mantém um ou dois, cuja localização é segredo de Estado.
 
-**PV-03 · Classe Crucis** [INVENÇÃO] · Federação dos Sóis · Estaleiros Reais de Kathil · 2970 · 3 navios em serviço
+**PV-03 · Classe Crucis** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2970 · 3 navios em serviço
 *Dados:* 26.000 t; 240 m; 52 km/h; turbinas; tripulação de 2.100; grupo aéreo de 36 aviões e 8 helicópteros.
 *Aparência:* convés angulado, ilha alta com o sol Davion na chaminé.
 *Grupo aéreo típico:* 16 Meteor navais, 12 Vengeance navais, 4 Tempest de reconhecimento, 4 aviões de alerta antecipado, 6 Pelican e 2 Albatros.
@@ -258,7 +260,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Aparência:* casco de cruzador com uma floresta de antenas e quase nenhuma arma.
 *Função:* centro de comando flutuante de uma Armada inteira, ou de uma operação de desembarque.
 
-**DS-01 · Classe Normandie** [INVENÇÃO] · Federação dos Sóis · 2990 · navio de desembarque de tanques
+**DS-01 · Classe Normandie** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, East Sea (New Avalon) · 2990 · navio de desembarque de tanques
 *Dados:* 8.000 t; 140 m; 35 km/h; leva 20 tanques médios ou 4 'Mechs deitados em berços, mais 400 soldados.
 *Aparência:* casco de proa chata que se abre em duas portas e baixa uma rampa na praia.
 *Função:* desembarque anfíbio. Um 'Mech desembarcado de navio chega sem o aviso de uma DropShip em descida.

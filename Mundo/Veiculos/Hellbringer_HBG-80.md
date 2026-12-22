@@ -18,7 +18,7 @@
 | Apelido | *The Savior*, dado pela infantaria da AFFS | [JOGADOR quanto ao apelido; INVENÇÃO quanto à origem] |
 | Tipo | Obuseiro autopropulsado sobre rodas, 8×8 | [JOGADOR; imagem] |
 | Classe de peso | Pesado (60 t) | [JOGADOR] |
-| Fabricante | Kathil Heavy Vehicles, Kathil (Federação dos Sóis) | [JOGADOR quanto à Federação; INVENÇÃO quanto à empresa, já registrada no catálogo] |
+| Fabricante | Royal Ordnance, na fábrica de Kathil (a ROF Kathil, que todos chamam de Kathil Heavy Vehicles), Federação dos Sóis | [JOGADOR quanto à Federação e à estatal; INVENÇÃO quanto à fábrica] |
 | Entrada em produção | HBG-40 em 2940; HBG-80, o modelo atual, em 2980 | [JOGADOR quanto à época; INVENÇÃO quanto aos anos] |
 | Unidades fabricadas | Cerca de 7.000 desde 2940, das quais 4.600 HBG-80 | [INVENÇÃO] |
 | Raridade | Antigo e comum: está em quase toda formação de artilharia da AFFS e em muitas milícias da Federação | [JOGADOR] |
@@ -44,7 +44,7 @@
 
 O Hellbringer é um caminhão de oito rodas com uma peça de 155 mm em cima, e tudo nele obedece a uma ideia: chegar, atirar e sumir antes que a resposta chegue. Não tem torre, não tem blindagem fora da cabine, não tem uma metralhadora sequer. O que tem é uma peça que entrega 20 pontos de dano a trinta quilômetros, um computador que a aponta sem levantamento topográfico, um radar que vê de onde vêm as granadas inimigas e pás hidráulicas que o firmam no chão em um minuto.
 
-A Kathil Heavy Vehicles o batizou de *Hellbringer*, o que traz o inferno. A infantaria da Federação deu a ele outro nome.
+A Royal Ordnance o batizou de *Hellbringer*, o que traz o inferno. A infantaria da Federação deu a ele outro nome.
 
 ### O apelido
 
@@ -62,7 +62,7 @@ Na Terceira Guerra de Sucessão, a artilharia autopropulsada sobre lagartas da A
 
 ### 2.2 O HBG-40
 
-A Kathil Heavy Vehicles respondeu em 2940 com o **HBG-40**: um caminhão 8×8 com um obus de 105 mm, o FH 105-L *Gideon*, uma Field Howitzer leve [INVENÇÃO; RETCON]. Era barato, andava em qualquer estrada e virou a artilharia das brigadas leves e das milícias. Tinha dois defeitos: a peça de 105 mm não derrubava fortificações, e a equipe de seis homens trabalhava toda exposta.
+A Royal Ordnance respondeu em 2940 com o **HBG-40**: um caminhão 8×8 com um obus de 105 mm, o FH 105-L *Gideon*, uma Field Howitzer leve [INVENÇÃO; RETCON]. Era barato, andava em qualquer estrada e virou a artilharia das brigadas leves e das milícias. Tinha dois defeitos: a peça de 105 mm não derrubava fortificações, e a equipe de seis homens trabalhava toda exposta.
 
 ### 2.3 O HBG-80
 
@@ -77,7 +77,7 @@ O chassi cresceu para 60 toneladas e ganhou um motor maior. A cabine foi blindad
 
 ### 2.4 Produção
 
-A Kathil Heavy Vehicles fabrica o Hellbringer em Kathil, a cerca de setenta por ano [INVENÇÃO]. Por ser comum, as peças de reposição existem em quase todo depósito da AFFS, e a munição de 155 mm é a mesma do Thunderclap.
+A Royal Ordnance fabrica o Hellbringer na ROF Kathil, a cerca de setenta por ano [INVENÇÃO]. Por ser comum, as peças de reposição existem em quase todo depósito da AFFS, e a munição de 155 mm é a mesma do Thunderclap.
 
 ---
 
@@ -344,7 +344,7 @@ O Hellbringer é comum e simples [INVENÇÃO]: caminhão diesel, peças da indú
 
 | Item | Preço [ESTIMATIVA] |
 |---|---|
-| Hellbringer HBG-80 novo, da Kathil Heavy Vehicles | 830.000 C-bills |
+| Hellbringer HBG-80 novo, da Royal Ordnance | 830.000 C-bills; 1.245.000 em 3026, com o fator ×1,5 de `../Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md` |
 | Usado, revisado | 520.000 a 640.000 C-bills |
 | HBG-40 usado, de milícia | 300.000 a 380.000 C-bills |
 | Tubo novo de 155 mm | 45.000 C-bills |
@@ -503,7 +503,7 @@ Dimensões, desempenho, blindagem e pesos, preços e custos mensais, a divisão 
 
 ### INVENÇÃO
 
-A Kathil Heavy Vehicles como fabricante (já registrada no catálogo), a origem do apelido, os anos das versões, os números de produção, o carregador, a doutrina, as variantes e o histórico.
+A Royal Ordnance como fabricante, na ROF Kathil (decisão do jogador de 22/12/2026; antes, a Kathil Heavy Vehicles do catálogo), a origem do apelido, os anos das versões, os números de produção, o carregador, a doutrina, as variantes e o histórico.
 
 **Da reforma de 19/12/2026, por escolha do narrador, a pedido do jogador:** a peça FH 155-H *Jericho*, com os números da classe pesada, e o FH 105-L *Gideon* do HBG-40, com o significado dos nomes; a blindagem compósita de 48 pontos; o paiol isolado; a rede de batalha; as duas manobras de doutrina; os efeitos de regra da fragmentação e da flechette; os drones e o kit de quartel-general do HBG-80C; os números do HBG-80R e do HBG-80M.
 

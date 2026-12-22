@@ -92,6 +92,8 @@ Decisão do jogador, 18/12/2026.
 
 **O limite.** Quando o cânone dá a um equipamento de regra uma data posterior a 3026, a data canônica vale, salvo RETCON registrado nesta seção. Exemplos: a contramedida eletrônica Guardian (extinta em 2845, volta em 3045), a munição perfurante de autocanhão (3059) e o computador de mira (3062) [CÂNONE]. Versões simples do século XXI dessas coisas podem aparecer na narrativa, como um bloqueador de rádio comum ou um projétil de núcleo duro, mas sem efeito de regra: contra a blindagem e a eletrônica de BattleTech, não mudam o resultado.
 
+**RETCON: IA de bordo no ramo motorizado** (decisão do jogador, 22/12/2026). Depois da Queda da Liga, a guerra motorizada evoluiu por um ramo próprio da árvore tecnológica, e nele a IA de apoio é comum: a Huntress, desde 2796, nas aeronaves leves de combate e nos helicópteros; um modelo mais caro nos bombardeiros e aparelhos pesados. Blindados não têm IA. Nenhuma IA de bordo dá o bônus de computador de mira, decide sozinha ou invade sistemas. Efeitos de regra, peso e preço: `Empresas/Nacoes/Federated_Suns/Royal_Aircraft_Works.md`, seção 5.2.
+
 **RETCON: lançadores de foguetes.** No cânone, o lançador de foguetes moderno surge em 3064, na Marian Hegemony, adaptado dos lançadores portáteis de infantaria como substituto simples e rústico de outras armas, e só se espalha pela Esfera Interna por volta de 3067; a antiga Aliança Terrana já fabricava versões rudimentares [CÂNONE]. No roleplay, o lançador existe em 3026: o foguete não guiado nunca deixou de ser fabricado, era só a arma barata que ficava à sombra dos SRMs e dos LRMs. Pode equipar veículos, 'Mechs e aeronaves. Os números estão na tabela da seção 2.1.
 
 - **Salva única.** O lançador dispara todos os foguetes de uma vez e fica vazio [CÂNONE].
@@ -699,6 +701,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Tradução do dano em cena, tempos de reparo, doutrina, método de resolução, registro técnico e tudo o que se refere ao corpo de André em combate.
 
 ### RETCON
+- IA de bordo comum nas aeronaves e helicópteros do ramo motorizado; blindados sem IA; nenhuma IA dá bônus de computador de mira (decisão do jogador, 22/12/2026; seção 2.4).
 - Toda arma de infantaria é balística; armas de energia portáteis não existem no roleplay (decisão do jogador, 23/11/2026).
 - Tecnologia simples do século XXI existe em 3026 e não é lostech, com o limite das datas canônicas de regra; lançadores de foguetes disponíveis em 3026, contra 3064 no cânone (decisão do jogador, 18/12/2026; seção 2.4).
 - Calibres em milímetros para os autocanhões, com faixas típicas por classe e os perfis rápido, padrão e pesado (decisão do jogador, 18/12/2026; seção 2.5).

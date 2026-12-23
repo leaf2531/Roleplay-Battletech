@@ -280,6 +280,15 @@ Cada peça tem uma sigla em inglês, usada nas ordens e nas fichas de jogo.
 | **IF** | Dupla de blindados de infantaria | Duas máquinas; levam dois esquadrões | O carro conta como a equipe que suprime, no turno seguinte ao desembarque |
 | **TK** | Dupla de tanques | Dois tanques | Um esquadrão a pé a até 1 hexágono impede que a infantaria inimiga os ataque de perto sem ser vista |
 
+**Artilharia de barragem** [JOGADOR, 23/12/2026]
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **RK** | Foguetes (*Rocket*) | Dois carros lançadores de foguetes, 8 pessoas | Uma salva cobre até 32 hexágonos em 40 segundos; depois, 10 minutos de recarga com carro próprio |
+| **ML** | Mísseis (*Missile Launcher*) | Dois carros lançadores de mísseis, 8 pessoas | Conforme o míssil: antiaéreo de médio alcance, antinavio e antinave, ataque ao solo |
+
+Não se anexam a pelotão nenhum. Formam baterias, na divisão de artilharia ou na reserva do regimento, e pedem uma peça AS e uma AD-I ou AD-V a até 3 hexágonos.
+
 O catálogo está aberto. Peça nova precisa de seis pessoas ou de duas máquinas, de uma sigla e de uma regra.
 
 ### 5.4 As montagens padrão: os nove pelotões [JOGADOR quanto à lista]
@@ -363,6 +372,7 @@ Não dá para todos. O capitão que põe os dois AD-I com o pelotão da frente d
 |---|---|---|
 | **Pelotão de tanques** | 4 tanques, em duas duplas (duas peças TK); aceita dois anexos | Leftenant |
 | **Bateria** | 6 obuses autopropulsados, ou 4 rebocados | Captain |
+| **Bateria de barragem** | 4 lançadores (duas RK, ou uma RK e uma ML), 2 carros de remuniciamento e 1 de comando; 36 pessoas | Captain |
 | **Lança de 'Mechs** | 4 'Mechs [CÂNONE] | Leftenant, MechWarrior |
 | **Seção de helicópteros de ataque** | 4 | Leftenant |
 | **Flight, esquadrão e ala de caças** | 2, 6 e 20 [CÂNONE] | Leftenant, Captain, Major |
@@ -452,7 +462,7 @@ As duas têm os mesmos limites:
 
 - Tripulação de quatro por blindado, para a conta.
 - Suporte, engenharia e médico são o estoque de peças da divisão (seção 5.7). As antiaéreas blindadas vêm do batalhão; na blindada e na mecanizada, que já estão em 30, cada AD-V entra no lugar de uma dupla.
-- A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo.
+- A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo. Cabe nela uma bateria de barragem, que leva a conta a 28.
 - A aerotransportada leva 240 homens por viagem, com 20 aeronaves de 12 lugares: chega em três levas, com o material leve.
 
 ### 7.5 Uma companhia típica [INVENÇÃO; ESTIMATIVA]
@@ -865,6 +875,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Transporte de tropa** | **12 lugares,** ou múltiplo de 6; barato; três levam um pelotão de 28 com sobra para carga |
 | **Reconhecimento** | 6 lugares ou menos; silencioso; rádio de longo alcance; 600 km de autonomia |
 | **Artilharia autopropulsada** | Bateria de 6; atira e sai |
+| **Lançador de foguetes e mísseis** | Sai de posição em 2 turnos; recarrega em 10 minutos com carro próprio; aguenta estilhaço |
 | **Antiaéreo** | Trabalha em dupla, com 3 tripulantes por máquina; acompanha os tanques; radar que avise a infantaria |
 | **Engenharia, ponte, recuperação** | A classe de peso do tanque mais pesado da unidade |
 | **Ambulância** | Mesma velocidade do blindado de infantaria |

@@ -51,7 +51,7 @@
   - A maioria dos tanques tem motor a combustão.
   - Exceções caras, como o Dreadnought, têm motor de fusão.
   - Só esses podem levar a única arma de energia da família: o canhão de partículas anti-'Mech, o Arc Cannon (seção 3).
-- **Lançadores múltiplos de foguetes e munição vagante:** ficam fora da artilharia de veículo.
+- **Munição vagante:** fica fora da artilharia de veículo. Os lançadores múltiplos de foguetes, que também ficavam, entraram em 23/12/2026 [JOGADOR]: seção 4.5.
 - **Drones armados:** proibidos (seção 11).
 
 **Escopo**
@@ -375,6 +375,17 @@ O Rifle Gauss é arma do cânone e fica com os 'Mechs. O Gauss vehicular é uma 
 - **Disponibilidade:** peças, bobinas e munição são raras em toda a Esfera Interna.
 - **Primeiro modelo:** o VG 90-H do Dreadnought Mark III, com projétil de 90 mm e classe pesada [INVENÇÃO quanto ao calibre].
 
+### 2.12 Close Mortar — morteiros curtos de flanco, padrão [JOGADOR quanto à arma; ESTIMATIVA quanto aos números]
+
+Tubos curtos presos ao lado do casco, contra infantaria em rua estreita. O modelo da Federação é o *Hedgehog*, no Montgomery.
+
+| Banco | Contra infantaria | Contra blindados | Onde | Descargas | Peso | Preço |
+|---|---|---|---|---|---|---|
+| 10 tubos de 60 mm | 3D6, ignorando esquina, muro baixo, vala e saco de areia; não ignora teto | 1 | Os dois hexágonos encostados naquele flanco, de 15 a 60 m | 1 por banco | 0,2 t, carregado | 5.000; recarga, 3.000 e 10 minutos, por fora |
+
+- Contra infantaria que ataca de perto, dispara antes dela.
+- Infantaria amiga nos dois hexágonos leva o dano se não tirar 7 ou mais em 2D6.
+
 ---
 
 ## 3. Arc Cannon — canhão de partículas anti-'Mech, só em veículos de fusão [JOGADOR]
@@ -462,6 +473,20 @@ Contra grau de 'Mech, um quarto. Dispara de dentro do veículo, por escotilha no
 | Apoio aéreo em patrulha sobre a área | 2 turnos |
 | Apoio aéreo em alerta no solo | 60 turnos (10 minutos) |
 
+### 4.5 Barrage Rocket — lançador múltiplo de foguetes, padrão [JOGADOR, 23/12/2026]
+
+Inspirado no LAR-160 e no M270.
+
+| Classe | Foguete | Carga | Grupo por hexágono | No hexágono / vizinhos | Alcance | Lançador, vazio | Foguete | Preço |
+|---|---|---|---|---|---|---|---|---|
+| Média | 160 mm, 110 kg | 64 | 4 | 30 / 15 | 4 a 45 km | 4,8 t, com escudos | 1.200 | 320.000 |
+| Pesada, só naval | 240 mm, 0,4 t | 24 | 2 | 40 / 20 | 8 a 80 km | 12 t | 6.000 | 900.000 |
+
+- Sem guiagem: +1 para acertar; se errar, desvia 1D6 hexágonos, mais 2 acima de 30 km.
+- A média atira 4 grupos por turno, ou 8 com +1. Esvazia, e recarrega em 10 minutos com carro próprio.
+- Contra grau de 'Mech: um quarto, salvo o foguete anti-'Mech, raro.
+- Os modelos são os da Federação: M-160 e Mk 240 *Congreve*, da Ashcombe. Foguetes, escudos e regras completas em `Armas/Congreve_e_Hale.md`. A classe leve e os modelos das outras Casas ficam [a definir]; o Nebelwerfer, o Huoshen e o Grad do catálogo serão convertidos para esta família.
+
 ---
 
 ## 5. Defesa aérea
@@ -510,6 +535,10 @@ Uma bateria de longo alcance que acerta uma DropShip em descida faz 5 por míssi
 | **Radar antidrone** | 0,25 t | Detecta drones pequenos a 5 km. Sem ele, um drone é alvo não localizado (+2) | 15.000 |
 | **Interferidor antidrone** | 0,5 t | Raio de 2 km: cada drone no raio perde o enlace com 6 ou mais em 2D6 e volta para casa ou pousa. Drones dentro da bolha de um Guardian são imunes | 20.000 |
 | **Rajada programável** | Munição | A Light Gun, a Rapid Gun, a Storm Gun e a Flak Gun com explosivo programável: −2 contra drones | Munição ×2 |
+
+### 5.5 O nível médio [JOGADOR, 23/12/2026]
+
+Entre o curto alcance, de 10 km, e o longo, de 40, a Federação tem o ***Parapet***, disparado do lançador modular *Hale*: 14 de dano, 25 km, teto de 18.000 m, 0,35 t, 30.000 C-bills. O mesmo lançador aceita mísseis antinavio, de ataque ao solo e anti-'Mech: `Armas/Congreve_e_Hale.md`, seção 5. Os das outras Casas ficam [a definir].
 
 ---
 
@@ -1046,6 +1075,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 | Casa | Designação (leve) | Fabricante | Traço |
 |---|---|---|---|
 | Federação dos Sóis | M-230, 30 mm | Ashcombe Ordnance | Alimentação dupla: troca de munição sem perder turno |
+| Federação dos Sóis (rotativo) | M-30R, 30 mm | Ashcombe Ordnance | 1.200 tiros por minuto: rajada longa de 10 projéteis de 1; não faz tiro a tiro; 6,5 t, 45.000 (`Veiculos/Montgomery_MTG-1D.md`, seção 6.2) |
 | Comunidade de Lyran | MK 30-2 | Brandt Waffenwerke | Explosivo programável de dotação |
 | Combine Draconis | Type 09, 30 mm | Kanemitsu Kōgyō | Rajada de 6 projéteis de 1 |
 | Confederação Capelana | ZPT-30, de 2 canos | Fang Heavy Industries | Rajada de 6 projéteis de 1; −1 disparo por tonelada |
@@ -1183,7 +1213,7 @@ O jogador decidiu a ordem: primeiro este documento, depois as perguntas da infan
   - Canhão automático com dois modos.
   - Míssil anticarro por fio ou feixe laser, mais lançadores de foguetes.
 - **Fogo indireto:**
-  - Obus e morteiro; sem lançador múltiplo e sem munição vagante.
+  - Obus e morteiro; sem munição vagante. O lançador múltiplo, então excluído, entrou em 23/12/2026.
   - Um quarto contra 'Mechs na artilharia.
   - Alcance realista com munição guiada.
   - Guiagem laser e inercial, satélite onde houver.

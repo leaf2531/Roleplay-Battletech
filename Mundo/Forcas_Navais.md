@@ -305,7 +305,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 ## 14. Infantaria naval e bases submarinas [INVENÇÃO sobre CÂNONE]
 
 **Infantaria naval.** Cada Armada tem tropas de desembarque e de abordagem:
-- **Federação:** os Fuzileiros da Armada, com o fuzil Ranger, a escopeta Bulkhead e o transporte Delfino de exportação.
+- **Federação:** os Fuzileiros da Armada, com o fuzil FI-M12, a escopeta Bulkhead e o transporte Delfino de exportação.
 - **Comunidade:** os *Seebataillone*, especialistas em portos e em mundos gelados.
 - **Combine:** a Infantaria Especial de Desembarque, que treina ataques noturnos a partir de submarinos Ryūjin-T.
 - **Confederação:** milícias navais numerosas e mal equipadas, e uma brigada de elite em Capella.

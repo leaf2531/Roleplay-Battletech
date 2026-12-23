@@ -4,7 +4,9 @@
 >
 > Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para a ficha própria.
 >
-> Decisões do jogador de 23/12/2026. Relacionados: `../Federated_Suns/Base_Industrial_Federated_Suns.md`, `../Lyran_Commonwealth/Base_Industrial_Lyran_Commonwealth.md`, `../Draconis_Combine/Base_Industrial_Draconis_Combine.md`, `../Capellan_Confederation/Base_Industrial_Capellan_Confederation.md`, `../../../Politica_Leis_e_Nobreza_3026.md` e `../../../Naves/ESC-22.md`.
+> Decisões do jogador de 23/12/2026. **Os dois documentos com os números:** `Armamentistas_Free_Worlds_League.md` (a Irian, as seis complexas e as licenciadas) e `Cadeia_de_Recursos_Free_Worlds_League.md` (extração e refino).
+>
+> Relacionados: `../Federated_Suns/Base_Industrial_Federated_Suns.md`, `../Lyran_Commonwealth/Base_Industrial_Lyran_Commonwealth.md`, `../Draconis_Combine/Base_Industrial_Draconis_Combine.md`, `../Capellan_Confederation/Base_Industrial_Capellan_Confederation.md`, `../../../Politica_Leis_e_Nobreza_3026.md` e `../../../Naves/ESC-22.md`.
 
 ---
 
@@ -17,27 +19,40 @@
 | **Voto** | Compra acima de 100 milhões de C-bills vai a voto: **2 meses a mais** | [JOGADOR quanto aos 2 meses; ESTIMATIVA quanto ao limite] |
 | **Variedade** | Cada campeã faz a própria versão de tudo. Um modelo novo sai de fábrica em **duas versões provinciais**, com um equipamento diferente entre elas | [JOGADOR quanto à variedade; INVENÇÃO quanto à regra] |
 | **Peça de outra província** | Dobra o tempo do conserto | [INVENÇÃO] |
+| **Pedágio** | Cada divisa de província cobra 6% sobre material, peça e máquina nova. Já está no preço do catálogo | [JOGADOR] |
 | **Preço** | O padrão do catálogo | [ESTIMATIVA] |
 
 ---
 
 ## 1. A cota
 
+**A reforma do contrato** [JOGADOR quanto às empresas; INVENÇÃO quanto à história]: em 3019, o Joint Armaments Committee pôs uma empresa à frente de cada ramo. As campeãs provinciais continuam, com dono, nome e modelos próprios.
+
+| Ramo | Quem lidera | Quem fabrica junto |
+|---|---|---|
+| BattleMechs | **Irian BattleMechs Unlimited**, 40% | Gibson Federated, 25%; Kali Yama, 20%; Corean MacAdams-Suharno, 15% |
+| Blindados | **Oriente Mezzi Corazzati**, 65% | Zbrojovka Stewart, 20%; Arsenal de Atreus, 15% |
+| Aviação | **Andurien AeroTech** | Imstar Aerospace |
+| Naves | **SelaSys Incorporated** | Andurien AeroTech, em Westover |
+| Canhões e munição | **Ferrante** | Kallon Industries |
+| Motores | **Motori Valcamonica** | Irian e Kali Yama, nos próprios 'Mechs |
+| Eletrônica e mísseis | **Argyros Systems**, com a Garret SatComm | — |
+
 ### 1.1 A divisão [INVENÇÃO quanto aos números; a soma é 100]
 
 | Província | Cota | Campeãs | Ramo |
 |---|---|---|---|
-| **Marik Commonwealth** | 26 | **Arsenal de Atreus**, Atreus; **SelaSys Incorporated**, Loyalty [CÂNONE quanto à empresa] | Blindados leves e médios, armas de infantaria; JumpShips |
-| **Ducado de Oriente** | 20 | **Oriente Mezzi Corazzati**, Oriente; **Ferrante**, Oriente (Ferrante Armi, canhões; Ferrante Aerospaziale, caças) | Blindados, transportes, artilharia; o *Rondone*, sob licença |
+| **Marik Commonwealth** | 26 | **Arsenal de Atreus**, Atreus; **SelaSys Incorporated**, Loyalty [CÂNONE quanto à empresa]; **Kali Yama**, Kalidasa [CÂNONE; NÃO VERIFICADO quanto à província] | Blindados leves e médios, armas de infantaria; naves; 'Mechs |
+| **Ducado de Oriente** | 20 | **Oriente Mezzi Corazzati**, Oriente; **Ferrante**, Oriente (Ferrante Armi, canhões; Ferrante Aerospaziale, caças); **Motori Valcamonica**, Oriente | Blindados, transportes, artilharia, munição, motores; o *Rondone*, sob licença |
 | **Ducado de Andurien** | 16 | **Andurien AeroTech**, com sede em Ennis, Westover, e fábrica em Andurien [CÂNONE quanto à empresa] | Caças, helicópteros, naves auxiliares, corvetas |
 | **Principado de Regulus** | 15 | **Regulan Arms** e **Argyros Systems**, Regulus | Armas de infantaria; mísseis e eletrônica |
 | **Stewart Commonality** | 11 | **Zbrojovka Stewart**, Stewart; **Corean Enterprises MacAdams-Suharno**, Glencoe, Stewart [CÂNONE quanto à empresa] | Blindados, metralhadoras, navios de mar; 'Mechs |
 | **Silver Hawks Coalition** | 5 | **Imstar Aerospace**, Amity [CÂNONE quanto à empresa e ao lugar] | Caças leves |
-| **Mundos sem grande província** | 7 | **Brooks Incorporated**, Kendall [CÂNONE]; **Kallon Industries** [CÂNONE quanto à empresa] | Blindados leves; armas e 'Mechs |
+| **Principality of Gibson e mundos sem grande província** | 7 | **Irian BattleMechs Unlimited**, Irian; **Gibson Federated BattleMechs**, Gibson; **Brooks Incorporated**, Kendall; **Kallon Industries** [CÂNONE quanto às quatro] | 'Mechs; blindados leves; armas |
 
 [CÂNONE quanto à existência das províncias; a sede da Argyros e a da Ferrante Armi são novas: INVENÇÃO]
 
-- **A cota é de dinheiro, não de contratos.** Uma província que não ganha o tanque ganha as lagartas dele.
+- **A cota é de dinheiro, não de contratos.** Uma província que não ganha o tanque ganha as lagartas dele. O pessoal de cada empresa em cada província está em `Armamentistas_Free_Worlds_League.md`, seção 0.1.
 - **Cota estourada:** passar por cima da divisão custa ao Capitão-General 10% a mais no preço, pago às províncias que ficaram de fora [INVENÇÃO].
 - **Pela Resolução 288,** o Capitão-General pode comprar sem voto "enquanto durar a crise" [CÂNONE quanto à Resolução]. Faz isso com munição e peças. Com programa grande, o Parlamento desconta no orçamento do ano seguinte [INVENÇÃO].
 
@@ -77,7 +92,7 @@ O programa da ***Scudiero*** (`../../../Naves/ESC-22.md`, seção 14) foi votado
 
 Todos ganharam. A nave sai de duas linhas, Westover e Ionus, que usam tubulação, conectores e parafusos diferentes. O AMS é o melhor da subclasse. E o chefe de máquinas de uma *Scudiero* abre a caixa da peça de reposição sem saber de que linha ela veio.
 
-**Para o narrador** [CÂNONE quanto à secessão]: o Ducado de Andurien se separa da Liga em 3030. Nesse dia, a FWLM perde a linha de Westover, a maior parte dos helicópteros e 16% da indústria.
+**Para o narrador** [CÂNONE quanto à secessão]: o Ducado de Andurien se separa da Liga em 3030. Nesse dia, a FWLM perde a linha de Westover, a maior parte dos helicópteros e 16% da indústria (`Cadeia_de_Recursos_Free_Worlds_League.md`, seção 9).
 
 ---
 
@@ -85,11 +100,11 @@ Todos ganharam. A nave sai de duas linhas, Westover e Ionus, que usam tubulaçã
 
 | Estaleiro | Província | O que faz em 3026 |
 |---|---|---|
-| **Ionus** | Marik Commonwealth | Assault Ships, corvetas (a *Scudiero*), JumpShips |
-| **Illium** | [a definir] | DropShips e fragatas |
+| **Ionus** (SelaSys) | Marik Commonwealth | Assault Ships, corvetas (a *Scudiero*) |
+| **Illium Naval Yard** (SelaSys), em Ionus [CÂNONE quanto ao lugar, em 3079] | Marik Commonwealth | DropShips e fragatas |
 | **Loyalty** (SelaSys) | Marik Commonwealth | JumpShips |
 | **Westover** (Andurien AeroTech) | Andurien | Naves auxiliares, DropShips pequenas, a *Scudiero* |
-| **Gibson** (Brigadier Corporation) | Regulus | DropShips e JumpShips |
+| **Gibson** (Brigadier Corporation) | Principality of Gibson, separado de Regulus [CÂNONE] | DropShips e JumpShips |
 
 ---
 
@@ -114,12 +129,14 @@ Todos ganharam. A nave sai de duas linhas, Westover e Ionus, que usam tubulaçã
 | Brigadier Corporation: Portent (Gibson III); 'Mechs, DropShips e JumpShips | https://cfw.sarna.net/wiki/Brigadier_Corporation |
 | Kallon Industries: opera na Liga e na Federação, em divisões independentes | https://cfw.sarna.net/wiki/Kallon |
 | Imstar Aerospace em Amity, na Silver Hawks Coalition | https://www.sarna.net/wiki/Objectives:_Free_Worlds_League |
+| Principality of Gibson: fundado em 2699 com mundos que deixaram o Principality of Regulus; fiel à Casa Marik | https://cfw.sarna.net/wiki/Principality_of_Gibson |
+| Illium Naval Yard em Ionus, na lista de 3079 | https://www.sarna.net/wiki/Objectives:_Free_Worlds_League |
 | Stewart Commonality: província da Liga desde 2295 | https://cfw.sarna.net/wiki/Stewart_Commonality |
 | Secessão de Andurien em 3030 | `../../../Estado_do_Universo_Marco_3026.md`, calendário canônico |
 
 ### JOGADOR (23/12/2026)
 
-Campeãs provinciais com cota no Parlamento (Oriente, Andurien, Regulus e outras); muita variedade e invenção; compra grande depende de voto, com 2 meses a mais.
+Campeãs provinciais com cota no Parlamento (Oriente, Andurien, Regulus e outras); muita variedade e invenção; compra grande depende de voto, com 2 meses a mais. Na segunda rodada: a Irian com os 'Mechs, seis complexas, as outras campeãs como licenciadas, tarifa de 6% por divisa.
 
 ### RETCON
 
@@ -127,8 +144,9 @@ No cânone, a Andurien AeroTech é divisão da Free Worlds Defense Industries, c
 
 ### NÃO VERIFICADO
 
-- Quais províncias tinham existência formal em 3026 além das cinco maiores; a província de cada estaleiro; os outros fabricantes de 'Mechs da Liga.
+- Quais províncias tinham existência formal em 3026 além das cinco maiores e do Principality of Gibson; a província de cada estaleiro.
+- **A data da separação de Gibson:** o Sarna dá 2699 na página do principado e cerca de 2900 na página do planeta. Nas duas, Gibson já não era de Regulus em 3026.
 
 ### Pendências
 
-As fichas das campeãs, começando pela Andurien AeroTech; a província de Illium.
+As fichas longas das campeãs, começando pela Andurien AeroTech; o mundo da Fabbrica d'Armi di Irece (`Armamentistas_Free_Worlds_League.md`, Pendências).

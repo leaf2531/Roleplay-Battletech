@@ -227,7 +227,7 @@ Dois canhões, dois mísseis ou duas salvas por turno: um pelotão de quatro tan
 | O nome | "Braço de ferro": o modelo capelão da família de mísseis superfície-ar | [INVENÇÃO, da seção 2.14 de `../Regras_de_Combate.md`] |
 | Guiagem | Radar semiativo: o radar de busca do Tiedun fica travado no alvo até o impacto; contra a manobra evasiva do alvo, +2 | [RETCON] |
 | Ogiva | Fragmentação: 8 de dano, +2 no lugar do +1 da espoleta de proximidade | [RETCON] |
-| Alcance | 8, 16 e 24 hexágonos (240, 480 e 720 m) na escala de solo, contra alvos em voo; teto de 6.000 m | [RETCON] |
+| Alcance | 83, 167 e 333 hexágonos (2.500, 5.000 e 10.000 m) na escala de solo, com mínimo de 300 m, contra alvos em voo; teto de 6.000 m | [JOGADOR, 22/12/2026; antes, até 720 m] |
 | Para acertar | −1 contra alvos em voo, como todo míssil superfície-ar | [RETCON] |
 | Cadência | 1 ou 2 por turno, cada um com rolagem própria | [RETCON] |
 | Mísseis | 4 prontos nos tubos; 8 de recarga, em 1 t, num cofre atrás da torre; o mecânico recarrega os quatro tubos em 5 minutos, fora do veículo | [RETCON quanto ao peso; INVENÇÃO quanto ao tempo] |
@@ -438,7 +438,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 **Pontos de jogo a lembrar:**
 - **Houyi:** tiro a tiro (5, −1), rajada (3 de 3) ou rajada longa (4 de 3, emperra com 2 ou 3); contra alvos em voo, −1; teto de 3.000 m.
 - **Postura de escudo:** declarada no início do turno; protege a até 3 hexágonos; cada canhão engaja uma salva ou um míssil guiado; 4 a 6 num dado (3 a 6 na rajada longa), +1 com o mecânico no radar.
-- **Tiebi:** 1 ou 2 por turno, −1 contra alvos em voo, 10 de dano por acerto; teto de 6.000 m; radar travado até o impacto; um quarto contra caças aeroespaciais.
+- **Tiebi:** 1 ou 2 por turno, −1 contra alvos em voo, 10 de dano por acerto; 83 / 167 / 333 hex; teto de 6.000 m; radar travado até o impacto; um quarto contra caças aeroespaciais.
 - **Paiol isolado:** crítico de munição perde a munição dos canhões; ninguém morre.
 - Motor de combustão: acerto crítico no tanque de combustível [CÂNONE, fonte secundária].
 

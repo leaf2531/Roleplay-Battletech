@@ -227,9 +227,9 @@ Dimensões, preço com o novo buscador, produção, travamento, identificação 
 
 A designação FIM-68, os anos exatos, o caso de 3011, as partes em detalhe.
 
-### Pendência
+### Consequência
 
-**O nível de curto alcance,** o dos veículos e navios (*Palisade* e os outros), continua em 720 m na seção 2.14, menos que os portáteis de agora. O jogador decide se ele também muda.
+Para não ficar abaixo dos portáteis, o nível de curto alcance, o dos veículos e navios (*Palisade* e os outros), passou de 720 m a 10 km na seção 2.14 [JOGADOR, 22/12/2026].
 
 ### Colisões de nome
 

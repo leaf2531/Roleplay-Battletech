@@ -25,7 +25,7 @@
 - **O 'Mech é o rei, o tanque é o povo.** Um tanque custa uma fração de um 'Mech do mesmo peso e é muito mais fácil de fabricar e consertar. Por isso as guarnições, as milícias e as unidades de segunda linha são feitas de veículos. Um tanque bem posicionado mata um 'Mech; um tanque com a lagarta partida vira alvo [Regras de Combate, seção 6].
 - **Motores.** A maior parte dos veículos usa motor de combustão interna, barato e sedento de combustível. O motor de fusão aparece nos veículos mais caros e nos herdados da Liga Estelar; dá autonomia quase ilimitada, mas é peça rara.
 - **Locomoção.** Lagartas vencem qualquer terreno, devagar. Rodas são rápidas em estrada e sofrem fora dela. Aerodeslizadores (*hover*) são os mais rápidos e atravessam água, mas não sobem encostas íngremes e não aguentam muito dano. Os VTOLs voam baixo e caem com pouco.
-- **Fábricas.** Os grandes fabricantes canônicos de veículos em 3026 incluem a Quikscell, a Scarborough Manufacturers, a Aldis Industries, a Valiant Vehicles, a Bulldog Enterprises, a Brooks Incorporated e o gigante capelano Ceres Metals, com mais de 500 instalações em mais de 100 mundos [CÂNONE].
+- **Fábricas.** Os grandes fabricantes canônicos de veículos em 3026 incluem a Quikscell, a Scarborough Manufacturers, a Aldis Industries, a Valiant Vehicles, a Bulldog Enterprises, a Brooks Incorporated a capelana Hellespont Industrials (que ficou com os blindados da Ceres em 3025 [JOGADOR]) e o gigante capelano Ceres Metals, com mais de 500 instalações em mais de 100 mundos [CÂNONE].
 - **Variantes.** Nenhum exército tem dinheiro para um chassi diferente para cada função. Um mesmo casco vira transporte, lançador de mísseis, porta-morteiro, ambulância ou posto de comando, e é isso que as variantes deste documento mostram.
 
 ---
@@ -80,7 +80,7 @@
 *Função e história:* o tanque pesado padrão da DCMS. "Kongō" é diamante: inquebrável.
 *Variantes:* **KNG-4K-C**, de comando; **KNG-4K-R**, que troca o LRM por um segundo AC/10 para defesa de prefeitura.
 
-**TP-09 · Tiejia TJ-80L** [INVENÇÃO] · 80 t · lagartas · Ceres Metals, Capella · 2995 · 1.700.000 C-bills
+**TP-09 · Tiejia TJ-80L** [INVENÇÃO] · 80 t · lagartas · Hellespont Industrials, Capella · 2995 · 1.700.000 C-bills
 *Motor e armas:* combustão de 240; 32 km/h; tripulação de 5; dois AC/10 e um LRM-20.
 *Aparência:* simples e feio, de soldas aparentes, pintado de verde com o emblema da Confederação em amarelo.
 *Função e história:* "Tiejia" é armadura de ferro. A Confederação fabrica esse tanque em massa, mais barato que qualquer outro de peso parecido. Morre com facilidade, mas sempre há outro.
@@ -144,7 +144,7 @@
 *Função e história:* "Kiba" é presa, dente de fera. Tanque de choque das unidades de infantaria mecanizada do Combine, feito para avançar com a infantaria e atirar de perto.
 *Variantes:* **KBA-3K-T**, que leva quatro soldados no compartimento traseiro.
 
-**TM-08 · Huben HBN-4L** [INVENÇÃO] · 45 t · lagartas · Ceres Metals, Capella · 2991 · 950.000 C-bills
+**TM-08 · Huben HBN-4L** [INVENÇÃO] · 45 t · lagartas · Hellespont Industrials, Capella · 2991 · 950.000 C-bills
 *Motor e armas:* combustão de 225; 54 km/h; tripulação de 4; AC/5, SRM-4 e lança-chamas.
 *Aparência:* torre redonda e baixa, pintura verde-oliva gasta, o tubo do lança-chamas preso ao lado do canhão.
 *Função e história:* o tanque médio comum da CCAF. "Huben" eram os guardas de elite dos imperadores chineses; o tanque não faz jus ao nome, mas é numeroso.
@@ -162,7 +162,7 @@
 *Função e história:* "Strelec" é arqueiro. Apoio de fogo barato para as forças provinciais.
 *Variantes:* **STR-3M-T**, transporte de munição; **STR-3M-S**, com SRM no lugar dos LRM para defesa de cidade.
 
-**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Ceres Metals, Capella · 3017 (SXG-4L em 3008) · 1.120.000 C-bills
+**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Hellespont Industrials, Capella · 3017 (SXG-4L em 3008) · 1.120.000 C-bills
 *Motor e armas:* combustão a diesel de 220; 72 km/h em estrada; tripulação de 4; Tank Gun TG 75-LA *Baihu*, de 75 mm, com rajada curta; lançador termobárico TL 120-LD *Xuanwu*, de oito tubos em dois blocos, *Gui* (termobárico) e *She* (fragmentação); duas ISM 12,7-RD em estações remotas, *Heng* e *Ha*; dois lançadores de fumaça [armas novas desde 19/12/2026]; blindagem modular de 184 pontos, paiol isolado.
 *Aparência:* casco alto e chanfrado sobre quatro unidades de lagarta, uma em cada canto; torre de canhão longo com a caixa de foguetes atrás, à esquerda, e duas estações de metralhadora no teto.
 *Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kits frontais de desminagem e de lâmina; canhão trocável pela Storm Gun SG-50S *Zhuque*, de 50 mm, ou pelos antiaéreos RG 40-A *Hushi*, de 40 mm, e LG 30-A *Tiangou*, de 30 mm; variantes de caçador de blindados (SXG-5L-H, com o míssil HJ-9) e de comando (SXG-5L-C). Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
@@ -232,7 +232,7 @@
 *Função e história:* reconhecimento do Combine. "Kitsune" é raposa: ver sem ser visto.
 *Variantes:* **KTS-2K-D**, desarmado, com sensores e um posto de observador de artilharia.
 
-**TL-09 · Lieren LRN-3L** [INVENÇÃO] · 30 t · rodas · Ceres Metals, Capella · 3005 · 420.000 C-bills
+**TL-09 · Lieren LRN-3L** [INVENÇÃO] · 30 t · rodas · Hellespont Industrials, Capella · 3005 · 420.000 C-bills
 *Motor e armas:* combustão de 145; 75 km/h; tripulação de 3; AC/5 e SRM-2.
 *Aparência:* carro de quatro rodas grandes, torre pequena, para-choques reforçados.
 *Função e história:* "Lieren" é caçador. Patrulha e caça a guerrilheiros nos mundos ocupados pela Confederação.
@@ -279,7 +279,7 @@
 *Função:* infantaria mecanizada da DCMS.
 *Variantes:* **KBT-2K-S**, com um SRM-4 no lugar do laser.
 
-**BV-05 · Tianma TM-6L** [INVENÇÃO] · veículo de combate de infantaria · 25 t · rodas · Ceres Metals · 3003 · 400.000 C-bills
+**BV-05 · Tianma TM-6L** [INVENÇÃO] · veículo de combate de infantaria · 25 t · rodas · Hellespont Industrials · 3003 · 400.000 C-bills
 *Armas e carga:* AC/2 e metralhadora; leva oito soldados apertados.
 *Aparência:* oito rodas, casco em forma de barco, pintura verde.
 *Função:* infantaria motorizada da CCAF. "Tianma" é o cavalo celeste.
@@ -322,7 +322,7 @@
 *Função:* defesa antiaérea de colunas blindadas liranas.
 *Variantes:* nenhuma de série.
 
-**BV-12 · Fangkong FK-4L** [INVENÇÃO] · antiaéreo · 35 t · rodas · Ceres Metals · 3000 · 560.000 C-bills
+**BV-12 · Fangkong FK-4L** [INVENÇÃO] · antiaéreo · 35 t · rodas · Hellespont Industrials · 3000 · 560.000 C-bills
 *Armas:* dois AC/2 e metralhadora pesada.
 *Aparência:* caminhão blindado de seis rodas com a torre antiaérea atrás da cabine.
 *Função:* defesa antiaérea capelana. "Fangkong" significa, simplesmente, defesa aérea.
@@ -359,7 +359,7 @@
 *Função:* evacuação de feridos na FWLM. Leva quatro macas e um médico.
 *Variantes:* nenhuma.
 
-**BV-18 · Huolong HL-2L** [INVENÇÃO] · lança-chamas · 30 t · lagartas · Ceres Metals · 2988 · 480.000 C-bills
+**BV-18 · Huolong HL-2L** [INVENÇÃO] · lança-chamas · 30 t · lagartas · Hellespont Industrials · 2988 · 480.000 C-bills
 *Armas:* dois lança-chamas e metralhadora.
 *Aparência:* tanque leve com dois bocais na torre e tanques de combustível blindados atrás.
 *Função:* "Huolong" é dragão de fogo. Limpa trincheiras, bunkers e mato. Contra 'Mechs, aquece; contra infantaria, aterroriza.
@@ -371,7 +371,7 @@
 *Função:* atravessar rios e valas sem esperar a engenharia.
 *Variantes:* nenhuma.
 
-**BV-20 · Qianli Yan QLY-3L** [INVENÇÃO] · guerra eletrônica · 25 t · rodas · Ceres Metals · 3024 · 2.300.000 C-bills
+**BV-20 · Qianli Yan QLY-3L** [INVENÇÃO] · guerra eletrônica · 25 t · rodas · Hellespont Industrials · 3024 · 2.300.000 C-bills
 *Armas:* metralhadora.
 *Aparência:* caminhão blindado de seis rodas com mastros, antenas e um gerador barulhento.
 *Função:* "Qianli Yan" é o olho que enxerga mil léguas. Escuta, interfere e engana rádios inimigos. A Confederação apresentou um novo equipamento de guerra eletrônica em 3025 [CÂNONE, ver Estado do Universo]; o roleplay o põe num veículo como este [INVENÇÃO].
@@ -380,10 +380,10 @@
 **BV-21 · Aegis AEG-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 780.000 C-bills
 *Armas e carga:* um canhão automático de 30 mm, a Saetta, Light Gun, na torre, e nenhuma outra arma [armas novas desde 19/12/2026]; blindagem modular, placas reativas não explosivas nos flancos, proteção ativa de interferência, paiol isolado, drone leve; leva nove, um oficial e oito soldados, além do motorista e do atirador; só o oficial tem a tela das câmeras externas; motor de combustão policarburante de 8 km/L.
 *Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de um lugar com mira panorâmica e seis lançadores de fumígenos de cada lado.
-*Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
+*Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e, desde 3025, à Hellespont Industrials e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
 *Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
 
-**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Ceres Metals, Capella · 3018 (TD-1L em 3014) · 1.240.000 C-bills
+**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Hellespont Industrials, Capella · 3018 (TD-1L em 3014) · 1.240.000 C-bills
 *Armas:* dois canhões rotativos de 57 mm SG 57-RA *Houyi*, Storm Gun antiaérea, cópias capelãs primitivas do UAC/5 com quatro canos rotativos e rajada longa (RETCON), e um lançador quádruplo do míssil superfície-ar Tiebi, com 8 mísseis de recarga [armas novas desde 19/12/2026]; blindagem compósita de 88 pontos, paiol isolado, rede de batalha; motor de combustão; 54 km/h; tripulação de 3.
 *Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa do lançador de mísseis no teto e uma cabeça de sensores entre os canhões.
 *Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual contra salvas de foguetes e mísseis guiados, que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
@@ -429,7 +429,7 @@
 *Função:* "Ōzutsu" é o grande canhão. Destrói fortificações. Lento, de alcance médio, mas cada tiro derruba um prédio.
 *Variantes:* nenhuma de série.
 
-**ART-06 · Huoshen HS-40L** [INVENÇÃO] · lança-foguetes múltiplo · 45 t · rodas · Ceres Metals · 2998 · 720.000 C-bills
+**ART-06 · Huoshen HS-40L** [INVENÇÃO] · lança-foguetes múltiplo · 45 t · rodas · Hellespont Industrials · 2998 · 720.000 C-bills
 *Armas:* quarenta foguetes de 122 mm em quatro fileiras.
 *Aparência:* caminhão blindado de oito rodas com o lançador atrás e escudos dobráveis que protegem a cabine da chama do disparo.
 *Função:* "Huoshen" é o deus do fogo. A Confederação compensa a falta de precisão com quantidade.
@@ -528,7 +528,7 @@
 *Função:* transporte da DCMS. O nome é o da antiga liteira japonesa: o soldado vai carregado até a luta.
 *Variantes:* **KGO-2K-M**, porta-morteiro; **KGO-2K-F**, lança-chamas.
 
-**TR-09 · Luoma LM-6L** [INVENÇÃO] · caminhão blindado · 14 t · rodas (6×6) · Ceres Metals · 2975 · 70.000 C-bills
+**TR-09 · Luoma LM-6L** [INVENÇÃO] · caminhão blindado · 14 t · rodas (6×6) · Hellespont Industrials · 2975 · 70.000 C-bills
 *Armas e carga:* metralhadora; leva dezesseis soldados.
 *Aparência:* caminhão de cabine blindada e carroceria de chapa com seteiras.
 *Função:* "Luoma" é mula de carga. É o transporte básico da infantaria capelana e de suas milícias.
@@ -569,7 +569,7 @@
 *Função:* "Honjin" era o acampamento do general na guerra antiga. Comando de regimento da DCMS.
 *Variantes:* nenhuma.
 
-**QG-04 · Shuai SHU-2L** [INVENÇÃO] · 35 t · rodas · Ceres Metals · 3002 · 800.000 C-bills
+**QG-04 · Shuai SHU-2L** [INVENÇÃO] · 35 t · rodas · Hellespont Industrials · 3002 · 800.000 C-bills
 *Armas:* metralhadora pesada.
 *Aparência:* blindado de oito rodas com uma antena alta e uma sala interna dividida: de um lado, o comandante; do outro, o comissário político.
 *Função:* "Shuai" é o general, a peça mais importante do xadrez chinês. Comando de batalhão e regimento da CCAF.

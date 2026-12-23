@@ -1,6 +1,6 @@
 # Base industrial da Confederação Capelana — 3026
 
-> Índice e regras comuns da indústria de defesa da Confederação Capelana. As fichas longas vêm depois, uma por uma.
+> Índice e regras comuns da indústria de defesa da Confederação Capelana. Os números das empresas estão em `Armamentistas_Capellan_Confederation.md` e em `Cadeia_de_Recursos_Capellan_Confederation.md`.
 >
 > Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para a ficha própria.
 >
@@ -24,29 +24,27 @@ O capelano chama esse homem de ***jiancha***, o supervisor [INVENÇÃO quanto ao
 
 ## 1. As empresas
 
-### 1.1 Os dois conglomerados [JOGADOR quanto a serem estes; CÂNONE quanto às empresas]
+Os números de cada uma (direção, fábricas, pessoal, produção, faturamento) estão em `Armamentistas_Capellan_Confederation.md`; quem extrai e refina, em `Cadeia_de_Recursos_Capellan_Confederation.md`.
 
-| Conglomerado | Sede | Ramo | O que faz no repositório |
+### 1.1 A empresa de BattleMechs e as seis complexas [JOGADOR quanto à lista]
+
+| Empresa | Sede | Ramo | O que faz no repositório |
 |---|---|---|---|
-| **Ceres Metals Industries** | Ceres City, Capella | Terra: metais, blindagem, blindados, armas de infantaria. Mais de 500 instalações em mais de 100 mundos [CÂNONE] | *Tiejia*, *Huben*, *Sixiang*, *Tiedun*, *Tianma* (o blindado), *Shuai* e as armas de infantaria da divisão de Capella |
-| **Rashpur-Owens Incorporated** | Herald, Capella | Espaço: DropShips e JumpShips. Depois das primeiras Guerras de Sucessão, ficou com o único estaleiro orbital da Confederação ainda capaz de fazer JumpShips, o antigo da Delhi WarShips [CÂNONE] | ***Longgui***, a ESC-22 da CCAF, desde 2838 |
+| **Earthwerks Limited** | Tikograd, Tikonov [CÂNONE] | BattleMechs | A cota das oito fábricas de 'Mechs da Confederação, inclusive a do Vindicator, em Capella |
+| **Ceres Metals Industries** | Ceres City, Capella [CÂNONE] | Metais, armas de 'Mech e de infantaria, títulos do Estado. Mais de 500 instalações em mais de 100 mundos [CÂNONE] | As armas de infantaria da divisão de Capella; a **Kuang Arms**, de precisão e de forças especiais, é divisão dela |
+| **Rashpur-Owens Incorporated** | Herald, Capella [CÂNONE] | Espaço: DropShips e JumpShips. Depois das primeiras Guerras de Sucessão, ficou com o único estaleiro orbital da Confederação ainda capaz de fazer JumpShips, o antigo da Delhi WarShips [CÂNONE] | ***Longgui***, a ESC-22 da CCAF, desde 2838 |
+| **Hellespont Industrials** | Sylbari, Sian [CÂNONE] | Blindados e caminhões | Desde 3025, todos os blindados que eram da Ceres: *Tiejia*, *Huben*, *Sixiang*, *Tiedun*, *Tianma* (o blindado), *Shuai* e os outros |
+| **Fang-Wei Zhonggong** | Sian | Mísseis, canhões, artilharia, munição | União da **Fang Heavy Industries** e do **Wei Arsenal**, que continuam como divisões; a **Tikonov Ordnance** é a terceira |
+| **Saroyan Special Productions** | Saofeng, Sian [CÂNONE quanto à empresa, fundada em 2880, e à sede] | Aviação | Caças, bombardeiros e helicópteros; a **Tengo Aerospace** (Sarna e St. Ives [CÂNONE, já registrado no repositório]) e a **Gao Shi Hangtian** (Capella, o *Mingdi*) são divisões |
+| **Kunlun Fadongji** | Betelgeuse | Motores | Fusão, turbinas, fissão e os diesels da marca Ceres |
 
 - **A Ceres é também o banco do Estado.** Em 3025, era a principal negociante dos títulos da Confederação, da Liga e do Combine [CÂNONE]. O Chanceler precisa dela tanto quanto ela dele, e o *jiancha* da Ceres é o cargo mais cobiçado da Maskirovka [INVENÇÃO].
 - **Filiais do outro lado:** a Ceres tem fábricas em mundos de outras Casas, como Coventry e Elidere [CÂNONE quanto às filiais]. Elas não têm *jiancha*, e por isso não recebem projeto militar nenhum [INVENÇÃO].
 - **A cadeira em Charterhouse** está em `../../../Charterhouse.md`.
 
-### 1.2 As empresas associadas [INVENÇÃO, salvo indicação]
+### 1.2 A reforma de 3025 [INVENÇÃO sobre JOGADOR]
 
-Privadas e menores, presas a um dos dois conglomerados por contrato de fornecimento. Dividem o *jiancha* dele.
-
-| Empresa | Sede | Presa a | Ramo |
-|---|---|---|---|
-| **Fang Heavy Industries** (Fang Zhonggong) | Sarna [a sede é nova] | Ceres | Canhões, artilharia, antiaérea |
-| **Wei Arsenal** | Sian [a sede é nova] | Ceres | Mísseis |
-| **Kuang Arms** | Capella | Ceres | Armas de infantaria de precisão e de forças especiais |
-| **Gao Shi Hangtian** | Capella | Rashpur-Owens | Caças: o *Mingdi*, cópia do Starscream |
-| **Saroyan Special Productions** | Saofeng, Sian [CÂNONE quanto à empresa, fundada em 2880, e à sede] | Rashpur-Owens | Caças e bombardeiros |
-| **Tengo Aerospace** | Sarna e St. Ives [CÂNONE, já registrado no repositório] | Rashpur-Owens | Caças |
+Até 3024, só a Ceres e a Rashpur-Owens eram conglomerados, e as outras viviam presas às duas por contrato. Em 1º de janeiro de 3025, o Chanceler tirou da Ceres os blindados, os diesels e a cota do Vindicator (`Armamentistas_Capellan_Confederation.md`, seção 1).
 
 ### 1.3 O que é do Estado [INVENÇÃO, salvo indicação]
 
@@ -82,7 +80,7 @@ Três coisas ficaram fora do modelo, porque o Chanceler não as entrega a ningu�
 | Traço | Regra para equipamento novo |
 |---|---|
 | **Forte: munição** | 25% a mais de disparos por tonelada; munição guiada pela metade do preço |
-| **Fraco: sensores** | 20% a menos de alcance de radar e de mira que o padrão |
+| **Fraco: sensores** | 20% a menos de alcance de radar e de mira que o padrão. O sensor importado tem alcance padrão, custa 30% a mais e só chega a 4 em cada 10 máquinas (`Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.6) |
 | **Forte: segredo** | Na primeira batalha contra uma máquina capelana nova, o inimigo não conhece os números dela |
 | **Fraco: tempo** | Os 3 meses a mais por contrato |
 
@@ -110,7 +108,7 @@ A Confederação fica no mínimo da faixa, e dois dos três conhecidos estão em
 
 - **O *jiancha* não é engenheiro.** Veta o que não entende. Alguns se deixam convencer; outros se deixam comprar.
 - **Ninguém vê o conjunto.** O homem que sabe que a peça A não serve na peça B está preso por ter perguntado.
-- **Tudo em Capella.** As sedes dos dois conglomerados, dois estaleiros e a fábrica de blindados dividem um sistema.
+- **Capella e a fronteira.** As sedes da Ceres e da Rashpur-Owens e dois estaleiros dividem um sistema; 35% da indústria está em Tikonov e Sarna, de frente para a Federated Suns [JOGADOR quanto aos 35%].
 
 ---
 
@@ -129,8 +127,8 @@ A Confederação fica no mínimo da faixa, e dois dos três conhecidos estão em
 
 ### JOGADOR (23/12/2026)
 
-Conglomerado privado vigiado; Ceres Metals e Rashpur-Owens; comissário da Maskirovka na diretoria; qualidade boa, segredo garantido, decisão lenta.
+Conglomerado privado vigiado; Ceres Metals e Rashpur-Owens; comissário da Maskirovka na diretoria; qualidade boa, segredo garantido, decisão lenta. Na segunda rodada do dia: Earthwerks nos BattleMechs; Hellespont nos blindados; mísseis e munição, aviação e motores nas outras vagas.
 
 ### Pendências
 
-As fichas da Ceres Metals e da Rashpur-Owens; o quarto estaleiro; os fabricantes de 'Mechs da Confederação, que não foram conferidos nesta sessão.
+As fichas longas das sete empresas; o quarto estaleiro; os lugares de quatro das oito fábricas de 'Mechs.

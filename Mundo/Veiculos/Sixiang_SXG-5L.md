@@ -19,7 +19,7 @@
 | Tipo | Tanque médio modular sobre quatro lagartas | [JOGADOR] |
 | Fama | "O tanque médio flexível multitarefa" | [JOGADOR] |
 | Classe de peso no roleplay | Médio (55 t, o topo da classe) | [ESTIMATIVA] |
-| Fabricante | Ceres Metals, Capella (Confederação Capelana) | [INVENÇÃO sobre CÂNONE] |
+| Fabricante | Hellespont Industrials, Capella (Confederação Capelana), desde 1º de janeiro de 3025; antes, a divisão de veículos da Ceres Metals | [JOGADOR quanto à Hellespont; INVENÇÃO quanto à data] |
 | Entrada em produção | SXG-4L em 3008; SXG-5L, o modelo atual, em 3017 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 2.400 chassis, das duas versões | [INVENÇÃO] |
 | Preço de tabela em 3026 | 1.120.000 C-bills com o módulo de combate | [ESTIMATIVA] |
@@ -93,7 +93,7 @@ O **SXG-5L**, de 3017, é o modelo atual e o desta ficha [INVENÇÃO]. Trouxe tr
 - **A suspensão hidropneumática ajustável**, que levanta o casco até 0,75 m do chão para atravessar pântano e pedra e o abaixa até 0,45 m para esconder o tanque atrás de uma elevação ou para atirar com mais estabilidade.
 - **O lançador Xuanwu dividido em dois blocos de quatro tubos**, *Gui* e *She*, que podem levar ogivas diferentes e disparar separadamente.
 
-A Ceres fabrica o Sixiang em Capella [INVENÇÃO]. Até março de 3026 terão saído da linha cerca de 2.400 chassis, somando o SXG-4L e o SXG-5L, e perto de 1.800 continuam em serviço. A CCAF compra os módulos em proporção fixa: para cada dez chassis, dez módulos de combate, dois lança-pontes, dois de recuperação e três kits de desminagem. Como os módulos se trocam, uma companhia escolhe a configuração de cada veículo de acordo com a missão.
+A linha do Sixiang fica em Capella: era da Ceres até 3024 e é da Hellespont desde 3025, com as peças de mineração ainda compradas da Ceres [INVENÇÃO]. Até março de 3026 terão saído da linha cerca de 2.400 chassis, somando o SXG-4L e o SXG-5L, e perto de 1.800 continuam em serviço. A CCAF compra os módulos em proporção fixa: para cada dez chassis, dez módulos de combate, dois lança-pontes, dois de recuperação e três kits de desminagem. Como os módulos se trocam, uma companhia escolhe a configuração de cada veículo de acordo com a missão.
 
 A Confederação começou a exportar o Sixiang depois da Concórdia de Kapteyn, assinada em 13 de outubro de 3022 [CÂNONE quanto ao tratado; ver `Estado_do_Universo_Marco_3026.md`]. Pequenos lotes foram para a Liga dos Mundos Livres e para o Combine Draconis desde 3023, sobretudo nas versões de engenharia [INVENÇÃO]. Companhias mercenárias a serviço da Confederação podem comprá-lo, com licença da CCAF.
 
@@ -785,7 +785,7 @@ O Sixiang precisa de manutenção rigorosa [JOGADOR]. São quatro unidades de ro
 
 | Item | Preço [INVENÇÃO] |
 |---|---|
-| Sixiang SXG-5L com módulo de combate, novo, da Ceres | 1.120.000 C-bills |
+| Sixiang SXG-5L com módulo de combate, novo, da Hellespont | 1.120.000 C-bills |
 | Chassi sem módulo | 615.000 C-bills |
 | Módulo de combate avulso, com o Baihu | 505.000 C-bills |
 | Módulo lança-pontes | 340.000 C-bills |
@@ -877,7 +877,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 
 | Lugar | Raridade do veículo | Como se consegue [INVENÇÃO] |
 |---|---|---|
-| Confederação Capelana | Comum | Direto da Ceres, ou de segunda mão de unidades da CCAF e das milícias |
+| Confederação Capelana | Comum | Direto da Hellespont, ou de segunda mão de unidades da CCAF e das milícias |
 | Liga dos Mundos Livres | Incomum | Lotes vendidos desde 3023, sobretudo de engenharia |
 | Combine Draconis | Incomum | Lotes pequenos desde 3023 |
 | Federação dos Sóis | Raro | Veículos capturados na fronteira capelã |

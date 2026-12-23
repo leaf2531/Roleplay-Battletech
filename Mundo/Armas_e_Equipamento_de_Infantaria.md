@@ -673,6 +673,12 @@ Federated Industries, New Avalon · 2970 · foguete de 66 mm, carga oca · desca
 *Aparência:* tubo telescópico de fibra verde que se estica para disparar e é jogado fora em seguida.
 *Uso:* cada esquadrão da AFFS leva dois ou três. Fura blindados leves e veículos de transporte; contra um tanque médio, só de lado ou por trás.
 
+**AC-09 · FI-M20 "Mattock"** [JOGADOR]
+Federated Industries, New Avalon · 3010 · foguetes de até 110 mm, carregados pela frente · reutilizável · 6,8 kg com a mira; 3,6 a 4,5 kg cada foguete · 3.700 C-bills a arma, 400 a 1.000 cada foguete
+*Aparência:* tubo verde-oliva com anéis octogonais nas pontas, três punhos, uma mira grande com telêmetro e a ogiva bojuda para fora, com uma ponta comprida no foguete anticarro.
+*Uso:* o cavalo de guerra da infantaria das AFFS, levado por um homem do esquadrão, ao lado dos Spikes. Cinco ogivas: anticarro, demolição, fragmentação, termobárica e Inferno. O contrapeso deixa disparar de dentro de um cômodo.
+*Ficha completa:* `Armas/FI-M20.md`.
+
 **AC-02 · Tharkad Waffenwerke PzF-60 "Eisenfaust"**
 Tharkad Waffenwerke, Tharkad · 2960 · foguete de 110 mm, carga oca · lançador reutilizável com mira óptica, munição descartável em tubo · 12 kg com um tiro · 900 C-bills o lançador, 220 cada tiro
 *Aparência:* tubo grosso com uma ogiva bulbosa na frente e mira óptica presa a um punho com gatilho.
@@ -718,6 +724,12 @@ Um homem a pé não vence um 'Mech de frente [Regras de Combate, seção 5.3]. A
 Federated Industries, New Avalon · 3002 · lançador de SRM portátil de dois tubos · munição: alto-explosivo, carga oca e Inferno · 22 kg o lançador, 9 kg cada par de mísseis · 4.200 C-bills o lançador, 400 a 700 o par
 *Aparência:* dois tubos lado a lado sobre um suporte de ombro com almofada grossa, mira óptica e uma caixa de bateria para a ignição. Exige um atirador e um municiador.
 *Uso:* a arma mais comum da infantaria da AFFS contra 'Mechs. O SRM é tecnologia canônica, introduzida em 2365 [CÂNONE]; o lançador portátil é invenção. Com Inferno, uma salva certeira deixa o 'Mech quente e o piloto com pressa de sair dali.
+
+**AM-06 · Du Val DV-M5 "Piquier"** [JOGADOR]
+Du Val's Division, Sirdar · 3019 · míssil pesado de carga dupla, guiado por feixe laser · posto de tiro em tripé · 34 kg o posto, 46 kg cada míssil · 350.000 C-bills o posto, 60.000 cada míssil
+*Aparência:* tubo octogonal grosso, verde-oliva, sobre um pedestal com tripé; ao lado, uma caixa com duas lentes de tampa erguida, uma térmica e uma de dia, e um punho com gatilho.
+*Uso:* equipe de três. O único míssil de infantaria que fere um 'Mech com dano cheio, a até 4 km. Um só incomoda; vários ao mesmo tempo derrubam e matam. O preço quase nunca deixa juntar mais de dez.
+*Ficha completa:* `Armas/DV-M5.md`.
 
 **AM-02 · Tharkad Waffenwerke RG-120 "Drachentöter"** [INVENÇÃO]
 Tharkad Waffenwerke, Tharkad · 3003 · canhão sem recuo de 120 mm · reparo de duas rodas · 140 kg · 6.500 C-bills, 300 a 500 cada tiro
@@ -822,7 +834,8 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Metralhadora leve do esquadrão | MP-06 KOW-76 Drumfire | PI-01 Warden |
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
-| Antitanque | AR-23 e dois AC-01 Spike | Faca |
+| Lança-foguetes do esquadrão | AC-09 FI-M20 Mattock, com dois foguetes | SM-13 FI-M9 |
+| Fuzileiro com Spike, dois por esquadrão | AR-23 e um AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
@@ -1024,4 +1037,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 112 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 114 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

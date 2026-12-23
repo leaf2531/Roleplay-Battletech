@@ -19,7 +19,7 @@
 | Comandante e presidente em 3026 | Coronel Laurent Du Val | [INVENÇÃO] |
 | Força | Uma companhia reforçada de 16 'Mechs, um regimento blindado, infantaria, artilharia e algumas aeronaves | [JOGADOR] |
 | Pessoal | cerca de 13.500 | [JOGADOR quanto à faixa; ESTIMATIVA quanto ao número] |
-| Faturamento em 3025 | 1,32 bilhão de C-bills | [ESTIMATIVA] |
+| Faturamento em 3025 | 1,38 bilhão de C-bills | [ESTIMATIVA] |
 | Negócios | Segurança de instalações; escolta de comboios e de naves; treinamento de milícias; venda das armas próprias; contratos de combate e de guarnição | [JOGADOR] |
 | Armas próprias | Mísseis e armas pesadas, veículos blindados leves, armas de infantaria e de apoio, proteção | [JOGADOR] |
 | Vende às AFFS | Pouco: tem oficinas, não fábricas | [JOGADOR] |
@@ -64,6 +64,7 @@ Contratar a Divisão custa 30% mais que contratar uma unidade mercenária comum 
 | 2990 | A Divisão perde 6 'Mechs em Sirdar contra uma incursão capelana; fica com 18 | [INVENÇÃO] |
 | 3011 | A Sirdar Capellan March Militia ataca Thomas [CÂNONE]. A Divisão guarda Sirdar enquanto a milícia está fora | [CÂNONE quanto ao ataque; INVENÇÃO quanto à Divisão] |
 | 3016 | Laurent Du Val assume o comando | [INVENÇÃO] |
+| 3019 | O míssil anti-'Mech DV-M5 Piquier entra em serviço; as AFFS compram os primeiros em 3021 | [JOGADOR quanto à arma; INVENÇÃO quanto aos anos] |
 | 3025 | Fim da Terceira Guerra de Sucessão. A Divisão tem 16 'Mechs | [CÂNONE quanto à data; INVENÇÃO quanto aos 'Mechs] |
 
 ---
@@ -232,6 +233,7 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | DVL-4 | **Chasseur** (caçador; a infantaria ligeira e a cavalaria ligeira do exército francês) | Veículo de patrulha e escolta 4×4, de 12 t, desde 3016; o primeiro, o DVL-1, é de 2972 | Motor Beaumont Trent D400-BP-40B, de terceira geração, 400 cv; 100 km/h em estrada e 60 fora; autonomia de 470 km; blindagem compósita de 2 t, 32 pontos (frente 10, flancos 7, traseira 5, teto 3); estação remota com ISM Gun 12,7 e mira térmica estabilizada; lançadores de granadas de fragmentação e fumaça; câmeras 360°; detector de atiradores; telefone de infantaria; 2 tripulantes e 4 guardas | 390.000 |
 | DVL-11 | **Sapeur** (sapador) | Veículo de abertura de rota 6×6, de 22 t, desde 3009 | Motor Beaumont Loire, 600 cv; blindagem compósita de 3 t, 48 pontos; casco em V: uma mina antitanque faz metade do dano e, se não destruir o veículo, não fere a tripulação; kit de desminagem frontal (55 km/h no máximo com ele); braço hidráulico de inspeção com câmera; câmeras 360°; ISM Gun 12,7 em estação remota; 4 tripulantes | 820.000 |
 | DV-M3 | **Arbalétrier** (besteiro) | Míssil anticarro filoguiado, portátil e veicular, desde 2998 | No veículo, o Lineguide leve de fio (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 2.4), 20% mais barato. Feito em oficina: com 2 nos dados da jogada para acertar, o fio parte e o míssil erra. Portátil: `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-06 | Lançador 12.000; míssil 2.400, no veículo ou no tripé |
+| DV-M5 | **Piquier** (piqueiro; a infantaria de lança comprida que parou a cavalaria pesada) | Míssil anti-'Mech de infantaria, guiado por feixe laser, desde 3019 [JOGADOR] | Dano 12 cheio contra 'Mechs, 18 contra blindados, até 4 km: `../../../Armas/DV-M5.md` | Posto 350.000; míssil 60.000 |
 | DV-R7 | **Tirailleur** (atirador) | Fuzil de atirador designado de 7,62×51 mm, desde 3014 | `../../../Armas_e_Equipamento_de_Infantaria.md`, FT-11 | 720 |
 | DV-12 | **Enfant Perdu** (criança perdida; o voluntário que entrava primeiro na brecha) | Escopeta compacta de calibre 12, desde 2941; padrão das AFFS desde 2996 [JOGADOR] | `../../../Armas/DV-12.md` | 210 |
 | DV-84 | **Canonnier** (artilheiro) | Canhão sem recuo de 84 mm, de equipe de dois, desde 3006 | `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-08 | 1.100; 80 a 150 cada tiro |
@@ -245,12 +247,13 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | Sapeur | 12 | Milícias da Marca Capelana |
 | Arbalétrier | 6.000 mísseis e 400 lançadores | Milícias planetárias e da Marca |
 | Tirailleur | 6.000 | Unidades das AFFS na Marca Capelana, milícias e polícias planetárias |
+| Piquier | 60 postos e 600 mísseis | O Intendente, para as AFFS; a própria Divisão |
 | Enfant Perdu | 10.000 | O Intendente, para as AFFS |
 | Canonnier | 3.000, mais 60.000 tiros | Milícias |
 | Garde | 20.000 | A Sirdar Capellan March Militia, polícias e empresas de segurança |
 | Peças e reforma da frota própria | — | A Divisão |
 
-As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, e lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
+As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, os Piquier, comprados um lote por vez, e lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
 
 ---
 
@@ -263,9 +266,9 @@ As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, e lot
 | Segurança de instalações | 428 milhões | 95% |
 | Contratos de combate e de guarnição sob registro mercenário | 448 milhões | 75% |
 | Escolta de comboios e de naves | 248 milhões | 85% |
-| Venda de armas | 139 milhões | — |
+| Venda de armas, dos quais 57 milhões são do Piquier | 198 milhões | — |
 | Treinamento de milícias | 57 milhões | 80% |
-| **Total** | **1.320 milhões** | |
+| **Total** | **1.379 milhões** | |
 
 ### 9.2 Custos e resultado
 
@@ -273,13 +276,13 @@ As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, e lot
 |---|---|
 | Folha, com bônus e encargos | 728 milhões |
 | Manutenção, munição de treino, Camp Valcourt e depreciação | 98 milhões |
-| Materiais das oficinas | 74 milhões |
+| Materiais das oficinas | 112 milhões |
 | Subcontratos de mercenários (seção 10) | 59 milhões |
 | Perdas, reparos de combate e indenizações | 47 milhões |
-| **Total** | **1.006 milhões** |
-| **Lucro antes do imposto** | **314 milhões (24%)** |
-| Imposto (25%) | 78 milhões |
-| **Lucro líquido** | **235 milhões** |
+| **Total** | **1.044 milhões** |
+| **Lucro antes do imposto** | **335 milhões (24%)** |
+| Imposto (25%) | 84 milhões |
+| **Lucro líquido** | **251 milhões** |
 
 A família retira 40%. O resto vai para o *Fonds des Gendarmes*, a reserva de reposição de 'Mechs: um 'Mech médio perdido custa doze milhões, e a Divisão quer poder repor um por ano sem banco.
 

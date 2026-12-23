@@ -266,7 +266,7 @@ As duas com 37 cm contam só esse cano, que custa os mesmos 420 C-bills quando v
 | **FI-M9** | Submetralhadora compacta de 4,7×30 mm, com punho e comandos iguais e carregador próprio | Tripulações e forças especiais (`FI-M9.md`) [JOGADOR] |
 | **Os outros modelos** | — | A definir pelo jogador |
 
-Até lá, a arma automática do esquadrão continua sendo o M-47H, que usa os mesmos carregadores.
+A arma automática do esquadrão não é da família: é a metralhadora leve KOW-76, da Kathil Ordnance Works (`KOW-76.md`) [JOGADOR].
 
 ---
 

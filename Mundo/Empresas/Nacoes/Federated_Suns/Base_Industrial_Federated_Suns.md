@@ -205,7 +205,7 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 |---|---|---|---|
 | **Aerospace Heavy Works (A.H.W.)** | Megacorporação naval privada; Magnatar e Evelyn Kerensky | Desde 2852, fabrica as DropShips militares da Federação (Union, Leopard, Overlord e as outras que o cânone põe em Galax) no Megaplex de Galax, arrendado pela Coroa. Parceira da Royal Dockyards e da Royal Aircraft Works | [JOGADOR; INVENÇÃO quanto à data] |
 | **Ashcombe Ordnance** e **Delacroix Armaments** | Canhões e artilharia; mísseis e armas de aeronave (`../../../Armas_de_Veiculos_e_Aeronaves.md`) | Fornecedoras de armas das três Royals. Continuam independentes; a Delacroix concorre com a Corbeau Systems nos mísseis anticarro | [INVENÇÃO; JOGADOR quanto à independência] |
-| **Kathil Ordnance Works** | Armas de infantaria em Kathil (`../../../Armas_e_Equipamento_de_Infantaria.md`) | Sem ligação com a Royal Ordnance, apesar do nome parecido | [INVENÇÃO] |
+| **Kathil Ordnance Works** | Armas de infantaria em Kathil (`../../../Armas_e_Equipamento_de_Infantaria.md`), entre elas a KOW-76, a metralhadora leve das AFFS (`../../../Armas/KOW-76.md`) | Sem ligação com a Royal Ordnance, apesar do nome parecido | [INVENÇÃO] |
 | **Corrigan Aerospace** (Robinson) e **Vantwerp & Cole Orbital** | Fabricantes do Starscream e do Courier | Ficam como estão: as duas máquinas são aeroespaciais e ficam fora do ramo das Royals | [INVENÇÃO] |
 
 ---

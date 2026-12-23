@@ -117,7 +117,7 @@ A proteção corporal (seção 15) é classificada em níveis. A munição é de
 | Arrombamento | Projétil de pó metálico compactado: destrói fechadura e dobradiça sem atravessar a sala do outro lado |
 | Menos-letal | Projétil de borracha ou saco de tecido; controle de multidão. A curta distância ainda pode matar |
 | Incendiária | Jato de faíscas; mais susto do que dano, mas põe fogo em mato seco |
-| Gás | Granada de gás lacrimogêneo para escopeta de 23 mm |
+| Gás | Granada de gás lacrimogêneo para escopeta de 23 mm; o cartucho de calibre 12 leva um quarto do gás de uma granada de 30 mm |
 
 ### 4.4 Granadas de 30 mm (lança-granadas)
 Alto-explosivo de fragmentação; duplo propósito (fragmentação e carga oca leve, fura até chapa fina de veículo); fumaça; iluminação; gás lacrimogêneo; flechette (para curta distância, transforma o lança-granadas numa escopeta).
@@ -512,10 +512,16 @@ Arsenal Tauriano, Taurus · 2950 · 11,5×24 mm no tambor de 6, e um cano centra
 
 ## 10. Escopetas [INVENÇÃO]
 
+**ES-11 · Du Val DV-12 "Enfant Perdu"** [JOGADOR]
+Du Val's Division, Sirdar · 2941; nas AFFS desde 2996; versão C de 3009 · calibre 12 · tubo de 5 e 1 na câmara · bombeamento manual · 2,9 kg · 210 C-bills
+*Aparência:* cano curto sob uma ponte vazada com trilho, bocal serrilhado com fendas, mira reflex, guarda-mão verde-oliva com cinta e um punho curvo no lugar da coronha.
+*Uso:* a escopeta das AFFS para arrombar portas, limpar cômodos e trincheiras e controlar multidões. O nome é o dos voluntários que entravam primeiro na brecha.
+*Ficha completa:* `Armas/DV-12.md`.
+
 **ES-01 · FI M-90 "Breacher"**
 Federated Industries, New Avalon · 2990 · calibre 12 · tubo de 7 · bombeamento manual · 3,6 kg · 130 C-bills
 *Aparência:* cano curto com protetor de calor perfurado, coronha rebatível e bocal de arrombamento serrilhado na boca do cano.
-*Uso:* arrombamento de portas e combate em prédios na AFFS.
+*Uso:* arrombamento de portas e combate em prédios na AFFS, de 2990 a 2996, quando a DV-12 (ES-11) a substituiu; em 3026, serve nas milícias e nas polícias [JOGADOR].
 
 **ES-02 · Kathil Ordnance Works KOW-SA "Thunderer"**
 Kathil Ordnance Works, Kathil · 3012 · calibre 12 · tambor de 20 · semiautomática · 5,2 kg · 420 C-bills
@@ -802,6 +808,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 |---|---|---|
 | Fuzileiro | AR-23 FI-M12, com baioneta | Faca de combate |
 | Arma automática do esquadrão | AR-01, variante M-47H | Faca |
+| Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
 | Antitanque | AR-23 e dois AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
@@ -1005,4 +1012,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 109 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 110 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

@@ -58,6 +58,7 @@ Contratar a Divisão custa 30% mais que contratar uma unidade mercenária comum 
 | 2909 | A Coroa aprova o *Private Armed Establishments Act* (seção 4) | [INVENÇÃO] |
 | 2911 | A Divisão recebe a Carta nº 1 e vira empresa da família. A companhia de 'Mechs continua no registro mercenário | [INVENÇÃO] |
 | 2934 | Abrem *les Ateliers*, as oficinas, para reformar o equipamento capturado | [INVENÇÃO] |
+| 2941 | Primeira arma própria, a escopeta curta DV-12 *Enfant Perdu*; as AFFS a adotam em 2996 | [JOGADOR quanto a ser antiga; INVENÇÃO quanto aos anos] |
 | 2962 | Primeiro míssil próprio, o DV-M1 Arbalétrier | [INVENÇÃO] |
 | 2972 | Primeiro blindado próprio, o DVL-1 Chasseur | [INVENÇÃO] |
 | 2990 | A Divisão perde 6 'Mechs em Sirdar contra uma incursão capelana; fica com 18 | [INVENÇÃO] |
@@ -232,6 +233,7 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | DVL-11 | **Sapeur** (sapador) | Veículo de abertura de rota 6×6, de 22 t, desde 3009 | Motor Beaumont Loire, 600 cv; blindagem compósita de 3 t, 48 pontos; casco em V: uma mina antitanque faz metade do dano e, se não destruir o veículo, não fere a tripulação; kit de desminagem frontal (55 km/h no máximo com ele); braço hidráulico de inspeção com câmera; câmeras 360°; ISM Gun 12,7 em estação remota; 4 tripulantes | 820.000 |
 | DV-M3 | **Arbalétrier** (besteiro) | Míssil anticarro filoguiado, portátil e veicular, desde 2998 | No veículo, o Lineguide leve de fio (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 2.4), 20% mais barato. Feito em oficina: com 2 nos dados da jogada para acertar, o fio parte e o míssil erra. Portátil: `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-06 | Lançador 12.000; míssil 2.400, no veículo ou no tripé |
 | DV-R7 | **Tirailleur** (atirador) | Fuzil de atirador designado de 7,62×51 mm, desde 3014 | `../../../Armas_e_Equipamento_de_Infantaria.md`, FT-11 | 720 |
+| DV-12 | **Enfant Perdu** (criança perdida; o voluntário que entrava primeiro na brecha) | Escopeta compacta de calibre 12, desde 2941; padrão das AFFS desde 2996 [JOGADOR] | `../../../Armas/DV-12.md` | 210 |
 | DV-84 | **Canonnier** (artilheiro) | Canhão sem recuo de 84 mm, de equipe de dois, desde 3006 | `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-08 | 1.100; 80 a 150 cada tiro |
 | — | **Garde** (guarda) | Conjunto de proteção de placas leves, desde 3018 | N4 no tronco sem o peso do colete pesado: `../../../Armas_e_Equipamento_de_Infantaria.md`, PC-11 | 1.250 |
 
@@ -243,11 +245,12 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | Sapeur | 12 | Milícias da Marca Capelana |
 | Arbalétrier | 6.000 mísseis e 400 lançadores | Milícias planetárias e da Marca |
 | Tirailleur | 6.000 | Unidades das AFFS na Marca Capelana, milícias e polícias planetárias |
+| Enfant Perdu | 10.000 | O Intendente, para as AFFS |
 | Canonnier | 3.000, mais 60.000 tiros | Milícias |
 | Garde | 20.000 | A Sirdar Capellan March Militia, polícias e empresas de segurança |
 | Peças e reforma da frota própria | — | A Divisão |
 
-As vendas às AFFS são poucas: lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
+As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, e lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
 
 ---
 

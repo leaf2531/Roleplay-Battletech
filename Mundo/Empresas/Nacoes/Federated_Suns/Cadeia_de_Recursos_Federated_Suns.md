@@ -283,6 +283,7 @@ O remendo dura até a próxima oficina de verdade, onde sai inteiro.
 |---|---|---|---|
 | **Towne Mining, Incorporated** | Port Howard, Towne | Cobre: a Copper Queen Mine, nas montanhas Eigophian, uma mina excepcionalmente rica. Refina na boca da mina | [CÂNONE] |
 | **Turanian Transport Company** | Port Howard, Towne | Dirigíveis de carga, com exclusividade para levar o cobre da Towne Mining até o porto; fundada na Segunda Guerra de Sucessão | [CÂNONE] |
+| **Palmyra Petrochemicals** | Hilder's Hell, Palmyra | Extrai e refina petróleo, ao lado da Crown Petroleum e da Stanhope; no governo de Hanse Davion, entrou nos investimentos do Outback. Já foi independente; pertence à Melcher Food Corporation | [CÂNONE; NÃO VERIFICADO quanto ao ano em que a Melcher a comprou] |
 | **Mercy Industries of Talon** | Talon | Equipamento médico; em 3025, fazia peças para a ambulância MASH | [CÂNONE] |
 
 No cânone, Chandrasekhar Kurita compra a Towne Mining e a Turanian Transport em 3057. Em 3026, as duas ainda têm outros donos, que o Sarna não diz quem são [a definir].
@@ -337,6 +338,7 @@ Vale para os mundos da seção 2.1, no lugar da regra de corte de fornecedor (`E
 | Núcleo do motor de salto: liga de titânio e germânio numa camisa de hélio líquido | https://www.sarna.net/wiki/K-f_drive |
 | Miômero: tubos de poliacetileno com fibra feita por bactérias projetadas e polímeros; criado em 2350 por Gregory Atlas | https://www.sarna.net/wiki/Myomer |
 | Towne: da Federação em 3025; minérios em quantidade, sobretudo cobre, a maior parte sob os oceanos; Towne Mining e Turanian Transport, compradas por Chandrasekhar Kurita em 3057 | https://cfw.sarna.net/wiki/Towne ; https://cfw.sarna.net/wiki/Towne_Mining,_Incorporated ; https://cfw.sarna.net/wiki/Turanian_Transport_Company |
+| Palmyra Petrochemicals: petróleo e derivados; Hilder's Hell, Palmyra; da Melcher Food Corporation | https://cfw.sarna.net/wiki/Palmyra_Petrochemicals |
 | Filtvelt: da Federação em 3025; capital administrativa da Outer March | https://www.sarna.net/wiki/Færder |
 | Panpour: da Federação em 3025; sede da Jalastar Aerospace | https://www.sarna.net/wiki/Zeik |
 | Outback: a região mais pobre e menos desenvolvida da Federação | https://cfw.sarna.net/wiki/Outback |

@@ -368,7 +368,7 @@ Seis lugares, para um esquadrão RC. No espaço dos outros seis vão o mastro, o
 | Peso | 24 t; movimento igual |
 | Autonomia | **600 km** em estrada; 300 fora dela |
 | Mastro | Telescópico, 5 m acima do teto; sobe em 1 turno |
-| No mastro | Cabeça óptica *Chevêche*, da Corbeau: térmica, televisão, telêmetro e designador laser. Radar *Harfang*, que quase nunca se liga |
+| No mastro | Cabeça óptica *Surnie*, da Corbeau: térmica, televisão, telêmetro e designador laser. Radar *Harfang*, que quase nunca se liga |
 | Escuta | Goniometria *Pisteur*, a mesma do Bradley, até 30 km |
 | Rádio | Longo alcance, 300 km |
 | Drones | Dois leves |
@@ -458,7 +458,7 @@ Um motorista de caminhão se converte em 3 semanas.
 | Muda na ambulância | C-bills | Muda no reconhecimento | C-bills |
 |---|---|---|---|
 | Sai a estação com a arma | −27.000 | Mastro | +20.000 |
-| 1 t de blindagem | +7.500 | Cabeça óptica Chevêche | +60.000 |
+| 1 t de blindagem | +7.500 | Cabeça óptica Surnie | +60.000 |
 | Módulo médico | +110.000 | Radar Harfang | +50.000 |
 | Teto alto | +14.500 | Goniometria Pisteur | +50.000 |
 | | | Segunda FC-5 | +25.000 |
@@ -574,7 +574,7 @@ Transporte de 12 soldados mais a tripulação; levemente armado; blindagem razo�
 Dimensões, divisão da blindagem, preços, produção, regras de mina, de rodagem e de carga.
 
 ### INVENÇÃO
-Fabricante, ano, sentido do 36, cronologia, manobras, a designação M-40 do lança-granadas e a cabeça óptica Chevêche.
+Fabricante, ano, sentido do 36, cronologia, manobras, a designação M-40 do lança-granadas e a cabeça óptica Surnie.
 
 ### [imagem]
 Oito rodas, visor do motorista à esquerda, grades do motor à direita, duas cúpulas, estação remota, módulos laterais, escada, câmeras, rampa e doze assentos. A marcação branca do flanco, na primeira imagem, sai ilegível: é *AFFS-04*, como na segunda.

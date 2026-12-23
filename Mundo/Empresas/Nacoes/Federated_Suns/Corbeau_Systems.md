@@ -146,6 +146,7 @@ Ficha do helicóptero: `../../../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os
 | FS/VSG-20 | **Effraie** (coruja-das-torres) | Mira térmica estabilizada de blindado | A da tabela (`../../../Regras_de_Combate.md`, seção 2.15) | 0 t | 30.000 |
 | FS/VSG-22 | **Effraie CM** | Mira independente do comandante | O caçador-matador (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 9); exige a Effraie | 0 t | 45.000 |
 | FS/VSG-24 e FS/VSG-26 | **Effraie II** e **Effraie II CM** | As duas miras do Churchill e do Bradley Mk II, reforçadas para poeira | Como a Effraie e a Effraie CM; em tempestade de areia, reduz o modificador de +3 para +1 e vê a 1.200 m (`../../../Veiculos/Churchill_CHL-1D.md`, seção 11) | 0 t | 75.000 o par |
+| FS/VSG-28 | **Surnie** (coruja-gavião, a que caça de dia, do alto das árvores) | Cabeça óptica de mastro, do Slim de reconhecimento | Térmica, televisão, telêmetro e designador laser: do alto do mastro, vê e designa a até 8 km, com o casco atrás da crista (`../../../Veiculos/Slim_SLM-36D.md`, seção 11.2) | 0,25 t | 60.000 |
 | FS/VLR-48 | **Engoulevent T** | Receptor de alerta de laser e de radar, terrestre | O receptor de alerta de laser da tabela, mais o alerta de radar: a fumaça também sai contra a trava de radar | 0 t | 22.000 |
 | FS/TPS-60 e FS/TPS-62 | **Harfang** e **Harfang LR** (coruja-das-neves) | Radar de vigilância em mastro; o LR, de longo alcance | O da tabela | 0 t; 0,5 t o LR | 50.000; 120.000 |
 | FS/TPQ-50 | **Hibou** (mocho) | Radar de contrabateria | O da tabela | 1 t | 250.000 |

@@ -479,7 +479,7 @@
 
 ---
 
-## 7. Transportes de pessoal (10)
+## 7. Transportes de pessoal (11)
 
 **TR-01 · Hover APC** [CÂNONE] · 10 t · aerodeslizador · vários fabricantes
 *Armas e carga* [CÂNONE]: duas metralhadoras; leva um esquadrão; é 30 km/h mais rápido que o Heavy Hover APC.
@@ -539,6 +539,13 @@
 *Aparência:* casco em forma de barco, com proa alta e dois jatos d'água na popa.
 *Função:* atravessar rios e desembarcar em praias. Usado pelas tropas costeiras e pela infantaria naval da Liga (ver `Forcas_Navais.md`).
 *Variantes:* **DLF-2M-C**, de comando de companhia de desembarque.
+
+**TR-11 · Slim SLM-36D** [JOGADOR] · transporte blindado de tropas · 24 t · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 3016 · 850.000 C-bills, já em valor de 3026
+*Armas e carga:* metralhadora M-102 de 12,7 mm em estação remota, trocável por um lança-granadas de 40 mm; leva doze soldados e 1 t.
+*Aparência:* cunha alta sobre oito rodas, nariz comprido e inclinado, caixas chanfradas de blindagem nos flancos, duas cúpulas de vidro âmbar e uma rampa larga atrás.
+*Função:* transporte das divisões de linha das AFFS. Três levam um pelotão inteiro. 97 km/h, 64 pontos de blindagem, vau de 1,5 m; sem fundo contra minas.
+*Variantes:* **SLM-36D-A**, ambulância; **SLM-36D-R**, reconhecimento, com mastro de sensores e 600 km de autonomia.
+*Ficha completa:* `Veiculos/Slim_SLM-36D.md`.
 
 ---
 
@@ -868,7 +875,7 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Slim (TR-11), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

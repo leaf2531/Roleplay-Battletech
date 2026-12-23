@@ -395,7 +395,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 
 | Nível | Quem leva | Lançador e mísseis | Alcance | Teto | Dano por míssil | Peso | Preço |
 |---|---|---|---|---|---|---|---|
-| **Portátil** | Equipe de dois soldados: atirador e municiador | Unidade de disparo reutilizável e tubo de um míssil; a equipe leva três | Escala de solo: 6 / 12 / 18 hex (180 / 360 / 540 m), contra alvos em voo baixo | 3.000 m | 6 | Unidade de disparo, 5 kg; tubo com míssil, 11 kg | Unidade 3.000; míssil 2.500 |
+| **Portátil** | Equipe de dois soldados: atirador e municiador | Unidade de disparo reutilizável e tubo de um míssil; a equipe leva três | Escala de solo: 50 / 100 / 167 hex (1.500 / 3.000 / 5.000 m), mínimo de 200 m [JOGADOR, 22/12/2026; antes, 180 / 360 / 540 m] | 3.000 m | 6 | Unidade de disparo, 5 kg; tubo com míssil, 11 kg | Unidade 3.000; míssil 2.500 |
 | **Curto alcance** | Veículo antiaéreo ou navio | Lançador quádruplo, 2,5 t, 4 mísseis prontos; recarga de 1 t = 8 mísseis; dispara 1 ou 2 por turno, cada um com rolagem própria | Escala de solo: 8 / 16 / 24 hex (240 / 480 / 720 m); na escala naval, só no mesmo hexágono | 6.000 m | 8 | 2,5 t; radar de busca do veículo, 1 t, para a guiagem por radar | Lançador 120.000; míssil 8.000; radar 150.000 |
 | **Longo alcance** | Bateria fixa, rebocada ou em caminhões | Lançador séxtuplo de 12 t, com 6 mísseis de 1 t; recarga dos 6 em 30 minutos com o veículo de recarga | Escala naval: curta 2–10 km, média 11–25 km, longa 26–40 km; mínimo de 2 km | 25.000 m | 20 | Lançador 12 t; radar de busca e tiro 6 t; posto de controle 2 t | Lançador 400.000; radar 1.500.000; posto 300.000; míssil 60.000 |
 
@@ -406,7 +406,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 
 | Casa | Portátil | Curto alcance | Longo alcance |
 |---|---|---|---|
-| **Federação dos Sóis** | **Whipcord**: infravermelho de cauda; +1 para acertar se o atirador estiver no arco frontal do alvo; sinalizadores, +2 | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
+| **Federação dos Sóis** | **Whipcord**: infravermelho de todos os aspectos, com identificação de amigo ou inimigo; sinalizadores, +2; preço ×1,3 [JOGADOR, 22/12/2026]; ficha em `Armas/Whipcord.md` | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
 | **Comunidade de Lyran** | **Stachel**: infravermelho de todos os aspectos; sinalizadores, +2; preço ×1,3 | **Wachhund**: radar ativo, dispara e esquece; manobra do alvo, +1; preço ×1,5 | **Himmelswacht**: radar ativo terminal; o radar da bateria pode desligar depois do disparo; manobra do alvo, +1; preço ×1,5 |
 | **Combine Draconis** | **Tsubute**: infravermelho de imagem; sinalizadores, só +1; preço ×1,5 | **Yumitori**: infravermelho de imagem; dispensa radar, e o veículo não emite nada; sinalizadores, +1 | **Tenshu**: duas ogivas de 10 em sequência; se a primeira errar, a segunda rola de novo com +2 |
 | **Confederação Capelense** | **Fengwei**: infravermelho simples; +1 para acertar; sinalizadores, +2; metade do preço | **Tiebi**: radar semiativo com ogiva de fragmentação; +2 de dano no lugar do +1 da espoleta | **Tianmen**: de saturação; cada lançamento dispara 2 mísseis de 12, com rolagens próprias; faixa longa só até 30 km; metade do preço por míssil |

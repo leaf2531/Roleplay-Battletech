@@ -716,6 +716,18 @@ Du Val's Division, Sirdar · 3006 · canhão sem recuo de 84 mm · reutilizável
 
 ---
 
+### 13.1 Antiaérea portátil
+
+Os cinco modelos das Casas e as regras deles estão em `Regras_de_Combate.md`, seção 2.14.
+
+**AA-01 · Delacroix FIM-68 "Whipcord"** [JOGADOR]
+Delacroix Armaments · 3009 · míssil de 72 mm guiado por calor, de todos os lados · unidade de disparo reutilizável, tubo descartável · 5 kg a unidade, 11 kg cada tubo · 3.900 C-bills a unidade, 3.250 cada míssil
+*Aparência:* tubo comprido verde-oliva com a ponta alargada em volta da lente, uma garrafa esférica de resfriamento embaixo, antena curta, mira com placa de vidro e uma caixa atrás do punho.
+*Uso:* equipe de dois, na companhia, com três mísseis. Contra helicópteros, VTOLs, aviões de ataque baixos e drones, até 5 km. O interrogador evita derrubar aeronaves amigas.
+*Ficha completa:* `Armas/Whipcord.md`.
+
+---
+
 ## 14. Armas anti-BattleMech de infantaria
 
 Um homem a pé não vence um 'Mech de frente [Regras de Combate, seção 5.3]. As armas desta seção existem para que um grupo de homens, bem posicionado e com sorte, consiga ferir, cegar, imobilizar ou incendiar um 'Mech. A infantaria que as usa sofre baixas altíssimas.
@@ -832,6 +844,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 |---|---|---|
 | Fuzileiro | AR-23 FI-M12, com baioneta | Faca de combate |
 | Metralhadora leve do esquadrão | MP-06 KOW-76 Drumfire | PI-01 Warden |
+| Antiaérea da companhia, equipe de dois | AA-01 Whipcord, com três mísseis | SM-13 FI-M9 e AR-23 |
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
 | Lança-foguetes do esquadrão | AC-09 FI-M20 Mattock, com dois foguetes | SM-13 FI-M9 |
@@ -1037,4 +1050,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 114 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 115 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

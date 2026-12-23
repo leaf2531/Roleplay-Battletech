@@ -88,6 +88,8 @@ A guiagem é da munição, como nos mísseis superfície-ar (seção 2.14 de `Re
 | Médio | Antitanque guiado | 36 num só local | 8 / 16 / 24 hex; na escala naval, até 3 km | 10 t, 8 prontos | 0,5 t por míssil | 300.000; míssil 45.000 |
 | Pesado | Cruzeiro | 90 contra estruturas e casamatas; 30 contra unidades, mais 10 nos hexágonos vizinhos | Escala naval: até 100 km | 20 t, 4 prontos | 3 t por míssil | 1.000.000; míssil 300.000 |
 
+**O Hale na nave** [JOGADOR, 23/12/2026]: as Line Ships e DropShips da Federação podem levar no ventre o lançador modular M-12, com 8 t, 12 mísseis médios ou 8 grandes. Mísseis e regras em `Armas/Congreve_e_Hale.md`, seção 5.
+
 O míssil de cruzeiro voa rasante, com navegação inercial e câmera no fim do voo; as baterias superfície-ar e os Sky Battery o derrubam como a um míssil antinavio.
 
 ### 2.7 Siege Battery — artilharia de casco

@@ -60,7 +60,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 **EN-01 · Classe Saint-Louis** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2912 · 2 navios em serviço
 *Dados:* 28.000 t; 240 m; 52 km/h; propulsão por turbinas a combustível; tripulação de 1.400.
-*Armas:* nove canhões navais de 356 mm em três torres triplas; doze autocanhões AC/10; vinte e quatro AC/2 antiaéreos; oito LRM-20.
+*Armas:* nove canhões navais de 356 mm em três torres triplas; doze autocanhões AC/10; vinte e quatro AC/2 antiaéreos; quatro LRM-20; desde 3012, dois lançadores de foguetes Congreve Mk 240 e dois de mísseis Hale, no lugar dos outros quatro LRM-20 (`Armas/Congreve_e_Hale.md`).
 *Aparência:* casco longo e escuro, três torres enormes, uma superestrutura em torre com o sol Davion pintado em ouro.
 *Função e história:* construídos para a defesa de mundos oceânicos da Marca Crucis depois de um desembarque capelano de surpresa. Hoje servem mais como prestígio e como artilharia costeira móvel. Um encouraçado desses arrasa uma cidade costeira em uma hora.
 *Variantes:* nenhuma.
@@ -132,7 +132,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 **FR-01 · Classe Vigilant** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2975 · 14 navios em serviço
 *Dados:* 3.800 t; 115 m; 60 km/h; tripulação de 190.
-*Armas:* um canhão de 127 mm; quatro AC/2; dois LRM-10; tubos de torpedo; um helicóptero Albatros ou Pelican.
+*Armas:* um canhão de 127 mm; quatro AC/2; um Congreve Mk 240 ou um Hale na proa, no lugar dos antigos LRM-10 (`Armas/Congreve_e_Hale.md`); tubos de torpedo; um helicóptero Albatros ou Pelican.
 *Aparência:* casco cinza de linhas simples, hangar grande na popa.
 *Função:* escolta e patrulha de longa duração. É o navio que mais vezes encontra piratas.
 *Variantes:* **Vigilant-ASW**, com sonar rebocado.
@@ -248,6 +248,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Dados:* 26.000 t; 240 m; 52 km/h; turbinas; tripulação de 2.100; grupo aéreo de 36 aviões e 8 helicópteros.
 *Aparência:* convés angulado, ilha alta com o sol Davion na chaminé.
 *Grupo aéreo típico:* 16 Meteor navais, 12 Vengeance navais, 4 Tempest de reconhecimento, 4 aviões de alerta antecipado, 6 Pelican e 2 Albatros.
+*Defesa:* dois lançadores Hale, com mísseis antiaéreos Parapet.
 *Função:* porta-aviões de frota das Marcas.
 *Variantes:* nenhuma.
 
@@ -263,6 +264,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 **DS-01 · Classe Normandie** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, East Sea (New Avalon) · 2990 · navio de desembarque de tanques
 *Dados:* 8.000 t; 140 m; 35 km/h; leva 20 tanques médios ou 4 'Mechs deitados em berços, mais 400 soldados.
 *Aparência:* casco de proa chata que se abre em duas portas e baixa uma rampa na praia.
+*Armas:* dois lançadores Congreve M-160, os do Exército, para limpar a praia.
 *Função:* desembarque anfíbio. Um 'Mech desembarcado de navio chega sem o aviso de uma DropShip em descida.
 
 **DS-02 · Klasse Kiel** [INVENÇÃO] · Comunidade de Lyran · 3004 · aerodeslizador de desembarque

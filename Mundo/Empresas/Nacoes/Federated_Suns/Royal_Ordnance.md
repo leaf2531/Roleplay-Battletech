@@ -197,6 +197,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Reconhecimento | Outrider OTR-1D | — | Ith | [INVENÇÃO] |
 | Antiaéreo móvel | Skyguard SKG-3D | — | Kathil | [INVENÇÃO] |
 | Artilharia | Hellbringer HBG-80 (rodas) | Thunderclap TCL-155D (lagartas) | Kathil | [INVENÇÃO] |
+| Lançador de foguetes e mísseis | — | **Montgomery MTG-1D** (`../../../Veiculos/Montgomery_MTG-1D.md`) | Kathil | [JOGADOR] |
 | Engenharia de combate | Sapper SAP-1D | — | Ith | [INVENÇÃO] |
 | Transporte e logística | Drover DRV-8D; Hauler HLR-10D | — | Ith | [INVENÇÃO] |
 | Veículo tático | A projetar | — | — | [JOGADOR] |

@@ -494,7 +494,7 @@ Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 
 
 ### 2.18 Ataque físico e variantes de miômero [CÂNONE quanto aos modificadores de acerto; RETCON quanto às variantes]
 
-Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Empresas/Nacoes/Federated_Suns/Cadeia_de_Recursos_Federated_Suns.md`, seção 5; a do Combine, em `Empresas/Nacoes/Draconis_Combine/Cadeia_de_Recursos_Draconis_Combine.md`, seção 6.5; a da Confederação Capelana, em `Empresas/Nacoes/Capellan_Confederation/Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.5.
+Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Empresas/Nacoes/Federated_Suns/Cadeia_de_Recursos_Federated_Suns.md`, seção 5; a do Combine, em `Empresas/Nacoes/Draconis_Combine/Cadeia_de_Recursos_Draconis_Combine.md`, seção 6.5; a da Confederação Capelana, em `Empresas/Nacoes/Capellan_Confederation/Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.5; a da Liga dos Mundos Livres, em `Empresas/Nacoes/Free_Worlds_League/Cadeia_de_Recursos_Free_Worlds_League.md`, seção 6.5.
 
 **O ataque físico de base.**
 
@@ -516,9 +516,10 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 | Barato (Brackley *Hessian*) | −10% de dano físico, arredondado para baixo | 5.100 × t |
 | De velocidade (Metals of the Earth Type 24 *Hayase*), só da DCMS | +1 de movimento ao correr; +1 de calor no turno em que correr | 4.800 × t |
 | Frio (Jinsi Xianwei JX-26 *Dongmian*), da CCAF | Com o 'Mech parado, mira e sensor térmico inimigos só o acham na metade do alcance. Andando, nenhum ganho; depois de atirar, o efeito some até o fim do turno seguinte | 6.000 × t |
+| Regulável (Vlákna Sedláček VS-2 *Výhybka*) | Em 1 hora de oficina, com o 'Mech desligado, o técnico escolhe um dos dois: +10% de dano físico, arredondado para cima, ou 1 ponto de calor a mais dissipado por turno. Vale até a próxima regulagem | 7.500 × t |
 | Civil, em remendo | Perna: −1 de movimento. Braço: −20% de dano físico daquele braço, arredondado para baixo. Em qualquer um, +1 de calor por turno | 3.000 × t |
 
-- As cinco variantes militares só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
+- As seis variantes militares só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
 - Num 'Mech de 50 t: soco de 5, chute de 10. Com o de força, 6 e 11; com o barato, 4 e 9; com um braço remendado, soco de 4.
 
 ---

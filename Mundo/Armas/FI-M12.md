@@ -90,6 +90,8 @@ O Ranger mede 98 cm e pesa 3,9 kg vazio [ESTIMATIVA quanto ao comprimento].
 
 ## 4. Como funciona
 
+![Corte interno do FI-M12](imagens/FI-M12_corte.png)
+
 ### 4.1 O ciclo [JOGADOR quanto ao pistão; INVENÇÃO quanto aos detalhes]
 
 1. O cartucho dispara. O projétil passa por um furo no cano, e uma parte do gás escapa por ele.

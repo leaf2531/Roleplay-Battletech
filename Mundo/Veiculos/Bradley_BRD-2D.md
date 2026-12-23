@@ -523,8 +523,11 @@ O exército tirou da ação três regras que estão no manual até hoje: escutar
 | Unidade | Composição |
 |---|---|
 | Pelotão misto | 4 Bradley e 4 Churchill: 24 soldados a pé |
-| Companhia mecanizada | 14 Bradley: três pelotões e dois de comando; 84 soldados |
-| Batalhão | 44: três companhias e dois de comando, mais 4 ambulâncias; recuperação e pontes vêm do casco do Churchill |
+| Grupo mecanizado (a antiga companhia) | 14 Bradley: três pelotões e dois de comando; 84 soldados |
+| Divisão mecanizada | 22: cinco pelotões e dois de comando, com 8 tanques; mais 4 ambulâncias; recuperação e pontes vêm do casco do Churchill |
+| Divisão blindada | 12: três pelotões, com 18 tanques |
+
+Organização de `../Doutrina_da_AFFS.md`, seção 7 [JOGADOR, 23/12/2026]. O esquadrão padrão das AFFS tem 6 e cabe inteiro num Bradley.
 
 No pelotão misto, cada dupla de tanques tem a sua dupla de Bradley, 100 a 200 metros atrás e para o lado.
 

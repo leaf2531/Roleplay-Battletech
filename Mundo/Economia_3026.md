@@ -306,7 +306,7 @@ Os tempos de viagem, a recarga das JumpShips, a espera por conexão e os custos 
 | Outros contratos | 1,1 a 8,5 |
 
 - **Cláusulas negociáveis** [INVENÇÃO, inspiradas nas regras de campanha]:
-  - **Comando:** independente, com oficial de ligação, integrado ou sob comando da Casa.
+  - **Comando:** independente, com oficial de ligação, integrado ou sob comando da Casa. O que cada um permite na AFFS, e quanto muda o pagamento, está em `Doutrina_da_AFFS.md`, seção 8.5.
   - **Salvage:** nenhum, parcial (25% a 50%), integral ou troca.
   - **Suporte:** transporte (de 0% a 100% pago), munição, reparos e compensação por perdas em combate.
   - **Duração:** de 3 a 24 meses, ou missão unica/multiplas missões.

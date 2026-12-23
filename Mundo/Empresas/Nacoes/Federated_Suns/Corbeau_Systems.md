@@ -156,6 +156,7 @@ Ficha do helicóptero: `../../../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os
 | FS/SPS-70 | **Harfang N** | Radar naval de vigilância | Detecta navios a 40 km e aeronaves a 80 km; ligado, denuncia o navio a mísseis antirradiação | Na ficha do navio | 600.000 |
 | FS/SYQ-8 | **Regard** (olhar) | Sistema de combate naval: liga sensores, armas e rede de batalha do navio | Rede de batalha (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) entre o navio e os seus helicópteros e aeronaves; −1 para acertar com as armas do navio contra o alvo que outro sensor da rede acompanha | Na ficha do navio | 1.800.000 |
 | FS/PAS-14 | **Prunelle** (pupila) | Mira térmica de fuzil | O fuzileiro com ela ignora o +2 de escuridão e o +1 de névoa com aquela arma | 0,9 kg | 2.400 |
+| FS/PAS-18 | **Veilleur** (vigia) | Mira térmica de metralhadora pesada, para a M-84A4 da Federated Industries, entregue ao Intendente | Ignora o +2 de escuridão e o +1 de névoa; vê um homem a 1.500 m (`../../../Armas/M-84.md`, seção 6) | 1,6 kg | 3.800 |
 
 ### 5.4 Guerra eletrônica e drones
 

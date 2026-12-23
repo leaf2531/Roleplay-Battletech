@@ -217,9 +217,10 @@ Os veículos inventados da Federação no catálogo passam para as estatais; os 
 | Veículo | Antes | Agora |
 |---|---|---|
 | Agincourt AGN-3D, Fusilier FSL-1D, Outrider OTR-1D, Sapper SAP-1D, Drover DRV-8D, Hauler HLR-10D | Achernar Heavy Vehicles | Royal Ordnance, fábrica de Ith (ROF Ith), em New Avalon |
-| Rochambeau RCB-2D, Musketeer MSK-1D, Bastion BST-4D, Skyguard SKG-3D, Thunderclap TCL-155D, Hellbringer HBG-80 | Kathil Heavy Vehicles | Royal Ordnance, fábrica de Kathil (ROF Kathil) |
+| Rochambeau RCB-2D, Musketeer MSK-1D, Bastion BST-4D (fora de produção), Skyguard SKG-3D, Thunderclap TCL-155D, Hellbringer HBG-80 | Kathil Heavy Vehicles | Royal Ordnance, fábrica de Kathil (ROF Kathil) |
 | Pelican PLC-6D, Heron HRN-2D | Federated-Boeing | Royal Ordnance, fábrica de Robinson (ROF Robinson) |
 | Hunter HNT-1D | — | Royal Ordnance, fábrica de Robinson |
+| Bradley Mk II BRD-2D | — | Royal Ordnance, fábrica de Kathil, e General Motors, sob licença |
 | Hotspur HSP-2D | Federated-Boeing | **Sai do catálogo** |
 | Halberd HLB-6D e Boeing Jump Bomber | Federated-Boeing | Royal Aircraft Works, Galax. O Jump Bomber guarda o nome Boeing porque o projeto é anterior à tomada de Galax [RETCON quanto ao fabricante] |
 | Tempest TMP-4D e Vengeance VGN-2D | Jalastar Aerospace | Royal Aircraft Works, Galax |
@@ -235,7 +236,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **A Achernar Arms & Munitions** (`../../../Armas_e_Equipamento_de_Infantaria.md`) tem a fábrica em Achernar, que não é mundo da Federação em 3026: decidir onde ela fica.
 - **O documento de preços dos veículos de 3026,** com o fator ×1,5 aplicado ao catálogo.
 - **A ficha da Federated-Boeing civil,** com a história refeita.
-- **Os produtos das três Royals a projetar:** o veículo de combate de infantaria, a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
+- **Os produtos das três Royals a projetar:** a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.
 - **As outras Casas,** na mesma estrutura de pastas.
 

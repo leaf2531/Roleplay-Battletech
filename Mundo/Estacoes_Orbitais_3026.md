@@ -178,6 +178,7 @@ Faz um pouco do que fazem as outras duas, com menos armas que a estação de def
 - Cada Grande Casa tem **de 4 a 8 estaleiros** capazes de construir Line Ships [JOGADOR], somando de 30 a 60 berços de Combat Ship e de 15 a 35 de Assault Ship.
 - Com os tempos de construção de `Economia_das_Frotas_3026.md` (1 a 2 anos para Combat Ships, 3 a 5 para Assault Ships), isso dá de 20 a 40 Combat Ships e de 4 a 10 Assault Ships por Casa e por ano, os números de `Frota_Espacial_3026.md`, seção 3.5 [DEDUÇÃO].
 - Um berço de Assault Ship também constrói Combat Ships; o contrário, não.
+- **Quais são:** os estaleiros de Lyran, do Combine, da Confederação e da Liga, com dono e papel, estão na seção 4 da base industrial de cada Casa (`Empresas/Nacoes/`).
 - A nave-mãe só sai de um estaleiro grande, em 10 anos [JOGADOR quanto ao ritmo de uma a cada 10 anos].
 - **JumpShips:** os estaleiros de JumpShip foram os mais castigados das Guerras de Sucessão; os de Kathil, por exemplo, ficaram aleijados, enquanto os de DropShip sobreviveram melhor e, em 3025, eram a maior instalação de reparo de DropShips da Federação [CÂNONE]. Quem ainda constrói JumpShips em 3026 fica [NÃO VERIFICADO]; no roleplay, só estaleiros grandes, devagar.
 

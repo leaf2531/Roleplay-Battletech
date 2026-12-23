@@ -796,7 +796,7 @@ Todas mantêm o casco, os 100 m, as 3.500 t, o motor, o empuxo de 5 / 8 e a trip
 ### 17.1 MAG-06K *Kamaitachi* — Combine Draconis
 
 - **Nome:** *Kamaitachi* (鎌鼬), a "doninha-foice", o espírito do folclore japonês que viaja num redemoinho e corta quem passa. A DCMS dá às naves de escolta nomes de criaturas do vento [INVENÇÃO].
-- **Origem:** roubada e copiada [JOGADOR]. Na Segunda Guerra de Sucessão (2830–2864) [CÂNONE quanto às datas], a ISF obteve a planta de tolerâncias em 2848, e um casco avariado foi capturado em 2851. A primeira *Kamaitachi* saiu de um estaleiro do Combine em 2861 [INVENÇÃO; o estaleiro a definir].
+- **Origem:** roubada e copiada [JOGADOR]. Na Segunda Guerra de Sucessão (2830–2864) [CÂNONE quanto às datas], a ISF obteve a planta de tolerâncias em 2848, e um casco avariado foi capturado em 2851. A primeira *Kamaitachi* saiu em 2861 do arsenal naval de Chatham, o Chatham Kaigun Kōshō [INVENÇÃO; `../Empresas/Nacoes/Draconis_Combine/Base_Industrial_Draconis_Combine.md`].
 - **Em serviço:** 15, todas na DCMS [JOGADOR].
 - **Papel:** escolta e combate de frota, com mais torpedos; perdeu o apoio terrestre [JOGADOR].
 - **O que a distingue de longe:** a proa abaulada pelos tubos de torpedo, os nichos de defesa de ponto com portas parafusadas, nenhuma rampa, nenhum heliponto: o fim do convés de voo é uma carenagem lisa [INVENÇÃO].
@@ -851,7 +851,7 @@ Todas mantêm o casco, os 100 m, as 3.500 t, o motor, o empuxo de 5 / 8 e a trip
 ### 17.2 MAG-08L *Tianma* — Confederação Capelense
 
 - **Nome:** *Tianma* (天马), o "cavalo celeste", os cavalos de Ferghana que os imperadores chineses cobiçavam para a cavalaria. Uma nave que leva os soldados ao campo [INVENÇÃO].
-- **Origem:** cópia de presa. A CCAF capturou cascos de MAG-01 na Marca Capelense, durante a Segunda Guerra de Sucessão, e um estaleiro estatal da Confederação os copiou peça por peça; a primeira *Tianma* saiu em 2872, já na Terceira Guerra de Sucessão (2866–3025) [CÂNONE quanto às datas das guerras; INVENÇÃO quanto ao resto; o estaleiro a definir].
+- **Origem:** cópia de presa. A CCAF capturou cascos de MAG-01 na Marca Capelense, durante a Segunda Guerra de Sucessão, e o estaleiro estatal de Necromo os copiou peça por peça; a primeira *Tianma* saiu em 2872, já na Terceira Guerra de Sucessão (2866–3025) [CÂNONE quanto às datas das guerras e ao estaleiro de Necromo; INVENÇÃO quanto ao resto; `../Empresas/Nacoes/Capellan_Confederation/Base_Industrial_Capellan_Confederation.md`].
 - **Em serviço:** 20 [JOGADOR].
 - **Papel:** mantém a flexibilidade, mas com mais apoio terrestre e mais papel de DropShip [JOGADOR].
 - **As armas:** cópias capelenses das armas da A.H.W. A Confederação as chama pelo nome genérico, sem nome de modelo [INVENÇÃO].
@@ -1283,4 +1283,3 @@ Dez ilustrações do jogador, de 20/12/2026, em `imagens/` (seção 21). Os desv
 
 - A ficha da Aerospace Heavy Works: fundação, sede, estaleiros, clientes, outros modelos [JOGADOR: depois].
 - As outras nove variantes [JOGADOR: depois].
-- Os estaleiros do Combine e da Confederação que fazem a *Kamaitachi* e a *Tianma*.

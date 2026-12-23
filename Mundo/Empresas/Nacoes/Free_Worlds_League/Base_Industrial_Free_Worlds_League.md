@@ -149,4 +149,4 @@ No cânone, a Andurien AeroTech é divisão da Free Worlds Defense Industries, c
 
 ### Pendências
 
-As fichas longas das campeãs, começando pela Andurien AeroTech; o mundo da Fabbrica d'Armi di Irece (`Armamentistas_Free_Worlds_League.md`, Pendências).
+As fichas longas das campeãs, começando pela Andurien AeroTech.

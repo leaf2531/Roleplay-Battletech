@@ -24,6 +24,7 @@
 | Ideia de campanha | Nenhum plano conta com o cenário ideal | [JOGADOR] |
 | Esquadrão | 6 | [JOGADOR] |
 | Pelotão base | Assalto, 28 | [JOGADOR] |
+| Montagem | O esquadrão é uma peça: troca-se ou anexa-se conforme a missão (seção 5) | [JOGADOR] |
 | Unidade com 'Mechs | **Companhia,** de 1 a 12 'Mechs | [JOGADOR; RETCON] |
 | Unidade sem 'Mechs | **Divisão** | [JOGADOR; RETCON] |
 | Comando | Ordem de missão | [JOGADOR] |
@@ -68,6 +69,7 @@ Os inimigos principais da Federação conhecem a guerra eletrônica dela e trein
 | Posto de comando dele destruído antes | +2 |
 | Noite, névoa ou tempestade | +1 |
 | O pelotão tático o observa há um dia ou mais | +1 |
+| Uma peça de sinais (SG) na ponta do ataque | +1 |
 
 Se falhar, o plano continua com fumaça, artilharia nos postos de comando já achados e velocidade. Como cada Casa se defende será definido na doutrina dela [a definir].
 
@@ -179,98 +181,179 @@ O **Subaltern,** recém-saído da academia, acompanha um tenente por seis meses 
 
 ### 4.4 O antigo pelotão de ataque
 
-A tarefa dele entrou aqui [JOGADOR quanto à fusão]. Um pelotão de assalto escolhido para romper recebe dois esquadrões da engenharia e o equipamento pesado PC-09 por uma missão, e devolve os dois depois.
+A tarefa dele entrou aqui [JOGADOR quanto à fusão]. Um pelotão de assalto escolhido para romper troca dois esquadrões por peças de choque (SH) e recebe uma de rompimento (BR), por uma missão. Depois, devolve tudo.
 
 ---
 
-## 5. Os nove pelotões [JOGADOR quanto à lista; INVENÇÃO quanto à composição]
+## 5. O pelotão de peças [JOGADOR quanto ao sistema; INVENÇÃO quanto às peças; ESTIMATIVA quanto às regras]
 
-| Pelotão | Gente | Para que serve |
-|---|---|---|
-| **Assalto** (*Assault*) | 28 | O padrão: tudo |
-| **Mecanizado** (*Mechanized*) | 24 a pé e as tripulações de 4 blindados | Lutar junto dos tanques |
-| **Trincheira** (*Trench*) | 28 | Segurar e tomar posição fortificada |
-| **Tático** (*Tactical*) | 28 | Ver primeiro |
-| **Suporte** (*Support*) | 28 | Fogo pesado, anti-'Mech, antiaéreo e granadas |
-| **Engenharia** (*Engineer*) | 28 | Abrir, fechar, construir, demolir |
-| **Artilharia** (*Mortar*) | 28 | Quatro morteiros, à disposição da divisão |
-| **Médico** (*Medical*) | 28 | Manter vivo quem caiu |
-| **Comando** (*Command*) | 28 | O posto de comando da companhia ou da divisão |
+O esquadrão é a peça. O pelotão é o que se monta com ela.
 
-Todos têm quatro esquadrões de seis e um comando de quatro, para que qualquer oficial saiba onde está cada coisa. A exceção é o mecanizado.
+Há um modelo base, o de assalto, com quatro esquadrões iguais. Conforme a missão, o tenente troca um deles ou encaixa outros: engenheiros, antiaéreos a pé, uma dupla de blindados antiaéreos. **Engenharia e antiaérea são isto:** esquadrões especializados dentro dos pelotões, e não tropas à parte [JOGADOR].
 
-### 5.1 Mecanizado
+### 5.1 Por que as peças encaixam
 
-- **Quatro blindados de infantaria,** cada um com um esquadrão de assalto completo.
-- **Sem comando a pé:** o tenente comanda do primeiro carro; o sargento-mor desce com o esquadrão dele.
-- **Pelotão misto:** com quatro tanques, forma a dupla padrão das unidades blindadas, um esquadrão por tanque.
-- **Regra:** desembarca e, no turno seguinte, usa fogo e movimento com o carro contando como a equipe que suprime. Um esquadrão a até 1 hexágono de um tanque impede que infantaria inimiga o ataque de perto sem ser vista.
+Todo esquadrão a pé tem o mesmo formato, seja qual for o ofício: **seis pessoas, duas equipes de três, um sargento, um cabo, um rádio na mesma rede.** O tenente que recebe seis engenheiros às três da manhã já sabe com quem falar.
 
-### 5.2 Trincheira
-
-| Esquadrão | Armas |
+| Tipo de peça | Tamanho |
 |---|---|
-| Dois de posição | Uma metralhadora pesada M-84 (equipe de 3) e três fuzileiros, cada um |
-| Dois de choque | Quatro escopetas DV-12 ou FI-M9, KOW-76, granadeiro; colete pesado |
+| **Esquadrão a pé** | 6 pessoas |
+| **Dupla de veículos** | 2 máquinas do mesmo tipo e as tripulações |
+| **Meia peça** | Uma equipe de 3, com o sargento ou o cabo dela. Duas meias peças ocupam um encaixe |
 
-- Cava uma trincheira de pelotão em **2 horas,** e não em 4.
-- Dentro de trincheira, casamata ou prédio: +1 no teste de firmeza, e o inimigo leva mais +1 para acertá-lo, além da cobertura.
-- Ao entrar numa trincheira inimiga, os dois esquadrões de choque agem primeiro.
-- Em campo aberto, anda um terço mais devagar.
+### 5.2 Regras de montagem
 
-### 5.3 Tático
-
-- Quatro esquadrões em veículos leves: observador, atirador designado ou de precisão, rádio de longo alcance, metralhador, socorrista e líder.
-- Trabalha de 5 a 30 km à frente. A ordem é ver e não ser visto; combate é sinal de erro.
-- **Regra:** um dia observando dá ao lado +1 na iniciativa da batalha seguinte e +1 na rolagem de cegar. Observador na rede: a artilharia responde em 2 turnos.
-- Esquadrão tático parado e coberto é alvo não localizado (+2) mesmo depois do primeiro pedido de fogo.
-- Se perder dois esquadrões, os bônus acabam.
-
-### 5.4 Suporte
-
-| Esquadrão | O que leva |
+| Regra | Como funciona |
 |---|---|
-| Metralhadoras | Duas pesadas, com equipes de 3 |
-| Anti-'Mech | Dois postos do Piquier, com equipes de 3. Onde falta o Piquier, dois lançadores AM-01 David |
-| Antiaéreo | Duas equipes do Whipcord, de 2, e dois remuniciadores |
-| **Granadeiros** | Seis KOW-60: 72 granadas [JOGADOR quanto à fusão] |
+| **Quatro encaixes de base** | O comando de 4 e quatro esquadrões. Trocar um por outro mantém o pelotão em 28 |
+| **Anexos** | Além da base, até **dois** sem penalidade. O terceiro e o quarto custam −1 de iniciativa cada um. Mais de quatro, não: vira outro pelotão |
+| **O veículo que carrega** | Uma dupla de blindados de infantaria que transporta dois esquadrões do pelotão não conta como anexo |
+| **Blindados** | O pelotão de tanques tem dois encaixes de base, as duas duplas dele, e aceita dois anexos |
+| **Lança de 'Mechs** | Aceita dois anexos, só de peças motorizadas |
+| **Limite da unidade** | Toda dupla de blindados que luta conta nos 30 da companhia ou da divisão. No limite, só entra por troca |
 
-- **Regra dos granadeiros:** os seis juntos atingem um hexágono inteiro a até 350 m: 2D6 em cada alvo de infantaria a descoberto; três salvas por combate.
-- Costuma ser repartido: cada esquadrão vai para um pelotão de assalto diferente.
+**De onde vem e quanto demora**
 
-### 5.5 Engenharia
-
-| Esquadrão | Trabalho | Regra |
+| Origem | Autoriza | Tempo |
 |---|---|---|
-| Rompimento | Cargas de demolição e torpedos de arame | Abre uma parede, casamata ou obstáculo em 2 turnos |
-| Minas | Lançar e limpar | Uma trilha de um hexágono em 10 minutos à mão; um campo de densidade 1 em 1 hora |
-| Obras | Trincheira, abrigo, posição de veículo | Trincheira de pelotão em 4 horas; três dias sobem a defesa de um setor em 1 nível, até 3 (seção 10.4) |
-| Pontes e estradas | Passagem de rio e reparo | Ponte de 20 m para blindados em 6 horas, ou em minutos com o veículo próprio |
+| Outro pelotão da mesma divisão ou companhia | O comandante dela | 1 hora |
+| Reserva do batalhão | O batalhão | 6 horas |
+| Outro batalhão, pelo regimento | O regimento | 1 dia |
 
-### 5.6 Artilharia
+**Entrosamento.** Nas primeiras 24 horas, para agir no mesmo turno e em conjunto com o pelotão, a peça nova rola 2D6 e consegue com 6 ou mais. Se falhar, age no turno seguinte. Depois disso, não rola.
 
-- Quatro morteiros, um por esquadrão. O modelo de infantaria está por criar [a definir]; até lá, usa os números do Field Mortar médio de `Armas_de_Veiculos_e_Aeronaves.md`, seção 4.2, rebocado.
-- É a artilharia que obedece ao capitão. Obuses são das baterias (seção 7.4).
-- **Regra:** responde a um pedido da própria unidade em 1 turno a menos.
+**O que a peça leva.** A regra dela, as armas e a munição de um dia. Comida, rádio e médico são do pelotão. Com três anexos ou mais, o pelotão tem suprimento para dois dias, e não três.
 
-### 5.7 Médico
+**O que se perde.** Destruída a peça, acaba a regra. O pelotão que a emprestou também fica sem ela: um pelotão de engenharia com dois esquadrões fora não abre brecha e constrói ponte ao mesmo tempo.
 
-Dois esquadrões recolhem, um trata, um evacua.
+### 5.3 O catálogo de peças
+
+Cada peça tem uma sigla em inglês, usada nas ordens e nas fichas de jogo.
+
+**Combate**
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **AS** | Assalto | Seção 3 | Fogo e movimento |
+| **SH** | Choque (*Shock*) | Quatro com DV-12 ou FI-M9, um com KOW-76, um granadeiro; equipamento pesado PC-09 | Ao entrar em prédio, trincheira ou túnel, age primeiro. Em campo aberto, anda um terço mais devagar |
+| **PO** | Posição (*Position*) | Uma M-84, com equipe de 3; granadeiro, fuzileiro com Spike e cabo | Trinta minutos parada: a posição preparada da ficha da M-84 |
+| **MG** | Metralhadoras (*Machine Gun*) | Duas MP-01, com equipes de 3 | Suprime dois hexágonos separados no mesmo turno |
+| **GR** | Granadeiros (*Grenadier*) | Seis KOW-60, 72 granadas | Juntos, atingem um hexágono a até 350 m: 2D6 em cada alvo de infantaria a descoberto; três salvas por combate |
+| **AT** | Caça-tanques (*Anti-Tank*) | Três FI-M20 e três municiadores; 12 foguetes | Três foguetes por turno no mesmo alvo |
+| **AM** | Anti-'Mech | Dois postos do Piquier, com equipes de 3. Onde ele falta, dois AM-01 David | As da ficha do Piquier |
+| **RC** | Reconhecimento (*Recon*) | Observador, atirador designado, rádio de longo alcance, metralhador, socorrista, sargento; veículos leves | Parado e coberto, continua não localizado (+2) mesmo depois do primeiro pedido de fogo |
+| **SN** | Precisão (*Sniper*) | Duas duplas com o Longbow, dois homens de guarda | As de atirador de precisão |
+
+**Antiaérea**
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **AD-I** | Antiaérea de infantaria (*Air Defense, Infantry*) | Duas equipes: atirador com o Whipcord, municiador, líder com binóculo. Quatro mísseis por equipe, oito ao todo | As equipes ficam a 300 ou 500 m uma da outra e cobrem o pelotão até 5 km. Uma delas pode segurar o tiro e disparar no turno do inimigo, quando a aeronave entra no alcance |
+| **AD-V** | Antiaérea blindada (*Air Defense, Vehicle*) | Dois blindados antiaéreos com radar e três tripulantes cada | Armas da seção 5 de `Armas_de_Veiculos_e_Aeronaves.md`. O radar avisa toda AD-I a até 5 km: ela trava aviões com 4 ou mais, em vez de 6. Ligado, denuncia a posição |
+
+**As duas juntas.** O radar enxerga longe e tem de aparecer; o soldado com o míssil não aparece, mas só vê o que está perto. O helicóptero que voa baixo para fugir do primeiro cai no segundo. **Regra:** contra um pelotão com AD-I e AD-V, a aeronave leva +1 para acertar no turno em que ataca.
+
+**Engenharia**
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **BR** | Rompimento (*Breaching*) | Cargas de demolição, torpedos de arame, duas DV-12 | Abre parede, casamata ou obstáculo em 2 turnos |
+| **MN** | Minas (*Mine*) | Detectores; 60 minas, num caminhão | Limpa um hexágono em 30 minutos. Lança um de densidade 1 em 4 horas |
+| **FW** | Obras (*Field Works*) | Ferramentas, sacos, explosivo de escavação; escavadeira, se houver | Trincheira de pelotão em 4 horas; 1 hora com a escavadeira |
+| **BG** | Pontes (*Bridging*) | Um lança-pontes ou caminhões-módulo | Os números da seção 12.3 de `Armas_de_Veiculos_e_Aeronaves.md`. Sem veículo, ponte de 20 m com o material do lugar em 6 horas |
+
+**Fogo indireto, saúde e serviços**
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **MT** | Morteiro (*Mortar*) | Um morteiro. O modelo de infantaria está [a definir]; até lá, o Field Mortar médio de `Armas_de_Veiculos_e_Aeronaves.md`, seção 4.2, rebocado | Responde ao pelotão em que está em 1 turno a menos |
+| **SG** | Sinais (*Signals*) | Interferidor num veículo leve, escuta, linha telefônica | +1 na rolagem de cegar; enquanto o fio existir, o pelotão não perde a voz |
+| **MD-C** | Recolhimento (*Medical, Collection*) | Seis padioleiros-socorristas | O ferido grave do pelotão sobrevive com 5 ou mais, se recolhido em 30 minutos |
+| **MD-T** | Tratamento (*Medical, Treatment*) | Um médico, dois enfermeiros, três auxiliares, uma tenda | Parte do pelotão médico (5.6) |
+| **MD-E** | Evacuação (*Medical, Evacuation*) | Duas ambulâncias, seis pessoas | Leva 8 feridos por viagem |
+| **SU** | Abastecimento (*Supply*) | Três caminhões, seis pessoas | Mais três dias de suprimento para o pelotão |
+
+**Blindados**
+
+| Sigla | Peça | Quem e com quê | Regra |
+|---|---|---|---|
+| **IF** | Dupla de blindados de infantaria | Duas máquinas; levam dois esquadrões | O carro conta como a equipe que suprime, no turno seguinte ao desembarque |
+| **TK** | Dupla de tanques | Dois tanques | Um esquadrão a pé a até 1 hexágono impede que a infantaria inimiga os ataque de perto sem ser vista |
+
+O catálogo está aberto. Peça nova precisa de seis pessoas ou de duas máquinas, de uma sigla e de uma regra.
+
+### 5.4 As montagens padrão: os nove pelotões [JOGADOR quanto à lista]
+
+São as receitas que toda divisão já tem prontas. Algumas lutam inteiras; outras existem para emprestar peças.
+
+| Pelotão | Peças | Gente | Costuma |
+|---|---|---|---|
+| **Assalto** (*Assault*), o modelo base | 4 AS | 28 | Receber peças |
+| **Mecanizado** (*Mechanized*) | 4 AS, 2 IF | 24 a pé e 16 tripulantes | Lutar inteiro |
+| **Trincheira** (*Trench*) | 2 PO, 2 SH | 28 | Lutar inteiro |
+| **Tático** (*Tactical*) | 3 RC, 1 SN | 28 | Lutar espalhado |
+| **Suporte** (*Support*) | MG, AM, AD-I, GR | 28 | Emprestar tudo |
+| **Engenharia** (*Engineer*) | BR, MN, FW, BG | 28 | Emprestar; junta-se para obra grande |
+| **Artilharia** (*Mortar*) | 4 MT | 28 | Lutar inteiro, para a divisão |
+| **Médico** (*Medical*) | 2 MD-C, MD-T, MD-E | 28 | Emprestar o recolhimento |
+| **Comando** (*Command*) | SG, 1 AS de guarda, e doze de estado-maior e ligação | 28 | Não emprestar nada além do SG |
+
+O nome do pelotão segue a maioria das peças de base. Com anexos, diz-se o que foi somado: *Assault Platoon, plus AD-V*.
+
+### 5.5 Montagens por missão
+
+| Missão | Base | Anexos | Gente | Máquinas |
+|---|---|---|---|---|
+| **Avançar com helicópteros inimigos no ar** | 4 AS | AD-I, AD-V | 40 | 2 antiaéreos |
+| **Emboscada antiaérea** num vale | AS, RC, 2 AD-I | — | 28 | Veículos leves |
+| **Tomar uma casamata** | 2 AS, 2 SH | BR | 34 | — |
+| **Limpar um quarteirão** | 2 AS, 2 SH | BR, MD-C | 40 | — |
+| **Atravessar um rio** | 3 AS, BR | BG, MT | 40 | 1 lança-pontes |
+| **Caçar um 'Mech** | AS, MN, 2 AM | — | 28 | 1 caminhão |
+| **Segurar uma ponte** | AS, AM, 2 PO | MN, AD-I | 40 | 1 caminhão |
+| **Golpe aerotransportado** | 4 AS | BR, AD-I | 40 | 4 helicópteros de 12 lugares |
+| **Pelotão misto** | 4 AS, com 2 IF que os levam | 2 TK | 24 a pé e 32 tripulantes | 4 tanques, 4 blindados de infantaria |
+| **Escolta de comboio** | 2 TK | AS, AD-V | 28 | 4 tanques, 2 antiaéreos |
+| **Escolta de uma lança** | A lança | AD-V; IF com 2 AS | 30 | 4 'Mechs, 4 blindados |
+
+### 5.6 As regras dos pelotões inteiros
+
+Algumas coisas só acontecem com o pelotão completo.
+
+- **Trincheira:** com as quatro peças, cava a própria trincheira em **2 horas,** e não em 4. Dentro de trincheira, casamata ou prédio, +1 no teste de firmeza, e o inimigo leva mais +1 para acertá-lo, além da cobertura.
+- **Tático:** trabalha de 5 a 30 km à frente. Um dia observando dá ao lado +1 na iniciativa da batalha seguinte e +1 na rolagem de cegar; observador na rede, a artilharia responde em 2 turnos. Se perder dois esquadrões, os bônus acabam.
+- **Engenharia:** com as quatro peças juntas, três dias de trabalho sobem a defesa de um setor em 1 nível, até 3 (seção 10.4). Um FW sozinho leva 12.
+- **Comando:** muda de lugar a cada 12 horas. Enquanto existir, a unidade usa a rede de batalha e os bônus de iniciativa. Destruído, −2 na iniciativa até outro oficial montar um novo, em 6 horas.
+- **Médico:**
 
 | O ferido grave é atendido | Sobrevive com 2D6 de |
 |---|---|
 | Por ninguém | 10 ou mais |
 | Pelo socorrista do esquadrão, em 10 minutos | 7 ou mais |
 | Pelo médico do pelotão, em 30 minutos | 6 ou mais |
-| Pelo pelotão médico, em 1 hora | 4 ou mais |
+| Por um MD-C anexado, em 30 minutos | 5 ou mais |
+| Pelo pelotão médico inteiro, em 1 hora | 4 ou mais |
 
 Vale o melhor atendimento que ele recebeu a tempo. Um pelotão médico atende 60 feridos por dia; acima disso, +1 no número necessário. Metade dos sobreviventes volta à unidade em 2 a 6 semanas.
 
-### 5.8 Comando
+### 5.7 Quantas peças há para emprestar
 
-Comandante e estado-maior, operações, informações, ligação com a aviação e as naves, guerra eletrônica, segurança. Muda de lugar a cada 12 horas.
+Numa divisão de linha típica (seção 7.4) e no batalhão dela:
 
-**Regra:** enquanto existir, a unidade usa a rede de batalha e os bônus de iniciativa. Destruído, −2 na iniciativa até outro oficial montar um novo, em 6 horas.
+| Peça | Divisão | Reserva do batalhão |
+|---|---|---|
+| AS | 32 em oito pelotões | — |
+| MG, AM, GR | 2 de cada | — |
+| **AD-I** | 2, com 4 lançadores | — |
+| **AD-V** | — | 4, com 8 blindados |
+| BR, MN, FW | 1 de cada | — |
+| BG | 1 | 2, com lança-pontes |
+| MT | 4 | — |
+| MD-C | 2 | — |
+| SG | 1 | 1 |
+| SU | — | 2 |
+
+Não dá para todos. O capitão que põe os dois AD-I com o pelotão da frente deixa o depósito sem nenhum, e o inimigo também sabe contar.
 
 ---
 
@@ -278,8 +361,7 @@ Comandante e estado-maior, operações, informações, ligação com a aviação
 
 | Unidade | Composição | Comando |
 |---|---|---|
-| **Pelotão de tanques** | 4 tanques, em duas duplas | Leftenant |
-| **Pelotão antiaéreo** | 2 a 4 veículos | Leftenant |
+| **Pelotão de tanques** | 4 tanques, em duas duplas (duas peças TK); aceita dois anexos | Leftenant |
 | **Bateria** | 6 obuses autopropulsados, ou 4 rebocados | Captain |
 | **Lança de 'Mechs** | 4 'Mechs [CÂNONE] | Leftenant, MechWarrior |
 | **Seção de helicópteros de ataque** | 4 | Leftenant |
@@ -369,6 +451,7 @@ As duas têm os mesmos limites:
 | **Total** | **500** | **450** | **500** | **500** | **500** | **560** |
 
 - Tripulação de quatro por blindado, para a conta.
+- Suporte, engenharia e médico são o estoque de peças da divisão (seção 5.7). As antiaéreas blindadas vêm do batalhão; na blindada e na mecanizada, que já estão em 30, cada AD-V entra no lugar de uma dupla.
 - A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo.
 - A aerotransportada leva 240 homens por viagem, com 20 aeronaves de 12 lugares: chega em três levas, com o material leve.
 
@@ -395,7 +478,7 @@ Com doze 'Mechs, a companhia costuma passar de 700 pessoas.
 | Escalão | Tamanho | Comando | Tem de próprio |
 |---|---|---|---|
 | **Divisão ou companhia** | 200 a 1.000 | Captain, até 500; Major, acima | A seção 7 |
-| **Batalhão** (*Battalion*) | 2.000 a 5.000 | Leftenant Colonel | Uma seção de helicópteros de ataque [JOGADOR], antiaérea, oficina |
+| **Batalhão** (*Battalion*) | 2.000 a 5.000 | Leftenant Colonel | Uma seção de helicópteros de ataque [JOGADOR], a reserva de peças da seção 5.7, oficina |
 | **Regimento** (*Regiment*) | 5.000 a 15.000 | Colonel | Uma ala de caças [JOGADOR], artilharia pesada, hospital, depósito |
 | **Exército** (*Army*) | 2 a 10 regimentos | Leftenant General, até 4; General, acima | Antiaérea de longo alcance, Rangers, uma Line Ship em apoio |
 | **Teatro** (*Theater*) | 1 a 5 exércitos | Marshal [CÂNONE quanto à patente] | A campanha de um planeta, ou de vários |
@@ -508,7 +591,7 @@ Nas fases 1, 3 e 5, o comandante rola 2D6.
 | Antiaérea de longo alcance do inimigo viva | −2 na fase 1 |
 | Zona defendida por tropa preparada | −2 na fase 1 |
 | Céu nosso / céu do inimigo | +2 / −3 em todas |
-| Antiaérea e tanques já desembarcados | +1 na fase 3 |
+| Peças antiaéreas e tanques já desembarcados | +1 na fase 3 |
 | Uma companhia já em terra | +1 na fase 3 |
 | Porto espacial inteiro em nossas mãos | +2 na fase 5 |
 | Mar sem dono entre o porto e a frente | −2 na fase 5 |
@@ -535,7 +618,7 @@ Nenhuma é a preferida. O comandante escolhe por setor e troca quando precisar.
 2. Engano num lugar onde não se vai atacar: rádio, fumaça, movimento de caminhões vazios.
 3. Guerra eletrônica e artilharia, 15 minutos. Não mais: o fogo longo avisa a reserva.
 4. Divisões de linha prendem a frente inteira.
-5. A engenharia abre a passagem.
+5. Os pelotões da ponta, com peças de rompimento e de minas anexadas, abrem a passagem.
 6. A blindada, ou a companhia, passa por ela. **Quem passa não para para limpar.**
 7. Helicópteros matam a reserva na estrada.
 8. A mecanizada alarga o buraco; a de linha ocupa.
@@ -584,7 +667,7 @@ A frente se divide em **setores de uns 20 km,** um batalhão em cada. Toda seman
 | −6 ou menos | Contragolpe | O defensor ganha 10 km | 12% | 4% |
 
 - Setor em que ninguém ataca: 0,5% por semana para cada lado.
-- **Perdas:** um quarto de mortos; um quarto de feridos graves, que seguem a seção 5.7; metade de feridos leves, que voltam em duas semanas.
+- **Perdas:** um quarto de mortos; um quarto de feridos graves, que seguem a seção 5.6; metade de feridos leves, que voltam em duas semanas.
 - **Blindados** perdem o dobro da porcentagem. Metade se recupera, se o terreno ficou nosso.
 - Batalhas que envolvem personagens são jogadas em cena, com as regras de combate. O resultado da cena entra como modificador, de −3 a +3.
 
@@ -648,7 +731,7 @@ Toda companhia da AFFS mandada numa operação é uma companhia a menos na frent
 
 - **Uma lança de prontidão por exército,** com o Leopard aquecido: chega a qualquer setor em 2 horas e transforma a divisão atacada em companhia de operação.
 - **Depósitos pequenos.** Nenhum guarda mais de três dias de um regimento.
-- **Comboio com escolta** de um pelotão de blindados e um antiaéreo: a emboscada leva −2.
+- **Comboio com escolta** (montagem da seção 5.5): a emboscada leva −2.
 - **Divisões de fortaleza** nos portos e nas pontes.
 
 ---
@@ -662,7 +745,7 @@ A Federação perde mundos quando se apressa a salvá-los. A defesa dela joga co
 | Medida | Regra |
 |---|---|
 | **Três terços:** um na costa e nos portos, um no interior, um em reserva móvel com os 'Mechs | Sem reserva, não há defesa elástica nem contra-ataque |
-| **Obras** | Cada 3 dias de trabalho de um pelotão de engenharia sobem um setor em 1 nível, até 3 |
+| **Obras** | Cada 3 dias de trabalho de um pelotão de engenharia inteiro sobem um setor em 1 nível, até 3 |
 | **Depósitos enterrados** para 90 dias, em lotes de 3 | Um depósito perdido não corta o suprimento |
 | **A milícia** conhece o terreno e luta em casa, em esquadrões de sete e com material antigo | +1 na própria cidade; −1 fora dela |
 | **Linha telefônica** entre os postos | O inimigo não pode deixá-la cega pelo rádio |
@@ -782,7 +865,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Transporte de tropa** | **12 lugares,** ou múltiplo de 6; barato; três levam um pelotão de 28 com sobra para carga |
 | **Reconhecimento** | 6 lugares ou menos; silencioso; rádio de longo alcance; 600 km de autonomia |
 | **Artilharia autopropulsada** | Bateria de 6; atira e sai |
-| **Antiaéreo** | Acompanha os tanques; 2 por divisão blindada |
+| **Antiaéreo** | Trabalha em dupla, com 3 tripulantes por máquina; acompanha os tanques; radar que avise a infantaria |
 | **Engenharia, ponte, recuperação** | A classe de peso do tanque mais pesado da unidade |
 | **Ambulância** | Mesma velocidade do blindado de infantaria |
 | **Posto de comando** | Monta e desmonta em 30 minutos |
@@ -818,7 +901,7 @@ Esta organização é da AFFS. As outras Casas ficam com os números de `Estrutu
 - Oficial de ligação junto a unidades mercenárias: https://www.sarna.net/wiki/Liaison_officer
 
 ### JOGADOR (22 e 23/12/2026)
-Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo.
+Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo.
 
 ### RETCON
 Companhia, divisão, batalhão e regimento com tamanhos próprios; esquadrão de 6 na AFFS.

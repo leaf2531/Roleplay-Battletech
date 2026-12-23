@@ -143,6 +143,7 @@ O fogo atrás do tubo alcança 10 m: 1D6 em quem estiver ali. Não se dispara de
 | **Municiador** | Dois tubos, binóculo, rádio e fuzil | 28 kg |
 
 - **Quantas:** duas equipes por companhia, que nunca ficam juntas: a 300 ou 500 m uma da outra, em lados diferentes. O batalhão tem mais quatro.
+- **Na organização das AFFS,** duas equipes formam um esquadrão antiaéreo de infantaria, a peça AD-I, que se anexa a qualquer pelotão. Cada equipe ganha um líder com binóculo e um quarto míssil (`../Doutrina_da_AFFS.md`, seção 5) [JOGADOR, 23/12/2026].
 - **No Bradley,** a equipe ocupa dois lugares da tropa. Dentro do raio dos interferidores do próprio carro, o interrogador continua funcionando, porque a frequência está na lista do dia.
 - **Com o Falconer.** O blindado antiaéreo vê o alvo a dezenas de quilômetros e avisa por voz: direção, altura e tempo. **Regra:** a equipe avisada começa o turno com o buscador frio e trava aviões com 4 ou mais, em vez de 6.
 - **Emboscada.** O melhor lugar não é junto do que se quer defender: é dois quilômetros à frente, no vale por onde o helicóptero vai chegar baixo. −1 no primeiro disparo.

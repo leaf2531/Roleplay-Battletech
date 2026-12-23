@@ -1000,7 +1000,7 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 
 | Tipo | Leva | Armas típicas | Papel |
 |---|---|---|---|
-| **Blindado de combate de infantaria** (inspirado no Bradley, no BMP e no Puma) | Um esquadrão de 7 [CÂNONE quanto ao esquadrão] | Light, Rapid ou Storm Gun e Lineguide Missile | Leva a tropa, a desembarca e luta ao lado dela |
+| **Blindado de combate de infantaria** (inspirado no Bradley, no BMP e no Puma) | Um esquadrão de 7 [CÂNONE quanto ao esquadrão]; o Bradley Mk II leva 6 [JOGADOR] | Light, Rapid ou Storm Gun e Lineguide Missile | Leva a tropa, a desembarca e luta ao lado dela |
 | **Blindado de transporte de pessoal** (inspirado no M113, no Stryker e no BTR) | 10 a 12: um esquadrão e uma equipe de armas | ISM Gun, às vezes numa estação remota | Leva a tropa até a linha e recua |
 
 **Embarque e desembarque**

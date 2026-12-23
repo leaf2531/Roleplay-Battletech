@@ -252,7 +252,7 @@
 
 ---
 
-## 5. Blindados variados (22)
+## 5. Blindados variados (23)
 
 **BV-01 · SRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell (mesmo chassi do LRM Carrier)
 *Motor e armas* [CÂNONE]: o chassi do LRM Carrier: combustão InterComBust 180, 54 km/h, tripulação de 4; lançadores de SRM e quatro toneladas de munição.
@@ -265,6 +265,7 @@
 *Aparência:* casco alto e retangular, rampa traseira, seteiras laterais para os soldados atirarem de dentro.
 *Função:* levar a infantaria da AFFS até o combate e apoiá-la depois do desembarque.
 *Variantes:* **BST-4D-M**, porta-morteiro de 120 mm; **BST-4D-L**, que perde o esquadrão e ganha dois LRM-5; **BST-4D-H**, ambulância.
+*Situação em 3026:* fora de produção desde 3012, nas milícias e entre mercenários; nas AFFS de linha, deu lugar ao Bradley Mk II (BV-23) [JOGADOR].
 
 **BV-03 · Marder MRD-3S** [INVENÇÃO] · veículo de combate de infantaria · 30 t · lagartas · Alarion Panzerwerke · 2989 · 720.000 C-bills
 *Armas e carga:* AC/2 e SRM-2; leva sete soldados.
@@ -387,6 +388,13 @@
 *Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa do lançador de mísseis no teto e uma cabeça de sensores entre os canhões.
 *Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual contra salvas de foguetes e mísseis guiados, que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
 *Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
+
+**BV-23 · Bradley Mk II BRD-2D** [JOGADOR] · veículo de combate de infantaria · 40 t · lagartas · Royal Ordnance (ROF Kathil) e General Motors, sob licença · 3012 · 1.960.000 C-bills, já em valor de 3026
+*Motor, armas e carga:* diesel Loire de 900 cv, na frente; 86 km/h; Light Gun M-230 de 30 mm com alimentação dupla e lançador duplo do FGM-71 Lancer; nenhuma metralhadora; tripulação de 4, com um operador de guerra eletrônica, e 6 soldados.
+*Aparência:* frente longa e inclinada, casco alto e reto atrás, torre angulosa de dois homens com a caixa dos mísseis à esquerda, seis rodas de cada lado, rampa traseira.
+*Função e história:* o par do Churchill, apelidado de *Brad*. Interferidores, goniometria e rede de batalha em todos os carros, com blindagem de só 64 pontos. Substituiu o Bastion nas unidades de linha.
+*Variante:* **BRD-2D-A**, ambulância blindada, sem torre.
+*Ficha completa:* `Veiculos/Bradley_BRD-2D.md`.
 
 ---
 ## 6. Artilharia (11)
@@ -848,7 +856,7 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bastion (BV-02), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

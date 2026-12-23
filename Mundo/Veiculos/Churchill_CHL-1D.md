@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 22/12/2026, em seis rodadas de perguntas.
 >
-> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras), `../Empresas/Nacoes/Federated_Suns/Ecossistema_Industrial_Federated_Suns.md` (fornecedores), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `Hunter_HNT-1D.md` e `../Veiculos_de_Combate.md`.
+> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras), `../Empresas/Nacoes/Federated_Suns/Ecossistema_Industrial_Federated_Suns.md` (fornecedores), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `Hunter_HNT-1D.md`, `Bradley_BRD-2D.md` e `../Veiculos_de_Combate.md`.
 
 ![Churchill CHL-1D](imagens/Churchill_CHL-1D.png)
 
@@ -558,6 +558,8 @@ O que devia ser um reconhecimento virou capítulo dos manuais. Ashworth foi prom
 | Companhia | 14: três pelotões e dois de comando |
 | Batalhão | 44: três companhias e dois de comando, mais 2 antiaéreos, 2 de recuperação, 2 lança-pontes e 1 de engenharia |
 
+**O pelotão misto** [JOGADOR]: quatro Churchill e quatro Bradley Mk II, com 24 soldados a pé. O Bradley soma ao avanço cego a cortina eletrônica (`Bradley_BRD-2D.md`, seção 17.3).
+
 ### 17.2 As manobras [JOGADOR quanto às táticas; INVENÇÃO quanto às regras]
 
 As tripulações formadas no Churchill fazem estas sem rolar:
@@ -566,16 +568,16 @@ As tripulações formadas no Churchill fazem estas sem rolar:
 |---|---|---|
 | **Vigilância** | A dupla parada cobre a que anda | `../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2 |
 | **Casco abaixo e recuo** | Só a torre atrás da crista. Dispara, recua e reaparece noutro ponto. Os −10° do canhão foram pedidos para isso | Casco abaixo, da mesma seção. Além disso, no turno em que dispara, pode recuar até 2 PM para trás da crista |
-| **Com a infantaria** | Bastion e tropa a pé nos flancos; o soldado fala pela caixa da traseira | Um esquadrão a até 1 hexágono impede que infantaria inimiga ataque o tanque de perto sem ser vista |
+| **Com a infantaria** | Bradley e tropa a pé nos flancos; o soldado fala pela caixa da traseira | Um esquadrão a até 1 hexágono impede que infantaria inimiga ataque o tanque de perto sem ser vista |
 | **Martelo e bigorna,** com o Hunter | O tanque prende o inimigo de frente; o Hunter o mata por cima ou por trás | O alvo que atirou num Churchill neste turno não pode vigiar o ponto de salto de um Hunter |
 | **Escolta de 'Mech** | O pelotão mata os blindados e a infantaria que caçam o 'Mech | A até 5 hexágonos do 'Mech, o pelotão usa a vigilância contra quem o atacar, mesmo tendo andado |
 | **Avanço cego** (*Blind Advance*) | Seção 17.3 | Seção 17.3 |
 
 ### 17.3 O avanço cego [JOGADOR quanto à tática; INVENÇÃO quanto ao nome e à regra]
 
-É a tática que saiu da ação dos Cinquenta e Dois: um ataque relâmpago de batalhão, com Churchill, Bastion e veículos de apoio, feito quando ninguém enxerga. Noite, névoa ou tempestade de areia servem. O comando a usa sobretudo para reconhecimento nas frentes mais perigosas: entra, conta, destrói o que puder e sai antes de o tempo abrir.
+É a tática que saiu da ação dos Cinquenta e Dois: um ataque relâmpago de batalhão, com Churchill, Bradley e veículos de apoio, feito quando ninguém enxerga. Noite, névoa ou tempestade de areia servem. O comando a usa sobretudo para reconhecimento nas frentes mais perigosas: entra, conta, destrói o que puder e sai antes de o tempo abrir.
 
-1. Os Bastion seguem a 100 m, guiados pelas lanternas infravermelhas da traseira dos tanques.
+1. Os Bradley seguem a 100 m, com as próprias miras térmicas; as lanternas infravermelhas da traseira dos tanques ficaram do tempo do Bastion.
 2. Silêncio de rádio até o primeiro disparo.
 3. Cada pelotão tem um setor. Ninguém atira fora do seu.
 4. O alvo da direita e o da esquerda primeiro; o centro, depois.

@@ -102,6 +102,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 2992 | Bastion BST-4D, veículo de combate de infantaria | [INVENÇÃO, já no catálogo] |
 | 2996 | Rochambeau RCB-2D, o tanque médio padrão das AFFS | [INVENÇÃO, já no catálogo] |
 | 3008 | **Churchill CHL-1D**, o tanque de batalha principal das AFFS | [JOGADOR] |
+| 3012 | **Bradley Mk II BRD-2D**, o veículo de combate de infantaria das AFFS; sai o último Bastion | [JOGADOR] |
 | 3013 | Musketeer MSK-1D, aerodeslizador | [INVENÇÃO, já no catálogo] |
 | 3014 | Heron HRN-2D, rotor inclinável | [INVENÇÃO, já no catálogo] |
 
@@ -163,7 +164,7 @@ A sede em Robinson dá aos Sandoval uma alavanca contra New Avalon. Eles usam a 
 | **Sede e ROF Robinson** | Bueller e arredores, Robinson (Marca Draconis) | Sede, escritório de licenças, fábrica de helicópteros (Hunter, Pelican, Heron) e linha civil de helicópteros de resgate | 8.000 |
 | **Linha de munição de Robinson** | Robinson | Granadas de artilharia e foguetes | 6.500 |
 | Oficina de revisão de Robinson | Depósito regional do Intendente, Robinson | Revisão geral e reconstrução para a Marca Draconis | 17.000 |
-| **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Musketeer, Bastion, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção | 13.500 |
+| **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção | 13.500 |
 | **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, reconhecimento, engenharia e transporte (Churchill, Fusilier, Outrider, Sapper, Drover, Hauler); caminhões e tratores civis | 15.800 |
 | **ROF New Syrtis** e oficina de revisão de New Syrtis | New Syrtis, capital da Marca Capelana | Munição de canhão e de artilharia; revisão geral para a Marca Capelana | 26.100 |
 | Oficina de revisão de New Avalon | Depósito regional do Intendente, New Avalon | Revisão geral para a Marca Crucis | 15.100 |
@@ -192,7 +193,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Tanque de batalha principal | **Churchill CHL-1D**, um só para massa e elite; substituiu o Agincourt e o Rochambeau, fora de produção | — | Ith e Kathil; GM sob licença | [JOGADOR] |
 | Aerodeslizador médio | Musketeer MSK-1D | — | Kathil | [INVENÇÃO] |
 | Tanque leve | Fusilier FSL-1D | — | Ith | [INVENÇÃO] |
-| Veículo de combate de infantaria | Bastion BST-4D | A projetar | Kathil | [JOGADOR quanto ao projeto pendente] |
+| Veículo de combate de infantaria | **Bradley Mk II BRD-2D**, um só para massa e elite; substituiu o Bastion, fora de produção | — | Kathil; GM sob licença | [JOGADOR] |
 | Reconhecimento | Outrider OTR-1D | — | Ith | [INVENÇÃO] |
 | Antiaéreo móvel | Skyguard SKG-3D | — | Kathil | [INVENÇÃO] |
 | Artilharia | Hellbringer HBG-80 (rodas) | Thunderclap TCL-155D (lagartas) | Kathil | [INVENÇÃO] |
@@ -219,6 +220,12 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 - **Produção:** cerca de 1.100 por ano: 250 em Ith, 250 em Kathil e 600 na General Motors [ESTIMATIVA].
 - **Ficha própria:** `../../../Veiculos/Churchill_CHL-1D.md`.
 
+### 5.3.2 O Bradley Mk II [JOGADOR]
+
+- **Designação:** Bradley Mk II, BRD-2D; IFV de 40 t; em serviço desde 3012; 1.960.000 C-bills em 3026.
+- **Produção:** cerca de 900 por ano: 300 em Kathil e 600 na General Motors. A Corbeau monta a eletrônica em Panpour [ESTIMATIVA quanto aos números].
+- **Ficha própria:** `../../../Veiculos/Bradley_BRD-2D.md`.
+
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 
 Fator ×1,5 sobre o catálogo, até o documento de preços dos veículos. Exemplos:
@@ -227,7 +234,7 @@ Fator ×1,5 sobre o catálogo, até o documento de preços dos veículos. Exempl
 |---|---|---|
 | Agincourt AGN-3D (fora de produção) | 1.950.000 | 2.925.000 |
 | Rochambeau RCB-2D (fora de produção) | 1.400.000 | 2.100.000 |
-| Bastion BST-4D | 780.000 | 1.170.000 |
+| Bastion BST-4D (fora de produção) | 780.000 | 1.170.000 |
 | Hellbringer HBG-80 | 830.000 | 1.245.000 |
 | Pelican PLC-6D | 420.000 | 630.000 |
 | Heron HRN-2D | 1.600.000 | 2.400.000 |

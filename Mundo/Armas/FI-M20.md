@@ -159,8 +159,8 @@ Um 'Mech de dissipadores comuns que já atirou tudo o que tinha não aguenta sei
 | Quem | O que leva | Peso |
 |---|---|---|
 | O homem da Mattock | A arma, dois foguetes e uma FI-M9 no lugar do fuzil | 17 kg |
-| Dois dos outros | Um foguete cada | cerca de 4 kg |
-| Outros dois | Um Spike cada | 2,6 kg |
+| O fuzileiro | Um foguete e um Spike | cerca de 6,6 kg |
+| O fuzileiro-socorrista | Um foguete | cerca de 4 kg |
 
 **Quatro foguetes a pé:** dois anticarro, um de demolição e um termobárico, salvo ordem em contrário. No Bradley, outros seis, na parede.
 

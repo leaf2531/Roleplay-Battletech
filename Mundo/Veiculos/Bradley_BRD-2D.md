@@ -1,10 +1,12 @@
 # Bradley Mk II (BRD-2D) — veículo de combate de infantaria da Federação dos Sóis
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** regra canônica usada sem conferência.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** regra canônica usada sem conferência; **[imagem]** tirado das ilustrações do jogador.
 >
-> Decisões do jogador de 22/12/2026, em quatro rodadas de perguntas. A ilustração definitiva ainda será feita.
+> Decisões do jogador de 22/12/2026, em quatro rodadas de perguntas. Ilustrações do jogador, da mesma data.
 >
 > Relacionados: `Churchill_CHL-1D.md` (o tanque que ele acompanha), `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras e guerra eletrônica), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md` e `../Veiculos_de_Combate.md`.
+
+![Bradley Mk II BRD-2D](imagens/Bradley_BRD-2D.png)
 
 ---
 
@@ -83,6 +85,10 @@ A blindagem foi o que sobrou da conta. Com 40 toneladas, a eletrônica e a tropa
 ---
 
 ## 3. Arquitetura
+
+![Corte interno do Bradley Mk II](imagens/Bradley_BRD-2D_corte.png)
+
+*A prancha é ilustrativa em alguns pontos: a caixa do lançador aparece com quatro tubos, e são dois; aparecem três células de combustível, e são quatro; a tropa é de seis soldados.*
 
 ### 3.1 Disposição [JOGADOR quanto ao motor, ao combustível, à torre e à rampa; INVENÇÃO quanto ao resto]
 
@@ -339,7 +345,11 @@ O computador de tiro mede a distância por laser e o movimento do alvo pelo giro
 
 ### 12.1 O canhão M-230 [JOGADOR]
 
-Light Gun de 30 mm da Ashcombe Ordnance, movida por motor elétrico: um cartucho que falha é jogado fora, e a arma segue.
+![Canhão automático M-230](imagens/Bradley_BRD-2D_canhao.png)
+
+*Na prancha, o amortecedor de recuo é a mola à direita do seletor, e não a peça para onde a linha aponta.*
+
+Light Gun de 30 mm da Ashcombe Ordnance, com 3,40 m de comprimento, dos quais 2,40 m de cano raiado, e freio de boca de quatro aberturas de cada lado. O cartucho mede 29 cm [ESTIMATIVA; imagem]. É movida por motor elétrico: um cartucho que falha é jogado fora, e a arma segue.
 
 | Modo | Dano | Alcance (m) | Alcance (hex) | Gasto |
 |---|---|---|---|---|
@@ -370,7 +380,11 @@ O requisito pedia uma. O comando da infantaria a cortou: quem cobre o soldado a 
 
 ### 12.3 O lançador e o Lancer [JOGADOR]
 
+![Míssil FGM-71 Lancer](imagens/Bradley_BRD-2D_Lancer.png)
+
 FGM-71 *Lancer*, da Delacroix: míssil pesado de carga oca, com um fio que se desenrola da traseira e o liga ao lançador até o impacto. O atirador mantém a mira no alvo; o fio leva a correção.
+
+O corpo mede 1,20 m por 15 cm, sem contar a sonda da ponta, que detona a carga à distância certa da blindagem. Tem quatro asas no meio, quatro aletas de controle atrás, os carretéis de fio na traseira e um farol infravermelho, que o lançador acompanha [ESTIMATIVA; imagem].
 
 | Dano | Alcance (m) | Alcance (hex) | Mínimo | Modificadores | Mísseis |
 |---|---|---|---|---|---|
@@ -767,7 +781,6 @@ Regras canônicas de construção.
 
 - O esquadrão embarcado: armas, funções e organização, no documento do esquadrão das AFFS. A tabela de infantaria mecanizada de `../Armas_de_Veiculos_e_Aeronaves.md` (seção 13.1) ainda conta esquadrões de 7.
 - O mundo de Cullen Wood.
-- As imagens.
 
 ### Inspiração real (fora do universo)
 

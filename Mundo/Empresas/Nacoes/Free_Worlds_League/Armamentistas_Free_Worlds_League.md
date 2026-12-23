@@ -374,7 +374,7 @@ Mantêm o dono, o nome e os modelos próprios. Pagam 5% à complexa do ramo e re
 | **AeroTech Industries** | Andurien | O caça convencional Mosquito, usado também pela Capellan Confederation. Não é a Andurien AeroTech | [CÂNONE quanto à empresa, ao mundo e ao modelo] |
 | **Cantieri Navali di Oriente** | Oriente | Os navios de mar *Bucintoro* e *Minerva* | [INVENÇÃO, já no catálogo] |
 | **Teleradio Verbano** | Atreus e Oriente | Rádios de veículo, dentro das encomendas da Argyros | [INVENÇÃO, já no catálogo; o lugar é novo] |
-| **Fabbrica d'Armi di Irece** | [a definir] | A pistola *Gladio*, a submetralhadora *Vipera*, o míssil *Basilisco* da FWLM | [INVENÇÃO; ver Pendências] |
+| **Fabbrica d'Armi di Dalton** | Castleton, Dalton, no Duchy of Oriente | A pistola *Gladio*, a submetralhadora *Vipera*, o míssil *Basilisco* da FWLM | [INVENÇÃO; JOGADOR quanto ao mundo. Antes se chamava "di Irece", mas Irece é do Draconis Combine no cânone] |
 
 ---
 
@@ -424,5 +424,4 @@ No cânone: em 11 de setembro de 3030, Andurien se separa da Liga, que perde a A
 
 ### Pendências
 
-- **A Fabbrica d'Armi di Irece:** o catálogo de infantaria a põe em Irece, que no cânone é um mundo do Draconis Combine (https://www.sarna.net/wiki/Irece). A empresa arma a FWLM. Falta escolher um mundo da Liga para ela; Dalton é a sugestão.
 - As fichas longas, se o jogador quiser.

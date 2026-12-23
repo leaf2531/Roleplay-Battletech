@@ -388,8 +388,8 @@ Arsenal Estatal de Sian, Sian · 2998 · 7,5×25 mm Liao subsônico · carregado
 *Aparência:* compacta, de coronha dobrável, com supressor integral. Nenhuma marca externa.
 *Uso:* agentes da Maskirovka.
 
-**SM-09 · Fabbrica d'Armi di Irece FAI M-12 "Vipera"**
-Fabbrica d'Armi di Irece, Irece · 2912 · 9×22 mm Padrão · carregador de 32 · 3,1 kg · 170 C-bills
+**SM-09 · Fabbrica d'Armi di Dalton FAD M-12 "Vipera"**
+Fabbrica d'Armi di Dalton, Dalton · 2912 · 9×22 mm Padrão · carregador de 32 · 3,1 kg · 170 C-bills
 *Aparência:* clássica, com coronha de madeira, carregador sob o corpo e um seletor de tiro elegante de latão. Ainda fabricada quase igual à do primeiro lote.
 *Uso:* polícia, tripulações e guardas da FWLM. Também é a submetralhadora preferida da Máfia na Liga.
 
@@ -468,8 +468,8 @@ Arsenal Estatal de Sian, Sian · 2970 · 7,5×25 mm Liao · carregador de 8 · 0
 *Aparência:* fina, de aço oxidado, com empunhadura de madeira presa por um parafuso.
 *Uso:* milícias e oficiais de reserva capelanos. Exportada aos milhares para a Periferia.
 
-**PI-11 · Fabbrica d'Armi di Irece FAI M-15 "Gladio"**
-Fabbrica d'Armi di Irece, Irece · 3015 · 9×22 mm Padrão · carregador de 15 · 0,95 kg · 130 C-bills
+**PI-11 · Fabbrica d'Armi di Dalton FAD M-15 "Gladio"**
+Fabbrica d'Armi di Dalton, Dalton · 3015 · 9×22 mm Padrão · carregador de 15 · 0,95 kg · 130 C-bills
 *Aparência:* ferrolho aberto na parte de cima, que deixa o cano à mostra, e empunhadura de polímero com textura fina.
 *Uso:* pistola de serviço da FWLM.
 
@@ -518,8 +518,8 @@ Nagumo Seiki, Pesht · 2978 · 9×22 mm Padrão (com clipes de meia-lua) · tamb
 *Aparência:* pequeno, de aço preto, com cano curto.
 *Uso:* civis e polícia do Combine. No submundo, o revólver é preferido por um motivo frio: não deixa estojos no chão.
 
-**RV-04 · Fabbrica d'Armi di Irece "Lupo"**
-Fabbrica d'Armi di Irece, Irece · 2999 · 11,5×24 mm Steiner Pesado · tambor de 7 · 1,1 kg · 150 C-bills
+**RV-04 · Fabbrica d'Armi di Dalton "Lupo"**
+Fabbrica d'Armi di Dalton, Dalton · 2999 · 11,5×24 mm Steiner Pesado · tambor de 7 · 1,1 kg · 150 C-bills
 *Aparência:* cano de 10 cm, armação polida e empunhadura de nogueira.
 *Uso:* polícia da Liga, guardas de banco e, com muita frequência, a Máfia.
 
@@ -568,8 +568,8 @@ Ceres Metals, Capella · 3008 · calibre 12 · carregador de 5, 8 ou tambor de 2
 *Aparência:* mecanismo de fuzil de assalto adaptado, com carregador curvo de plástico.
 *Uso:* polícia e tropas de combate urbano da CCAF.
 
-**ES-07 · Fabbrica d'Armi di Irece L-2 "Lupara"**
-Fabbrica d'Armi di Irece, Irece · 2905 · calibre 12 · dois canos serrados · 2,2 kg · 90 C-bills
+**ES-07 · Fabbrica d'Armi di Dalton L-2 "Lupara"**
+Fabbrica d'Armi di Dalton, Dalton · 2905 · calibre 12 · dois canos serrados · 2,2 kg · 90 C-bills
 *Aparência:* dois canos curtos e uma coronha cortada em forma de punho. Cabe sob um casaco.
 *Uso:* oficialmente, defesa rural. Na prática, a arma clássica da Máfia na Liga.
 
@@ -720,8 +720,8 @@ Ceres Metals, Capella · 3017 · foguete de 120 mm, carga oca dupla · lançador
 *Aparência:* tubo largo pintado de verde com uma mira óptica grande e um bipé dobrável.
 *Uso:* a arma anticarro pesada do pelotão capelano. A carga dupla foi pensada para vencer a blindagem reativa improvisada dos tanques da Federação.
 
-**AC-05 · Fabbrica d'Armi di Irece MA-3 "Basilisco"**
-Fabbrica d'Armi di Irece, Irece · 2990 · míssil filoguiado de 130 mm · lançador em tripé com mira, mísseis em tubos · 24 kg o lançador, 16 kg cada míssil · 3.500 C-bills o lançador, 600 cada míssil
+**AC-05 · Fabbrica d'Armi di Dalton MA-3 "Basilisco"**
+Fabbrica d'Armi di Dalton, Dalton · 2990 · míssil filoguiado de 130 mm · lançador em tripé com mira, mísseis em tubos · 24 kg o lançador, 16 kg cada míssil · 3.500 C-bills o lançador, 600 cada míssil
 *Aparência:* caixa de mira com ocular e manetes sobre um tripé baixo; o míssil sai do tubo desenrolando um fio fino que leva as correções do atirador.
 *Uso:* arma de equipe de três da FWLM para emboscadas de longo alcance contra blindados. O atirador precisa manter a mira no alvo até o impacto, o que o deixa exposto.
 
@@ -1018,7 +1018,7 @@ Saco verde de 0,8 kg e cerca de 1.200 kcal; três por dia. A qualidade varia mui
 | Antitanque | AR-18 e AC-05 Basilisco (equipe de três, no pelotão) | Faca |
 | Atirador designado | FT-09 SVT-05 Orel | PI-11 Gladio |
 | Líder de esquadrão e oficiais | AR-18 | PI-11 Gladio |
-| Tripulações, MechWarriors e pilotos | SM-09 FAI M-12 Vipera | PI-11 Gladio |
+| Tripulações, MechWarriors e pilotos | SM-09 FAD M-12 Vipera | PI-11 Gladio |
 | Atirador de precisão | RP-09 M-77 Aquila | PI-11 Gladio |
 | Forças provinciais | AR-19 SA-92 Sokol ou AR-20 K-17 Kopis (Regulus) | PI-12 Strela |
 

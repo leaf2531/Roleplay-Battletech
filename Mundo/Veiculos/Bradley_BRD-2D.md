@@ -324,7 +324,7 @@ Seis assentos suspensos, três de cada lado, joelho contra joelho. Duas telas mo
 - Quem desce depois de pelo menos 1 turno de telas ligadas não leva o modificador de alvo não localizado contra inimigos que a torre já tinha visto, e o inimigo não ganha o −1 de emboscada contra o esquadrão naquele turno.
 - **Lotação de emergência:** cabem até 10 pessoas na traseira, no chão e no colo. Com mais de 6, a máxima cai 1 PM, os assentos não protegem os excedentes contra mina, e o lançador não pode ser recarregado.
 
-O fuzil da tropa é o FI-M12, dobrado num grampo ao lado de cada assento (`../Armas/FI-M12.md`). O resto do armamento e a organização do esquadrão embarcado ficam para o documento do esquadrão das AFFS [a definir pelo jogador].
+O fuzil da tropa é o FI-M12, dobrado num grampo ao lado de cada assento (`../Armas/FI-M12.md`), e um dos seis leva a metralhadora leve KOW-76 (`../Armas/KOW-76.md`), presa à parede junto da rampa. O resto do armamento e a organização do esquadrão embarcado ficam para o documento do esquadrão das AFFS [a definir pelo jogador].
 
 ---
 
@@ -371,7 +371,7 @@ São 67 disparos em 1,5 t, a 45 por tonelada. O peso da metralhadora que ele nã
 
 ### 12.2 Por que não há metralhadora [JOGADOR quanto à ausência; INVENÇÃO quanto ao motivo e à regra]
 
-O requisito pedia uma. O comando da infantaria a cortou: quem cobre o soldado a pé com 7,62 mm é o próprio esquadrão, e cada quilo no carro ia para o canhão.
+O requisito pedia uma. O comando da infantaria a cortou: quem cobre o soldado a pé com 7,62 mm é o próprio esquadrão, com a KOW-76 que entrou em serviço junto com o carro, e cada quilo no carro ia para o canhão.
 
 **O preço em regra:**
 - O Bradley só tem uma arma de cano. Não ataca dois alvos de perto no mesmo turno.

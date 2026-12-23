@@ -142,7 +142,7 @@ Arma individual do fuzileiro: calibre intermediário, fogo seletivo, carregador 
 Federated Industries, New Avalon · modelo original de 2947, versão A2 de 3011 · 6,5×43 mm SL · carregador de 30 · 3,9 kg · 280 C-bills
 *Aparência:* receptor de aço fosfatado escuro, guarda-mão e coronha telescópica de polímero verde-oliva, quebra-chamas de três dentes, alça de transporte removível que esconde um trilho para mira óptica de 3×. O sol da Casa Davion vem estampado em baixo-relevo do lado esquerdo do receptor.
 *Uso:* o fuzil da AFFS até 3008, quando o FI-M12 (AR-23) o substituiu; em 3026, arma as Milícias das Marcas, as planetárias e os mercenários [JOGADOR]. A A2, feita para essas forças, trocou o cano por um de aço cromado, que suporta melhor a areia e a poeira dos mundos das Marcas.
-*Variantes:* **M-47C**, carabina de cano curto para tripulações e tropas de salto; **M-47H**, cano pesado, bipé e carregador de tambor de 75, ainda a arma automática do esquadrão da AFFS.
+*Variantes:* **M-47C**, carabina de cano curto para tripulações e tropas de salto; **M-47H**, cano pesado, bipé e carregador de tambor de 75, a arma automática do esquadrão da AFFS até a KOW-76 (MP-06), de 3012; hoje, nas milícias.
 
 **AR-23 · FI-M12** [JOGADOR]
 Federated Industries, New Avalon · 3008 · 6,5×43 mm SL · carregador de 30 · 3,3 kg com o cano de 28 cm, 3,5 kg com o de 37 cm · 420 C-bills
@@ -632,6 +632,12 @@ Federated Industries, New Avalon · 2902 · 12,7×99 mm Pesado · fita · cerca 
 *Aparência:* corpo retangular de aço, cano grosso com punho de troca rápida, dois punhos de pá na traseira e um gatilho de polegar entre eles.
 *Uso:* a metralhadora pesada da AFFS e, com cópias e licenças, a de meia Esfera Interna. Equipe de três: atirador, municiador e carregador de munição.
 
+**MP-06 · Kathil Ordnance Works KOW-76 "Drumfire"** [JOGADOR]
+Kathil Ordnance Works, Kathil · 3012 · 7,62×51 mm Terrano · fita em caixa de 100 · 600 ou 900 disparos por minuto · 7,4 kg · 980 C-bills
+*Aparência:* corpo verde-oliva com uma alça de transporte em cima, a fita à mostra subindo de uma caixa rígida, cano grosso com sulcos e freio de boca, bipé dobrado sob o guarda-mão e coronha regulável.
+*Uso:* a metralhadora leve do esquadrão das AFFS, levada por um homem só. Cobre a tropa que desce do Bradley, que não tem metralhadora. O cano é fixo: a disciplina de fogo é parte da arma.
+*Ficha completa:* `Armas/KOW-76.md`.
+
 **MP-02 · Tharkad Waffenwerke MG-80 "Säge"**
 Tharkad Waffenwerke, Tharkad · 2980 · 7,62×51 mm Terrano · fita · cerca de 1.200 disparos por minuto · 12 kg + tripé de 9 kg · 900 C-bills
 *Aparência:* corpo comprido de chapa estampada com cano perfurado e troca de cano em três segundos.
@@ -807,7 +813,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Função | Principal | Secundária |
 |---|---|---|
 | Fuzileiro | AR-23 FI-M12, com baioneta | Faca de combate |
-| Arma automática do esquadrão | AR-01, variante M-47H | Faca |
+| Metralhadora leve do esquadrão | MP-06 KOW-76 Drumfire | PI-01 Warden |
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
 | Antitanque | AR-23 e dois AC-01 Spike | Faca |
@@ -1012,4 +1018,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 110 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 111 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

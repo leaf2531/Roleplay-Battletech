@@ -141,8 +141,15 @@ Arma individual do fuzileiro: calibre intermediário, fogo seletivo, carregador 
 **AR-01 · FI M-47A2 "Ranger"**
 Federated Industries, New Avalon · modelo original de 2947, versão A2 de 3011 · 6,5×43 mm SL · carregador de 30 · 3,9 kg · 280 C-bills
 *Aparência:* receptor de aço fosfatado escuro, guarda-mão e coronha telescópica de polímero verde-oliva, quebra-chamas de três dentes, alça de transporte removível que esconde um trilho para mira óptica de 3×. O sol da Casa Davion vem estampado em baixo-relevo do lado esquerdo do receptor.
-*Uso:* fuzil padrão da AFFS desde a Terceira Guerra de Sucessão. A A2 trocou o cano por um de aço cromado, que suporta melhor a areia e a poeira dos mundos das Marcas.
-*Variantes:* **M-47C**, carabina de cano curto para tripulações e tropas de salto; **M-47H**, cano pesado, bipé e carregador de tambor de 75, a arma automática do esquadrão.
+*Uso:* o fuzil da AFFS até 3008, quando o FI-M12 (AR-23) o substituiu; em 3026, arma as Milícias das Marcas, as planetárias e os mercenários [JOGADOR]. A A2, feita para essas forças, trocou o cano por um de aço cromado, que suporta melhor a areia e a poeira dos mundos das Marcas.
+*Variantes:* **M-47C**, carabina de cano curto para tripulações e tropas de salto; **M-47H**, cano pesado, bipé e carregador de tambor de 75, ainda a arma automática do esquadrão da AFFS.
+
+**AR-23 · FI-M12** [JOGADOR]
+Federated Industries, New Avalon · 3008 · 6,5×43 mm SL · carregador de 30 · 3,3 kg com o cano de 28 cm, 3,5 kg com o de 37 cm · 420 C-bills
+*Aparência:* corpo de liga cinza-escuro, guarda-mão, punho e coronha verde-oliva, trilho contínuo em cima, miras de ferro dobráveis, cano curto; a coronha dobra para o lado.
+*Uso:* o fuzil padrão das AFFS, feito para a tropa mecanizada e de salto. Dispara dobrado, com 61 cm; o soldado troca o cano em 1 minuto e regula a coronha para perto ou para longe. Miras, boca, trilho de baixo e lados aceitam uma gama larga de acessórios.
+*Variante:* **FI-M12M**, a versão simples das milícias, 240 C-bills.
+*Ficha completa:* `Armas/FI-M12.md`.
 
 **AR-02 · Robinson Royal Armoury L-21 "Highlander"**
 Robinson Royal Armoury, Robinson · 2989 · 6,5×43 mm SL · carregador de 30 · 3,6 kg · 340 C-bills
@@ -169,10 +176,10 @@ Corbeau Systems, Marlette · 3026, nas provas do programa IW-30 · 6,5×43 mm SL
 *Aparência:* corpo de polímero preto com guarda-mão de fibra de carbono, coronha regulável e uma mira de 1 a 6× fundida ao receptor, com telêmetro laser e retículo balístico; um corvo pequeno gravado no lado direito.
 *Uso:* o candidato da Corbeau a novo fuzil das AFFS (`Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md`, seção 6). **Regra:** com a mira integrada, −1 no modificador de alcance longo; com a mira térmica Prunelle na frente da óptica, ignora o +2 de escuridão e o +1 de névoa. A bateria do telêmetro dura uns três dias de campanha.
 
-**AR-22 · FI M-47E "Ranger"**
-Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,6 kg · 380 C-bills
-*Aparência:* o Ranger de sempre, com trilho contínuo em cima, guarda-mão com trilhos laterais e coronha de polímero mais curta.
-*Uso:* a resposta da Federated Industries ao Mousquet: o fuzil que a tropa conhece, com as peças e os carregadores que já estão nos depósitos. Sem efeito de regra além da mira que se montar.
+**AR-22 · FI-M12E**
+Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,4 kg com a mira · 560 C-bills
+*Aparência:* o FI-M12 (AR-23) com guarda-mão mais leve e uma óptica de 3× da Verrier já montada.
+*Uso:* a resposta da Federated Industries ao Mousquet: o fuzil que a tropa conhece, com as peças e os carregadores que já estão nos depósitos. As regras são as do FI-M12 com a óptica de 3×.
 
 ### Comunidade de Lyran
 
@@ -787,12 +794,12 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 **Armas por função**
 | Função | Principal | Secundária |
 |---|---|---|
-| Fuzileiro | AR-01 M-47A2 Ranger, com baioneta | Faca de combate |
+| Fuzileiro | AR-23 FI-M12, com baioneta | Faca de combate |
 | Arma automática do esquadrão | AR-01, variante M-47H | Faca |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
-| Antitanque | AR-01 e dois AC-01 Spike | Faca |
+| Antitanque | AR-23 e dois AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
-| Líder de esquadrão e oficiais | AR-01 ou M-47C | PI-01 Warden |
+| Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações, MechWarriors e pilotos | SM-02 Lancet | PI-01 Warden |
 | Atirador de precisão | RP-01 Longbow | PI-01 Warden |
 | Apoio do pelotão | MP-01 Hammerhand; AM-01 David | — |
@@ -992,4 +999,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 107 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 108 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

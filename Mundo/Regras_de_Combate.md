@@ -492,6 +492,33 @@ Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 
 | **Desatolar** | 2 horas com os guinchos próprios e três veículos de recuperação; 1 hora com um 'Mech de 50 t ou mais |
 | **Transporte espacial** | Desmontado, em blocos de até 100 t, um por vaga de veículo pesado |
 
+### 2.18 Ataque físico e variantes de miômero [CÂNONE quanto aos modificadores de acerto; RETCON quanto às variantes]
+
+Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Empresas/Nacoes/Federated_Suns/Cadeia_de_Recursos_Federated_Suns.md`, seção 5.
+
+**O ataque físico de base.**
+
+| Ataque | Dano | Acerto |
+|---|---|---|
+| Soco | 1 ponto a cada 10 t do 'Mech [NÃO VERIFICADO] | +0 |
+| Chute | 1 ponto a cada 5 t [fonte secundária] | −2 |
+| Machado | 1 ponto a cada 5 t | −1 |
+| Empurrão | Nenhum | −1 |
+| Investida | Conforme o peso e a distância corrida [NÃO VERIFICADO] | +0 |
+
+**As variantes.**
+
+| Miômero | Efeito | Preço da peça |
+|---|---|---|
+| Comum, da montadora | Nenhum | 6.000 × t |
+| De força (Atherton *Stevedore*) | +10% de dano físico, arredondado para cima | 6.000 × t |
+| De calor (Vauquelin *Fleuve*) | O 'Mech dissipa 1 ponto de calor a mais por turno | 6.000 × t |
+| Barato (Brackley *Hessian*) | −10% de dano físico, arredondado para baixo | 5.100 × t |
+| Civil, em remendo | Perna: −1 de movimento. Braço: −20% de dano físico daquele braço, arredondado para baixo. Em qualquer um, +1 de calor por turno | 3.000 × t |
+
+- As três primeiras variantes só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
+- Num 'Mech de 50 t: soco de 5, chute de 10. Com o de força, 6 e 11; com o barato, 4 e 9; com um braço remendado, soco de 4.
+
 ---
 
 ## 3. Calor
@@ -726,6 +753,11 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - CASE: produção em 2476, extinto em 2840, recuperado em 3036 — https://www.mordel.net/equipment.php?a=ve&id=50
 - Convenções de Ares: 13/6/2412; renegadas no começo da Primeira Guerra de Sucessão; não falam de drones — https://cfw.sarna.net/wiki/Ares_Convention
 
+### CÂNONE verificado (23/12/2026)
+- Modificadores de acerto dos ataques físicos (soco +0, chute −2, porrete −1, empurrão −1, investida +0): cartão de referência oficial, https://battletech.com/wp-content/uploads/2025/03/AGOAC-Reference-Card-7th-printing.pdf
+- Machado: 1 ponto de dano a cada 5 t, −1 no acerto: https://www.sarna.net/wiki/Hatchet
+- Chute com o mesmo dano do machado: fonte secundária, https://goonhammer.com/battletech-mech-overview-axman
+
 ### Fonte secundária
 - Calor 7 e dano 20 do AC/20; laser pequeno de 0,5 t; metralhadora sem calor, dano 2, 0,5 t — https://gametechnotes.substack.com/p/battletech-3025-weapon-balance
 
@@ -757,6 +789,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
 - Armas de veículos e aeronaves inspiradas no século XXI, em dois graus, padrão (um quarto contra blindagem de 'Mech, alcance realista) e anti-'Mech (dano das armas de 'Mech, 50% mais pesada); sem energia nos veículos, salvo o canhão de partículas anti-'Mech nos de fusão; munições, proteção, sensores, guerra eletrônica, drones só de observação, engenharia e doutrina. Substitui as seções 2.7, 2.8 e 2.11 e passa os obuses de veículo ao Field Howitzer (decisão do jogador, 19/12/2026; `Armas_de_Veiculos_e_Aeronaves.md`).
 - Classe de veículos superpesados, acima de 160 t (decisão do jogador, 23/12/2026; seção 2.17).
+- Variantes de miômero por fabricante e miômero civil em remendo (decisão do jogador, 23/12/2026; seção 2.18).
 - Guardian reforçado: bolha de 600 m, anula a guiagem moderna, imune à interferência moderna, esconde da rede e dos drones (decisão do jogador, 19/12/2026; seção 2.16).
 
 ### Pendências

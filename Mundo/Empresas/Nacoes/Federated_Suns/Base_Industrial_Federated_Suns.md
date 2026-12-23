@@ -29,7 +29,7 @@ A parte mecânica de cada máquina (motores, transmissões, sensores, materiais)
 | **Corbeau Systems** | Privada, de capital fechado | Sistemas integrados: sensores, miras, controle de tiro, guerra eletrônica, drones, mísseis guiados e armas | Ficha: `Corbeau_Systems.md` |
 | **Du Val's Division** | Privada, da família do coronel fundador | Paramilitar: segurança, escolta, treinamento de milícias, contratos de combate e armas próprias, vendidas em pouca quantidade às AFFS, dentro do *Private Armed Establishments Act* | Ficha: `Du_Vals_Division.md` |
 
-Os catorze fornecedores das seis, os materiais do século XXXI e a regra da perda de fornecedor estão em `Ecossistema_Industrial_Federated_Suns.md`.
+Os catorze fornecedores das seis, os materiais do século XXXI e a regra da perda de fornecedor estão em `Ecossistema_Industrial_Federated_Suns.md`. As dezoito empresas que vêm antes deles (prospecção, mineração, petróleo, gás, miômero, sucata, máquinas, comércio e química) estão em `Cadeia_de_Recursos_Federated_Suns.md`.
 
 As três estatais são chamadas, juntas, de **"the Royals"** [INVENÇÃO]; neste texto, "as três Royals". Cada uma faz terra e ar dentro do seu nicho [JOGADOR]: a do Exército tem helicópteros; a da Marinha tem helicópteros navais e veículos anfíbios; a Aeroespacial tem radares, mísseis antiaéreos e veículos em terra.
 
@@ -206,6 +206,7 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 | **Aerospace Heavy Works (A.H.W.)** | Megacorporação naval privada; Magnatar, Evelyn Kerensky e, desde 2861, a *Buckler*, a ESC-22 das AFFS (`../../../Naves/ESC-22.md`) | Desde 2852, fabrica as DropShips militares da Federação (Union, Leopard, Overlord e as outras que o cânone põe em Galax) no Megaplex de Galax, arrendado pela Coroa. Parceira da Royal Dockyards e da Royal Aircraft Works | [JOGADOR; INVENÇÃO quanto à data] |
 | **Ashcombe Ordnance** e **Delacroix Armaments** | Canhões e artilharia; mísseis e armas de aeronave (`../../../Armas_de_Veiculos_e_Aeronaves.md`) | Fornecedoras de armas das três Royals. Continuam independentes; a Delacroix concorre com a Corbeau Systems nos mísseis anticarro | [INVENÇÃO; JOGADOR quanto à independência] |
 | **Kathil Ordnance Works** | Armas de infantaria em Kathil (`../../../Armas_e_Equipamento_de_Infantaria.md`), entre elas a KOW-76, a metralhadora leve das AFFS (`../../../Armas/KOW-76.md`) | Sem ligação com a Royal Ordnance, apesar do nome parecido | [INVENÇÃO] |
+| **Robinson Royal Armoury** (Robinson) | Armas leves: o fuzil L-21, a pistola RA-16 e o fuzil antimaterial RA-50 (`../../../Armas_e_Equipamento_de_Infantaria.md`) | Sem ligação com as três Royals, apesar do nome: o *Royal* é um título antigo, de fornecedora da Casa | [INVENÇÃO] |
 | **Corrigan Aerospace** (Robinson) e **Vantwerp & Cole Orbital** | Fabricantes do Starscream e do Courier | Ficam como estão: as duas máquinas são aeroespaciais e ficam fora do ramo das Royals | [INVENÇÃO] |
 
 ---
@@ -240,6 +241,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **A ficha da Federated-Boeing civil,** com a história refeita.
 - **Os produtos das três Royals a projetar:** a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.
+- **Uma empresa de BattleMechs e até seis complexas** [JOGADOR, 23/12/2026]: aplicar o teto à lista da Federação e às outras Casas.
 - **As outras Casas:** as bases industriais estão prontas, uma por pasta (`../Lyran_Commonwealth/`, `../Draconis_Combine/`, `../Capellan_Confederation/`, `../Free_Worlds_League/`); faltam as fichas longas das empresas.
 
 ---

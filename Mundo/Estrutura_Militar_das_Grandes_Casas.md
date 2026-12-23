@@ -105,10 +105,10 @@ Os soldos estão em `Economia_3026.md`, seção 4.2.
 ### 2.6 Forças especiais [INVENÇÃO, salvo o DMI]
 | Unidade | O que faz | Equipamento |
 |---|---|---|
-| **Rangers das Marcas** | Reconhecimento de longo alcance, incursões atrás das linhas, caça a guerrilheiros nas Marcas. Companhias independentes de 120 homens | AR-23 FI-M12 com cano de 28 cm, FT-02 Paladin, RP-01 Longbow, AM-03 Hamstring, PC-02 e PC-08, PC-10 nas Marcas de poeira; Outrider (BV-07) e Heron (VT-01) |
-| **Destacamento de Ação Especial do DMI** | Operações clandestinas: resgate, sabotagem, eliminação, proteção de agentes. Oficialmente não existe | SM-02 Lancet, PI-02 Marquis, armas do inimigo, roupas civis |
+| **Rangers das Marcas** | Reconhecimento de longo alcance, incursões atrás das linhas, caça a guerrilheiros nas Marcas. Companhias independentes de 120 homens | AR-23 FI-M12 com cano de 28 cm, SM-13 FI-M9, FT-02 Paladin, RP-01 Longbow, AM-03 Hamstring, PC-02 e PC-08, PC-10 nas Marcas de poeira; Outrider (BV-07) e Heron (VT-01) |
+| **Destacamento de Ação Especial do DMI** | Operações clandestinas: resgate, sabotagem, eliminação, proteção de agentes. Oficialmente não existe | SM-13 FI-M9, PI-02 Marquis, armas do inimigo, roupas civis |
 | **Caçadores de 'Mechs** | Infantaria especializada em atacar 'Mechs: emboscada, Inferno, ataque aos atuadores | AM-01 David com Inferno, AM-03 Hamstring, AC-01 Spike, cargas de demolição, AR-23 |
-| **Fuzileiros da Armada** | Desembarque, abordagem e defesa de bases submarinas | AR-23, ES-10 Bulkhead com munição frangível, PC-09, equipamento de mergulho |
+| **Fuzileiros da Armada** | Desembarque, abordagem e defesa de bases submarinas | AR-23, SM-13 FI-M9, ES-10 Bulkhead com munição frangível, PC-09, equipamento de mergulho |
 
 **Treinamento e especialização** [INVENÇÃO]
 - **Seleção:** soldados com pelo menos dois anos de serviço; seis semanas de provas físicas e psicológicas, com desistência de quatro em cada cinco.

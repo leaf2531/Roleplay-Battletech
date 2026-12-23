@@ -63,7 +63,7 @@ O requisito das AFFS, de 3001, pedia:
 | Ano | Acontecimento | Marca |
 |---|---|---|
 | 3001 | Requisito | [INVENÇÃO] |
-| 3004 | Doze desenhos em prova na Federated Industries; o décimo segundo é o único a terminar o ensaio de lama | [INVENÇÃO] |
+| 3004 | Três desenhos em prova na Federated Industries; o modelo 12 é o único a terminar o ensaio de lama | [INVENÇÃO] |
 | 3006 | Provas de salto e de vácuo | [INVENÇÃO] |
 | 3008 | Entra em serviço, no mesmo ano do Churchill | [JOGADOR quanto ao ano] |
 | 3012 | O Bradley Mk II sai de fábrica com suportes para ele ao lado de cada assento | [INVENÇÃO] |
@@ -263,6 +263,7 @@ As duas com 37 cm contam só esse cano, que custa os mesmos 420 C-bills quando v
 |---|---|---|
 | **FI-M12** | O desta ficha, com os dois canos | Padrão das AFFS [JOGADOR] |
 | **FI-M12M** | A versão das milícias: cano fixo de 37 cm, coronha fixa, trilho só em cima, sem acabamento contra vácuo | 3,4 kg, 90 cm, 240 C-bills. Sem as configurações da seção 6.2 e sem a regra da pane; a munição, o carregador e o ferrolho são os mesmos [JOGADOR quanto à versão; ESTIMATIVA quanto aos números] |
+| **FI-M9** | Submetralhadora compacta de 4,7×30 mm, com punho e comandos iguais e carregador próprio | Tripulações e forças especiais (`FI-M9.md`) [JOGADOR] |
 | **Os outros modelos** | — | A definir pelo jogador |
 
 Até lá, a arma automática do esquadrão continua sendo o M-47H, que usa os mesmos carregadores.

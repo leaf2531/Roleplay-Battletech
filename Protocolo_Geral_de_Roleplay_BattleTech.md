@@ -533,7 +533,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Planetas_e_Qualidade_de_Vida_3026.md:** classes de mundo, custo de vida e fichas de planetas.
 - **Mundo/Politica_Leis_e_Nobreza_3026.md:** governos planetários, leis, títulos e justiça.
 - **Mundo/Armas_e_Equipamento_de_Infantaria.md:** armas, munição, proteção, loadouts e rações.
-- **Mundo/Armas/:** fichas técnicas avançadas de armas de infantaria, uma por arquivo (fuzil FI-M12), com as ilustrações em `Mundo/Armas/imagens/`.
+- **Mundo/Armas/:** fichas técnicas avançadas de armas de infantaria, uma por arquivo (fuzil FI-M12 e submetralhadora FI-M9), com as ilustrações em `Mundo/Armas/imagens/`.
 - **Mundo/Veiculos_de_Combate.md**, **Mundo/Forcas_Navais.md** e **Mundo/Estrutura_Militar_das_Grandes_Casas.md:** máquinas, navios, organização, patentes e forças especiais.
 - **Mundo/Veiculos/:** fichas técnicas avançadas de veículos, uma por arquivo (Aegis AEG-3M, Sixiang SXG-5L, Dreadnought DRN-1S, Tiedun TD-2L, Centrella CTL-6A, Lilith LTH-2, Hellbringer HBG-80, Mörder MRD-16, Courier COU-001, Starscream SCR-1, Hunter HNT-1D, Churchill CHL-1D e Bradley Mk II BRD-2D).
 - **Mundo/Naves/:** fichas técnicas avançadas de naves espaciais, uma por arquivo (corveta Magnatar MAG-01, da A.H.W., com as variantes; cruzador de comando Evelyn Kerensky EVK C-001, da A.H.W., com Lostech da ComStar). As ilustrações ficam em `Mundo/Naves/imagens/`.

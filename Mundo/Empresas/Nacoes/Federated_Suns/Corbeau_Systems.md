@@ -63,11 +63,11 @@ Henri Corbeau (2929–3017), físico, dirigia um laboratório de óptica num dos
 
 | Ano | Acontecimento | Marca |
 |---|---|---|
-| 3019 | O Intendente abre o programa IW-30, do novo fuzil-padrão das AFFS (seção 6) | [JOGADOR quanto à concorrência; INVENÇÃO quanto ao nome] |
+| 3019 | O Intendente abre o programa IW-30, do sucessor do fuzil-padrão das AFFS (seção 6) | [JOGADOR quanto à concorrência; INVENÇÃO quanto ao nome] |
 | 3021 | A Federated Industries processa a Corbeau pela patente do retículo balístico; a Corbeau ganha em primeira instância | [INVENÇÃO] |
 | 3022 | Um engenheiro da Federated Industries é preso dentro da fábrica de Marlette com cópias das especificações do Mousquet; a FI diz que ele agia sozinho | [INVENÇÃO] |
 | 3024 | Míssil Hallali entra em série | [INVENÇÃO] |
-| 3026 | O Mousquet e o M-47E Ranger da FI estão nas provas finais do Gaveston Proving Ground | [INVENÇÃO] |
+| 3026 | O Mousquet e o FI-M12E, da Federated Industries, estão nas provas finais do Gaveston Proving Ground | [INVENÇÃO] |
 
 ---
 
@@ -190,20 +190,20 @@ Na seção 14 de `../../../Armas_de_Veiculos_e_Aeronaves.md`, o Affût e o Halla
 
 ## 6. A concorrência do fuzil, IW-30 [JOGADOR quanto à concorrência; INVENÇÃO quanto aos detalhes]
 
-O M-47A2 Ranger da Federated Industries é o fuzil das AFFS desde a Terceira Guerra de Sucessão (`../../../Armas_e_Equipamento_de_Infantaria.md`, AR-01). Em 3019, o Intendente abriu o programa IW-30 (*Individual Weapon, 3030*) para trocá-lo até 3030.
+O FI-M12 da Federated Industries é o fuzil das AFFS desde 3008 (`../../../Armas/FI-M12.md`) [JOGADOR]. Em 3019, o Intendente abriu o programa IW-30 (*Individual Weapon, 3030*) para escolher o sucessor dele até 3030.
 
-| | Corbeau FC-27 Mousquet | Federated Industries M-47E Ranger |
+| | Corbeau FC-27 Mousquet | Federated Industries FI-M12E |
 |---|---|---|
-| Ideia | Fuzil novo, de polímero e fibra de carbono, com mira integrada | O Ranger melhorado, que toda a tropa conhece |
+| Ideia | Fuzil novo, de polímero e fibra de carbono, com mira integrada | O M12 melhorado, que toda a tropa conhece |
 | Calibre | 6,5×43 mm SL, o padrão das AFFS | O mesmo |
-| Peso | 3,4 kg com a mira | 3,6 kg sem mira |
-| Mira | Óptica de 1 a 6× com telêmetro laser e retículo balístico; aceita a Prunelle térmica na frente | Trilho para qualquer mira; a FI oferece uma óptica de 3× da Verrier |
-| Efeito de regra | Com a mira integrada, −1 no modificador de alcance longo | Nenhum além da mira montada |
-| Preço por unidade | 1.450 nas provas; 950 prometidos em série de 300 mil por ano | 380 |
-| Ponto forte | Acerta mais longe e mais depressa | Barato; as peças e os carregadores do Ranger servem |
+| Peso | 3,4 kg com a mira | 3,4 kg com a mira |
+| Mira | Óptica de 1 a 6× com telêmetro laser e retículo balístico; aceita a Prunelle térmica na frente | Óptica de 3× da Verrier, num trilho que aceita qualquer outra |
+| Efeito de regra | Com a mira integrada, −1 no modificador de alcance longo | As do FI-M12, com a óptica de 3× |
+| Preço por unidade | 1.450 nas provas; 950 prometidos em série de 300 mil por ano | 560 |
+| Ponto forte | Acerta mais longe e mais depressa | Barato; as peças e os carregadores do M12 servem |
 | Ponto fraco | Bateria do telêmetro; preço; a tropa acha o retículo complicado | Não acrescenta quase nada |
 
-- **Quem decide:** o Intendente, com o comando do Exército e o Departamento de Comunicações e Pesquisa Militar (base industrial, seção 2.1). O Intendente quer o Ranger; o Exército e a Pesquisa querem o Mousquet.
+- **Quem decide:** o Intendente, com o comando do Exército e o Departamento de Comunicações e Pesquisa Militar (base industrial, seção 2.1). O Intendente quer o M12E; o Exército e a Pesquisa querem o Mousquet.
 - **Prazo:** decisão esperada em 3028.
 - **O que está em jogo:** um contrato de cerca de 300 mil fuzis por ano por dez anos, as peças por trinta e o nome de quem arma a infantaria da Federação.
 
@@ -355,7 +355,7 @@ Pessoal, salários, faturamento, custos e resultado, calculados por script nesta
 
 ### INVENÇÃO
 
-Henri, Séverine, Lucien e Inès Corbeau; os anos de fundação, das fábricas e dos produtos; o programa IW-30 e o M-47E Ranger; o processo de 3021 e o caso de 3022; as fatias; a guarda e os casos de espionagem; as instalações; o sistema de designação; os nomes, números, efeitos e preços dos produtos; os fornecedores; os contratos; a cultura e as relações.
+Henri, Séverine, Lucien e Inès Corbeau; os anos de fundação, das fábricas e dos produtos; o programa IW-30 e o FI-M12E; o processo de 3021 e o caso de 3022; as fatias; a guarda e os casos de espionagem; as instalações; o sistema de designação; os nomes, números, efeitos e preços dos produtos; os fornecedores; os contratos; a cultura e as relações.
 
 ### NÃO VERIFICADO
 

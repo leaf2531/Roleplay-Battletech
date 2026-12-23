@@ -324,7 +324,7 @@ Seis assentos suspensos, três de cada lado, joelho contra joelho. Duas telas mo
 - Quem desce depois de pelo menos 1 turno de telas ligadas não leva o modificador de alvo não localizado contra inimigos que a torre já tinha visto, e o inimigo não ganha o −1 de emboscada contra o esquadrão naquele turno.
 - **Lotação de emergência:** cabem até 10 pessoas na traseira, no chão e no colo. Com mais de 6, a máxima cai 1 PM, os assentos não protegem os excedentes contra mina, e o lançador não pode ser recarregado.
 
-O armamento e a organização do esquadrão embarcado ficam para o documento do esquadrão das AFFS [a definir pelo jogador].
+O fuzil da tropa é o FI-M12, dobrado num grampo ao lado de cada assento (`../Armas/FI-M12.md`). O resto do armamento e a organização do esquadrão embarcado ficam para o documento do esquadrão das AFFS [a definir pelo jogador].
 
 ---
 

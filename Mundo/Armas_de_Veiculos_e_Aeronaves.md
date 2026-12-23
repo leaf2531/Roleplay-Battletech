@@ -1067,6 +1067,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 | Casa | Designação (média) | Fabricante | Traço |
 |---|---|---|---|
 | Federação dos Sóis | M-155 L/52 | Ashcombe Ordnance | Carregador semiautomático (2.15) de série |
+| Federação dos Sóis (pesada, rebocada) | M-203, 203 mm | Ashcombe Ordnance | Só rebocada; calha automática; ×1,5 contra estruturas; ficha em `Veiculos/M-203_Last_Argument.md` |
 | Comunidade de Lyran | PzH 155/52 | Kessler Rüstung | Alcance de 32 km; 40 com propulsão adicional |
 | Combine Draconis | Type 05, 155 mm | Kanemitsu Kōgyō | Peça leve de 11 t |
 | Confederação Capelana | PLZ-155 | Fang Heavy Industries | Metade do preço da munição guiada inercial |

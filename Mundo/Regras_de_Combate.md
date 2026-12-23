@@ -396,7 +396,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 | Nível | Quem leva | Lançador e mísseis | Alcance | Teto | Dano por míssil | Peso | Preço |
 |---|---|---|---|---|---|---|---|
 | **Portátil** | Equipe de dois soldados: atirador e municiador | Unidade de disparo reutilizável e tubo de um míssil; a equipe leva três | Escala de solo: 50 / 100 / 167 hex (1.500 / 3.000 / 5.000 m), mínimo de 200 m [JOGADOR, 22/12/2026; antes, 180 / 360 / 540 m] | 3.000 m | 6 | Unidade de disparo, 5 kg; tubo com míssil, 11 kg | Unidade 3.000; míssil 2.500 |
-| **Curto alcance** | Veículo antiaéreo ou navio | Lançador quádruplo, 2,5 t, 4 mísseis prontos; recarga de 1 t = 8 mísseis; dispara 1 ou 2 por turno, cada um com rolagem própria | Escala de solo: 8 / 16 / 24 hex (240 / 480 / 720 m); na escala naval, só no mesmo hexágono | 6.000 m | 8 | 2,5 t; radar de busca do veículo, 1 t, para a guiagem por radar | Lançador 120.000; míssil 8.000; radar 150.000 |
+| **Curto alcance** | Veículo antiaéreo ou navio | Lançador quádruplo, 2,5 t, 4 mísseis prontos; recarga de 1 t = 8 mísseis; dispara 1 ou 2 por turno, cada um com rolagem própria | Escala de solo: 83 / 167 / 333 hex (2.500 / 5.000 / 10.000 m), mínimo de 300 m; na escala naval, 2 / 5 / 10 hex [JOGADOR, 22/12/2026; antes, 240 / 480 / 720 m] | 6.000 m | 8 | 2,5 t; radar de busca do veículo, 1 t, para a guiagem por radar | Lançador 120.000; míssil 8.000; radar 150.000 |
 | **Longo alcance** | Bateria fixa, rebocada ou em caminhões | Lançador séxtuplo de 12 t, com 6 mísseis de 1 t; recarga dos 6 em 30 minutos com o veículo de recarga | Escala naval: curta 2–10 km, média 11–25 km, longa 26–40 km; mínimo de 2 km | 25.000 m | 20 | Lançador 12 t; radar de busca e tiro 6 t; posto de controle 2 t | Lançador 400.000; radar 1.500.000; posto 300.000; míssil 60.000 |
 
 - **Bateria de longo alcance típica:** um radar, um posto de controle e quatro lançadores: 24 mísseis prontos. Sem o radar, os lançadores não disparam, salvo os modelos de guiagem infravermelha.
@@ -537,6 +537,22 @@ Fonte: ficha oficial de BattleMech para 5, 8 e de 22 a 30; tabelas do Sarna para
 - O uso pode causar tontura e dor de cabeça em batalha. Lesões no ouvido interno ou danos cerebrais podem impedir alguém de pilotar. [este último ponto, NÃO VERIFICADO]
 
 **André e o capacete** [INVENÇÃO, sobre a ficha]: ele sente que **é** a máquina. A condução neural acelerada do Arquivo faz o 'Mech responder antes de ele terminar de pensar o movimento. O preço vem depois: as dores de cabeça pós-combate são mais fortes que as de um piloto comum, e o padrão cerebral dele é incomum o bastante para chamar a atenção de um técnico que examine o capacete com cuidado.
+
+### 4.4 O cockpit autossuficiente [JOGADOR quanto ao princípio; ESTIMATIVA quanto às regras]
+
+O cockpit de um BattleMech é feito para que o MechWarrior não precise sair dele em campo. O motivo são os atiradores de precisão: basta uma saída para o piloto cair sem saber de onde veio o tiro (`Armas/FC-14.md`, seção 5.2).
+
+| O que há a bordo | Quanto dura |
+|---|---|
+| Água, 12 litros | 3 dias; 1 em combate quente |
+| Ração | 3 dias |
+| Assento com coletor de dejetos | 3 dias |
+| Ar filtrado, com a escotilha fechada | Enquanto houver reator |
+| Kit médico e bolsa de sobrevivência, com uma FI-M9 nas máquinas das AFFS | — |
+
+- **Nas primeiras 24 horas,** nenhum efeito. No segundo dia, +1 em pilotagem e pontaria; no terceiro, +2. Seis horas de sono fora da máquina, em lugar seguro, zeram a conta.
+- **Quem sai em zona disputada** segue as regras de exposição da ficha do FC-14: colete de resfriamento é N0, e a descida pela escada leva 3 turnos.
+- **O protocolo:** descer do lado da sombra, com fumaça ou encostado numa parede, e só depois de a infantaria varrer 1.500 metros em volta.
 
 ---
 

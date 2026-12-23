@@ -57,6 +57,7 @@ Henri Corbeau (2929–3017), físico, dirigia um laboratório de óptica num dos
 | 3004 | Abre a Corbeau Avionics em Panpour, ao lado da Jalastar: guerra eletrônica, drones e sensores de aeronave | [INVENÇÃO] |
 | 3009 | Sistema de pontaria Hulotte para o Hunter | [JOGADOR quanto ao fornecimento; INVENÇÃO quanto ao ano] |
 | 3013 | Radar de mastro Grand-Duc | [INVENÇÃO] |
+| 3014 | Rifle de precisão FC-14 Braconnier | [JOGADOR quanto à arma; INVENÇÃO quanto ao ano] |
 | 3017 | Morre Henri Corbeau. Os dois filhos assumem | [INVENÇÃO] |
 
 ### 2.3 A segunda geração (3017–3026)
@@ -182,6 +183,7 @@ Os drones só observam, ajustam o tiro e designam: a proibição do drone armado
 | FGM-93 | **Affût** (a espera do caçador escondido) | Lineguide Missile leve, portátil e veicular, guiado por feixe laser, de lançamento suave | O Lineguide leve (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 2.4), com guiagem por feixe laser: imune ao interferidor infravermelho, vulnerável ao alerta de laser e à fumaça. O lançamento suave tira o míssil do tubo com pouca chama: dispara de dentro de prédios e de abrigos fechados sem ferir o atirador. Na infantaria: `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-07 | Lançador ou posto portátil 18.000; míssil 3.600 |
 | FGM-102 | **Hallali** (o toque de trompa da morte da presa) | Lineguide Missile pesado, de feixe laser, para helicópteros e caça-tanques | O Lineguide pesado, com feixe laser e dano 20 em vez de 18 | Lançador 100.000; míssil 14.000 |
 | M-712 | **Curée** (a parte da presa que se dá aos cães) | Granada de 155 mm guiada a laser | A guiada a laser de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 4.3, a ×5 do preço base em vez de ×6 | ×5 |
+| FC-14 | **Braconnier** (caçador furtivo) | Rifle de precisão de elite de 8,6×70 mm, com a luneta FS/PVS-31 *Autour* (açor), desde 3014 [JOGADOR] | `../../../Armas/FC-14.md` | 7.400 completo |
 | FC-27 | **Mousquet** (mosquete) | Fuzil de assalto da concorrência IW-30 | `../../../Armas_e_Equipamento_de_Infantaria.md`, AR-21, e a seção 6 desta ficha | 1.450 nas provas; 950 em série |
 | — | **Vénerie** (montaria, a caça com cães) | Linha civil de fuzis de caça, carabinas e lunetas | Civil; vendida sob as Seis Liberdades da Federação, que incluem o direito de portar armas | 300 a 4.000 |
 

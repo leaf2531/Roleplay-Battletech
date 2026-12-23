@@ -576,6 +576,12 @@ Federated Industries, New Avalon · 2961 · 8,6×70 mm Longo · carregador de 5 
 *Aparência:* coronha de compósito verde com apoio de bochecha ajustável, cano pesado flutuante, bipé e mira óptica de 4 a 16×.
 *Uso:* rifle de precisão padrão da AFFS. Alcance prático de 1.200 a 1.500 metros nas mãos de um bom atirador.
 
+**RP-11 · Corbeau FC-14 "Braconnier"** [JOGADOR]
+Corbeau Systems, Marlette · 3014 · 8,6×70 mm Longo · carregador de 7 · ferrolho manual · 7,8 kg com mira, bipé e silenciador · 7.400 C-bills
+*Aparência:* chassi de placas verde-oliva, silenciador octogonal comprido, luneta com capuz e uma janela de ponto vermelho em cima, bipé dobrado para a frente e coronha vazada.
+*Uso:* o rifle de elite das AFFS: forças especiais e os melhores de cada regimento. Além de 300 m, quase ninguém descobre de onde veio o tiro. É uma das razões de o cockpit de um 'Mech ser autossuficiente.
+*Ficha completa:* `Armas/FC-14.md`.
+
 **RP-02 · Robinson Royal Armoury RA-50 "Reaper"**
 Robinson Royal Armoury, Robinson · 3005 · 12,7×99 mm Pesado · carregador de 10 · semiautomático · 13,5 kg · 2.400 C-bills
 *Aparência:* comprido como um homem, com freio de boca em forma de seta, coronha com amortecedor e bipé reforçado.
@@ -852,7 +858,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
-| Atirador de precisão | RP-01 Longbow | PI-01 Warden |
+| Atirador de precisão | RP-01 Longbow; na elite, RP-11 FC-14 Braconnier | PI-01 Warden; na elite, SM-13 FI-M9 |
 | Apoio do pelotão | MP-01 Hammerhand; MP-07 Stonewall, na defesa; AM-01 David | SM-13 FI-M9 |
 
 **Proteção:** PC-08 na linha; PC-03 nas tropas de apoio; PC-10 nas Marcas de atmosfera contaminada.
@@ -1050,4 +1056,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 115 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 116 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

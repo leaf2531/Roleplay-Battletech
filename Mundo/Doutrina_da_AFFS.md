@@ -207,7 +207,7 @@ Todo esquadrão a pé tem o mesmo formato, seja qual for o ofício: **seis pesso
 |---|---|
 | **Quatro encaixes de base** | O comando de 4 e quatro esquadrões. Trocar um por outro mantém o pelotão em 28 |
 | **Anexos** | Além da base, até **dois** sem penalidade. O terceiro e o quarto custam −1 de iniciativa cada um. Mais de quatro, não: vira outro pelotão |
-| **O veículo que carrega** | Uma dupla de blindados de infantaria que transporta dois esquadrões do pelotão não conta como anexo |
+| **O veículo que carrega** | Uma dupla de blindados de infantaria (IF) ou de transportes (TC) que leva esquadrões do pelotão não conta como anexo |
 | **Blindados** | O pelotão de tanques tem dois encaixes de base, as duas duplas dele, e aceita dois anexos |
 | **Lança de 'Mechs** | Aceita dois anexos, só de peças motorizadas |
 | **Limite da unidade** | Toda dupla de blindados que luta conta nos 30 da companhia ou da divisão. No limite, só entra por troca |
@@ -278,6 +278,7 @@ Cada peça tem uma sigla em inglês, usada nas ordens e nas fichas de jogo.
 | Sigla | Peça | Quem e com quê | Regra |
 |---|---|---|---|
 | **IF** | Dupla de blindados de infantaria | Duas máquinas; levam dois esquadrões | O carro conta como a equipe que suprime, no turno seguinte ao desembarque |
+| **TC** | Dupla de transportes (*Troop Carrier*) [JOGADOR quanto aos 12 lugares, 23/12/2026] | Duas máquinas de 12 lugares, seis tripulantes; levam os quatro esquadrões | Leva a tropa e recua. Um terceiro carro leva o comando, um anexo e os três dias de suprimento do pelotão |
 | **TK** | Dupla de tanques | Dois tanques | Um esquadrão a pé a até 1 hexágono impede que a infantaria inimiga os ataque de perto sem ser vista |
 
 **Artilharia de barragem** [JOGADOR, 23/12/2026]
@@ -396,7 +397,7 @@ As duas têm os mesmos limites:
 | Artilharia | Com ou sem | |
 | BattleMechs | Companhia: 1 | Companhia: 12 |
 
-- Contam como blindados os que lutam: tanques, blindados de infantaria, antiaéreos e obuses autopropulsados. Caminhão, ambulância, recuperação e ponte não contam [ESTIMATIVA].
+- Contam como blindados os que lutam: tanques, blindados de infantaria, antiaéreos e obuses autopropulsados. Caminhão, transporte de tropa que leva e recua, ambulância, recuperação e ponte não contam [ESTIMATIVA].
 - Vinte aeronaves são uma ala inteira [CÂNONE quanto à ala de 20]. Quase sempre são helicópteros.
 - **São poucas companhias.** Numa campanha comum, uma para cada dez divisões [ESTIMATIVA].
 
@@ -463,6 +464,7 @@ As duas têm os mesmos limites:
 - Tripulação de quatro por blindado, para a conta.
 - Suporte, engenharia e médico são o estoque de peças da divisão (seção 5.7). As antiaéreas blindadas vêm do batalhão; na blindada e na mecanizada, que já estão em 30, cada AD-V entra no lugar de uma dupla.
 - A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo. Cabe nela uma bateria de barragem, que leva a conta a 28.
+- **De linha motorizada:** a de linha com 24 transportes do batalhão, três por pelotão de assalto, e os 72 tripulantes: 572 pessoas. Anda 400 km por dia em coluna, contra 25 a pé; muda de setor em horas; gasta 7 t de combustível a mais por dia de combate.
 - A aerotransportada leva 240 homens por viagem, com 20 aeronaves de 12 lugares: chega em três levas, com o material leve.
 
 ### 7.5 Uma companhia típica [INVENÇÃO; ESTIMATIVA]

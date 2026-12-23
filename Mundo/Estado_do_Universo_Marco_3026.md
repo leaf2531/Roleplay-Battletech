@@ -103,6 +103,7 @@ Documentos ligados: `Politica_Leis_e_Nobreza_3026.md` (governo, nobreza e tabule
   - mantém, desde 2933, um exército próprio, a Guarda da ComStar, um dos seus maiores segredos;
   - o Primus Tiepolo vê com bons olhos as alianças que podem levar a uma grande guerra.
 - **Galatea**, na Comunidade de Lyran, é o grande mercado de mercenários, graças a um acordo com a ComStar. [CÂNONE]
+- **Charterhouse**, a 7 anos-luz de Terra, é um sistema independente de megacorporações, protegido pela ComStar, que não o regula. [RETCON do jogador: no cânone, só Terra é independente] Ver `Charterhouse.md`.
 
 ---
 

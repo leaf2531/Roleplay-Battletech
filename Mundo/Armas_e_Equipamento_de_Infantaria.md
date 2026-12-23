@@ -56,6 +56,7 @@ Cada Casa padronizou seus calibres há séculos. Isso cria um problema prático:
 | 7,5×25 mm | "Liao" | Pistola e submetralhadora | CCAF | 0,07 |
 | 10×25 mm | "Davion" | Pistola de serviço | AFFS | 0,12 |
 | 11,5×24 mm | "Steiner Pesado" | Pistola pesada e revólver | Oficiais liranos, polícia, civis | 0,18 |
+| 12×30 mm W&R | "First Call" | Pistola pesada; atravessa N2 com munição comum | Mercenários com registro no MRB; só a Whitlock & Reyes fabrica | 1,10 |
 | 12,7×33 mm | "Magnum de Fronteira" | Revólver e pistola de caça | Periferia, mundos de fronteira, caçadores | 0,35 |
 | 5,8×42 mm | "Liao" | Fuzil de assalto | CCAF | 0,18 |
 | 6,5×43 mm | "SL-Padrão" | Fuzil de assalto | AFFS, FWLM, mercenários; herança da Liga Estelar | 0,20 |
@@ -479,6 +480,12 @@ Arsenal da Hegemonia Terrana, Terra · 2711 · 10×25 mm Davion · carregador de
 Galatea Arms, Galatea · 3001 · 12,7×33 mm Magnum de Fronteira · carregador de 7 · 1,9 kg · 340 C-bills
 *Aparência:* enorme, de aço inoxidável, com ferrolho grosso e compensador no cano.
 *Uso:* caçadores, mercenários e gente de mundos onde os animais nativos são maiores que um homem. Coice brutal.
+
+**PI-17 · Whitlock & Reyes WR-12 "First Call"** [JOGADOR]
+Whitlock & Reyes Ordnance, Charterhouse · 3015 · 12×30 mm W&R · carregador de 10 · 1,75 kg · 1.800 C-bills
+*Aparência:* bloco cinza e quadrado em volta do cano, com um cilindro de anel laranja por baixo; corpo verde-oliva, gatilho laranja, cão externo, mira reflex e visor de números.
+*Uso:* pistola de elite para mercenários com registro no MRB. O cartucho comum atravessa o colete N2 e derruba quem está de placa N3. Só dispara na mão do dono e mostra a mira no visor do capacete. A munição é só dela.
+*Ficha completa:* `Armas/WR-12.md`.
 
 **PI-15 · Taurian Arsenal TA-7 "Touro"**
 Arsenal Tauriano, Taurus (Concordata Tauriana) · 3007 · 10×25 mm Davion · carregador de 11 · 1,1 kg · 80 C-bills
@@ -1026,7 +1033,7 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 
 ### 16.6 Milícias planetárias e mercenários
 - **Milícias planetárias.** Cada planeta paga, treina e equipa a sua [CÂNONE, ver Economia]. Na Federação, o padrão é o AR-04 Minuteman, o PI-03 Sheriff e o PC-03 colete flak; placas e capacetes de assalto são raros. **A milícia de Schedar** [INVENÇÃO] segue esse padrão, com uma particularidade: cada miliciano tem um PC-10 ou, pelo menos, uma máscara de filtro, porque sem ela não se luta ao ar livre no planeta.
-- **Mercenários.** Usam o que conseguem comprar ou capturar. As armas da Galatea Arms (SM-12, ES-09, PI-14) e as cópias baratas do Long Rifle, do Sokol e do Landsknecht são as mais comuns. Uma companhia mercenária costuma ter três ou quatro calibres diferentes, o que é um pesadelo para o intendente.
+- **Mercenários.** Usam o que conseguem comprar ou capturar. As armas da Galatea Arms (SM-12, ES-09, PI-14) e as cópias baratas do Long Rifle, do Sokol e do Landsknecht são as mais comuns. Quem tem registro no MRB e dinheiro compra da Whitlock & Reyes (PI-17). Uma companhia mercenária costuma ter três ou quatro calibres diferentes, o que é um pesadelo para o intendente.
 
 ---
 
@@ -1063,4 +1070,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 117 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 118 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

@@ -13,7 +13,7 @@ Arquivos do mapa: `Mapa_Regiao_Terra_Robinson.svg` (vetorial) e `Mapa_Regiao_Ter
 - **Base.** O traçado das zonas segue o mapa de referência que o jogador enviou [JOGADOR], conferido sistema por sistema contra os dados do SUCKit. Os dois batem nas zonas, nos nomes e nas capitais. Onde divergem, valem os dados (ver o registro, no fim). [CÂNONE]
 - **Coordenadas.** X:Y do SUCKit, o mesmo padrão do Sarna e do mapa de Schedar: Terra em 0:0, distâncias em anos-luz. Foram lidas do pacote de dados do MegaMek (mm-data), que reproduz o SUCKit na versão de 01/09/2026. [CÂNONE de referência]
 - **Data.** Donos, regiões e capitais vêm do retrato de 31/12/3025 do SUCKit, o último antes de março de 3026. [CÂNONE]
-- **Recorte.** X de −124 a 274 e Y de −124 a 88. São 422 sistemas: 355 com dono, Terra, um disputado e 65 sem registro.
+- **Recorte.** X de −124 a 274 e Y de −124 a 88. São 422 sistemas do SUCKit: 355 com dono, Terra, um disputado e 65 sem registro. A eles se soma Charterhouse, criado pelo jogador, sem território em volta.
 - **Territórios.** Cada mundo com dono cobre até 19 anos-luz em volta, e o espaço é dividido entre vizinhos pela regra do mais próximo (diagrama de Voronoi), como nos mapas do Sarna. O cânone não traça fronteira no espaço vazio; isso é só desenho. [CONVENÇÃO]
 - **Três linhas.** A contínua separa Estados. A de traço e ponto separa as regiões de primeiro nível: marca, distrito militar, comunalidade e província. A pontilhada separa as zonas: PDZ, região de combate, prefeitura, ducado e shire.
 - **Símbolos.** Anel duplo: capital de marca, distrito ou comunalidade. Anel simples: sede de zona. Estrela: capital de Estado (New Avalon) e Terra. Círculo riscado: mundo sem registro. Anel dourado tracejado: lugares da crônica (Schedar, Waycross, Cartago).
@@ -529,11 +529,12 @@ Na Quarta Guerra de Sucessão, Tikonov foi atacado entre 23 de setembro e 18 de 
 | Wasat | −19,908 : −54,593 | sem província no SUCKit |  |
 | Wing | −75,224 : −10,900 | sem província no SUCKit |  |
 
-### 1.6 Terra e o mundo disputado
+### 1.6 Terra, Charterhouse e o mundo disputado
 
 | Sistema | X : Y | Situação |
 |---|---|---|
 | Terra | 0,000 : 0,000 | Terra, sede da ComStar |
+| Charterhouse | 6,000 : −4,000 | independente, sob proteção da ComStar [JOGADOR; não existe no SUCKit]; ver `Charterhouse.md` |
 | Denebola | −37,843 : −1,621 | disputado: FWL / LA |
 
 Terra fica no ponto em que se encontram os cinco Estados. Os mundos com dono mais próximos são Rigil Kentarus (3,8 anos-luz, Lyran Commonwealth), Sirius (8,3, Capellan Confederation), Procyon (12,2, Free Worlds League), Caph (12,9, Federated Suns) e Altair (16,3, Draconis Combine). [DEDUÇÃO sobre coordenadas CÂNONE]

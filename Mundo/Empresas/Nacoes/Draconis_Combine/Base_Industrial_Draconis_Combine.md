@@ -1,6 +1,6 @@
 # Base industrial do Combine Draconis — 3026
 
-> Índice e regras comuns da indústria de defesa do Combine Draconis. As fichas longas vêm depois, uma por uma.
+> Índice e regras comuns da indústria de defesa do Combine Draconis. Os números de cada arsenal e da Luthien Armor Works estão em `Armamentistas_Draconis_Combine.md`; quem extrai e refina, em `Cadeia_de_Recursos_Draconis_Combine.md`.
 >
 > Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para a ficha própria.
 >
@@ -10,7 +10,7 @@
 
 ## 0. O modelo: o arsenal
 
-**Todas as empresas de guerra do Combine são do Estado** [JOGADOR]. A DCMS não é cliente delas: é quem manda. Cada ramo tem um **arsenal**, e cada arsenal tem um general no lugar do presidente. As empresas de nome próprio que existiam antes, inclusive as famosas, viraram divisões dos arsenais [RETCON quanto às canônicas].
+**Todas as empresas de guerra do Combine são do Estado** [JOGADOR; RETCON: no cânone, elas têm diretores próprios, sob uma junta militar]. A DCMS não é cliente delas: é quem manda. Cada ramo tem um **arsenal**, e cada arsenal tem um general no lugar do presidente. As empresas de nome próprio que existiam antes, inclusive as famosas, viraram divisões dos arsenais [RETCON quanto às canônicas].
 
 | Regra | Efeito | Marca |
 |---|---|---|
@@ -23,7 +23,7 @@ A última linha explica metade do que o Combine voa. O *Hototogisu* é um Starsc
 
 ---
 
-## 1. Os quatro arsenais [JOGADOR quanto à divisão por ramo e ao general; INVENÇÃO quanto aos nomes e à distribuição]
+## 1. Os seis arsenais [JOGADOR quanto à divisão por ramo e ao general; INVENÇÃO quanto aos nomes e à distribuição]
 
 *Kōshō* e *zōheishō* são as palavras do Japão imperial para os arsenais da marinha e do exército; *kōkūshō*, para o da aviação.
 
@@ -32,11 +32,13 @@ A última linha explica metade do que o Combine voa. O *Hototogisu* é um Starsc
 | **Chatham Kaigun Kōshō**, o naval | Chatham | Um Tai-sho | Line Ships, DropShips, JumpShips e navios de mar | **Stellar Trek** (Strabo, Chatham) [CÂNONE quanto à empresa]; o estaleiro de Dover [CÂNONE quanto ao estaleiro]; o Estaleiro Naval de Jeanette, dos navios (`../../../Forcas_Navais.md`) |
 | **Benjamin Kōkūshō**, o aéreo | Benjamin | Um Sho-sho | Caças, bombardeiros, helicópteros | **Wakazashi Enterprises** [CÂNONE quanto à empresa]; Kanzaki Kōkū Kōgyō, Benjamin, que faz o *Hototogisu* |
 | **Ashio Sensha Zōheishō**, o de blindados | Ashio | Um Sho-sho | Tanques, transportes, engenharia | Ōmi Jūkōgyō, Ashio; a divisão de veículos da Nagumo Seiki, Pesht |
+| **Qandahar Hatsudōki Zōheishō**, o de motores | Mistiq, Qandahar | Um Sho-sho | Fusão, turbinas, diesels, propulsão naval | **Dow-Nexus Fusion Products** [CÂNONE quanto à empresa e à sede] |
+| **Trondheim Denshi Kōshō**, o de eletrônica | Trondheim | Um Sho-sho | Rádios, miras, radares, sonares | **Amau Electronics** [CÂNONE quanto à empresa e à sede] |
 | **Luthien Zōheishō**, o de armas | Luthien | Um Sho-sho | Canhões, mísseis, armas de infantaria, munição | O próprio **Arsenal Imperial de Luthien**, que é o nome dele no resto da Esfera Interna; Kanemitsu Kōgyō, Luthien; Tōdō Heiki, Dieron; Shimizu Jūki e o Arsenal de Dieron, Dieron; as armas leves da Nagumo Seiki, Pesht |
 
 [As sedes da Kanemitsu e da Tōdō são novas: INVENÇÃO]
 
-**Fora dos quatro: os 'Mechs.** A **Luthien Armor Works** [CÂNONE quanto à empresa e à sede em Luthien] responde direto ao Coordenador, e nenhum dos generais dos arsenais tem voz nela [INVENÇÃO].
+**Fora dos seis: os 'Mechs.** A **Luthien Armor Works** [CÂNONE quanto à empresa e à sede em Luthien] responde direto ao Coordenador, e nenhum dos generais dos arsenais tem voz nela [INVENÇÃO]. A **Alshain Weapons** e as outras fabricantes de 'Mechs do Combine são divisões dela [JOGADOR].
 
 ---
 
@@ -99,7 +101,7 @@ O estaleiro de Togura existe no cânone, ligado à Wakazashi, mas não foi confe
 
 - **Vinte anos por projeto.** O tanque que entra em serviço hoje responde a uma pergunta de 3006. A ISF rouba plantas porque precisa delas.
 - **Ninguém avisa.** Um defeito que o engenheiro vê é uma acusação ao general. As notícias ruins sobem devagar.
-- **Os quatro generais disputam** o mesmo aço, os mesmos cargueiros e o favor do mesmo homem.
+- **Os seis generais disputam** o mesmo aço, os mesmos cargueiros e o favor do mesmo homem.
 
 ---
 
@@ -117,7 +119,7 @@ O estaleiro de Togura existe no cânone, ligado à Wakazashi, mas não foi confe
 
 ### JOGADOR (23/12/2026)
 
-Todas as empresas estatais, com forte influência da DCMS; um arsenal por ramo (naval, aéreo, blindados, armas), com um general na direção; preço 20% menor; nada vendido fora; projeto novo leva o dobro do tempo.
+Todas as empresas estatais, com forte influência da DCMS; um arsenal por ramo (naval, aéreo, blindados, armas e, na segunda rodada do dia, motores e eletrônica), com um general na direção; preço 20% menor; nada vendido fora; projeto novo leva o dobro do tempo.
 
 ### RETCON
 
@@ -125,4 +127,4 @@ No cânone, a Stellar Trek, a Wakazashi e a Luthien Armor Works são corporaçõ
 
 ### Pendências
 
-As fichas dos quatro arsenais, com os generais que os dirigem; a da Luthien Armor Works; os números de operários.
+As fichas longas da Luthien Armor Works e dos seis arsenais. Os generais e os números já estão em `Armamentistas_Draconis_Combine.md`.

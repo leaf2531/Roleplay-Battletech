@@ -64,7 +64,7 @@ Alphard, o mundo da Marian Hegemony, tem jazidas enormes de germânio [CÂNONE].
 |---|---|
 | A Liga extrai | 3.600 t por ano |
 | Compra em Alphard | 5.400 t por ano, a 60.000 C-bills a tonelada |
-| Quem intermedeia | A Alphard Trading Corporation, que nasceu na Liga, nos anos 2720 [CÂNONE quanto à empresa e à origem], com escritório em Kendall |
+| Quem intermedeia | A Alphard Trading Corporation, que nasceu na Liga, nos anos 2720, e cuja sede de Alphard foi refundada em 2923 por Johann O'Reilly, o fundador da Marian Hegemony [CÂNONE], com escritório em Kendall |
 | Quem usa | Um núcleo de JumpShip leva 3.000 t. São dois por ano; as outras 3.000 t vão para lentes e detectores |
 | Estoque | 5 meses |
 | Se a rota fecha | Um núcleo por ano, e 600 t para toda a óptica da Liga |
@@ -230,7 +230,7 @@ A província suspende a licença de exportação. Não precisa de voto, nem de m
 - **Presidente:** Ottavia Lucarelli, 55 anos, metalurgista.
 - **Faz por ano:** 12,5 milhões de toneladas de aço, 380.000 t de chapa de blindagem e de casco, 150.000 t de módulos para veículos e 14.000 t de blindagem de 'Mech.
 - **Vende a:** Oriente Mezzi Corazzati, SelaSys, Irian, a construção civil.
-- **Ponto fraco:** é de Oriente. Stewart prefere pagar 9% a mais por chapa lyrana a depender dela, e às vezes paga.
+- **Ponto fraco:** é de Oriente. Stewart prefere pagar 9% a mais por chapa lirana a depender dela, e às vezes paga.
 
 ### 6.2 Slitiny Novotná
 
@@ -364,6 +364,7 @@ O Duchy of Andurien tem **16% do pessoal da indústria**, somando esta cadeia e 
 | Fato | Fonte |
 |---|---|
 | Germânio: jazidas enormes em Alphard, da Marian Hegemony | https://cfw.sarna.net/wiki/Germanium |
+| Alphard Trading Corporation: refundada em Alphard em 2923 por Johann O'Reilly, logo depois da Marian Hegemony | https://cfw.sarna.net/wiki/Alphard_Trading_Company |
 | Marik: colonizado em 2139 por Antonín Marik | https://cfw.sarna.net/wiki/Marik |
 | Dalton: atividade sísmica e vulcânica intensa, encerrada em 2500; sede da Garret SatComm em Castleton | https://cfw.sarna.net/wiki/Garret_SatComm |
 | Free Worlds League: economia de mercado aberta; democracia no papel | https://www.battletech.com/?p=1921 |

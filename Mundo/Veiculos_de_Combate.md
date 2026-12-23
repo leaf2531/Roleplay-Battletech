@@ -397,7 +397,7 @@
 *Ficha completa:* `Veiculos/Bradley_BRD-2D.md`.
 
 ---
-## 6. Artilharia (11)
+## 6. Artilharia (12)
 
 **ART-01 · LRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell · 2470 · 1.872.000 C-bills
 *Motor e armas* [CÂNONE]: combustão InterComBust 180; 54 km/h; tripulação de 4; três LRM-20 voltados para a frente.
@@ -464,6 +464,12 @@
 *Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
 *Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento; **HBG-80M**, de milícia.
 *Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
+
+**ART-12 · M-203 "Last Argument"** [JOGADOR] · obus rebocado · 17 t · rebocado por caminhão 8×8 · Ashcombe Ordnance · 2927; versão A3 de 3011 · 260.000 C-bills, já em valor de 3026
+*Armas:* obus de 203 mm, Field Howitzer pesada: 20 e 10 de dano, 30 km, 45 com propulsão adicional; calha automática para o projétil, pólvora à mão; guarnição de 5.
+*Aparência:* tubo muito comprido com freio de boca, sobre uma plataforma giratória com dois balcões, painel e antena; três eixos, dois macacos dentados atrás e um varal de reboque.
+*Função:* artilharia de posição das AFFS, em acampamentos e postos de controle protegidos. Barata e devastadora contra fortificações; sem blindagem e quase incapaz de mudar de lugar.
+*Ficha completa:* `Veiculos/M-203_Last_Argument.md`.
 
 ---
 
@@ -856,7 +862,7 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

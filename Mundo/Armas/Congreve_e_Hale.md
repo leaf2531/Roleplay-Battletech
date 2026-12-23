@@ -200,6 +200,7 @@ São, portanto, 12 médios, 8 grandes, ou 6 e 4. O canistro é selado de fábric
 | Plataforma | Peso com a instalação | Recarga | Observação |
 |---|---|---|---|
 | **Montgomery** | 5,2 t e a carga | 10 minutos, com o carro de remuniciamento | O radar vai a bordo |
+| **Mammoth** | O mesmo anel, no teto; Congreve na frente, Hale atrás | 40 minutos à mão, ou 10 com o carro do Montgomery e um guindaste | Dispara parado, sem lâmina (`../Veiculos/Mammoth_MTH-1D.md`, seção 9.4) |
 | **Torre fixa de base** | Anel de concreto e abrigo; mais 200.000 C-bills de obra | 5 minutos, por elevador | 16 pontos de blindagem na estação; comandada de um porão a 200 m; radar longe |
 | **Navio** | 7 t | 3 minutos, por elevador | Usa o radar do navio; com o Parapet e o Fireship, é a defesa e o ataque dele |
 | **DropShip** | 8 t, com comporta e guincho | 5 minutos, duas recargas | Cobre a própria descida |

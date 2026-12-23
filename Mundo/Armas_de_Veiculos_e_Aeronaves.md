@@ -840,6 +840,8 @@ Inspirada nas placas de camadas que não explodem, como as do Puma e do Merkava.
 | **Interferidor de comunicações** | 1 t | Raio de 5 km. A cada turno, com 7 ou mais em 2D6, rádio e enlace inimigos no raio caem: a rede de batalha, o pedido de fogo por rádio, o enlace dos drones. Telefone de campanha e cabo continuam. Ligado, denuncia o veículo à goniometria | 80.000 |
 | **Interferidor de radar e guiagem** | 1,5 t | Raio de 3 km. Armas guiadas por radar contra unidades no raio levam +2: mísseis antiaéreos, ar-ar de radar, radar de tiro da antiaérea. Não afeta fio, feixe laser, infravermelho nem inercial | 120.000 |
 | **Goniometria** | 0,5 t | Localiza emissores (rádio, radar, interferidor) a até 30 km. Dois veículos que cruzam as marcações dão a posição com 100 m de erro: a artilharia dispara contra ela, com +1, sem observador | 50.000 |
+| **Interferidor de alta potência** (*Hourvari*, no Mammoth) [JOGADOR quanto a existir, 23/12/2026] | 5 t; exige reator de fusão | Num arco de 120°: comunicações a 15 km, com 7 ou mais; radar e guiagem a 8 km, +2. Goniometria a 60 km | 1.900.000 |
+| **Comunicação sob interferência** (*Relais*, no Mammoth) [JOGADOR quanto à função, 23/12/2026] | 4 t; exige reator de fusão | Rádio com grito: a até 15 km, o rádio amigo só cai com 10 ou mais, ou 11 com salto de frequência. Laser, micro-ondas, fibra e drone preso por cabo, imunes ao interferidor. Regras em `Veiculos/Mammoth_MTH-1D.md`, seção 7 | 1.600.000 |
 | **Iscas e emissores falsos** | 0,5 t por conjunto de 3 | Infláveis com assinatura térmica e emissor de rádio e radar. Para sensores, drones, radar e goniometria, são veículos. Um observador a menos de 1 km as distingue com 8 ou mais em 2D6 por turno de observação | 15.000 o conjunto |
 
 **O Guardian.** A contramedida Guardian do cânone foi reforçada para ficar muito acima de tudo isso (`Regras_de_Combate.md`, seção 2.16) [JOGADOR]:
@@ -1077,6 +1079,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 |---|---|---|---|
 | Federação dos Sóis | M-230, 30 mm | Ashcombe Ordnance | Alimentação dupla: troca de munição sem perder turno |
 | Federação dos Sóis (rotativo) | M-30R, 30 mm | Ashcombe Ordnance | 1.200 tiros por minuto: rajada longa de 10 projéteis de 1; não faz tiro a tiro; 6,5 t, 45.000 (`Veiculos/Montgomery_MTG-1D.md`, seção 6.2) |
+| Federação dos Sóis (reparo duplo) | M-30RT, dois M-30R | Ashcombe Ordnance | 20 projéteis de 1, em duas rolagens de 10, ou um alvo para cada cano; 11,5 t, 140.000 (`Veiculos/Mammoth_MTH-1D.md`, seção 9.4) |
 | Comunidade de Lyran | MK 30-2 | Brandt Waffenwerke | Explosivo programável de dotação |
 | Combine Draconis | Type 09, 30 mm | Kanemitsu Kōgyō | Rajada de 6 projéteis de 1 |
 | Confederação Capelana | ZPT-30, de 2 canos | Fang Heavy Industries | Rajada de 6 projéteis de 1; −1 disparo por tonelada |

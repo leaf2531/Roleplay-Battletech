@@ -107,6 +107,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 3014 | Heron HRN-2D, rotor inclinável | [INVENÇÃO, já no catálogo] |
 | 3015 | **Montgomery MTG-1D**, lançador de foguetes e de mísseis | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
 | 3016 | **Slim SLM-36D**, transporte blindado de tropas | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
+| 3022 | **Mammoth MTH-1D**, posto de comando móvel superpesado | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
 
 Os anos do catálogo são os de entrada em produção. A ficha do Hunter é `../../../Veiculos/Hunter_HNT-1D.md`.
 
@@ -166,7 +167,7 @@ A sede em Robinson dá aos Sandoval uma alavanca contra New Avalon. Eles usam a 
 | **Sede e ROF Robinson** | Bueller e arredores, Robinson (Marca Draconis) | Sede, escritório de licenças, fábrica de helicópteros (Hunter, Pelican, Heron) e linha civil de helicópteros de resgate | 8.000 |
 | **Linha de munição de Robinson** | Robinson | Granadas de artilharia e foguetes | 6.500 |
 | Oficina de revisão de Robinson | Depósito regional do Intendente, Robinson | Revisão geral e reconstrução para a Marca Draconis | 17.000 |
-| **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Montgomery, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção | 13.500 |
+| **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Montgomery, Mammoth, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção e de mina | 13.500 |
 | **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, reconhecimento, engenharia e transporte (Churchill, Fusilier, Outrider, Sapper, Slim, Drover, Hauler); caminhões e tratores civis | 15.800 |
 | **ROF New Syrtis** e oficina de revisão de New Syrtis | New Syrtis, capital da Marca Capelana | Munição de canhão e de artilharia; revisão geral para a Marca Capelana | 26.100 |
 | Oficina de revisão de New Avalon | Depósito regional do Intendente, New Avalon | Revisão geral para a Marca Crucis | 15.100 |
@@ -200,6 +201,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Antiaéreo móvel | Skyguard SKG-3D | — | Kathil | [INVENÇÃO] |
 | Artilharia | Hellbringer HBG-80 (rodas) | Thunderclap TCL-155D (lagartas) | Kathil | [INVENÇÃO] |
 | Lançador de foguetes e mísseis | — | **Montgomery MTG-1D** (`../../../Veiculos/Montgomery_MTG-1D.md`) | Kathil | [JOGADOR] |
+| Posto de comando superpesado | — | **Mammoth MTH-1D** (`../../../Veiculos/Mammoth_MTH-1D.md`), seis por ano | Kathil | [JOGADOR] |
 | Engenharia de combate | Sapper SAP-1D | — | Ith | [INVENÇÃO] |
 | Transporte blindado de tropas | **Slim SLM-36D** (`../../../Veiculos/Slim_SLM-36D.md`) | — | Ith; GM sob licença | [JOGADOR] |
 | Transporte e logística | Drover DRV-8D; Hauler HLR-10D | — | Ith | [INVENÇÃO] |

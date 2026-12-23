@@ -476,6 +476,22 @@ Decisão do jogador, 19/12/2026: com a guerra eletrônica moderna comum em 3026 
 | **Os efeitos do cânone** | Continuam: Artemis IV, C3, Narc, sondas ativas |
 | **Dois Guardians** | Onde duas bolhas inimigas se cruzam, uma anula a outra naquela área [INVENÇÃO] |
 
+### 2.17 Veículos superpesados [RETCON]
+
+Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 160 t dos veículos de apoio de rodas, abaixo das estruturas móveis [CÂNONE quanto às duas]. O primeiro é o Mammoth MTH-1D, de 400 t (`Veiculos/Mammoth_MTH-1D.md`). Números do narrador:
+
+| Regra | Como funciona |
+|---|---|
+| **Construção** | Estrutura interna de 20% da massa e controles de 5%. O reator vai até a classificação 400, e a velocidade sai da potência elétrica, e não da fórmula de classificação |
+| **Estrutura por local** | Um décimo da massa |
+| **Alvo enorme** | −1 para quem atira nele. Ocupa um hexágono e tapa a visada |
+| **Inércia** | 2 turnos para parar a partir do cruzeiro |
+| **Passar por cima** | Muro, cerca, carro e casa leve: 1 PM a mais. Blindado de até 30 t no caminho leva 20 de dano e é empurrado. Mata rala: 3 PM, e fica uma estrada. Mata fechada: não |
+| **Pontes** | Só as feitas para a massa dele; nenhuma das catalogadas serve |
+| **Chão mole** | Areia ou terra úmida: 1 PM a mais, e atola com 3 ou menos em 2D6 a cada 5 hexágonos. Lama ou plantação molhada: 6 ou menos, a cada hexágono; com esteiras de aço estendidas por engenheiros, 3 ou menos |
+| **Desatolar** | 2 horas com os guinchos próprios e três veículos de recuperação; 1 hora com um 'Mech de 50 t ou mais |
+| **Transporte espacial** | Desmontado, em blocos de até 100 t, um por vaga de veículo pesado |
+
 ---
 
 ## 3. Calor
@@ -740,6 +756,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Calibres em milímetros para os obuses: 105 a 130 mm valem Thumper, 150 a 175 mm valem Sniper, 200 a 210 mm valem Long Tom (decisão do jogador, 18/12/2026; seção 2.6).
 - Canhão Shuanglian, cópia capelã primitiva do UAC/5, e postura de escudo, tiro antimíssil manual da formação, desde 3014 (decisão do jogador, 18/12/2026; seção 2.4).
 - Armas de veículos e aeronaves inspiradas no século XXI, em dois graus, padrão (um quarto contra blindagem de 'Mech, alcance realista) e anti-'Mech (dano das armas de 'Mech, 50% mais pesada); sem energia nos veículos, salvo o canhão de partículas anti-'Mech nos de fusão; munições, proteção, sensores, guerra eletrônica, drones só de observação, engenharia e doutrina. Substitui as seções 2.7, 2.8 e 2.11 e passa os obuses de veículo ao Field Howitzer (decisão do jogador, 19/12/2026; `Armas_de_Veiculos_e_Aeronaves.md`).
+- Classe de veículos superpesados, acima de 160 t (decisão do jogador, 23/12/2026; seção 2.17).
 - Guardian reforçado: bolha de 600 m, anula a guiagem moderna, imune à interferência moderna, esconde da rede e dos drones (decisão do jogador, 19/12/2026; seção 2.16).
 
 ### Pendências

@@ -189,7 +189,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 
 | Família | O que é | Preço | Marca |
 |---|---|---|---|
-| **Alnitak** | Motor de fusão de veículo, de classificação 100 a 400; produção pequena, para os veículos caros que usam fusão (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 0) | O do cânone, pela fórmula do *TechManual* (5.000 × classificação × tonelagem ÷ 75), ×1,5 | [fonte secundária quanto à fórmula, já usada em `../../../Precos_de_BattleMechs_3026.md`; INVENÇÃO quanto à família] |
+| **Alnitak** | Motor de fusão de veículo, de classificação 100 a 400; produção pequena, para os veículos caros que usam fusão; o de 400 move o Mammoth (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 0) | O do cânone, pela fórmula do *TechManual* (5.000 × classificação × tonelagem ÷ 75), ×1,5 | [fonte secundária quanto à fórmula, já usada em `../../../Precos_de_BattleMechs_3026.md`; INVENÇÃO quanto à família] |
 | **Mintaka** | Motor principal de DropShip; a A.H.W. o monta nas DropShips do Megaplex | Parte do preço da nave | [INVENÇÃO] |
 | **Alnilam** | Motor principal de Line Ship | Parte do preço da nave | [INVENÇÃO] |
 
@@ -218,6 +218,7 @@ Galahad entrega, num ano comum, um núcleo de cruzador e dois ou três de destr�
 | **Célula de combustível FC-5** | Energia silenciosa de 5 kW para veículos | **Vigia silenciosa:** parado e com o motor desligado, o veículo mantém rádio, sensores, mira e suporte de vida por 12 horas, sem gastar combustível do tanque principal. Contra sensores térmicos, goniometria e drones, conta como alvo não localizado (+2) para quem ainda não o viu; a 3 hexágonos ou menos, é visto normalmente | 0,25 t | 25.000 |
 | **Gerador G-60** | Gerador diesel rebocável de 60 kW | Alimenta um posto de comando, um hospital de campanha ou uma oficina; gasta cerca de 3.000 C-bills por dia de diesel, a conta que o reator de fusão poupa (`../../../Regras_de_Combate.md`, seção 2.15) | 0,6 t | 9.000 |
 | **Motor de cubo de roda E-90** | Motor elétrico de 90 kW com ímã supercondutor, para veículos híbridos | Ainda sem veículo militar em série; usado em ônibus, caminhões de mina e no protótipo de veículo tático da Royal Ordnance | 0,15 t | 7.000 |
+| **Motor de cubo de roda E-300** | O E-90 crescido, de 300 kW, com redutor; oito no Mammoth (`../../../Veiculos/Mammoth_MTH-1D.md`, seção 5.3) | Um motor queimado gira livre; o veículo só perde velocidade a partir do terceiro | 1,2 t | 30.000 |
 | **Baterias** | De drones, rádios e lanternas, para o mercado militar e civil | As baterias de reserva dos drones (500 C-bills) da regra | — | — |
 
 ---

@@ -86,7 +86,7 @@ Estes são preços de peça avulsa, para reparo e reforma. Um chassi inteiro nã
 | Sensores e computador de tiro | 2.000 × t | ×2 | 4.000 × t | 200.000 |
 | Miômero | 2.000 × t | ×3 | 6.000 × t | 300.000 |
 | Estrutura interna padrão | 400 × t | ×2 | 800 × t | 40.000 |
-| Atuadores (jogo completo, ver abaixo) | 2.320 × t | ×3 | 6.960 × t | 174.000 |
+| Atuadores (jogo completo, ver abaixo) | 1.160 × t | ×3 | 3.480 × t | 174.000 |
 | Motor de fusão padrão | 5.000 × motor × t ÷ 75 | ×2 | 10.000 × motor × t ÷ 75 | 1.333.333 |
 | Giroscópio padrão | 300.000 × (motor ÷ 100, arredondado para cima) | ×2 | 600.000 × (motor ÷ 100, para cima) | 1.200.000 |
 | **Soma das peças do chassi** | | | | **3.747.333** |
@@ -104,6 +104,8 @@ Os atuadores, por unidade:
 | Pé | 120 × t | 360 × t |
 
 O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18.
+
+O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Regras_de_Combate.md`, seção 2.19. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
 
 O motor é a peça mais cara de quase todo chassi. O de um Centurion, sozinho, custa 1,33 milhão; o giroscópio, 1,2 milhão.
 
@@ -466,6 +468,10 @@ O perk da construção integrada poupa 6,5 t e fecha o Centurion em 50 t sem mud
 | Munição do antimíssil: 2.000 por tonelada | https://www.mordel.net/equipment.php?a=ve&id=6 |
 | Dissipador duplo: volta em 3040 | https://www.mordel.net/equipment.php?a=ve&id=70 |
 | Motor de fusão leve: 15.000 × motor × t ÷ 75 | https://www.mordel.net/equipment.php?a=ve&id=250&fltr= |
+
+### Correção (23/12/2026)
+
+A linha dos atuadores da seção 2.1 dizia 2.320 × t e 6.960 × t, o dobro do certo. O jogo completo é 1.160 × t no cânone e 3.480 × t em 3026, a soma das duas metades do 'Mech na tabela por unidade. Nenhum preço muda: o exemplo do Centurion e os cinquenta modelos já usavam o valor certo.
 
 ### Divergências
 

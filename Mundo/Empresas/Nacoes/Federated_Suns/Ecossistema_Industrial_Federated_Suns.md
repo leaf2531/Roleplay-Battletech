@@ -57,8 +57,8 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 
 - **Mundo:** Talon, a lua rica em minérios de Wernke, onde fica também a Kallon Weapon Industries [CÂNONE quanto à lua e à Kallon].
 - **Dono:** capital aberto na New Avalon Stock & Commodities, com bancos de New Avalon como maiores acionistas.
-- **Faz:** aço laminado de blindagem, chapa de casco, titânio, ligas de tungstênio para penetradores de munição.
-- **Vende a:** Royal Ordnance (I), Bastide Armour, Mercier Forge & Foundry, Kallon Weapon Industries, Royal Dockyards (S), Du Val's Division (S).
+- **Faz:** aço laminado de blindagem, chapa de casco, titânio, ligas de tungstênio para penetradores de munição e a blindagem de 'Mech da Federação, 17.000 t por ano a 15.000 C-bills [JOGADOR quanto ao fornecimento; ESTIMATIVA quanto à quantidade].
+- **Vende a:** Royal BattleMech Works (C) e as outras fabricantes de 'Mechs (C), Royal Ordnance (I), Bastide Armour, Mercier Forge & Foundry, Kallon Weapon Industries, Royal Dockyards (S), Du Val's Division (S).
 - **Compra de:** Strickland Iron & Coal, que é dona da mina ao lado; Sabanillas Mining Company; Tolliver Breakers.
 - **Ponto fraco:** um único complexo de altos-fornos e laminação, ao pé das minas da Strickland.
 
@@ -141,7 +141,7 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Mundo:** Delavan, onde fica a Universal Air [CÂNONE quanto à Universal Air].
 - **Dono:** capital aberto.
 - **Faz:** rolamentos, engrenagens, eixos, fusos de esferas.
-- **Vende a:** Beaumont Propulsion (C), Royal Ordnance (C, as engrenagens dos rotores e das transmissões de helicóptero que a ROF Robinson faz), Universal Air, General Motors, Royal Dockyards e Royal Aircraft Works (S).
+- **Vende a:** Royal BattleMech Works (C, os rolamentos do giroscópio; vizinha em Delavan, sem frete e 5% mais barato), Beaumont Propulsion (C), Royal Ordnance (C, as engrenagens dos rotores e das transmissões de helicóptero que a ROF Robinson faz), Universal Air, General Motors, Royal Dockyards e Royal Aircraft Works (S).
 - **Ponto fraco:** as retificadoras de precisão são da Liga Estelar e não se fazem mais. Se pararem, a tolerância cai, e a revisão dos motores e dos rotores passa a ser exigida na metade das horas.
 
 ### 2.12 Duquesne Tyre & Track
@@ -157,7 +157,7 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Mundo:** Muran, o continente industrial de Kathil (Marca Capelana), vizinha da ROF Kathil e do estaleiro da Royal Dockyards.
 - **Dono:** a família Mercier.
 - **Faz:** forjados e fundidos pesados, canos de canhão por forja rotativa, anéis de torre, peças fundidas de casco, virabrequins, eixos de hélice.
-- **Vende a:** Ashcombe Ordnance (C, os canos), Royal Ordnance (I), Royal Dockyards (I), Beaumont Propulsion (I), General Motors.
+- **Vende a:** Ashcombe Ordnance (C, os canos), Royal BattleMech Works (C, os forjados das juntas), Royal Ordnance (I), Royal Dockyards (I), Beaumont Propulsion (I), General Motors.
 - **Ponto fraco:** uma só forja rotativa para canos de grande calibre.
 
 ### 2.14 Aubert Superconductors
@@ -201,7 +201,7 @@ Antes de a produção cair, cada cliente gasta o estoque dos itens daquele forne
 
 | Cliente | Estoque dos itens críticos |
 |---|---|
-| As três Royals | 6 meses, por exigência do Intendente |
+| As quatro Royals | 6 meses, por exigência do Intendente |
 | Beaumont Propulsion | 3 meses |
 | Corbeau Systems | 5 meses de germânio e de processadores; 3 do resto |
 | Du Val's Division | 2 meses |

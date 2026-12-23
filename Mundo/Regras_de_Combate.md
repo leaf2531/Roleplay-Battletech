@@ -523,6 +523,20 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 - As sete variantes militares só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
 - Num 'Mech de 50 t: soco de 5, chute de 10. Com o de força, 6 e 11; com o barato, 4 e 9; com um braço remendado, soco de 4.
 
+### 2.19 Peças de chassi da Royal BattleMech Works [RETCON]
+
+Decisão do jogador, 23/12/2026. A estatal de 'Mechs da Federação faz um giroscópio, um cockpit e um jogo de atuadores melhores que os comuns (`Empresas/Nacoes/Federated_Suns/Royal_BattleMech_Works.md`, seção 5.3). Valem separados, pesam o mesmo que os comuns e servem em qualquer 'Mech da tonelagem certa.
+
+| Peça | Efeito | Preço da peça | Comum |
+|---|---|---|---|
+| **Giroscópio BW-G4 *Plumbline*** | −1 na dificuldade do teste para não cair depois de levar dano. Não vale para queda por terreno, por salto ou por perna perdida | 720.000 × (motor ÷ 100, arredondado para cima) | 600.000 × o mesmo |
+| **Cockpit BW-C7 *Keep*** | O primeiro ferimento do piloto, em cada batalha, é ignorado. Depois, a proteção só volta com a troca da coluna do assento: 4 horas e 40.000 C-bills | 500.000 | 400.000 |
+| **Atuadores BW-A3 *Bayonet*** | Trocar um atuador leva 1 dia, em vez de 2 a 7 (seção 7). Não vale para o membro inteiro | 4.002 × t | 3.480 × t |
+
+- **Montagem num 'Mech usado:** 10 dias o giroscópio, 4 o cockpit, 1 cada atuador.
+- **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS.
+- **O *Keep* não salva de cockpit esmagado:** acerto que destrói a cabeça mata como sempre.
+
 ---
 
 ## 3. Calor
@@ -659,7 +673,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 | Blindagem arranhada | Horas | Placas e solda |
 | Blindagem perdida numa seção | 1 dia | Precisa de placas no estoque |
 | Arma destruída | 1 a 3 dias | Só se houver arma de reposição |
-| Atuador ou membro | 2 a 7 dias | Peças raras em mundos de grau baixo |
+| Atuador ou membro | 2 a 7 dias; 1 dia o atuador *Bayonet* (seção 2.19) | Peças raras em mundos de grau baixo |
 | Giroscópio ou motor | Semanas | Muitas vezes é mais barato vender o 'Mech como sucata |
 
 - **Salvado.** Num campo de batalha, o que sobra vale dinheiro. Quem fica com o salvado é decidido pelo contrato. [CÂNONE quanto à existência da cláusula; detalhes em Economia, seção 8]
@@ -794,6 +808,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Armas de veículos e aeronaves inspiradas no século XXI, em dois graus, padrão (um quarto contra blindagem de 'Mech, alcance realista) e anti-'Mech (dano das armas de 'Mech, 50% mais pesada); sem energia nos veículos, salvo o canhão de partículas anti-'Mech nos de fusão; munições, proteção, sensores, guerra eletrônica, drones só de observação, engenharia e doutrina. Substitui as seções 2.7, 2.8 e 2.11 e passa os obuses de veículo ao Field Howitzer (decisão do jogador, 19/12/2026; `Armas_de_Veiculos_e_Aeronaves.md`).
 - Classe de veículos superpesados, acima de 160 t (decisão do jogador, 23/12/2026; seção 2.17).
 - Variantes de miômero por fabricante e miômero civil em remendo (decisão do jogador, 23/12/2026; seção 2.18).
+- Giroscópio, cockpit e atuadores da Royal BattleMech Works (decisão do jogador, 23/12/2026; seção 2.19).
 - Guardian reforçado: bolha de 600 m, anula a guiagem moderna, imune à interferência moderna, esconde da rede e dos drones (decisão do jogador, 19/12/2026; seção 2.16).
 
 ### Pendências

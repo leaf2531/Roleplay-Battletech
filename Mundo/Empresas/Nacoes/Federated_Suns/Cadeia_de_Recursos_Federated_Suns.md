@@ -27,7 +27,7 @@ A cadeia da Federação começava no refino. Agora ela começa no chão.
 | **3. Refino e materiais** | Talon, Hargrove, Lefèvre, Pelletier, Stanhope, Jesup, Aubert; Lavigne na química; as cinco de miômero | `Ecossistema_Industrial_Federated_Suns.md` e seções 5 e 6 |
 | **4. Componentes** | Bastide, Hollis Precision, Mercier, Duquesne, Garrow, Verrier, Achernar Defense Technologies | `Ecossistema_Industrial_Federated_Suns.md` |
 | **5. Sistemas** | Beaumont, Corbeau, Ashcombe, Delacroix | Fichas próprias e `Base_Industrial_Federated_Suns.md` |
-| **6. Montagem** | As três Royals, a A.H.W., a Achernar BattleMechs, a General Motors | Fichas próprias |
+| **6. Montagem** | As quatro Royals, a A.H.W., a Achernar BattleMechs, a General Motors e as outras fabricantes de 'Mechs | Fichas próprias; os 'Mechs, em `Royal_BattleMech_Works.md` |
 | **Em volta** | Ormsby faz as máquinas; Winterbourne compra, guarda e revende; Tolliver devolve a sucata ao refino | Seção 6 |
 
 ### 1.1 As dezoito, em números [ESTIMATIVA]
@@ -360,5 +360,4 @@ As empresas sem marca de cânone, os donos, os números de produção, de pessoa
 ### Pendências
 
 - As naves civis de transporte, de mineração e de extração [JOGADOR: depois].
-- A empresa de BattleMechs da Federação e o teto de seis complexas aplicado à lista atual.
-- As cadeias das outras quatro Casas, no mesmo formato.
+- As fichas longas de cada empresa, se o jogador quiser.

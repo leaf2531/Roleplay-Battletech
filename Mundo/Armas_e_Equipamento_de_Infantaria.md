@@ -673,6 +673,12 @@ Federated Industries, New Avalon · 2970 · foguete de 66 mm, carga oca · desca
 *Aparência:* tubo telescópico de fibra verde que se estica para disparar e é jogado fora em seguida.
 *Uso:* cada esquadrão da AFFS leva dois ou três. Fura blindados leves e veículos de transporte; contra um tanque médio, só de lado ou por trás.
 
+**AC-09 · FI-M20 "Mattock"** [JOGADOR]
+Federated Industries, New Avalon · 3010 · foguetes de até 110 mm, carregados pela frente · reutilizável · 6,8 kg com a mira; 3,6 a 4,5 kg cada foguete · 3.700 C-bills a arma, 400 a 1.000 cada foguete
+*Aparência:* tubo verde-oliva com anéis octogonais nas pontas, três punhos, uma mira grande com telêmetro e a ogiva bojuda para fora, com uma ponta comprida no foguete anticarro.
+*Uso:* o cavalo de guerra da infantaria das AFFS, levado por um homem do esquadrão, ao lado dos Spikes. Cinco ogivas: anticarro, demolição, fragmentação, termobárica e Inferno. O contrapeso deixa disparar de dentro de um cômodo.
+*Ficha completa:* `Armas/FI-M20.md`.
+
 **AC-02 · Tharkad Waffenwerke PzF-60 "Eisenfaust"**
 Tharkad Waffenwerke, Tharkad · 2960 · foguete de 110 mm, carga oca · lançador reutilizável com mira óptica, munição descartável em tubo · 12 kg com um tiro · 900 C-bills o lançador, 220 cada tiro
 *Aparência:* tubo grosso com uma ogiva bulbosa na frente e mira óptica presa a um punho com gatilho.
@@ -828,7 +834,8 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Metralhadora leve do esquadrão | MP-06 KOW-76 Drumfire | PI-01 Warden |
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
-| Antitanque | AR-23 e dois AC-01 Spike | Faca |
+| Lança-foguetes do esquadrão | AC-09 FI-M20 Mattock, com dois foguetes | SM-13 FI-M9 |
+| Fuzileiro com Spike, dois por esquadrão | AR-23 e um AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
@@ -1030,4 +1037,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 113 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 114 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

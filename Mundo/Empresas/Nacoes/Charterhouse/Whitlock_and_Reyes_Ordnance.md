@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 22/12/2026.
 >
-> Relacionados: `../../../Charterhouse.md` (o sistema), `../../../Armas/WR-12.md` (a pistola), `../../../Armas_e_Equipamento_de_Infantaria.md`.
+> Relacionados: `../../../Charterhouse.md` (o sistema), `../../../Armas/WR-12.md` (a pistola), `../../../Armas/WR-7.md` (o fuzil), `../../../Armas_e_Equipamento_de_Infantaria.md`.
 
 ---
 
@@ -21,14 +21,14 @@
 | ComStar | Parceira | [JOGADOR] |
 | Pessoal | 600 | [JOGADOR] |
 | Produção | 25.000 armas por ano | [JOGADOR] |
-| Faturamento em 3025 | 111 milhões de C-bills | [ESTIMATIVA] |
-| Lucro em 3025 | 19 milhões (17%) | [ESTIMATIVA] |
+| Faturamento em 3025 | 116 milhões de C-bills | [ESTIMATIVA] |
+| Lucro em 3025 | 20,5 milhões (18%) | [ESTIMATIVA] |
 
 ---
 
 ## 1. Quem é
 
-Uma empresa de 600 pessoas que só vende a quem luta por dinheiro. Não atende Casa, nobre, polícia nem pirata. As armas custam de três a dez vezes o que custam as comuns, e a lista de espera tem meses.
+Uma empresa de 600 pessoas que só vende a quem luta por dinheiro. Não atende Casa, nobre, polícia nem pirata. As armas custam de cinco a vinte vezes o que custam as comuns, e a lista de espera tem meses.
 
 O argumento de venda cabe numa frase, que está na parede da entrada: *o soldado de Casa recebe outra arma; você, não.*
 
@@ -45,6 +45,7 @@ O argumento de venda cabe numa frase, que está na parede da entrada: *o soldado
 | 2911 | Primeiro contrato com o MRB |
 | 2968 | O MRB passa a aceitar o registro de disparos da W&R como prova |
 | 3015 | A pistola WR-12 *First Call* [JOGADOR] |
+| 3020 | O fuzil WR-7 *Reveille* [JOGADOR] |
 | 3026 | 600 pessoas; 71 delas têm um sobrenome das onze famílias |
 
 As armas da Liga Estelar eram melhores que as de hoje. A W&R não sabe repetir todas. Sabe fazer cano, e aprendeu de quem os fazia para a SLDF.
@@ -96,7 +97,7 @@ Conserto de graça, enquanto a unidade tiver registro. Cobre desgaste, quebra e 
 
 ### 5.2 Ajuste ao dono
 
-Meio dia numa das três oficinas: medem a mão, o alcance do braço e o olho. Trocam o punho, regulam o gatilho e a mira. Custa 300 C-bills.
+Meio dia numa das três oficinas: medem a mão, o alcance do braço e o olho. Trocam o punho, regulam o gatilho e a mira. Custa 300 C-bills; no WR-7, já está no preço.
 
 **Regra:** −1 para acertar nas faixas média e longa, só para o dono. Para qualquer outra pessoa, +1 em todas. O teto de −2, da ficha do FI-M12, continua valendo.
 
@@ -124,14 +125,16 @@ Meio dia numa das três oficinas: medem a mão, o alcance do braço e o olho. Tr
 |---|---|---|---|---|
 | Pistola | WR-12 | **First Call** | O primeiro aviso: a tropa se prepara | Em produção desde 3015 [JOGADOR]; `../../../Armas/WR-12.md` |
 | Submetralhadora de cockpit | [a definir] | *Boots and Saddles*, reservado | O toque de montar da cavalaria | Entra na linha [JOGADOR]; ficha a fazer |
-| Fuzil de assalto | [a definir] | *Reveille*, reservado | A alvorada | Entra na linha [JOGADOR]; ficha a fazer |
+| Fuzil de combate | WR-7 | **Reveille** | A alvorada | Em produção desde 3020 [JOGADOR]; `../../../Armas/WR-7.md` |
 | Carabina | [a definir] | *Assembly*, reservado | Reunir | Entra na linha [JOGADOR]; ficha a fazer |
 | Rifle de precisão | [a definir] | *Taps*, reservado | O último toque do dia, e o dos funerais | Entra na linha [JOGADOR]; ficha a fazer |
 | Metralhadora ou escopeta | [a definir] | *Fire Call*, reservado | Alarme de incêndio | Entra na linha [JOGADOR]; ficha a fazer |
 
-### 6.2 O calibre das armas curtas
+### 6.2 Os calibres
 
-**12×30 mm W&R** [JOGADOR quanto ao calibre próprio, de 12 mm, forte em tudo; ESTIMATIVA quanto ao desempenho]. Atravessa o colete N2 com munição comum e derruba. O N3 detém. Ver a ficha da WR-12.
+**7×45 mm W&R** [JOGADOR], do fuzil. Atravessa a placa N3 com munição comum; a N4 detém. Avulso, 1,40; a assinatura dá 10% no plano de pelotão e 20% no de companhia. Ver a ficha do WR-7.
+
+**12×30 mm W&R,** das armas curtas [JOGADOR quanto ao calibre próprio, de 12 mm, forte em tudo; ESTIMATIVA quanto ao desempenho]. Atravessa o colete N2 com munição comum e derruba. O N3 detém. Ver a ficha da WR-12.
 
 ---
 
@@ -150,7 +153,7 @@ Meio dia numa das três oficinas: medem a mão, o alcance do braço e o olho. Tr
 
 Cada arma é montada por uma pessoa, que grava as iniciais sob o punho. Antes de sair, dispara 50 vezes; o alvo dos dez últimos vai na caixa.
 
-**Espera:** de 2 a 5 meses. Uma unidade do programa do MRB passa na frente.
+**Espera:** de 2 a 5 meses; 14 para o WR-7. Uma unidade do programa do MRB passa na frente.
 
 ---
 
@@ -160,16 +163,17 @@ Cada arma é montada por uma pessoa, que grava as iniciais sob o punho. Antes de
 |---|---|---|
 | Pistolas | 9.000 | 16,2 |
 | Submetralhadoras | 4.000 | 10,4 |
-| Fuzis e carabinas | 8.000 | 25,6 |
+| Fuzis WR-7 | 1.200 | 10,8 |
+| Carabinas | 6.800 | 19,7 |
 | Rifles de precisão | 1.000 | 9,5 |
 | Metralhadoras e escopetas | 3.000 | 13,5 |
 | Munição | — | 29,4 |
 | Ajustes, peças e acessórios | — | 6,4 |
-| **Total** | **25.000 armas** | **111,0** |
+| **Total** | **25.000 armas** | **115,9** |
 
 | Despesa | Milhões de C-bills |
 |---|---|
-| Materiais das armas | 38,0 |
+| Materiais das armas | 41,4 |
 | Materiais da munição | 16,0 |
 | Frete e entregas | 9,0 |
 | Salários | 8,4 |
@@ -177,8 +181,8 @@ Cada arma é montada por uma pessoa, que grava as iniciais sob o punho. Antes de
 | Cota de Charterhouse | 5,5 |
 | Oficinas de fora | 4,6 |
 | Garantia | 3,5 |
-| **Total** | **92,0** |
-| **Lucro** | **19,0** |
+| **Total** | **95,4** |
+| **Lucro** | **20,5** |
 
 Não há imposto em Charterhouse. Um terço do lucro vai para os empregados.
 

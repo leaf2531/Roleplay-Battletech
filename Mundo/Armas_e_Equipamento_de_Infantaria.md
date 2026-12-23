@@ -62,6 +62,7 @@ Cada Casa padronizou seus calibres há séculos. Isso cria um problema prático:
 | 6,5×43 mm | "SL-Padrão" | Fuzil de assalto | AFFS, FWLM, mercenários; herança da Liga Estelar | 0,20 |
 | 6,8×44 mm | "Kurita" | Fuzil de assalto | DCMS | 0,22 |
 | 7×46 mm | "Steiner" | Fuzil de assalto | LCAF | 0,25 |
+| 7×45 mm W&R | "Reveille" | Fuzil de combate; atravessa N3 com munição comum | Mercenários com registro no MRB; só a Whitlock & Reyes fabrica | 1,40 |
 | 7,62×39 mm | "Curto Antigo" | Fuzil antigo | Milícias, Periferia, reservas capelanas | 0,12 |
 | 7,62×51 mm | "Terrano" | Fuzil de batalha, metralhadora, atirador designado | Todas as Casas | 0,35 |
 | 8,6×70 mm | "Longo" | Rifle de precisão | Todas as Casas | 1,20 |
@@ -183,6 +184,12 @@ Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×4
 *Uso:* a resposta da Federated Industries ao Mousquet: o fuzil que a tropa conhece, com as peças e os carregadores que já estão nos depósitos. As regras são as do FI-M12 com a óptica de 3×.
 
 ### Comunidade de Lyran
+
+**AR-24 · Whitlock & Reyes WR-7 "Reveille"** [JOGADOR]
+Whitlock & Reyes Ordnance, Charterhouse · 3020 · 7×45 mm W&R · carregador de 28 ou 40 · 3,9 kg · 9.000 C-bills, com o estojo completo
+*Aparência:* corpo cinza-claro vazado, com placas azuis nos comandos, carregador inclinado para a frente, contador laranja atrás e coronha corrediça.
+*Uso:* fuzil de combate das equipes de elite mercenárias. A munição comum atravessa a placa N3, e a rajada de 2, a N4. Quase não tem coice e quase não trava. Liga até doze armas em rede. Munição e conserto só do fabricante.
+*Ficha completa:* `Armas/WR-7.md`.
 
 **AR-06 · Tharkad Waffenwerke G-14 "Wolfshund"**
 Tharkad Waffenwerke, Tharkad · 2994 · 7×46 mm Steiner · carregador de 30 · 4,1 kg · 420 C-bills
@@ -1033,7 +1040,7 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 
 ### 16.6 Milícias planetárias e mercenários
 - **Milícias planetárias.** Cada planeta paga, treina e equipa a sua [CÂNONE, ver Economia]. Na Federação, o padrão é o AR-04 Minuteman, o PI-03 Sheriff e o PC-03 colete flak; placas e capacetes de assalto são raros. **A milícia de Schedar** [INVENÇÃO] segue esse padrão, com uma particularidade: cada miliciano tem um PC-10 ou, pelo menos, uma máscara de filtro, porque sem ela não se luta ao ar livre no planeta.
-- **Mercenários.** Usam o que conseguem comprar ou capturar. As armas da Galatea Arms (SM-12, ES-09, PI-14) e as cópias baratas do Long Rifle, do Sokol e do Landsknecht são as mais comuns. Quem tem registro no MRB e dinheiro compra da Whitlock & Reyes (PI-17). Uma companhia mercenária costuma ter três ou quatro calibres diferentes, o que é um pesadelo para o intendente.
+- **Mercenários.** Usam o que conseguem comprar ou capturar. As armas da Galatea Arms (SM-12, ES-09, PI-14) e as cópias baratas do Long Rifle, do Sokol e do Landsknecht são as mais comuns. Quem tem registro no MRB e dinheiro compra da Whitlock & Reyes (AR-24, PI-17). Uma companhia mercenária costuma ter três ou quatro calibres diferentes, o que é um pesadelo para o intendente.
 
 ---
 
@@ -1070,4 +1077,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 118 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 119 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

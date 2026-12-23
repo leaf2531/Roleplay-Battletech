@@ -18,10 +18,11 @@ A parte mecânica de cada máquina (motores, transmissões, sensores, materiais)
 
 ---
 
-## 1. As seis empresas principais
+## 1. A empresa de BattleMechs e as seis principais [JOGADOR, 23/12/2026: uma de 'Mechs e no máximo seis complexas por Casa]
 
 | Empresa | Natureza | Ramo | Situação |
 |---|---|---|---|
+| **Royal BattleMech Works** | Estatal, capital misto | BattleMechs: os de assalto, o projeto do Enforcer, giroscópio, cockpit, atuadores e a encomenda inteira das AFFS, repartida com cinco fabricantes | Ficha: `Royal_BattleMech_Works.md`. Fora da conta das seis |
 | **Royal Ordnance** | Estatal, capital misto | Exército: blindados, artilharia, veículos táticos, helicópteros, defesa antiaérea móvel, logística, engenharia e munição | Ficha: `Royal_Ordnance.md` |
 | **Royal Dockyards** | Estatal, capital misto | Marinha: navios, submarinos, helicópteros navais, veículos anfíbios, defesa costeira e navios civis | Ficha: `Royal_Dockyards.md` |
 | **Royal Aircraft Works** | Estatal, capital misto | Aviação atmosférica, defesa antiaérea de área, radares, veículos de pista, blindados de vácuo e as IAs de bordo | Ficha: `Royal_Aircraft_Works.md` |
@@ -31,7 +32,7 @@ A parte mecânica de cada máquina (motores, transmissões, sensores, materiais)
 
 Os catorze fornecedores das seis, os materiais do século XXXI e a regra da perda de fornecedor estão em `Ecossistema_Industrial_Federated_Suns.md`. As dezoito empresas que vêm antes deles (prospecção, mineração, petróleo, gás, miômero, sucata, máquinas, comércio e química) estão em `Cadeia_de_Recursos_Federated_Suns.md`.
 
-As três estatais são chamadas, juntas, de **"the Royals"** [INVENÇÃO]; neste texto, "as três Royals". Cada uma faz terra e ar dentro do seu nicho [JOGADOR]: a do Exército tem helicópteros; a da Marinha tem helicópteros navais e veículos anfíbios; a Aeroespacial tem radares, mísseis antiaéreos e veículos em terra.
+As estatais são chamadas, juntas, de **"the Royals"** [INVENÇÃO]. São quatro. Onde este texto diz "as três Royals", fala das do ramo motorizado: Ordnance, Dockyards e Aircraft Works. A Royal BattleMech Works segue as mesmas regras, com as exceções da ficha dela, seção 4. Cada uma faz terra e ar dentro do seu nicho [JOGADOR]: a do Exército tem helicópteros; a da Marinha tem helicópteros navais e veículos anfíbios; a Aeroespacial tem radares, mísseis antiaéreos e veículos em terra.
 
 ---
 
@@ -83,7 +84,7 @@ São quatro chefes que nem sempre concordam [JOGADOR]. O comando da força quer 
 ### 3.1 Propriedade e direção [JOGADOR]
 
 - **Capital misto.** A Coroa tem a maioria; o resto das ações é negociado na **New Avalon Stock & Commodities**, a bolsa da capital [CÂNONE quanto à bolsa, que lista a Federated-Boeing no cânone]. Nobres e fundos compram ações e disputam os assentos dos minoritários.
-- **A fatia da Coroa depende da história de cada uma** (ver as fichas): 68% na Royal Ordnance, 60% na Royal Dockyards e 91% na Royal Aircraft Works.
+- **A fatia da Coroa depende da história de cada uma** (ver as fichas): 68% na Royal Ordnance, 60% na Royal Dockyards, 91% na Royal Aircraft Works e 55% na Royal BattleMech Works, onde as cinco fabricantes de 'Mechs têm 6% cada.
 - **Presidente nomeado e conselho misto.** O Primeiro Príncipe nomeia o presidente, quase sempre um nobre com carreira militar. O conselho tem treze assentos [INVENÇÃO]: cinco da Coroa, indicados pelo Ministério de Meios e Recursos; dois das AFFS (o Intendente e o Departamento de Comunicações e Pesquisa Militar); três dos acionistas minoritários; três das Marcas, um para cada.
 - **Os duques mexem, cada um na sua.** Os Sandoval pesam na Royal Ordnance, que tem sede em Robinson; os Hasek-Davion pesam na Royal Dockyards, porque Kathil fica na Marca Capelana; New Avalon controla a Royal Aircraft Works. Encomendas e empregos viram moeda política.
 - **Corrupção moderada.** Propinas nas compras de fornecedores, empregos para filhos de nobres, encomendas desviadas para os mundos dos aliados políticos. Os casos que viram escândalo acabam em demissão e, às vezes, em processo; os que não viram, continuam.
@@ -97,7 +98,7 @@ Cada uma tem a cultura do seu ramo: a Royal Ordnance é pragmática e pensa em p
 
 As três funcionam quase como um consórcio:
 
-- **Joint Board**, um conselho conjunto: os três presidentes, o Intendente e o chefe da Pesquisa, uma vez por trimestre. Decide quem faz o quê nos programas de fronteira (helicóptero naval, defesa antiaérea, veículo anfíbio) e mantém a lista de peças comuns.
+- **Joint Board**, um conselho conjunto: os presidentes (o da Royal BattleMech Works, desde 3016), o Intendente e o chefe da Pesquisa, uma vez por trimestre. Decide quem faz o quê nos programas de fronteira (helicóptero naval, defesa antiaérea, veículo anfíbio) e mantém a lista de peças comuns.
 - **A lista de peças comuns** (*Common Parts List*): motores, transmissões, rádios, munição, aviônica, assentos e a IA Huntress compartilhados entre as três, por ordem do Intendente. Uma peça da lista serve em produtos das três empresas e é comprada em lote único. É por isso que a manutenção de um produto estatal sai mais barata (seção 2.3).
 - **Royal Engineering Establishment:** o centro comum de engenharia de projeto, em Albion, o maior continente de New Avalon, perto de Avalon City [CÂNONE quanto ao lugar]. Reúne cerca de 9.000 engenheiros e técnicos das três [ESTIMATIVA] e, desde o fim de 3016, trabalha com o New Avalon Institute of Science, que Hanse Davion anunciou em 3015 [CÂNONE quanto ao NAIS].
 - **Gaveston Proving Ground:** o campo de provas comum, no deserto de Rostock, o terceiro maior continente de New Avalon, grande e plano, o único deserto do planeta [CÂNONE quanto ao lugar]. O nome vem de Gaveston's Gorge, o maior cânion de New Avalon, que fica no mesmo continente [CÂNONE]. Pista de tiro, pista de voo e circuito de lama e areia; as provas de mar são feitas no Viviane Ocean, e as de vácuo em Malabar, a lua de Galax (ver `Royal_Aircraft_Works.md`).
@@ -112,7 +113,7 @@ O planeta não é pouco povoado, mas o continente é; e o campo fica a um voo do
 ### 3.5 Designação e nomes [JOGADOR]
 
 - **Designação:** o padrão do catálogo, com três letras do nome, o número do modelo e a letra da Casa (ver `../../../Veiculos_de_Combate.md`). O Hunter é o **HNT-1D**; a função (AH, *attack helicopter*) e o ano do projeto (2966) ficam na ficha.
-- **Nomes, uma tradição por estatal:** a Royal Ordnance usa funções de caça e de combate e nomes de generais e batalhas (Hunter, Rochambeau, Agincourt); a Royal Dockyards usa cidades, províncias e virtudes (Saint-Louis, Normandie, Vigilant); a Royal Aircraft Works usa aves de rapina nos projetos novos.
+- **Nomes, uma tradição por estatal:** a Royal Ordnance usa funções de caça e de combate e nomes de generais e batalhas (Hunter, Rochambeau, Agincourt); a Royal Dockyards usa cidades, províncias e virtudes (Saint-Louis, Normandie, Vigilant); a Royal Aircraft Works usa aves de rapina nos projetos novos; a Royal BattleMech Works, ofícios da lei, desde o Enforcer.
 
 ### 3.6 O que as estatais fabricam e o que compram [JOGADOR]
 
@@ -159,6 +160,7 @@ Compra de reposição pela vida útil, manutenção e munição de treino. Valor
 | Aviação e defesa antiaérea | 6,5 bilhões | 11,9 bilhões | — | **18,4 bilhões** |
 | **Total** | | | | **74,2 bilhões** |
 
+- **Os BattleMechs ficam fora da tabela:** cerca de 11 bilhões por ano, sendo 6,2 em 360 máquinas novas e 4,8 na recuperação de 2.000 (`Royal_BattleMech_Works.md`, seção 7.4).
 - Taxas de manutenção por ano: 2,2% do preço nos veículos (a regra dos 'Mechs, de 0,3% do valor das peças por mês, sobre peças que valem uns 60% do preço); 6% nos helicópteros; 10% nas aeronaves de asa fixa; 4% nos navios e na defesa antiaérea [ESTIMATIVA].
 - Munição de treino e renovação de estoque: 1,2% do valor da frota de combate por ano [ESTIMATIVA].
 - Para comparar: a Marinha Espacial de uma Casa típica custa cerca de 28 bilhões por ano em paz (`../../../Economia_das_Frotas_3026.md`, seção 8). Na Federação, a guerra principal continua em terra.
@@ -193,11 +195,13 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 |---|---|---|---|
 | **General Motors** (sede em District City, Kathil) | Maior fabricante de veículos civis e militares da Esfera Interna e maior contratada da Federação. Faz 'Mechs, motores de fusão e de combustão (como a turbina GM 30) e veículos | A maior licenciada da Royal Ordnance: fabrica sob licença boa parte dos blindados e caminhões estatais. Fica com os 'Mechs, os veículos civis, os motores e os modelos próprios | [CÂNONE quanto à empresa; JOGADOR quanto à licença] |
 | **Federated-Boeing Interstellar** | No cânone, o ramo de Galax da Boeing Interstellar, nacionalizado por Paul Davion em 2788; maior fabricante de DropShips da Esfera Interna, também faz aviões convencionais | **Só civil** [RETCON]. A parte militar tomada em Galax virou a Royal Aircraft Works; o resto, civil, foi vendido a particulares. A história completa dela será refeita na ficha própria. Fornece estruturas aeronáuticas às Royals e fabrica as versões civis sob licença | [CÂNONE quanto ao cânone; RETCON; JOGADOR] |
-| **Achernar BattleMechs** (Ith, New Avalon) | O fabricante de 'Mechs mais antigo e respeitado da Federação; três quartos do faturamento vêm de quatro outras divisões, entre elas a **New Avalon Fusion Products**, que faz motores de fusão e convencionais | Fornecedora de eletrônica e de motores. A New Avalon Fusion Products concorre com a Beaumont Propulsion nos motores de fusão de veículos | [CÂNONE; JOGADOR quanto à concorrência] |
+| **Achernar BattleMechs** (Ith, New Avalon) | O fabricante de 'Mechs mais antigo e respeitado da Federação; três quartos do faturamento vêm de quatro outras divisões, entre elas a **New Avalon Fusion Products**, que faz motores de fusão e convencionais | Sócia da Royal BattleMech Works, com 6%, e a maior fabricante da encomenda: 108 'Mechs por ano. Faz o Enforcer sob licença desde 2791 [RETCON]. Fornecedora de eletrônica e de motores. A New Avalon Fusion Products concorre com a Beaumont Propulsion nos motores de fusão de veículos | [CÂNONE; JOGADOR quanto à concorrência] |
 | **Jalastar Aerospace** (Panpour) | Fez o primeiro caça aeroespacial da Federação, em 2430; um dos grandes fabricantes de caças aeroespaciais | Fica com os caças aeroespaciais. Os aviões convencionais inventados que o catálogo lhe dava (Tempest, Vengeance) passam para a Royal Aircraft Works | [CÂNONE; JOGADOR] |
 | **Cal-Boeing of Dorwinion** (Belladonna) | Fundada em 2899; o VTOL de reconhecimento Ferret, de 2901, rendeu um contrato de seis mil unidades às AFFS; o Marten veio em 3021 | Concorrente privada da Royal Ordnance nos helicópteros leves | [CÂNONE; INVENÇÃO quanto à rivalidade] |
 | **Federated Industries** | A maior fabricante de armas leves e pessoais da Federação | Independente; faz o FI-M12, o fuzil padrão das AFFS desde 3008 (`../../../Armas/FI-M12.md`); em guerra aberta com a Corbeau Systems pelo sucessor dele (`Corbeau_Systems.md`, seção 6) | [CÂNONE; JOGADOR quanto à rivalidade] |
-| **Robinson Standard BattleWorks** (Robinson) | Fabricante de 'Mechs em Robinson | Vizinha de sede da Royal Ordnance; disputa mão de obra qualificada em Robinson | [CÂNONE quanto à empresa; INVENÇÃO quanto à disputa] |
+| **Robinson Standard BattleWorks** (Robinson) | Fabricante de 'Mechs em Robinson | Vizinha de sede da Royal Ordnance; disputa mão de obra qualificada em Robinson. Sócia da Royal BattleMech Works, com 6% e 27 'Mechs por ano | [CÂNONE quanto à empresa; INVENÇÃO quanto à disputa; JOGADOR quanto à sociedade] |
+| **Corean Enterprises** (New Avalon) | Projetou o Centurion, em 2801 | Sócia da Royal BattleMech Works, com 6% e 72 'Mechs por ano | [CÂNONE; JOGADOR quanto à sociedade] |
+| **Kallon Weapon Industries** (Talon) | O ramo federado da Kallon, com esse nome em 3025 | Sócia da Royal BattleMech Works, com 6% e 45 'Mechs por ano. Faz os autocanhões, os lasers e os PPCs dos 'Mechs federados | [CÂNONE quanto à empresa; JOGADOR quanto à sociedade e às armas] |
 
 ### 6.2 Do repositório
 
@@ -241,8 +245,8 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **A ficha da Federated-Boeing civil,** com a história refeita.
 - **Os produtos das três Royals a projetar:** a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.
-- **Uma empresa de BattleMechs e até seis complexas** [JOGADOR, 23/12/2026]: aplicar o teto à lista da Federação e às outras Casas.
-- **As outras Casas:** as bases industriais estão prontas, uma por pasta (`../Lyran_Commonwealth/`, `../Draconis_Combine/`, `../Capellan_Confederation/`, `../Free_Worlds_League/`); faltam as fichas longas das empresas.
+- **A Norse BattleMech Works, de Marduk** [CÂNONE], ainda sem cota na encomenda de 'Mechs (`Royal_BattleMech_Works.md`, Pendências).
+- **As outras Casas:** as bases industriais estão prontas, uma por pasta (`../Lyran_Commonwealth/`, `../Draconis_Combine/`, `../Capellan_Confederation/`, `../Free_Worlds_League/`), cada uma com as armamentistas e a cadeia de recursos; faltam as fichas longas das empresas.
 
 ---
 
@@ -269,8 +273,13 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 
 Seis empresas principais, três estatais (Exército, Marinha, Aeroespacial) e três privadas; Marinha = Armada de Superfície; Aeroespacial = aviação atmosférica com a parte terrestre das bases, defesa antiaérea de área, radares e blindados de vácuo; helicópteros do Exército na Royal Ordnance; helicópteros navais na Royal Dockyards e aviões embarcados na Royal Aircraft Works; Federated-Boeing só civil; as DropShips militares com a A.H.W., no Megaplex arrendado pela Coroa; capital misto; papéis divididos; padrão estatal com privadas nos nichos; GM como licenciada; clientes sem exportação; cultura de cada ramo; cooperação estreita; centro comum de engenharia em New Avalon; campo de provas comum; poucas fábricas grandes e muita licença; oficinas nos depósitos do Intendente e equipes móveis; filosofia em duas linhas por família; fazem a estrutura e compram os sistemas; designação do catálogo; nomes por tradição de cada estatal; margem regulada; licenças de 3 a 5%; pesquisa de 8 a 12%; prazo de 8 a 12 anos; produtos 10 a 20% mais caros; dividendos modestos; fator ×1,5 no material; frota de 300 mil veículos de combate; as três privadas, Beaumont Propulsion, Corbeau Systems e Du Val's Division, e de 12 a 15 fornecedores com efeito de regra (fichas próprias); preços do catálogo refeitos em documento próprio; inventados do catálogo para as estatais; Hotspur fora do catálogo; nomes Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
 
+### JOGADOR (23/12/2026)
+
+Uma empresa de BattleMechs e até seis complexas por Casa. Na Federação, uma estatal nova, a Royal BattleMech Works, que desenvolveu o Enforcer e faz os 'Mechs de assalto.
+
 ### RETCON
 
+- O Enforcer e os 'Mechs de assalto da Federação são da Royal BattleMech Works; a Achernar faz o Enforcer sob licença.
 - A Federated-Boeing Interstellar é só civil; a tomada de Galax gerou a Royal Aircraft Works.
 - As DropShips militares que o cânone põe em Galax são fabricadas pela A.H.W. desde 2852.
 - O Boeing Jump Bomber passa a ser fabricado pela Royal Aircraft Works.

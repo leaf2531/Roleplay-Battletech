@@ -68,7 +68,7 @@ A LCAF encomenda à Defiance, e ela reparte. Fica com 3% do que as outras fazem.
 | **Zeus ZEU-6S** | 30 | 43,2 milhões | [CÂNONE] |
 | **Hatchetman HCT-3F** | 40 | 22,7 milhões | [CÂNONE: desde 3023; a procura passou da capacidade] |
 | **Griffin GRF-1N** | 36 | 21,0 milhões | [CÂNONE quanto ao modelo; NÃO VERIFICADO quanto à versão de 3026] |
-| **Enforcer ENF-4R** | 35 | 14,1 milhões | [CÂNONE: desde 3025, por causa da aliança com a Federated Suns] |
+| **Enforcer ENF-4R** | 35 | 14,1 milhões | [CÂNONE: desde 3025, por causa da aliança com a Federated Suns]. Sob licença da Royal BattleMech Works, a 4% (`../Federated_Suns/Royal_BattleMech_Works.md`, seção 4) [RETCON] |
 | **Valkyrie VLK-QA** | 30 | 6,3 milhões | [CÂNONE: desde 3025, pelo mesmo motivo] |
 | **Total** | **195** | | |
 

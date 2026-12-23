@@ -19,7 +19,7 @@
 | Tipo | Veículo de combate de infantaria (VCI) sobre rodas, 6×6, com torre | [INVENÇÃO] |
 | Classe de peso no roleplay | Médio (40 t) | [INVENÇÃO] |
 | Fabricante | Oriente Mezzi Corazzati, Oriente (Liga dos Mundos Livres) | [INVENÇÃO] |
-| Licenciado | Ceres Metals (Confederação Capelana), como AEG-3L, desde 3023 | [INVENÇÃO sobre CÂNONE] |
+| Licenciado | Ceres Metals (Confederação Capelana), como AEG-3L, desde 3023; a licença passou à Hellespont Industrials em 3025 | [INVENÇÃO sobre CÂNONE; JOGADOR quanto à Hellespont] |
 | Entrada em produção | 3018 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 4.900 (4.550 da Oriente, 350 da Ceres) | [INVENÇÃO] |
 | Preço de tabela, novo, em 3026 | 780.000 C-bills | [ESTIMATIVA] |
@@ -717,7 +717,7 @@ O ponto fraco da logística do Aegis fora da Liga é a eletrônica da torre. Os 
 | Origem | Preço aproximado [ESTIMATIVA] |
 |---|---|
 | Novo, da Oriente, preço de tabela em 3026 | 780.000 C-bills; fila de entrega de dois a quatro meses |
-| Novo, AEG-3L da Ceres Metals, na Confederação | 820.000 C-bills |
+| Novo, AEG-3L da Hellespont, na Confederação | 820.000 C-bills |
 | Usado e revisado, de corretor em Galatea | 530.000 a 660.000 C-bills |
 | Usado no estado em que está (lote de milícia, salvado reparado) | 360.000 a 490.000 C-bills, mais a reforma |
 | Grupo motor-transmissão de reserva | 95.000 C-bills |
@@ -821,7 +821,7 @@ O AEG-3M-C custa cerca de 950.000 C-bills [ESTIMATIVA].
 | Lugar | Raridade do veículo | Como se consegue [INVENÇÃO] |
 |---|---|---|
 | Liga dos Mundos Livres | Comum | Direto da Oriente, ou de segunda mão de unidades da FWLM e das forças provinciais |
-| Confederação Capelana | Incomum, ficando comum | AEG-3L da Ceres Metals; lotes da Liga |
+| Confederação Capelana | Incomum, ficando comum | AEG-3L da Ceres Metals e, desde 3025, da Hellespont; lotes da Liga |
 | Combine Draconis | Incomum | Lotes pequenos vendidos às milícias pela Concórdia de Kapteyn |
 | Comunidade de Lyran | Incomum | Veículos capturados na fronteira com a Liga; corretores de Galatea |
 | Federação dos Sóis | Incomum | Corretores de Galatea; companhias mercenárias que vendem o excedente; milícias de mundos de fronteira que compram o que aparece |

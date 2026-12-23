@@ -18,7 +18,7 @@
 | Significado | "Escudo de ferro", em chinês | [INVENÇÃO] |
 | Tipo | Blindado antiaéreo de lagartas, com defesa antimíssil da formação | [JOGADOR] |
 | Classe de peso | Médio (50 t), de blindagem leve para o peso | [JOGADOR] |
-| Fabricante | Ceres Metals, Capella (Confederação Capelana) | [JOGADOR quanto à Casa; INVENÇÃO quanto à empresa] |
+| Fabricante | Hellespont Industrials, Capella (Confederação Capelana), desde 1º de janeiro de 3025; antes, a divisão de veículos da Ceres Metals | [JOGADOR quanto à Casa e à Hellespont; INVENÇÃO quanto à data] |
 | Entrada em produção | TD-1L em 3014; TD-2L, o modelo atual, em 3018 | [INVENÇÃO] |
 | Unidades fabricadas até março de 3026 | Cerca de 900 | [INVENÇÃO] |
 | Preço de tabela em 3026 | 1.240.000 C-bills | [ESTIMATIVA] |
@@ -310,7 +310,7 @@ O Tiedun é exigente nos canhões e simples no resto [INVENÇÃO]:
 
 | Item | Preço [ESTIMATIVA] |
 |---|---|
-| Tiedun TD-2L novo, da Ceres | 1.240.000 C-bills |
+| Tiedun TD-2L novo, da Hellespont | 1.240.000 C-bills |
 | Usado, revisado | 800.000 a 960.000 C-bills |
 | Jogo de canos de um Houyi | 6.000 C-bills |
 | Míssil Tiebi | 8.000 C-bills |

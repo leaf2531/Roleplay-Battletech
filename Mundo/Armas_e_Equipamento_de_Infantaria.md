@@ -630,7 +630,13 @@ Armas de equipe, montadas em tripé ou em veículo. **Atenção:** a metralhador
 **MP-01 · FI M-102 "Hammerhand"**
 Federated Industries, New Avalon · 2902 · 12,7×99 mm Pesado · fita · cerca de 550 disparos por minuto · 38 kg (arma) + 20 kg (tripé) · 1.600 C-bills
 *Aparência:* corpo retangular de aço, cano grosso com punho de troca rápida, dois punhos de pá na traseira e um gatilho de polegar entre eles.
-*Uso:* a metralhadora pesada da AFFS e, com cópias e licenças, a de meia Esfera Interna. Equipe de três: atirador, municiador e carregador de munição.
+*Uso:* a metralhadora pesada da AFFS em veículos, reboques e defesa móvel, ao lado da M-84 Stonewall (MP-07), que fica nas posições fixas [JOGADOR]; com cópias e licenças, a de meia Esfera Interna. Equipe de três: atirador, municiador e carregador de munição.
+
+**MP-07 · FI M-84 "Stonewall"** [JOGADOR]
+Federated Industries, New Avalon · 2874; versão A4 de 3010 · 12,7×99 mm Pesado · fita em caixa de 100 · 500 disparos por minuto · 40 kg (arma) + 22 kg (tripé) · 2.450 C-bills; 6.250 com a mira térmica
+*Aparência:* corpo anguloso de aço marcado, cano comprido numa capa octogonal ventilada, freio de boca em bloco, mira grande sobre uma ponte, dois punhos atrás e um tripé de pés dentados.
+*Uso:* a metralhadora pesada de posição das AFFS: casamata, trincheira e sacos de areia. Equipe de três. Não se monta em veículos: esse trabalho é da Hammerhand.
+*Ficha completa:* `Armas/M-84.md`.
 
 **MP-06 · Kathil Ordnance Works KOW-76 "Drumfire"** [JOGADOR]
 Kathil Ordnance Works, Kathil · 3012 · 7,62×51 mm Terrano · fita em caixa de 100 · 600 ou 900 disparos por minuto · 7,4 kg · 980 C-bills
@@ -821,7 +827,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
 | Atirador de precisão | RP-01 Longbow | PI-01 Warden |
-| Apoio do pelotão | MP-01 Hammerhand; AM-01 David | — |
+| Apoio do pelotão | MP-01 Hammerhand; MP-07 Stonewall, na defesa; AM-01 David | SM-13 FI-M9 |
 
 **Proteção:** PC-08 na linha; PC-03 nas tropas de apoio; PC-10 nas Marcas de atmosfera contaminada.
 **Granadas:** duas de fragmentação e uma de fumaça por homem; o granadeiro leva mais doze de 30 mm.
@@ -1018,4 +1024,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 111 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 112 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

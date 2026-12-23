@@ -65,6 +65,7 @@ Contratar a Divisão custa 30% mais que contratar uma unidade mercenária comum 
 | 3011 | A Sirdar Capellan March Militia ataca Thomas [CÂNONE]. A Divisão guarda Sirdar enquanto a milícia está fora | [CÂNONE quanto ao ataque; INVENÇÃO quanto à Divisão] |
 | 3016 | Laurent Du Val assume o comando | [INVENÇÃO] |
 | 3019 | O míssil anti-'Mech DV-M5 Piquier entra em serviço; as AFFS compram os primeiros em 3021 | [JOGADOR quanto à arma; INVENÇÃO quanto aos anos] |
+| 3020 | Pistola DV-10 Démonté, para MechWarriors e pilotos | [JOGADOR quanto à arma; INVENÇÃO quanto ao ano] |
 | 3025 | Fim da Terceira Guerra de Sucessão. A Divisão tem 16 'Mechs | [CÂNONE quanto à data; INVENÇÃO quanto aos 'Mechs] |
 
 ---
@@ -235,6 +236,7 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | DV-M3 | **Arbalétrier** (besteiro) | Míssil anticarro filoguiado, portátil e veicular, desde 2998 | No veículo, o Lineguide leve de fio (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 2.4), 20% mais barato. Feito em oficina: com 2 nos dados da jogada para acertar, o fio parte e o míssil erra. Portátil: `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-06 | Lançador 12.000; míssil 2.400, no veículo ou no tripé |
 | DV-M5 | **Piquier** (piqueiro; a infantaria de lança comprida que parou a cavalaria pesada) | Míssil anti-'Mech de infantaria, guiado por feixe laser, desde 3019 [JOGADOR] | Dano 12 cheio contra 'Mechs, 18 contra blindados, até 4 km: `../../../Armas/DV-M5.md` | Posto 350.000; míssil 60.000 |
 | DV-R7 | **Tirailleur** (atirador) | Fuzil de atirador designado de 7,62×51 mm, desde 3014 | `../../../Armas_e_Equipamento_de_Infantaria.md`, FT-11 | 720 |
+| DV-10 | **Démonté** (desmontado; o cavaleiro que perdeu o cavalo) | Pistola de 10×25 mm de MechWarriors e pilotos, com trava do dono, desde 3020 [JOGADOR] | `../../../Armas/DV-10.md` | 680 |
 | DV-12 | **Enfant Perdu** (criança perdida; o voluntário que entrava primeiro na brecha) | Escopeta compacta de calibre 12, desde 2941; padrão das AFFS desde 2996 [JOGADOR] | `../../../Armas/DV-12.md` | 210 |
 | DV-84 | **Canonnier** (artilheiro) | Canhão sem recuo de 84 mm, de equipe de dois, desde 3006 | `../../../Armas_e_Equipamento_de_Infantaria.md`, AC-08 | 1.100; 80 a 150 cada tiro |
 | — | **Garde** (guarda) | Conjunto de proteção de placas leves, desde 3018 | N4 no tronco sem o peso do colete pesado: `../../../Armas_e_Equipamento_de_Infantaria.md`, PC-11 | 1.250 |
@@ -248,12 +250,13 @@ Les Ateliers montam com componentes comprados: motores Beaumont, placas da Basti
 | Arbalétrier | 6.000 mísseis e 400 lançadores | Milícias planetárias e da Marca |
 | Tirailleur | 6.000 | Unidades das AFFS na Marca Capelana, milícias e polícias planetárias |
 | Piquier | 60 postos e 600 mísseis | O Intendente, para as AFFS; a própria Divisão |
+| Démonté | 4.000 | O Intendente, para os regimentos de 'Mechs e a aviação; MechWarriors mercenários |
 | Enfant Perdu | 10.000 | O Intendente, para as AFFS |
 | Canonnier | 3.000, mais 60.000 tiros | Milícias |
 | Garde | 20.000 | A Sirdar Capellan March Militia, polícias e empresas de segurança |
 | Peças e reforma da frota própria | — | A Divisão |
 
-As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, os Piquier, comprados um lote por vez, e lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
+As vendas às AFFS são poucas: a escopeta DV-12 e a pistola DV-10, os dois contratos regulares, os Piquier, comprados um lote por vez, e lotes de Tirailleur e de Garde para unidades da Marca Capelana, comprados pelo Intendente fora do padrão estatal.
 
 ---
 
@@ -266,9 +269,9 @@ As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, os Pi
 | Segurança de instalações | 428 milhões | 95% |
 | Contratos de combate e de guarnição sob registro mercenário | 448 milhões | 75% |
 | Escolta de comboios e de naves | 248 milhões | 85% |
-| Venda de armas, dos quais 57 milhões são do Piquier | 198 milhões | — |
+| Venda de armas, dos quais 57 milhões são do Piquier | 201 milhões | — |
 | Treinamento de milícias | 57 milhões | 80% |
-| **Total** | **1.379 milhões** | |
+| **Total** | **1.382 milhões** | |
 
 ### 9.2 Custos e resultado
 
@@ -276,13 +279,13 @@ As vendas às AFFS são poucas: a escopeta DV-12, único contrato regular, os Pi
 |---|---|
 | Folha, com bônus e encargos | 728 milhões |
 | Manutenção, munição de treino, Camp Valcourt e depreciação | 98 milhões |
-| Materiais das oficinas | 112 milhões |
+| Materiais das oficinas | 114 milhões |
 | Subcontratos de mercenários (seção 10) | 59 milhões |
 | Perdas, reparos de combate e indenizações | 47 milhões |
-| **Total** | **1.044 milhões** |
-| **Lucro antes do imposto** | **335 milhões (24%)** |
+| **Total** | **1.046 milhões** |
+| **Lucro antes do imposto** | **336 milhões (24%)** |
 | Imposto (25%) | 84 milhões |
-| **Lucro líquido** | **251 milhões** |
+| **Lucro líquido** | **252 milhões** |
 
 A família retira 40%. O resto vai para o *Fonds des Gendarmes*, a reserva de reposição de 'Mechs: um 'Mech médio perdido custa doze milhões, e a Divisão quer poder repor um por ano sem banco.
 

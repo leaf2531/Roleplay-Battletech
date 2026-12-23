@@ -409,6 +409,12 @@ Federated Industries, New Avalon · 2980 · 10×25 mm Davion · carregador de 12
 *Aparência:* pistola grande de aço, ferrolho com estrias diagonais e empunhadura de polímero xadrez. O sol Davion fica gravado no ferrolho.
 *Uso:* arma de porte de oficiais, sargentos e operadores de armas coletivas da AFFS.
 
+**PI-16 · Du Val DV-10 "Démonté"** [JOGADOR]
+Du Val's Division, Sirdar · 3020 · 10×25 mm Davion · carregador de 15 · 1,15 kg com os acessórios · 680 C-bills
+*Aparência:* ferrolho cinza e verde-oliva com um visor de números e uma barra laranja acesos no lado, compensador em bloco na boca, janela de mira reflex, lanterna sob o cano e duas luzes azuis no gatilho.
+*Uso:* a pistola de MechWarriors e pilotos das AFFS. Só dispara na mão de quem está registrado, mostra os tiros que restam e se usa bem com uma mão. O nome é o do cavaleiro que perdeu o cavalo.
+*Ficha completa:* `Armas/DV-10.md`.
+
 **PI-02 · Robinson Royal Armoury RA-16 "Marquis"**
 Robinson Royal Armoury, Robinson · 3016 · 9×22 mm Padrão · carregador de 8 · 0,7 kg · 220 C-bills
 *Aparência:* compacta e fina, aço polido e empunhadura de madrepérola ou de madeira nobre, conforme a encomenda.
@@ -857,7 +863,8 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Fuzileiro com Spike, dois por esquadrão | AR-23 e um AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
-| Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
+| Tripulações de blindados | SM-13 FI-M9 | PI-01 Warden |
+| MechWarriors e pilotos | SM-13 FI-M9, em duas partes na bolsa do assento | PI-16 DV-10 Démonté |
 | Atirador de precisão | RP-01 Longbow; na elite, RP-11 FC-14 Braconnier | PI-01 Warden; na elite, SM-13 FI-M9 |
 | Apoio do pelotão | MP-01 Hammerhand; MP-07 Stonewall, na defesa; AM-01 David | SM-13 FI-M9 |
 
@@ -1056,4 +1063,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 116 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 117 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

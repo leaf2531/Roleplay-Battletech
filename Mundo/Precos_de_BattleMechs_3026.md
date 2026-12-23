@@ -103,6 +103,8 @@ Os atuadores, por unidade:
 | Perna inferior | 80 × t | 240 × t |
 | Pé | 120 × t | 360 × t |
 
+O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18.
+
 O motor é a peça mais cara de quase todo chassi. O de um Centurion, sozinho, custa 1,33 milhão; o giroscópio, 1,2 milhão.
 
 ### 2.2 Equipamento padrão [CÂNONE quanto aos preços canônicos; RETCON quanto ao ×1,5]

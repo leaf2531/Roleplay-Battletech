@@ -2,7 +2,7 @@
 
 > Os fornecedores das seis empresas principais de defesa da Federação, os materiais do século XXXI e a regra da perda de fornecedor. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado a partir de outros; **[DEDUÇÃO]** consequência direta de dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado.
 >
-> Decisões do jogador de 22/12/2026. Empresas principais: `Base_Industrial_Federated_Suns.md`, `Royal_Ordnance.md`, `Royal_Dockyards.md`, `Royal_Aircraft_Works.md`, `Beaumont_Propulsion.md`, `Corbeau_Systems.md` e `Du_Vals_Division.md`.
+> Decisões do jogador de 22/12/2026. Empresas principais: `Base_Industrial_Federated_Suns.md`, `Royal_Ordnance.md`, `Royal_Dockyards.md`, `Royal_Aircraft_Works.md`, `Beaumont_Propulsion.md`, `Corbeau_Systems.md` e `Du_Vals_Division.md`. Quem extrai a matéria-prima, faz miômero e recicla: `Cadeia_de_Recursos_Federated_Suns.md`.
 
 ---
 
@@ -59,7 +59,8 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Dono:** capital aberto na New Avalon Stock & Commodities, com bancos de New Avalon como maiores acionistas.
 - **Faz:** aço laminado de blindagem, chapa de casco, titânio, ligas de tungstênio para penetradores de munição.
 - **Vende a:** Royal Ordnance (I), Bastide Armour, Mercier Forge & Foundry, Kallon Weapon Industries, Royal Dockyards (S), Du Val's Division (S).
-- **Ponto fraco:** um único complexo de altos-fornos e laminação, ao pé das minas.
+- **Compra de:** Strickland Iron & Coal, que é dona da mina ao lado; Sabanillas Mining Company; Tolliver Breakers.
+- **Ponto fraco:** um único complexo de altos-fornos e laminação, ao pé das minas da Strickland.
 
 ### 2.2 Hargrove Superalloys
 
@@ -92,6 +93,7 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Faz:** fibra de carbono, aramida, polietileno de ultra-alto peso molecular, vidro laminado balístico, resinas.
 - **Vende a:** Royal Aircraft Works (I), Cal-Boeing, Royal Ordnance, Royal Dockyards, Beaumont, Corbeau (S), Du Val's Division (I), Federated Industries, Lefèvre Ceramics; e a indústria civil, que é mais da metade das vendas.
 - **Ponto fraco:** os precursores petroquímicos vêm da Stanhope, de Hivrannee.
+- **Vende também** o poliacetileno das cinco fábricas de miômero (`Cadeia_de_Recursos_Federated_Suns.md`, seção 5).
 
 ### 2.6 Stanhope Fuels
 
@@ -99,6 +101,7 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Dono:** a família Stanhope.
 - **Faz:** combustível de turbina, aditivos de diesel, lubrificantes, fluidos hidráulicos, óleos sintéticos de turbina, precursores petroquímicos.
 - **Vende a:** Departamento do Intendente, direto, para os depósitos; Royal Aircraft Works (I, os óleos de turbina); Pelletier Polymers; Duquesne Tyre & Track; todas as outras (S).
+- **Compra de:** Crown Petroleum Corporation, a estatal, que tira o petróleo de Hivrannee e vende a preço fixo.
 - **Ponto fraco:** um único complexo de refino. O combustível comum tem outras fontes; os óleos sintéticos de turbina, não.
 
 ### 2.7 Jesup Powder Works
@@ -131,7 +134,7 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Dono:** a família Verrier, que recusou vender à Corbeau em 2996 e em 3020.
 - **Faz:** vidro óptico, lentes de germânio, janelas de safira, cristais de laser, lunetas civis.
 - **Vende a:** Corbeau Systems (C; 60% das vendas), Federated Industries (miras), Royal Dockyards (S, periscópios), Royal Aircraft Works (S), o mercado civil.
-- **Ponto fraco:** o germânio vem de fora do sistema.
+- **Ponto fraco:** o germânio vem de fora do sistema: a Desrochers Rare Earths minera em Talon e refina em Galax.
 
 ### 2.11 Hollis Precision
 
@@ -164,6 +167,27 @@ Números de 3025 [ESTIMATIVA]. "Peso" diz o quanto cada cliente depende do forne
 - **Faz:** fio e ímãs supercondutores de alta temperatura, criostatos.
 - **Vende a:** Beaumont Propulsion (C), A.H.W., New Avalon Fusion Products, Royal Aircraft Works (I), Corbeau Systems (I), Royal Dockyards (S).
 - **Ponto fraco:** uma única planta criogênica.
+
+### 2.15 De onde vem a matéria-prima [INVENÇÃO]
+
+As empresas da coluna da direita estão em `Cadeia_de_Recursos_Federated_Suns.md`.
+
+| Fornecedor | O que compra | De quem |
+|---|---|---|
+| Talon Metallurgical | Ferro, carvão, titânio, tungstênio, sucata | Strickland; Sabanillas; Tolliver |
+| Hargrove Superalloys | Níquel, cobalto | Sabanillas |
+| Lefèvre Ceramics | Alumina, carbeto de boro e de silício em pó | Lavigne |
+| Bastide Armour | Placas e telhas prontas | Talon Metallurgical; Lefèvre; Pelletier |
+| Pelletier Polymers | Precursores petroquímicos | Stanhope |
+| Stanhope Fuels | Petróleo e gás | Crown Petroleum |
+| Jesup Powder Works | Nitratos, ácido nítrico | Lavigne |
+| Achernar Defense Technologies | Cobre, processadores | Winterbourne; Garrow |
+| Garrow Microelectronics | Silício, gálio, gases puros | Capena Offworld; Desrochers; Lavigne |
+| Verrier Optics | Germânio, alumina para safira | Desrochers; Lavigne |
+| Hollis Precision | Aço de rolamento | Talon Metallurgical; Mercier |
+| Duquesne Tyre & Track | Borracha sintética, aço | Stanhope; Talon Metallurgical |
+| Mercier Forge & Foundry | Ferro, carvão, manganês, cromo, vanádio, sucata | Strickland; Sabanillas; Tolliver |
+| Aubert Superconductors | Terras raras, hélio | Desrochers; Pemberton |
 
 ---
 
@@ -208,6 +232,8 @@ Depois do estoque, a produção dos produtos afetados cai:
 - **Dois fornecedores perdidos** pelo mesmo cliente: os cortes se multiplicam. Um crítico e um importante: 0,4 × 0,75 = 0,3 da produção, um corte de 70%.
 - **Requisição em guerra:** o Intendente pode tomar até metade da produção de qualquer fornecedor para as AFFS e para as Royals. Os clientes civis e as privadas perdem o que foi tomado, com a regra do corte.
 - **Cadeia:** a perda de um fornecedor de fornecedor também conta. Sem a Stanhope, a Pelletier perde os precursores (I), e quem compra da Pelletier sente depois.
+
+- **Um mundo rico em minério perdido** não segue a tabela do corte, porque há outras minas: vale a regra de `Cadeia_de_Recursos_Federated_Suns.md`, seção 8 (−25% por 6 meses e material 20% mais caro) [JOGADOR].
 
 ### 3.5 Exemplos
 

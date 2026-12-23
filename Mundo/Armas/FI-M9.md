@@ -64,6 +64,10 @@ A Kathil Ordnance Works teve um ano de contrato e ainda não perdoou.
 
 ## 3. Como funciona
 
+![Funcionamento da FI-M9](imagens/FI-M9_funcionamento.png)
+
+*Os dois pinos de desmontagem ficam na frente do carregador e acima do punho; na prancha, uma das linhas para no seletor.*
+
 ### 3.1 O ciclo [JOGADOR quanto ao princípio; INVENÇÃO quanto aos detalhes]
 
 Não há pistão, gás nem ferrolho que gira. O ferrolho é um bloco pesado, encostado na câmara por uma mola. O disparo o empurra para trás; o peso dele segura a abertura pelo instante em que o projétil ainda está no cano. Ele joga fora o estojo, volta e apanha outro cartucho.

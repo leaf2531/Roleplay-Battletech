@@ -697,7 +697,7 @@ Zbrojovka Stewart, Stewart · 3016 · 7,62×51 mm Terrano · fita · até 3.000 
 **AC-01 · FI M-70 "Spike"**
 Federated Industries, New Avalon · 2970 · foguete de 66 mm, carga oca · descartável · 2,6 kg · 120 C-bills
 *Aparência:* tubo telescópico de fibra verde que se estica para disparar e é jogado fora em seguida.
-*Uso:* cada esquadrão da AFFS leva dois ou três. Fura blindados leves e veículos de transporte; contra um tanque médio, só de lado ou por trás.
+*Uso:* cada esquadrão da AFFS leva um; o pelotão guarda outros no veículo. Fura blindados leves e veículos de transporte; contra um tanque médio, só de lado ou por trás.
 
 **AC-09 · FI-M20 "Mattock"** [JOGADOR]
 Federated Industries, New Avalon · 3010 · foguetes de até 110 mm, carregados pela frente · reutilizável · 6,8 kg com a mira; 3,6 a 4,5 kg cada foguete · 3.700 C-bills a arma, 400 a 1.000 cada foguete
@@ -865,6 +865,8 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 
 ### 16.1 Forças Armadas da Federação dos Sóis (AFFS)
 
+O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Pelotões e doutrina em `Doutrina_da_AFFS.md` [JOGADOR].
+
 **Armas por função**
 | Função | Principal | Secundária |
 |---|---|---|
@@ -874,7 +876,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
 | Lança-foguetes do esquadrão | AC-09 FI-M20 Mattock, com dois foguetes | SM-13 FI-M9 |
-| Fuzileiro com Spike, dois por esquadrão | AR-23 e um AC-01 Spike | Faca |
+| Fuzileiro com Spike, um por esquadrão | AR-23 e um AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
 | Tripulações de blindados | SM-13 FI-M9 | PI-01 Warden |

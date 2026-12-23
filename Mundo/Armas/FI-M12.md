@@ -303,7 +303,7 @@ O recruta aprende o M12 nas quatro primeiras semanas da instrução básica. O e
 | Carregador | 12 |
 | Conjunto do soldado: fuzil, dois canos, 8 carregadores, 240 cartuchos comuns, alça e estojo | 680 |
 
-O Ranger custava 280. Equipar um regimento de 1.500 homens com o conjunto do soldado sai por pouco mais de um milhão de C-bills, menos da metade de um Churchill.
+O Ranger custava 280. Equipar 1.500 homens com o conjunto do soldado sai por pouco mais de um milhão de C-bills, menos da metade de um Churchill.
 
 **Quem pode comprar:** a venda é livre para as AFFS, as milícias e os mercenários registrados. No mercado negro, o fuzil vale de 850 a 1.700, e o cano curto é o que some primeiro.
 

@@ -79,6 +79,10 @@ O nome veio de um estadista da Terra antiga, que governou uma ilha cercada numa 
 
 ## 3. Arquitetura
 
+![Corte interno do Churchill CHL-1D](imagens/Churchill_CHL-1D_corte.png)
+
+*A prancha é ilustrativa em dois pontos: o carregador, que fica à esquerda da torre, não aparece; e são seis rodas de cada lado, não sete.*
+
 ### 3.1 Disposição [JOGADOR quanto ao motorista, ao paiol e às células; ESTIMATIVA quanto às medidas]
 
 | Seção | O que leva |
@@ -402,6 +406,10 @@ Sem energia, o atirador usa a luneta óptica paralela ao canhão, gira as manive
 
 ### 12.1 O canhão M-118A1 *Longarm* [JOGADOR quanto ao canhão, ao freio e à capa; INVENÇÃO quanto ao A1]
 
+![Canhão M-118A1 Longarm](imagens/Churchill_CHL-1D_canhao.png)
+
+*O freio de boca tem quatro aberturas de cada lado; a prancha mostra três.*
+
 É o canhão de tanque da Ashcombe Ordnance, de alma lisa, 115 mm e 55 calibres: 6,3 m de tubo. O tubo é forjado pela Mercier, em Kathil. A versão A1 foi feita para o Churchill.
 
 - **Freio de boca** de quatro aberturas. Desvia os gases para os lados e tira um terço do recuo. Por isso o berço e os freios são mais leves, e a arma pesa 11 t em vez de 12.
@@ -433,7 +441,7 @@ O paiol aceita também carga oca e explosivo programável (`../Armas_de_Veiculos
 
 ### 12.3 O carregador [JOGADOR]
 
-Cada disparo de 115 mm pesa uns 23 kg. O carregador abre a porta com o joelho, puxa, gira, empurra com o punho fechado e sai do caminho da culatra. Um bom carregador faz isso em seis segundos.
+Cada disparo de 115 mm pesa uns 23 kg e mede 95 cm [ESTIMATIVA; imagem]. O carregador abre a porta com o joelho, puxa, gira, empurra com o punho fechado e sai do caminho da culatra. Um bom carregador faz isso em seis segundos.
 
 **Regra** (seção 8.6 do mesmo documento): 1 disparo por turno e, descansado e ileso, 1 a mais a cada 3 turnos. Cansado, depois de 30 disparos sem pausa, ou ferido, 1 a cada 2 turnos.
 
@@ -517,7 +525,11 @@ São 4.200 horas de trabalho por tanque e 22 dias do primeiro corte à entrega. 
 
 ### 15.2 Um dia de rotina
 
+![Um Churchill acampado, com a tripulação](imagens/Churchill_CHL-1D_acampamento.png)
+
 Antes de rodar, a tripulação confere óleo, água, tensão das lagartas, pressão do paiol e curvatura do tubo: 30 minutos. A cada 3 horas de marcha, para 15 minutos e põe a mão nos cubos das rodas. O que estiver quente demais vai quebrar. À noite, limpa filtro e canhão antes de comer.
+
+Parada a coluna, um dos quatro fica de vigia na torre e outro no rádio. Os que sobram dormem ou jogam cartas [JOGADOR, na imagem].
 
 ### 15.3 Pôr em marcha
 

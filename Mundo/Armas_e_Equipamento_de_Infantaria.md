@@ -49,7 +49,7 @@ Cada Casa padronizou seus calibres há séculos. Isso cria um problema prático:
 
 | Calibre | Nome de serviço | Uso | Quem usa | Cartucho comum (C-bills) |
 |---|---|---|---|---|
-| 4,7×30 mm | "Davion PDW" | Arma de defesa pessoal | AFFS (tripulações, MechWarriors, pilotos) | 0,15 |
+| 4,7×30 mm | "Davion PDW" | Arma de defesa pessoal | AFFS (tripulações, MechWarriors, pilotos, forças especiais) | 0,15 |
 | 7,65×17 mm | "Bolso" | Pistola pequena | Civis, agentes, nobres | 0,08 |
 | 8×22 mm | "Kurita" | Pistola e submetralhadora | DCMS | 0,10 |
 | 9×22 mm | "Padrão" | Pistola e submetralhadora | LCAF, FWLM, mercenários, polícia, civis de todas as Casas | 0,08 |
@@ -334,15 +334,21 @@ Du Val's Division, Sirdar · 3014 · 7,62×51 mm Terrano · carregador de 20 · 
 
 Arma de calibre de pistola, automática e compacta. Serve a tripulações, MechWarriors, pilotos, polícia, guardas e agentes.
 
+**SM-13 · FI-M9** [JOGADOR]
+Federated Industries, New Avalon · 3015 nas forças especiais, 3020 no exército · 4,7×30 mm Davion PDW · carregador de 40 · 2,4 kg com os acessórios · 260 C-bills
+*Aparência:* irmã curta do FI-M12: corpo cinza-escuro, punho e carregador verde-oliva, ponto vermelho, punho vertical, abafador grosso na ponta e coronha de encolher com cinta.
+*Uso:* a submetralhadora de tripulações, pilotos, guardas e forças especiais das AFFS. Mede 47 cm encolhida e se desmonta em duas partes, para infiltração.
+*Ficha completa:* `Armas/FI-M9.md`.
+
 **SM-01 · FI M-33 "Squire"**
 Federated Industries, New Avalon · 2933 · 9×22 mm Padrão · carregador de 32 · 2,9 kg · 140 C-bills
 *Aparência:* corpo tubular de aço, coronha telescópica de arame e carregador vertical. Antiquada e confiável.
-*Uso:* tripulações de blindados, guardas de base e polícia militar da AFFS. A Federação adotou o 9 mm nas submetralhadoras para comprar munição em qualquer mercado.
+*Uso:* foi a arma de tripulações, guardas de base e polícia militar da AFFS até a FI-M9 (SM-13); em 3026, serve nas milícias e nas polícias [JOGADOR]. A Federação adotou o 9 mm nas submetralhadoras para comprar munição em qualquer mercado.
 
 **SM-02 · Kathil Ordnance Works KOW-PDW "Lancet"**
 Kathil Ordnance Works, Kathil · 3019 · 4,7×30 mm Davion PDW · carregador de 40, deitado sobre o corpo · 2,1 kg · 390 C-bills
 *Aparência:* caixa de polímero preto com formas arredondadas, do tamanho de uma pistola grande quando a coronha está recolhida. Cabe no compartimento de sobrevivência de um cockpit.
-*Uso:* arma de defesa pessoal de MechWarriors, pilotos aeroespaciais e tripulações de veículos da AFFS. O cartucho pequeno e rápido atravessa colete flak a curta distância.
+*Uso:* arma de defesa pessoal de MechWarriors, pilotos aeroespaciais e tripulações, adotada pela AFFS em 3019 e trocada pela FI-M9 (SM-13) a partir de 3020; em 3026, está nas milícias e nas polícias [JOGADOR]. O cartucho pequeno e rápido atravessa colete flak a curta distância.
 
 **SM-03 · Tharkad Waffenwerke MP-25 "Hornisse"**
 Tharkad Waffenwerke, Tharkad · 2925 · 9×22 mm Padrão · carregador de 30 · 2,7 kg · 210 C-bills
@@ -800,7 +806,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 | Antitanque | AR-23 e dois AC-01 Spike | Faca |
 | Atirador designado | FT-01 Federated Long Rifle ou FT-02 Paladin | PI-01 Warden |
 | Líder de esquadrão e oficiais | AR-23 com cano de 28 cm | PI-01 Warden |
-| Tripulações, MechWarriors e pilotos | SM-02 Lancet | PI-01 Warden |
+| Tripulações, MechWarriors e pilotos | SM-13 FI-M9 | PI-01 Warden |
 | Atirador de precisão | RP-01 Longbow | PI-01 Warden |
 | Apoio do pelotão | MP-01 Hammerhand; AM-01 David | — |
 
@@ -999,4 +1005,4 @@ Caixa de 1,2 kg e cerca de 3.400 kcal para um dia, com cardápio que muda de pro
 - Ano de introdução da munição Inferno.
 
 ### INVENÇÃO
-Todo o resto: calibres, tipos de munição, níveis de proteção, as 108 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.
+Todo o resto: calibres, tipos de munição, níveis de proteção, as 109 armas e peças de proteção com seus fabricantes (exceto a Federated Industries), anos, preços e aparências, os loadouts, as mochilas de sobrevivência e as rações.

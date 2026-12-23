@@ -549,7 +549,7 @@
 
 ---
 
-## 8. Veículos de comando (5)
+## 8. Veículos de comando (6)
 
 **QG-01 · Mobile HQ** [CÂNONE] · 25 t · rodas
 *Armas* [CÂNONE; fonte secundária]: laser médio.
@@ -580,6 +580,13 @@
 *Aparência:* casco grande com a águia dos Marik pintada no teto, para os pilotos amigos saberem o que não bombardear.
 *Função:* comando de regimento da FWLM.
 *Variantes:* **STG-1M-P**, versão de luxo para os comandantes provinciais, com sala de reuniões.
+
+**QG-06 · Mammoth MTH-1D** [JOGADOR] · posto de comando móvel superpesado · 400 t · rodas (8×8) · Royal Ordnance (ROF Kathil) · 3022 · 40.700.000 C-bills, já em valor de 3026
+*Motor e carga:* fusão de 400, com um motor elétrico em cada roda; 40 km/h em estrada, 25 no campo; flutua; leva 48 soldados e um blindado de até 100 t.
+*Armas:* dois anéis trocáveis no teto: canhão duplo de 30 mm, lançador Congreve ou lançador Hale.
+*Aparência:* casco de 25 × 10 m sobre oito pneus de 4 m, proa de vidro blindado atrás de grades grossas, varandas nos flancos, prato e mastros no teto, e uma rampa atrás por onde sai um blindado inteiro.
+*Função:* leva o comandante de um regimento ou de um exército para a linha de frente e mantém o comando sob a pior interferência. Raro, caro e o primeiro alvo dos 'Mechs inimigos; anda com guarda própria.
+*Ficha completa:* `Veiculos/Mammoth_MTH-1D.md`.
 
 ---
 ## 9. Caças atmosféricos (11)
@@ -875,7 +882,7 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Slim (TR-11), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Slim (TR-11), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01), Mammoth (QG-06); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07), Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05), Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

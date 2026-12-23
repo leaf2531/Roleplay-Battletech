@@ -170,6 +170,9 @@ Os drones só observam, ajustam o tiro e designam: a proibição do drone armado
 |---|---|---|---|---|---|
 | FS/MLQ-40 | **Battue** (batida, a caça em que os batedores fazem barulho para levantar a presa) | Interferidor de comunicações | O de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 10 | 1 t | 80.000 |
 | FS/MLQ-44 | **Huée** (o grito dos caçadores) | Interferidor de radar e guiagem | O da mesma seção | 1,5 t | 120.000 |
+| FS/MLQ-60 | **Hourvari** (o grito que chama de volta os cães que perderam o rastro) | Interferidor de alta potência, do Mammoth | Comunicações a 15 km e radar a 8, num arco de 120°; goniometria a 60 km (`../../../Veiculos/Mammoth_MTH-1D.md`, seção 8) | 5 t | 1.900.000 |
+| FS/MSC-90 | **Relais** (a matilha descansada que espera no caminho) | Comunicação sob interferência, do Mammoth: rádio com grito, laser, micro-ondas, fibra e o drone no cabo *Chouette F* | Seção 7 da mesma ficha | 4 t | 1.600.000 |
+| — | **Leurre R** e **Leurre M** | Reboque emissor remoto; Mammoth inflável, com calor e emissor | Seções 8.2 e 9.3 da mesma ficha | 0,6 t; 1 t | 90.000; 80.000 |
 | FS/MSQ-12 | **Pisteur** (rastreador) | Goniometria | A da mesma seção | 0,5 t | 50.000 |
 | — | **Leurre** (chamariz) | Iscas e emissores falsos | Os da mesma seção | 0,5 t o conjunto de 3 | 15.000 |
 | — | **Chouette** (coruja) | Drone leve de reconhecimento | O da seção 11 | 0 t | 15.000 |

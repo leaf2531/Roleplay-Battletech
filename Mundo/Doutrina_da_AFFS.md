@@ -70,6 +70,8 @@ Os inimigos principais da Federação conhecem a guerra eletrônica dela e trein
 | Noite, névoa ou tempestade | +1 |
 | O pelotão tático o observa há um dia ou mais | +1 |
 | Uma peça de sinais (SG) na ponta do ataque | +1 |
+| Quem tenta cegar tem um posto de comando superpesado (seção 8.7) | +2 |
+| O alvo tem um | −4, e "cego" vira "surdo de um lado" |
 
 Se falhar, o plano continua com fumaça, artilharia nos postos de comando já achados e velocidade. Como cada Casa se defende será definido na doutrina dela [a definir].
 
@@ -568,6 +570,23 @@ Em batalha terrestre, a ordem é: **Exército, aviação, Marinha e Marinha Espa
 - **No espaço e no mar aberto, inverte:** lá, o Exército é carga.
 - Discordância entre as forças sobe ao Alto Comando de Invasão.
 
+### 8.7 O posto de comando superpesado [JOGADOR, 23/12/2026; ESTIMATIVA quanto às regras]
+
+A doutrina manda cegar o inimigo. Contra quem interfere melhor, o risco é o contrário: o avanço continua inteiro e ninguém mais o dirige. Para isso existe um veículo de comando de 400 t, com reator de fusão, que leva o coronel ou o general para a linha de frente e fala por rádio de alta potência, laser, micro-ondas, fibra e drone preso por cabo. Ficha: `Veiculos/Mammoth_MTH-1D.md`.
+
+| | Posto de comando comum | Superpesado |
+|---|---|---|
+| **Muda de lugar** | A cada 12 horas; mudo enquanto anda | Comanda andando |
+| **Iniciativa em cena** | +1, até um batalhão | +2, até um regimento |
+| **Contra a interferência** | A rolagem da seção 1.3 | −4 para quem tenta cegá-lo |
+| **Semana de campanha** | — | +1 em cada setor do regimento, até três |
+| **Se for perdido** | −2 na iniciativa por 6 horas | −3 em todos os setores do regimento por 2 semanas; o dobro do tempo se o comandante morrer |
+
+- **São poucos.** O marechal do teatro distribui: um coronel consegue com 11 ou mais em 2D6, um general com 8 ou mais.
+- **Nunca vai sozinho.** Tem uma guarda própria, de elite, de uns 340 homens e 18 blindados, e o regimento em volta dela. Fica de 8 a 15 km da frente.
+- **É o primeiro alvo das operações do inimigo,** quase sempre com 'Mechs. A lança de prontidão do exército atende a guarda antes de qualquer outro pedido.
+- **Não substitui o fio, os mensageiros e os postos de reserva.** O regimento que se acostuma com ele e o perde fica pior que o que nunca o teve.
+
 ---
 
 ## 9. A campanha: o ideal e o que acontece
@@ -704,6 +723,7 @@ Uma batalha planetária costuma travar. As frentes param em rios, serras e cidad
 | **Depósito de combustível** | Dos dois | Sem investida e com metade dos blindados por 2 semanas |
 | **Entroncamento ou ponte grande** | Dos dois | −1, e nenhum reforço chega ao setor por 1 semana |
 | **Posto de comando de regimento** | Dos dois | −2 em todos os setores dele, por 1 semana |
+| **Posto de comando superpesado** (seção 8.7) | Dos dois | −3 em todos os setores dele, por 2 semanas |
 | **Aeródromo** | Dos dois | Uma ala a menos na conta do céu, por 2 semanas |
 | **Radar ou bateria antiaérea de longo alcance** | Dos dois | Perde os +2 do céu por 10 dias; abre a janela para a Line Ship |
 | **Usina de energia** | Do defensor | Radares, fábricas e bondes parados por 3 dias a 3 semanas |
@@ -882,6 +902,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Engenharia, ponte, recuperação** | A classe de peso do tanque mais pesado da unidade |
 | **Ambulância** | Mesma velocidade do blindado de infantaria |
 | **Posto de comando** | Monta e desmonta em 30 minutos |
+| **Posto de comando superpesado** | Comanda andando; pelo menos três caminhos de comunicação que o interferidor não corta; aguenta 3 turnos de uma lança de assalto |
 | **Helicóptero de ataque** | Seção de 4; atira sem aparecer |
 | **Helicóptero de transporte** | 12 lugares; 20 levam a aerotransportada em três viagens |
 | **Caça** | Ala de 20; opera de pista curta |

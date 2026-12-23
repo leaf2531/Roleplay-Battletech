@@ -629,7 +629,7 @@ Valores de referência: subornar um guarda custa de 50 a 500 £; um oficial de r
 
 ---
 
-## 9. Os 19 planetas: regime e leis-chave
+## 9. Os 20 planetas: regime e leis-chave
 
 | Planeta | Regime | IL | Governo [CÂNONE] | A lei que mais pesa para André | Gancho político |
 |---|---|---|---|---|---|
@@ -649,6 +649,7 @@ Valores de referência: subornar um guarda custa de 50 a 500 £; um oficial de r
 | Capella | 19, Cidadania condicionada | 3 | Duque de Capella | Exames de cidadania e Maskirovka | A memória do bombardeio e o ódio aos Davion |
 | Tikonov | 19, Cidadania condicionada, com um Diem | 4 | Duque e Diem | Cidadania e lei de fronteira | A Batalha de Tikonov em 3028 |
 | Terra | 16, Teocracia | 4 | ComStar | Heresia e acesso controlado | A doutrina de Tiepolo |
+| Charterhouse | 9, Oligarquia mercantil, por carta | 7 com dinheiro; 3 sem | Board of Signatories, doze companhias [JOGADOR; não é cânone] | Quebra de contrato: paga-se o dobro | A Interdição da Federação em 3029 (`Charterhouse.md`) |
 | Tortuga Prime | 21, Reino pirata | 1 | Dama Paula Trevaline | Castas, escravidão e duelo | O tributo de um quarto do saque |
 | Canopus IV | 10, Monarquia matriarcal | 6 | Magestrix e Conselho Carmesim | Patentes à venda; dívidas | A aliança com Andurien em setembro de 3030 |
 | Taurus | 4, Concordata cidadã | 8 | Protetor do Reino e a Carta | Serviço obrigatório | O ódio de sete séculos aos Davion |

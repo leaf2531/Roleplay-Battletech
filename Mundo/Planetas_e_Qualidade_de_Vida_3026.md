@@ -212,7 +212,7 @@ Cada ficha registra:
 
 ---
 
-## 11. Panorama dos 19 planetas
+## 11. Panorama dos 20 planetas
 
 | Planeta | Dono em 3026 | Função | Grau | IDE | Custo | Hab. | HPG | Seg. | Saúde | Docs |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -232,11 +232,12 @@ Cada ficha registra:
 | Capella | Confederação Capelana | IND·COM | B | 0,71 | ×1,00 | H1 (quente) | A | S2 | M4 | D5 |
 | Tikonov | Confederação Capelana | IND·FRO·CAP | B | 0,71 | ×1,00 | H1 (árido) | A | S3 | M4 | D4 |
 | Terra | ComStar | ESP | A | 0,88 | ×1,60 | H1 | A | S1 | M5 | D5 |
+| Charterhouse | Independente (as companhias da Carta) | COM·ENT·IND | A | 0,87 | ×1,70 | H1 | B | S1 | M5 | D1 |
 | Tortuga Prime | Domínios de Tortuga | PIR | E | 0,32 | ×0,60 | H1, água imprópria | Nenhum | S5 | M1 | D1 |
 | Canopus IV | Magistratura de Canopus | CAP | C | 0,71 | ×1,10 | ? | ? | S2 | M3 | D3 |
 | Taurus | Concordata Taurina | CAP | C | 0,72 | ×0,95 | ? | ? | S2 | M3 | D3 |
 
-\* Valor provisório, explicado na ficha. "?" indica dado canônico ainda não conferido.
+\* Valor provisório, explicado na ficha. "?" indica dado canônico ainda não conferido. Charterhouse é criação do roleplay e tem documento próprio: `Charterhouse.md`.
 
 ---
 

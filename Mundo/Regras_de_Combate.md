@@ -548,7 +548,7 @@ O cockpit de um BattleMech é feito para que o MechWarrior não precise sair del
 | Ração | 3 dias |
 | Assento com coletor de dejetos | 3 dias |
 | Ar filtrado, com a escotilha fechada | Enquanto houver reator |
-| Kit médico e bolsa de sobrevivência, com uma FI-M9 nas máquinas das AFFS | — |
+| Kit médico e bolsa de sobrevivência, com uma FI-M9 nas máquinas das AFFS; no corpo do piloto, a pistola DV-10 (`Armas/DV-10.md`) | — |
 
 - **Nas primeiras 24 horas,** nenhum efeito. No segundo dia, +1 em pilotagem e pontaria; no terceiro, +2. Seis horas de sono fora da máquina, em lugar seguro, zeram a conta.
 - **Quem sai em zona disputada** segue as regras de exposição da ficha do FC-14: colete de resfriamento é N0, e a descida pela escada leva 3 turnos.

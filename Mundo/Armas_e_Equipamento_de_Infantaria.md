@@ -865,14 +865,14 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 
 ### 16.1 Forças Armadas da Federação dos Sóis (AFFS)
 
-O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Pelotões e doutrina em `Doutrina_da_AFFS.md` [JOGADOR].
+O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Os esquadrões especializados, que se encaixam nos pelotões conforme a missão, estão em `Doutrina_da_AFFS.md`, seção 5 [JOGADOR].
 
 **Armas por função**
 | Função | Principal | Secundária |
 |---|---|---|
 | Fuzileiro | AR-23 FI-M12, com baioneta | Faca de combate |
 | Metralhadora leve do esquadrão | MP-06 KOW-76 Drumfire | PI-01 Warden |
-| Antiaérea da companhia, equipe de dois | AA-01 Whipcord, com três mísseis | SM-13 FI-M9 e AR-23 |
+| Antiaérea, esquadrão AD-I de seis em duas equipes | Dois AA-01 Whipcord, com quatro mísseis cada | SM-13 FI-M9 e AR-23 |
 | Homem da frente, em cidade e trincheira | ES-11 DV-12 Enfant Perdu | PI-01 Warden |
 | Granadeiro | AR-03 KOW-60 Sentinel | Faca |
 | Lança-foguetes do esquadrão | AC-09 FI-M20 Mattock, com dois foguetes | SM-13 FI-M9 |

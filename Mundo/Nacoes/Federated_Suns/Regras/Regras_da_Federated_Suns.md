@@ -79,6 +79,7 @@ Os números da família estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`; a
 |---|---|---|---|
 | De referência | M-230, 30 mm | Ashcombe Ordnance | Alimentação dupla: troca de munição sem perder turno |
 | Rotativo | M-30R, 30 mm | Ashcombe Ordnance | 1.200 tiros por minuto: rajada longa de 10 projéteis de 1; não faz tiro a tiro; 6,5 t, 45.000 (`../Veiculos/Montgomery_MTG-1D.md`, seção 6.2) |
+| Naval | M-30S, 30 mm | Ashcombe Ordnance | Titânio e cano de cerâmica, selado: 60 dias no mar sem abrir; atira logo depois de mergulhar; planando, +1. 2,6 t com a estação remota; 120.000 (`../Veiculos/Selkie_SLK-2D.md`, seção 6) |
 | Reparo duplo | M-30RT, dois M-30R | Ashcombe Ordnance | 20 projéteis de 1, em duas rolagens de 10, ou um alvo para cada cano; 11,5 t, 140.000 (`../Veiculos/Mammoth_MTH-1D.md`, seção 9.4) |
 
 ### 3.4 Lineguide Missile
@@ -96,6 +97,7 @@ Os números da família estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`; a
 |---|---|---|---|
 | De referência | M-155 L/52 | Ashcombe Ordnance | Carregador semiautomático (2.15) de série |
 | Pesada, rebocada | M-203, 203 mm | Ashcombe Ordnance | Só rebocada; calha automática; ×1,5 contra estruturas; ficha em `../Veiculos/M-203_Last_Argument.md` |
+| Field Mortar médio, em torreta | M-120T, 120 mm | Ashcombe Ordnance | Torreta remota e selada, carga automática de 12 tiros, 2 por turno; também atira direto, a 17 / 33 / 50 hex. 3,2 t; 210.000 (`../Veiculos/Selkie_SLK-2D.md`, seção 7) |
 
 ### 3.6 Flak Gun e Flak-Missile System
 
@@ -218,6 +220,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Courser_CRS-6D.md` | 4.3, mina; 5.3 a 5.6, modos, silêncio, um motor só e escape frio; 7, altura e três rodas; 8, pneus e direção; 9.3, paraquedas; 11, trilho e estação; 12.1, painel de pelotão; 13, kits; 14.3, batalhão montado; 18, números de jogo |
 | `../Veiculos/Scania_SCN-16D.md` | 5.2, descida; 6.2, pneus; 7, braço e caixas; 8.2, saída da cápsula; 9.2, mina; 9.3, anel; 10.2, Halter; 12, trator e carreta; 17, números de jogo |
 | `../Veiculos/Saker_SKR-1D.md` | 4.2, turbina; 5.2, nivelar; 6, lançamento; 7, Watchtower e Barbican; 8, radar e horizonte; 9, Falconer; 10, rede; 11, rajadas, tempos e guarda; 17, números de jogo; 19, o que muda nas regras gerais |
+| `../Veiculos/Selkie_SLK-2D.md` | 3.3, módulos; 4.1, motores; 5, planar, jatos, sonar, furo e chegada; 6, M-30S; 6.3, a falta de metralhadora; 7, M-120T; 8, névoa e Palisade; 9, tropa; 11, linha explosiva; 17, números de jogo |
 | `../Veiculos/Armiger_ARM-1D.md` | 3.3, paiol; 5.1, marcha de encosto; 7, braço; 8, tubo e espoleta; 9, kit do cliente, tempos de recarga e alarme; 11, o *Page;* 15, números de jogo |
 | `../Veiculos/Hellbringer_HBG-80.md` | 3, doutrina; 7, mobilidade; 8, armamento; 9, controle de tiro; 16, números de jogo |
 | `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |

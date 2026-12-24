@@ -367,16 +367,17 @@ Vence por 3 ou mais: **mar nosso.** Senão, **disputado.**
 
 ### 9.1 A infantaria naval [JOGADOR quanto ao tamanho; INVENÇÃO quanto ao nome]
 
-Os ***Sea Fusiliers*,** que o Exército chama de fuzileiros navais: 12 batalhões de 3.600 pessoas e 300 veículos anfíbios. Abrem a praia; o Exército entra atrás. Não são os Marines, que tomam naves no espaço.
+Os ***Sea Fusiliers*,** que o Exército chama de fuzileiros navais: 12 batalhões de 3.600 pessoas e 130 blindados anfíbios [JOGADOR, 24/12/2026]. Abrem a praia; o Exército entra atrás. Não são os Marines, que tomam naves no espaço.
 
 | Um batalhão | |
 |---|---|
 | Por helicóptero | Uma divisão aerotransportada, 500 |
-| Em 300 anfíbios | 3.000, dez por veículo |
+| Em 100 anfíbios de tropa | 3.000, um pelotão de 30 por veículo |
+| Em 30 anfíbios de apoio | Vinte de sapadores, para abrir as minas, e dez de comando |
 | Comando, sapadores e médicos | 100 |
-| Precisa de | 9 navios de desembarque: três NT-Ships médias |
+| Precisa de | 9 navios de desembarque: três NT-Ships médias. Os anfíbios caberiam em 6; os 27 helicópteros e as camas pedem os 9, e o convés que sobra leva a segunda leva |
 
-Os 5.400 anfíbios que sobram são dos planetas.
+As AFFS têm 2.000 anfíbios, com a reserva. Os planetas têm 5.400, do modelo antigo, de 12 lugares e 15 km/h.
 
 ### 9.2 As horas [JOGADOR quanto a vir por trás e pela frente; ESTIMATIVA quanto aos tempos]
 
@@ -385,7 +386,8 @@ Os 5.400 anfíbios que sobram são dos planetas.
 | **−20 h** | Dois caça-minas abrem um canal de 10 km | Campo médio: 20 horas de trabalho, sob cobertura |
 | **−2 h** | Foguetes e canhões batem nas baterias e nas estradas | De até 80 km, com observador já em terra |
 | **−1 h** | Os helicópteros pousam atrás da praia, no escuro | 27 aparelhos de 18 lugares, três por navio: 486 numa leva só |
-| **−40 min** | Os anfíbios saem dos navios, a 10 km | 15 km/h na água |
+| **−20 min** | Os anfíbios saem dos navios, a 10 km, e formam duas linhas | 8 minutos para sair todos |
+| **−12 min** | Planam juntos até a praia | 51 km/h na água [JOGADOR, 24/12/2026] |
 | **0** | Os anfíbios chegam. Quem está na praia já tem gente nas costas | |
 | **+2 h a +6 h** | Tanques e 'Mechs, de uma ilha ou baía a até 50 km | 20 tanques ou 4 'Mechs por navio |
 | **+48 h** | O contra-ataque | Vale a fase 3 da doutrina terrestre |
@@ -401,7 +403,7 @@ Os 5.400 anfíbios que sobram são dos planetas.
 | Foguetes e canhões navais com observador | +1 |
 | Bateria costeira viva a menos de 60 km | −2 |
 | Praia minada sem canal aberto | −2 |
-| Mar grosso | −1 |
+| Mar grosso | −1; com onda de mais de 2 m, os anfíbios não planam, e a travessia leva 43 minutos: −1 a mais |
 
 **Todos vão juntos.** Os 486 chegam no mesmo minuto ou não chegam. Se a zona de pouso estiver ocupada, os helicópteros descem na segunda, já escolhida, a pelo menos 5 km. Se ela também estiver, a praia muda, e os anfíbios não saem dos navios.
 
@@ -467,8 +469,8 @@ O que decidiu foi o que chegou primeiro e ninguém viu.
 | **Helicóptero caçador** | Dedicado [JOGADOR]: dois torpedos leves e boias, ou radar; troca de equipamento em 30 minutos; cabe no hangar da fragata. O projeto está [a definir] |
 | **Helicóptero de assalto** | 18 lugares, dobra em 4 minutos, flutua: a célula naval do transporte do Exército [JOGADOR] |
 | **Avião de alerta antecipado** | Radar de 200 km e 6 horas no ar, de porta-aviões ou de pista curta |
-| **Anfíbio** | 10 soldados e 15 km/h na água. O veículo da Federação está [a definir] |
-| **Navio de desembarque** | Três helicópteros no convés, 33 anfíbios ou 20 tanques |
+| **Anfíbio** | **Um pelotão inteiro;** 10 km de mar em 12 minutos; canhão que atira da água, artilharia própria para a primeira hora em terra, defesa contra avião; depois da praia, transporta a tropa. Versões de comando e de sapador |
+| **Navio de desembarque** | Três helicópteros no convés, 22 anfíbios ou 20 tanques |
 | **Todos** | Enlace que receba a imagem do radar aéreo com o próprio radar desligado |
 
 ---
@@ -484,7 +486,7 @@ O que decidiu foi o que chegou primeiro e ninguém viu.
 
 ### JOGADOR (23/12/2026)
 
-Marinha generalista; 700 navios das AFFS e 1.700 dos planetas; submarinos antes, frota depois; flotilha de 8, feita para uma NT-Ship média; grupo de batalha de 10 a 12; 16 NT-Ships, 4 grandes e 12 médias; dispersão quando se perde o céu; parar, revistar e tomar o mercante; 12 batalhões de infantaria naval; radar que voa; metade dos submarinos com a flotilha e metade solta; ataque que chega no mesmo minuto; comboio de 20 mercantes e 5 escoltas; desembarque por trás e pela frente; 24 postos submarinos; comando dividido entre as Marcas e New Avalon, como no espaço; navios planetários sob o almirante das AFFS; defesa em camadas; minas para defender e atacar; helicóptero como caçador de submarinos; navio que recua é alvo até se render; tomar o navio que parou e flutua; bombardeio só de alvo militar, com ordem especial perto de moradia.
+Marinha generalista; 700 navios das AFFS e 1.700 dos planetas; submarinos antes, frota depois; flotilha de 8, feita para uma NT-Ship média; grupo de batalha de 10 a 12; 16 NT-Ships, 4 grandes e 12 médias; dispersão quando se perde o céu; parar, revistar e tomar o mercante; 12 batalhões de infantaria naval, com 130 anfíbios cada um, de um pelotão por veículo; radar que voa; metade dos submarinos com a flotilha e metade solta; ataque que chega no mesmo minuto; comboio de 20 mercantes e 5 escoltas; desembarque por trás e pela frente; 24 postos submarinos; comando dividido entre as Marcas e New Avalon, como no espaço; navios planetários sob o almirante das AFFS; defesa em camadas; minas para defender e atacar; helicóptero como caçador de submarinos; navio que recua é alvo até se render; tomar o navio que parou e flutua; bombardeio só de alvo militar, com ordem especial perto de moradia.
 
 ### ESTIMATIVA E DEDUÇÃO
 
@@ -501,7 +503,6 @@ O nome e o ano do manual, o nome *Sea Fusiliers* e o comando de mar.
 ### [a definir]
 
 - O helicóptero caçador de submarinos e o avião de alerta antecipado.
-- O veículo anfíbio da infantaria naval.
 - As classes de navio que faltam para chegar aos números da seção 3.3: o catálogo tem só parte delas.
 - Quais são os 12 mundos-chave.
 - As doutrinas marítimas das outras Casas.

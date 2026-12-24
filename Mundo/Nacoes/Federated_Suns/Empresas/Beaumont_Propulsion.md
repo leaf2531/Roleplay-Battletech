@@ -168,7 +168,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 | Família | Designação atual | O que é | Potência | Massa | Preço em 3026 |
 |---|---|---|---|---|---|
 | **Mistral** | T9000-BP-900C | Turbina de eixo de helicóptero; a do Hunter e a do Percheron | 2.500 shp | 185 kg | 90.000 |
-| Mistral N | T9000-BP-900N | Versão naval, protegida contra a maresia, para o Sea Percheron e os outros helicópteros da Royal Dockyards | 2.500 shp | 195 kg | 105.000 |
+| Mistral N | T9000-BP-900N | Versão naval, protegida contra a maresia, para o Sea Percheron e os outros helicópteros da Royal Dockyards; também no Selkie, só para planar (`../Veiculos/Selkie_SLK-2D.md`) | 2.500 shp | 195 kg | 105.000 |
 | **Tramontane** | T6150-BP-610B | Turbina a gás de tanque, com a unidade auxiliar Bise integrada | 1.500 hp | 1,1 t com redutor | 140.000 |
 | **Bise** | G120-BP-12 | Unidade de energia auxiliar: uma turbina pequena que alimenta torre, sensores, rádio e suporte de vida com o motor principal desligado | 120 kW | 0,25 t | 18.000 |
 | **Autan** | F4100-BP-410 | Turbofan com pós-combustão para caças e aviões de ataque da Royal Aircraft Works | 8 t de empuxo | 1,6 t | 160.000 |
@@ -178,7 +178,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 
 | Família | Designação atual | O que é | Potência | Preço em 3026 |
 |---|---|---|---|---|
-| **Severn** | D1500-BP-150B | V12 para tanques pesados e veículos de engenharia | 1.200 a 1.500 cv | 80.000 |
+| **Severn** | D1500-BP-150B | V12 para tanques pesados, veículos de engenharia e o Selkie | 1.200 a 1.500 cv | 80.000 |
 | **Medway** | D1200-BP-120C | V12 em bloco único com a transmissão CD-1500, feito para o Churchill (`../Veiculos/Churchill_CHL-1D.md`, seção 6); também no Armiger (`../Veiculos/Armiger_ARM-1D.md`) | 1.200 cv | 90.000 |
 | **Loire** | D800-BP-80C | V8 para tanques médios, veículos de combate de infantaria e obuses sobre rodas; a 900 cv no Bradley Mk II (`../Veiculos/Bradley_BRD-2D.md`, seção 6), no Montgomery e no Saker; a 600, com folga, no Slim (`../Veiculos/Slim_SLM-36D.md`, seção 6) e no Scania (`../Veiculos/Scania_SCN-16D.md`, seção 4) | 600 a 900 cv | 40.000 |
 | **Trent** | D400-BP-40B | Seis em linha para caminhões, carros blindados e veículos leves | 300 a 500 cv | 14.000 |

@@ -152,6 +152,12 @@ Peso, calor, alcance mínimo, preço da arma e preço da tonelada de munição s
 
 **Alcance da regra.** Vale só para os autocanhões padrão; lasers, PPC, mísseis, metralhadoras e lançadores de foguetes não mudam. Vale para 'Mechs, veículos e aeronaves, daqui para a frente: as fichas antigas recebem calibre e perfil quando entrarem em cena. Exemplo: o canhão de 30 mm do Aegis AEG-3M é um AC/2 de perfil padrão.
 
+**Contra alvos em voo** [ESTIMATIVA, 24/12/2026], quando quem atira é um 'Mech:
+- **A altitude entra na distância:** 1 hexágono a mais a cada 100 m. Um AC/2 padrão sobe até 2.400 m; um AC/5, até 1.800.
+- **O dano é o cheio,** inclusive contra caças aeroespaciais e naves: são armas de grau de 'Mech.
+- **Munição flak de autocanhão:** −1 para acertar alvo em voo; metade do dano em alvo no solo; o dobro do preço.
+- **Mira antiaérea,** a do JagerMech, do Rifleman e de poucos outros: −2 para acertar alvo em voo [CÂNONE]. Ligada, conta como radar para o míssil antirradiação.
+
 ### 2.6 Calibres da artilharia de tubo [RETCON]
 
 Decisão do jogador, 18/12/2026.

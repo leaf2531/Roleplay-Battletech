@@ -24,7 +24,7 @@
 
 | Item | Situação |
 |---|---|
-| Fichas aprofundadas: 15 modelos da Federação (`../../../Lista_de_BattleMechs_3026.md`, seção 5) | **Feito:** Stinger (`../BattleMechs/Stinger_STG-3D.md`) e Enforcer (`../BattleMechs/Enforcer_ENF-4D.md`). Faltam 13 |
+| Fichas aprofundadas: 15 modelos da Federação (`../../../Lista_de_BattleMechs_3026.md`, seção 5) | **Feito:** Stinger (`../BattleMechs/Stinger_STG-3D.md`), Enforcer (`../BattleMechs/Enforcer_ENF-4D.md`) e JagerMech (`../BattleMechs/JagerMech_JM6-S.md`). Faltam 12 |
 | MechWarriors: níveis, academias, formação, patentes e posse do 'Mech | Falta |
 | Total de 'Mechs da Federação | **Definido:** cerca de 9.000 |
 | 30 'Mechs por ano da General Motors e 27 da Robinson Standard | Sem modelo |

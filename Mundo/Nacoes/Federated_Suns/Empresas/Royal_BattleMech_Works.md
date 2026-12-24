@@ -134,7 +134,7 @@ Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e t
 | **Achernar BattleMechs** | Ith, New Avalon | 72 Enforcers (`../BattleMechs/Enforcer_ENF-4D.md`); 36 Dervishes [CÂNONE quanto aos dois modelos; NÃO VERIFICADO quanto ao Dervish em 3026] | 30% | 108 | 1.542 | 12.500 |
 | **Corean Enterprises** | New Avalon | 32 Centurions [CÂNONE quanto ao modelo]; 22 Valkyries [NÃO VERIFICADO] | 15% | 54 | 513 | 6.500 |
 | **General Motors** | Kathil | 24 Stingers [JOGADOR, 24/12/2026; `../BattleMechs/Stinger_STG-3D.md`]; 30 [a definir] | 15% | 54 | 891, provisório até definir os 30 | 6.500 |
-| **Kallon Weapon Industries** | Talon | 22 Riflemen; 23 JagerMechs [NÃO VERIFICADO: fonte de fãs] | 12,5% | 45 | 950 | 6.500 |
+| **Kallon Weapon Industries** | Talon | 22 Riflemen; 23 JagerMechs (`../BattleMechs/JagerMech_JM6-S.md`) [CÂNONE quanto aos dois modelos em Talon; ESTIMATIVA quanto aos números] | 12,5% | 45 | 950 | 6.500 |
 | **Norse BattleMech Works** | New Pontiac, Marduk | 18 Griffins; 18 Wolverines [CÂNONE quanto à empresa, à cidade e aos dois modelos; NÃO VERIFICADO quanto ao ano] | 10% | 36 | 655 | 5.000 |
 | **Royal BattleMech Works** | Delavan e Quentin | 30 Victors; 6 Atlas | 10% | 36 | 1.454 | — |
 | **Robinson Standard BattleWorks** | Robinson | [a definir] | 7,5% | 27 | 378 | 4.500 |

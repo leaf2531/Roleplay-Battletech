@@ -19,7 +19,7 @@
 | TL-05 | Striker | Tanque leve | Principal | — |
 | TL-06 | Fusilier FSL-1D | Tanque leve | Segunda linha | — |
 | BV-02 | Bastion BST-4D | Veículo de combate de infantaria | Segunda linha | — |
-| BV-07 | Outrider OTR-1D | Carro de reconhecimento | Segunda linha | — |
+| BV-07 | Outrider OTR-1D | Carro de reconhecimento | Milícias e polícia militar | — |
 | BV-10 | Skyguard SKG-3D | Antiaéreo | Segunda linha | — |
 | BV-15 | Sapper SAP-1D | Engenharia de combate | Segunda linha | — |
 | BV-23 | Bradley Mk II BRD-2D | Veículo de combate de infantaria | Principal | `Bradley_BRD-2D.md` |
@@ -30,6 +30,7 @@
 | TR-04 | Drover DRV-8D | Transporte | Principal | — |
 | TR-05 | Hauler HLR-10D | Transporte | Segunda linha | — |
 | TR-11 | Slim SLM-36D | Transporte | Principal | `Slim_SLM-36D.md` |
+| TR-12 | Courser CRS-6D | Veículo tático leve | Principal | `Courser_CRS-6D.md` |
 | QG-06 | Mammoth MTH-1D | Comando | Principal | `Mammoth_MTH-1D.md` |
 | CA-01 | Meteor (Heavy Strike Fighter) | Caça atmosférico | Principal | — |
 | CA-07 | Tempest TMP-4D | Caça atmosférico | Principal | — |
@@ -109,8 +110,9 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 **BV-07 · Outrider OTR-1D** [INVENÇÃO] · carro de reconhecimento · 10 t · rodas · Royal Ordnance (ROF Ith) · 2970 · 190.000 C-bills
 *Armas:* metralhadora; tripulação de 3.
 *Aparência:* carro blindado leve de quatro rodas, com um mastro de antena dobrável.
-*Função:* reconhecimento, ligação e escolta de oficiais na AFFS. É o veículo militar mais comum nas estradas de Schedar.
+*Função:* reconhecimento, ligação e escolta de oficiais nas milícias, e patrulha na polícia militar. É o veículo militar mais comum nas estradas de Schedar.
 *Variantes:* **OTR-1D-C**, com rádio de longo alcance; **OTR-1D-AT**, com um lançador de mísseis Spike de quatro tubos.
+*Situação em 3026:* fora de produção desde 3011; nas unidades de linha das AFFS, deu lugar ao Courser (TR-12) [JOGADOR quanto ao destino, 23/12/2026; INVENÇÃO quanto ao ano].
 
 **BV-10 · Skyguard SKG-3D** [INVENÇÃO] · antiaéreo · 40 t · lagartas · Royal Ordnance (ROF Kathil) · 2990 · 980.000 C-bills
 *Armas:* dois AC/2 numa torre de giro rápido e radar de busca.
@@ -181,6 +183,14 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função:* transporte das divisões de linha das AFFS. Três levam um pelotão inteiro. 97 km/h, 64 pontos de blindagem, vau de 1,5 m; sem fundo contra minas.
 *Variantes:* **SLM-36D-A**, ambulância; **SLM-36D-R**, reconhecimento, com mastro de sensores e 600 km de autonomia.
 *Ficha completa:* `Slim_SLM-36D.md`.
+
+**TR-12 · Courser CRS-6D** [JOGADOR] · veículo tático leve · 3 t, ou 5 t a blindada · rodas (4×4) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 3009 · 60.000 C-bills; a blindada, 130.000; já em valor de 3026
+*Motor e carga:* diesel Garonne de 190 cv na frente e dois motores elétricos nas rodas de trás; 130 km/h em estrada e 80 no campo; 20 km em silêncio; 690 km de autonomia; vau de 1,5 m; seis lugares, um esquadrão, e 300 kg.
+*Armas:* a KOW-76 do esquadrão num trilho; na blindada, M-102 de 12,7 mm em estação remota, trocável.
+*Aparência:* largo, baixo e facetado, com o para-brisa muito inclinado, uma barra de luz estreita na frente, rodas grandes quase nos cantos e uma caçamba curta; a blindada é mais alta, de vidros pequenos, com a estação no teto.
+*Função:* leva a infantaria 500 km numa noite e a deixa a 2 km do inimigo. Entra no Percheron e cai de paraquedas. A leve não tem proteção nenhuma; a blindada tem 20 pontos e fundo em V contra minas.
+*Variantes:* **CRS-6D-B** *Barded*, a blindada; kits **-R**, reconhecimento; **-C**, comando; **-M**, rebocador de morteiro; **-E**, sinais; e **-L**, dos Rangers, com 1.200 km.
+*Ficha completa:* `Courser_CRS-6D.md`.
 
 ---
 

@@ -103,6 +103,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 2992 | **Percheron PRC-18D**, o helicóptero de transporte das AFFS | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
 | 2996 | Rochambeau RCB-2D, o tanque médio padrão das AFFS | [INVENÇÃO, já no catálogo] |
 | 3008 | **Churchill CHL-1D**, o tanque de batalha principal das AFFS | [JOGADOR] |
+| 3009 | **Courser CRS-6D**, veículo tático leve; a blindada, em 3011, quando sai o último Outrider | [JOGADOR quanto ao modelo e ao ano; INVENÇÃO quanto à blindada] |
 | 3012 | **Bradley Mk II BRD-2D**, o veículo de combate de infantaria das AFFS; sai o último Bastion | [JOGADOR] |
 | 3013 | Musketeer MSK-1D, aerodeslizador | [INVENÇÃO, já no catálogo] |
 | 3014 | Heron HRN-2D, rotor inclinável | [INVENÇÃO, já no catálogo] |
@@ -169,7 +170,7 @@ A sede em Robinson dá aos Sandoval uma alavanca contra New Avalon. Eles usam a 
 | **Linha de munição de Robinson** | Robinson | Granadas de artilharia e foguetes | 6.500 |
 | Oficina de revisão de Robinson | Depósito regional do Intendente, Robinson | Revisão geral e reconstrução para a Marca Draconis | 17.000 |
 | **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Montgomery, Mammoth, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção e de mina | 13.500 |
-| **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, reconhecimento, engenharia e transporte (Churchill, Fusilier, Outrider, Sapper, Slim, Drover, Hauler); caminhões e tratores civis | 15.800 |
+| **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, veículo tático, engenharia e transporte (Churchill, Fusilier, Courser, Sapper, Slim, Drover, Hauler); caminhões e tratores civis | 15.800 |
 | **ROF New Syrtis** e oficina de revisão de New Syrtis | New Syrtis, capital da Marca Capelana | Munição de canhão e de artilharia; revisão geral para a Marca Capelana | 26.100 |
 | Oficina de revisão de New Avalon | Depósito regional do Intendente, New Avalon | Revisão geral para a Marca Crucis | 15.100 |
 | **Ordnance Field Detachments**, as equipes de reparo de campanha | Baseadas nas três oficinas; acompanham as forças em guerra | Reparo pesado a poucos quilômetros da frente, com oficinas sobre rodas e guindastes | 12.000 |
@@ -198,7 +199,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Aerodeslizador médio | Musketeer MSK-1D | — | Kathil | [INVENÇÃO] |
 | Tanque leve | Fusilier FSL-1D | — | Ith | [INVENÇÃO] |
 | Veículo de combate de infantaria | **Bradley Mk II BRD-2D**, um só para massa e elite; substituiu o Bastion, fora de produção | — | Kathil; GM sob licença | [JOGADOR] |
-| Reconhecimento | Outrider OTR-1D | — | Ith | [INVENÇÃO] |
+| Reconhecimento | Courser e Slim, com os kits próprios; o Outrider OTR-1D saiu de produção e serve às milícias e à polícia militar | — | Ith | [JOGADOR] |
 | Antiaéreo móvel | Skyguard SKG-3D | — | Kathil | [INVENÇÃO] |
 | Artilharia | Hellbringer HBG-80 (rodas) | Thunderclap TCL-155D (lagartas) | Kathil | [INVENÇÃO] |
 | Lançador de foguetes e mísseis | — | **Montgomery MTG-1D** (`../Veiculos/Montgomery_MTG-1D.md`) | Kathil | [JOGADOR] |
@@ -206,7 +207,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Engenharia de combate | Sapper SAP-1D | — | Ith | [INVENÇÃO] |
 | Transporte blindado de tropas | **Slim SLM-36D** (`../Veiculos/Slim_SLM-36D.md`) | — | Ith; GM sob licença | [JOGADOR] |
 | Transporte e logística | Drover DRV-8D; Hauler HLR-10D | — | Ith | [INVENÇÃO] |
-| Veículo tático | A projetar | — | — | [JOGADOR] |
+| Veículo tático leve | **Courser CRS-6D** (`../Veiculos/Courser_CRS-6D.md`), aberto ou blindado sobre o mesmo chassi | — | Ith; GM sob licença | [JOGADOR] |
 | Helicóptero de ataque | A projetar (o Hotspur saiu do catálogo) | **Hunter HNT-1D** | Robinson | [JOGADOR] |
 | Helicóptero de transporte | Pelican PLC-6D, para as milícias | **Percheron PRC-18D** (`../Veiculos/Percheron_PRC-18D.md`) | Robinson | [JOGADOR] |
 | Rotor inclinável | — | Heron HRN-2D | Robinson | [INVENÇÃO] |
@@ -238,6 +239,13 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 - **Designação:** Slim SLM-36D; transporte de 24 t para 12 soldados; em serviço desde 3016; 850.000 C-bills em 3026.
 - **Produção:** cerca de 1.500 por ano: 300 em Ith e 1.200 na General Motors [ESTIMATIVA]. Conta entre os veículos de apoio da seção 7.4.
 - **Ficha própria:** `../Veiculos/Slim_SLM-36D.md`.
+
+### 5.3.4 O Courser [JOGADOR]
+
+- **Designação:** Courser CRS-6D; veículo tático leve de 3 t, ou de 5 t na versão blindada; seis lugares; em serviço desde 3009; 60.000 e 130.000 C-bills em 3026.
+- **Produção:** 6.500 por ano: 1.000 em Ith e 5.500 na General Motors [JOGADOR quanto ao total; ESTIMATIVA quanto à divisão]. Conta entre os veículos de apoio da seção 7.4.
+- **A civil,** *Courser Estate*, só a diesel, sai por 38.000 C-bills.
+- **Ficha própria:** `../Veiculos/Courser_CRS-6D.md`.
 
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 

@@ -467,6 +467,7 @@ As duas têm os mesmos limites:
 - Suporte, engenharia e médico são o estoque de peças da divisão (seção 5.7). As antiaéreas blindadas vêm do batalhão; na blindada e na mecanizada, que já estão em 30, cada AD-V entra no lugar de uma dupla.
 - A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo. Cabe nela uma bateria de barragem, que leva a conta a 28.
 - **De linha motorizada:** a de linha com 24 transportes do batalhão, três por pelotão de assalto, e os 72 tripulantes: 572 pessoas. Anda 400 km por dia em coluna, contra 25 a pé; muda de setor em horas; gasta 7 t de combustível a mais por dia de combate.
+- **De linha montada** (*Mounted*) [JOGADOR quanto a existir, 23/12/2026; ESTIMATIVA quanto aos números]: a de linha sem os oito tanques, inteira em veículos táticos leves, um por esquadrão. São 80 carros, cinco por pelotão, e 10 caminhões. No lugar dos 32 tanquistas vão 32 pessoas: dois guardas de carros por pelotão (*horse holders*) e dois a mais nos serviços. Continua com 500. Fica no batalhão montado (seção 8.1).
 - A aerotransportada leva 360 homens por viagem, com os 20 helicópteros de 18 lugares do regimento: chega em duas levas, com o material leve.
 
 ### 7.5 Uma companhia típica [INVENÇÃO; ESTIMATIVA]
@@ -501,6 +502,13 @@ Com doze 'Mechs, a companhia costuma passar de 700 pessoas.
 **Um batalhão comum, 3.600:** quatro divisões de linha, uma blindada, uma mecanizada, uma de artilharia e 150 no comando e nos serviços. Em um a cada dois, uma dessas é uma companhia.
 
 **Um regimento comum, 12.000:** três batalhões e 1.200 de comando, artilharia, aviação, hospital e depósito.
+
+**O batalhão montado** (*Mounted Battalion*) [JOGADOR, 23/12/2026; ESTIMATIVA quanto às regras]. Num regimento de infantaria, um dos três batalhões tem as quatro divisões de linha montadas. A blindada, a mecanizada e a de artilharia dele seguem pela estrada, meio dia atrás.
+
+- **Anda 500 km numa noite,** sem faróis, deixa os carros a 2 km e luta a pé.
+- **Chegar primeiro.** Muda de setor numa noite e luta na mesma semana. Se ocupa uma ponte, um passo ou uma cidade a que o inimigo ainda não chegou, conta como defesa preparada de nível 1 (seção 10.4) desde o primeiro dia.
+- **Dois dias** com o que leva. No terceiro sem comboio, suprimento pela metade.
+- **Contra blindados em campo aberto,** −2 na semana de campanha.
 
 ### 8.2 E a Equipe de Combate Regimental?
 
@@ -896,6 +904,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Blindado de infantaria** | **6 lugares, exatos;** velocidade dos tanques; arma que suprima; desembarque por trás em 1 turno |
 | **Transporte de tropa** | **12 lugares,** ou múltiplo de 6; barato; três levam um pelotão de 28 com sobra para carga |
 | **Reconhecimento** | 6 lugares ou menos; silencioso; rádio de longo alcance; 600 km de autonomia |
+| **Veículo tático leve** | **6 lugares, exatos,** com o motorista. Dois tamanhos sobre o mesmo chassi: um sem blindagem, que entra no helicóptero de transporte; outro que segura fuzil e mina. 500 km numa noite, os últimos em silêncio; puxa um morteiro; leva o interferidor da peça SG |
 | **Artilharia autopropulsada** | Bateria de 6; atira e sai |
 | **Lançador de foguetes e mísseis** | Sai de posição em 2 turnos; recarrega em 10 minutos com carro próprio; aguenta estilhaço |
 | **Antiaéreo** | Trabalha em dupla, com 3 tripulantes por máquina; acompanha os tanques; radar que avise a infantaria |
@@ -935,7 +944,7 @@ Esta organização é da AFFS. As outras Casas ficam com os números de `../../.
 - Oficial de ligação junto a unidades mercenárias: https://www.sarna.net/wiki/Liaison_officer
 
 ### JOGADOR (22 e 23/12/2026)
-Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo.
+Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo; um batalhão montado por regimento de infantaria.
 
 ### RETCON
 Companhia, divisão, batalhão e regimento com tamanhos próprios; esquadrão de 6 na AFFS.

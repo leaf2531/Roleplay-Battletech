@@ -25,6 +25,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [Catálogo de veículos da Federação dos Sóis](Veiculos/Catalogo_de_Veiculos_Federated_Suns.md) | Todas as fichas curtas, com o índice por código |
 | [Bradley Mk II (BRD-2D)](Veiculos/Bradley_BRD-2D.md) | Veículo de combate de infantaria |
 | [Churchill CHL-1D](Veiculos/Churchill_CHL-1D.md) | Tanque de batalha principal |
+| [Courser CRS-6D](Veiculos/Courser_CRS-6D.md) | Veículo tático leve |
 | [Hellbringer HBG-80](Veiculos/Hellbringer_HBG-80.md) | Obuseiro autopropulsado sobre rodas |
 | [Hunter HNT-1D](Veiculos/Hunter_HNT-1D.md) | Helicóptero de ataque |
 | [M-203 "Last Argument"](Veiculos/M-203_Last_Argument.md) | Obus rebocado de 203 mm |

@@ -202,6 +202,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Churchill_CHL-1D.md` | 5.1, paiol úmido; 5.2, fogo, gás e estilhaço; 6.3, ar e poeira; 11.2, computador de tiro; 17.2, manobras; 17.3, avanço cego; 18.2, variante antiaérea com o Falconer; 19, kits de campo; 23, números de jogo |
 | `../Veiculos/Bradley_BRD-2D.md` | 3.2, motor como escudo; 5.1, combustível no piso; 7.2, vigia silenciosa; 10.3, compartimento da tropa; 12.2, a falta de metralhadora; 13.2 e 13.3, guerra eletrônica; 17.2, manobras; 17.3, cortina eletrônica; 19, kits de campo; 23, números de jogo |
 | `../Veiculos/Slim_SLM-36D.md` | 3.2, compartimento da tropa; 3.3, grades do teto; 5.3, mina; 7.2, pneus; 15, números de jogo |
+| `../Veiculos/Courser_CRS-6D.md` | 4.3, mina; 5.3 a 5.6, modos, silêncio, um motor só e escape frio; 7, altura e três rodas; 8, pneus e direção; 9.3, paraquedas; 11, trilho e estação; 12.1, painel de pelotão; 13, kits; 14.3, batalhão montado; 18, números de jogo |
 | `../Veiculos/Hellbringer_HBG-80.md` | 3, doutrina; 7, mobilidade; 8, armamento; 9, controle de tiro; 16, números de jogo |
 | `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |
 | `../Veiculos/Montgomery_MTG-1D.md` | 3.3, lâmina; 6.2, M-30R; 6.3, Hedgehog; 7, atirar e sair; 12, números de jogo |

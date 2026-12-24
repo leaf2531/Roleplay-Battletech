@@ -184,6 +184,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 | **Trent** | D400-BP-40B | Seis em linha para caminhões, carros blindados e veículos leves | 300 a 500 cv | 14.000 |
 | **Shannon** | — (civil e naval) | Diesels marítimos para lanchas, patrulheiros e mercantes | 2.000 a 12.000 cv | 200.000 a 1.200.000 |
 | **Garonne** | — (civil) | Motores de carro, caminhão leve e trator, a gasolina, diesel ou híbridos | 80 a 250 cv | 1.500 a 6.000 |
+| **Garonne militar** | D200-BP-20B | Quatro em linha a diesel, 2,9 L, quarta geração; move o eixo da frente do Courser (`../Veiculos/Courser_CRS-6D.md`, seção 5.1) | 190 cv | 4.200 |
 
 ### 5.4 Fusão (estrelas)
 
@@ -209,6 +210,7 @@ Galahad entrega, num ano comum, um núcleo de cruzador e dois ou três de destr�
 |---|---|---|---|
 | **CD-1500** | Transmissão de lagartas com direção diferencial até 1.500 cv | **Giro no próprio eixo:** a primeira mudança de face do turno não gasta ponto de movimento | 60.000 |
 | **CD-800** | A mesma, até 900 cv | Igual | 35.000 |
+| **AT-250** | Automática de rodas, 4×4, seis marchas e reduzida, até 250 cv; a do Courser | Bloqueio do diferencial: um hexágono de lama ou de valas por turno sem PM a mais, a até 4 PM | 4.000, com os cubos |
 | **AT-600** | Automática de rodas, 6×6 e 8×8, até 600 cv; a do Slim | Entra no conjunto motor-transmissão (6.1) | 18.000 |
 
 ### 5.7 Elétrico, células de combustível e geradores (Cartago Electric)
@@ -217,7 +219,7 @@ Galahad entrega, num ano comum, um núcleo de cruzador e dois ou três de destr�
 |---|---|---|---|---|
 | **Célula de combustível FC-5** | Energia silenciosa de 5 kW para veículos | **Vigia silenciosa:** parado e com o motor desligado, o veículo mantém rádio, sensores, mira e suporte de vida por 12 horas, sem gastar combustível do tanque principal. Contra sensores térmicos, goniometria e drones, conta como alvo não localizado (+2) para quem ainda não o viu; a 3 hexágonos ou menos, é visto normalmente | 0,25 t | 25.000 |
 | **Gerador G-60** | Gerador diesel rebocável de 60 kW | Alimenta um posto de comando, um hospital de campanha ou uma oficina; gasta cerca de 3.000 C-bills por dia de diesel, a conta que o reator de fusão poupa (`../../../Regras_de_Combate.md`, seção 2.15) | 0,6 t | 9.000 |
-| **Motor de cubo de roda E-90** | Motor elétrico de 90 kW com ímã supercondutor, para veículos híbridos | Ainda sem veículo militar em série; usado em ônibus, caminhões de mina e no protótipo de veículo tático da Royal Ordnance | 0,15 t | 7.000 |
+| **Motor de cubo de roda E-90** | Motor elétrico de 90 kW com ímã supercondutor, para veículos híbridos | Dois em cada Courser, nas rodas de trás: 20 km em silêncio (`../Veiculos/Courser_CRS-6D.md`, seções 5.2 a 5.5). Também em ônibus e caminhões de mina. Queimado, gira livre | 0,15 t | 7.000 |
 | **Motor de cubo de roda E-300** | O E-90 crescido, de 300 kW, com redutor; oito no Mammoth (`../Veiculos/Mammoth_MTH-1D.md`, seção 5.3) | Um motor queimado gira livre; o veículo só perde velocidade a partir do terceiro | 1,2 t | 30.000 |
 | **Baterias** | De drones, rádios e lanternas, para o mercado militar e civil | As baterias de reserva dos drones (500 C-bills) da regra | — | — |
 
@@ -255,7 +257,7 @@ O consumo 4% menor que o da 900A rende uns 4% a mais de tempo de voo com o mesmo
 ### 6.3 Garantia, peças e disponibilidade
 
 - **Garantia militar:** a Beaumont repõe sem custo o motor que falhar antes da primeira revisão geral, salvo dano de combate.
-- **Peças:** os motores da lista de peças comuns (Mistral, Tramontane, Severn, Medway, Loire, Trent e as transmissões CD e AT) estão em qualquer depósito do Intendente: disponibilidade comum (`../../../Economia_3026.md`, seção 5). Os outros, incomum.
+- **Peças:** os motores da lista de peças comuns (Mistral, Tramontane, Severn, Medway, Loire, Trent, o Garonne militar, o motor de roda E-90 e as transmissões CD e AT) estão em qualquer depósito do Intendente: disponibilidade comum (`../../../Economia_3026.md`, seção 5). Os outros, incomum.
 - **Fora da Federação:** os motores militares só saem com licença da Coroa (3.3). Um Mistral à venda fora da Federação é contrabando ou salvado.
 
 ---
@@ -340,6 +342,8 @@ Com previdência, saúde e férias, cada empregado custa 25% a mais: em média, 
 | Tramontane | 1.000 |
 | Severn, Medway e Loire | 4.000, dos quais 1.500 Medway |
 | Trent | 30.000, metade para caminhões militares |
+| Garonne militar | 6.500, para o Courser |
+| Motores de roda E-90 | 13.000 para o Courser, e os civis |
 | Transmissões CD e AT | 9.000 |
 | Garonne e outros civis | cerca de 2 milhões |
 | Núcleos leves | Um de cruzador e dois ou três de destróier |

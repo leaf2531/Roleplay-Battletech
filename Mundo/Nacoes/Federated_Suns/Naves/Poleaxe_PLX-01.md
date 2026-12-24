@@ -6,7 +6,9 @@
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../../../Naves/ESC-22.md` (a torreta *Picket*), `Magnatar_MAG-01.md` (a família de armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
-Ainda sem imagem. As notas para desenhá-la estão na seção 17.
+![Poleaxe PLX-01 em órbita, com as armas abertas](imagens/Poleaxe_PLX-01_voo.png)
+
+A nave vista de bombordo, com o cano da *Barringer* para fora [imagem]. As notas para novas imagens estão na seção 17.
 
 ---
 
@@ -21,7 +23,7 @@ Ainda sem imagem. As notas para desenhá-la estão na seção 17.
 | Entrada em serviço | 2998 | [JOGADOR] |
 | Massa | 18.500 t | [JOGADOR] |
 | Comprimento | 180 m | [JOGADOR] |
-| Largura / altura | 36 m de casco, 74 m com os escudos / 24 m | [ESTIMATIVA] |
+| Largura / altura | 16 m na proa, 36 m no meio, 74 m com os escudos / 24 m | [ESTIMATIVA] |
 | Empuxo seguro / máximo | 3 / 5 (1,5 G / 2,5 G) | [JOGADOR] |
 | Motor | Fusão; dois motores grandes, separados, e dois pequenos no meio | [JOGADOR] |
 | Salto | Núcleo leve próprio: 30 anos-luz; 262 horas de recarga pelo reator | [JOGADOR quanto ao salto próprio; DEDUÇÃO quanto à recarga] |
@@ -77,35 +79,36 @@ O destróier faz o mesmo. A Federação tem 75, dois por esquadra, e é ele que 
 
 ## 3. A forma
 
-### 3.1 Vista de longe [JOGADOR quanto às partes; INVENÇÃO quanto às medidas]
+### 3.1 Vista de longe [JOGADOR quanto às partes e à forma final; imagem; ESTIMATIVA quanto às medidas]
 
-Um casco comprido, baixo e chato, de 180 m por 36 m, que afina na frente até uma ponta cega: a boca do canhão. A dois terços do caminho para a popa, um escudo curvo de cada lado, afastado do casco por dois braços. Na popa, dois motores redondos e separados. Embaixo, um mastro que se recolhe.
+Um casco comprido, baixo e esguio, de 180 m. O terço da frente é uma proa longa e estreita, de 16 m, com o cano do canhão numa calha no topo. O casco só alarga no meio, até 36 m, em dois degraus, e volta a afinar para os motores. No terço de trás, um escudo curvo de cada lado, preso por braços em treliça. Embaixo, um mastro que se recolhe.
 
-De cima, a silhueta explica o nome: a ponta é a proa; os dois escudos, arqueados para fora, são as lâminas do machado; o mastro, estendido, é o martelo.
+De cima, a silhueta explica o nome: a proa é a ponta da arma; os dois escudos, arqueados para fora, são as lâminas do machado; o mastro, estendido, é o martelo.
 
-### 3.2 Da proa à popa [INVENÇÃO quanto às medidas]
+### 3.2 Da proa à popa [imagem quanto ao que se vê por fora; INVENÇÃO quanto às medidas e ao interior]
 
 | Distância da proa | Por fora | Por dentro |
 |---|---|---|
-| 0 a 6 m | Boca octogonal do canhão, com tampa de quatro folhas; as portas dos dois tubos de torpedo, uma de cada lado; dois painéis de radar | Tubos de torpedo |
-| 6 a 50 m | Costelas cobertas por placas que se tiram, com as juntas à vista; a torreta *Picket* dorsal da frente, aos 42 m, e a ventral da frente, aos 34 m | O cano de 45 m do canhão, na quilha; paiol de torpedos e de salvas |
-| 50 a 70 m | Torre dorsal da Pulse Battery, aos 60 m; um radiador dobrável em cada flanco | Alojamentos; começo do núcleo de salto, que corre pela quilha até os 135 m |
-| 70 a 102 m | No dorso, a fenda com as 24 células de mísseis, em quatro fileiras de seis; no ventre, as tampas dos dois berços de abordagem; outro radiador em cada flanco | Paiol dos mísseis, sob as células; o anel de gravidade, deitado, sob o paiol; alojamento dos Marines |
-| 102 a 134 m | A parte da frente dos escudos; atrás deles, uma porta de hangar em cada flanco; torre ventral da Pulse Battery, aos 108 m | Centro de combate, no meio do casco; um hangar de 4 cubículos de cada lado; tanques de sal |
-| 134 a 156 m | A parte de trás dos escudos; o bloco baixo da ponte, no dorso; o mastro do precursor, no ventre; a *Picket* dorsal de trás, aos 136 m | Reator de fusão; engenharia |
-| 156 a 180 m | Os dois motores grandes, com 22 m entre os centros; os dois pequenos no meio; a *Picket* ventral de trás, aos 160 m; o quinto radiador, no dorso | Câmaras de empuxo, bombas e tanques |
+| 0 a 18 m | A calha aberta do canhão, com o cano; embaixo dele, a luneta de pontaria | O berço de recuo |
+| 18 a 50 m | Uma porta de torpedo em cada lado, aos 19 m; um *Van Allen* em cada flanco, aos 26 m, dentro da galeria das costelas | O resto do cano de 45 m; os dois tubos de torpedo; paiol de torpedos e de salvas |
+| 50 a 72 m | A proa se abre para o meio do casco; o segundo *Van Allen* de cada flanco, aos 66 m | Alojamentos; começo do núcleo de salto, que corre pela quilha até os 140 m |
+| 72 a 83 m | Torre dorsal da Pulse Battery, sozinha na linha do centro | Alojamentos |
+| 83 a 115 m | No dorso, a fenda com as 24 células de mísseis, em quatro fileiras de seis; em cada flanco, as grades de dois radiadores; no ventre, as tampas dos dois berços de abordagem | Paiol dos mísseis, sob as células; o anel de gravidade, deitado, sob o paiol; alojamento dos Marines |
+| 115 a 140 m | A ponte, um bloco baixo de 20 m por 10 m; as duas *Picket* do dorso, uma em cada borda; a parte da frente dos escudos e, atrás deles, uma porta de hangar em cada flanco; no ventre, a outra torre da Pulse Battery e as outras duas *Picket* | Centro de combate, no meio do casco; um hangar de 4 cubículos de cada lado; tanques de sal |
+| 140 a 157 m | A parte de trás dos escudos; o mastro do precursor, no ventre | Reator de fusão; engenharia |
+| 157 a 180 m | Os dois motores grandes, em blocos separados; os dois pequenos no meio; entre eles, no dorso, a grade do quinto radiador | Câmaras de empuxo, bombas e tanques |
 
 ### 3.3 Os escudos laterais [JOGADOR quanto à função, ao tipo e aos pontos; INVENÇÃO quanto à forma]
 
-São duas placas curvas de 50 m por 20 m, a 16 m do casco, cada uma presa por dois braços em treliça. Cobrem o reator, as portas do hangar e a parte de baixo da ponte. Não são armas nem compartimentos: não há gente dentro. As regras estão na seção 7.2.
+São duas placas curvas de 50 m por 20 m, a 16 m do casco, cada uma presa por quatro braços em treliça, dois na frente e dois atrás. Cobrem o reator, as portas do hangar e a parte de baixo da ponte. Não são armas nem compartimentos: não há gente dentro. As regras estão na seção 7.2.
 
 ### 3.4 As costelas e as placas [JOGADOR]
 
-O casco é uma gaiola de costelas, coberta por placas parafusadas em vez de soldadas. A blindagem é inteira, mas o estaleiro abre um setor sem cortar nada. É isso que permite refazer um setor em 5 dias (seção 13.2).
+O casco é uma gaiola de costelas, coberta por placas parafusadas em vez de soldadas. Nos flancos, uma galeria rasa deixa as costelas à vista, com as placas fechadas entre elas [imagem]. A blindagem é inteira, mas o estaleiro abre um setor sem cortar nada. É isso que permite refazer um setor em 5 dias (seção 13.2).
 
 ### 3.5 Pintura e luzes [INVENÇÃO]
 
-Cinza naval, com a proa e a borda dos escudos em cinza-escuro. O sol e a espada dos Davion, em dourado, na face de fora de cada escudo. O nome da nave em letras brancas sob a ponte, com o prefixo **FSS** [CÂNONE quanto ao prefixo]. Luzes de navegação: vermelha a bombordo, verde a estibordo, branca na popa. No silêncio, tudo se apaga.
+Cinza naval, com placas trocadas em tom mais escuro. O sol e a espada dos Davion, em dourado, na face de fora de cada escudo. O nome da nave em letras brancas sob a ponte, com o prefixo **FSS** [CÂNONE quanto ao prefixo; a imagem não mostra o nome]. Luzes de navegação: vermelha a bombordo, verde a estibordo, branca na popa. No silêncio, tudo se apaga.
 
 ---
 
@@ -218,7 +221,7 @@ A A.H.W. dá às armas nomes de fenômenos do céu, em inglês. *Halley* e *Van 
 
 | Modelo | O que é | O que o nome quer dizer |
 |---|---|---|
-| **LN 320-PR *Barringer*** | Line Gun de 320 mm, Pesada, Retrátil: a tampa da boca fecha | A cratera Barringer, no Arizona, na Terra: mais de um quilômetro de largura, aberta por um único pedaço de ferro |
+| **LN 320-PR *Barringer*** | Line Gun de 320 mm, Pesada, Retrátil: o cano desliza para dentro da proa | A cratera Barringer, no Arizona, na Terra: mais de um quilômetro de largura, aberta por um único pedaço de ferro |
 | **VLB 24-R *Radiant*** | *Vertical Launch Block*, bloco de 24 células verticais | O radiante, o ponto do céu de onde os meteoros de uma chuva parecem sair todos |
 | **PB 4-R *Quadrantid*** | *Pulse Battery* de quatro impactos por salva | As Quadrântidas, a chuva de meteoros de pico mais curto do ano: poucas horas, tudo de uma vez |
 
@@ -233,7 +236,8 @@ A A.H.W. dá às armas nomes de fenômenos do céu, em inglês. *Halley* e *Van 
 | Munição | 60 salvas: 30 de alto explosivo, 20 perfurantes, 10 de flak |
 | Contra caças | +3; com flak, +1 |
 
-- **O cano de 45 m** ocupa um quarto da nave. É ele que dá os 2 hexágonos a mais.
+- **O cano de 45 m** é longo e fino, com cerca de 1 m de grossura na base e um freio de boca na ponta. É o comprimento dele que dá os 2 hexágonos a mais.
+- **Aberto, ele avança 15 m** para fora da proa, e a nave passa a medir 195 m [JOGADOR quanto à forma; ESTIMATIVA quanto à medida]. Recolhido, some na calha, e duas tampas fecham por cima. Vale a regra da retração: um turno para abrir ou recolher.
 - **Além de 25 hexágonos,** o radar da nave não trava. Os dois últimos só servem com a trava de um caça batedor ou de outra nave, passada pelo enlace de dados.
 
 ### 6.3 *Radiant*: as células do dorso [JOGADOR quanto ao número, à cadência e à carga; RETCON quanto aos números]
@@ -258,11 +262,11 @@ A guiagem é a da munição (`../../../Regras_de_Combate_Espacial.md`, seção 5
 
 ### 6.4 *Halley*: os torpedos [JOGADOR quanto ao lugar e à carga; RETCON quanto aos números]
 
-Dois tubos na proa, ao lado do canhão: 60 de dano num só local, velocidade 4, alcance 40. Dezesseis torpedos, 8 por tubo: 8 turnos de fogo. Contra alvo fora do arco da frente, o torpedo gasta um turno a mais para virar.
+Dois tubos na proa, ao lado do canhão, com as portas nas laterais: 60 de dano num só local, velocidade 4, alcance 40. Dezesseis torpedos, 8 por tubo: 8 turnos de fogo. Contra alvo fora do arco da frente, o torpedo gasta um turno a mais para virar.
 
 ### 6.5 *Quadrantid*: as baterias de energia [JOGADOR quanto às duas em torres; RETCON quanto aos números]
 
-Uma no dorso, outra no ventre. Cada salva dá 4 impactos de 5, cada um num local; −1 para acertar caças e mísseis; 12 de calor. Curta 1–4, média 5–8, longa 9–12. As duas alcançam qualquer flanco, a proa e a popa: atiram juntas no mesmo alvo.
+Uma no dorso, outra no ventre, em torres baixas de três canos, que disparam em sequência [imagem]. Cada salva dá 4 impactos de 5, cada um num local; −1 para acertar caças e mísseis; 12 de calor. Curta 1–4, média 5–8, longa 9–12. As duas alcançam qualquer flanco, a proa e a popa: atiram juntas no mesmo alvo.
 
 **Abertas, ficam à vista:** crítico de arma contra uma *Quadrantid* aberta rola com +2.
 
@@ -270,7 +274,7 @@ Uma no dorso, outra no ventre. Cada salva dá 4 impactos de 5, cada um num local
 
 | Sistema | Quantos | Onde | Por turno | Munição |
 |---|---|---|---|---|
-| **Mk 22 *Picket*** | 4 | Duas no dorso, duas no ventre | 2 cada, também a 1 hexágono; caças a 2 | 4 t cada, 20 turnos, e 8 t no paiol |
+| **Mk 22 *Picket*** | 4 | Uma em cada borda do dorso, ao lado da ponte, e uma em cada borda do ventre | 2 cada, também a 1 hexágono; caças a 2 | 4 t cada, 20 turnos, e 8 t no paiol |
 | **PDC 30-R *Van Allen*** | 4 | Dois em cada flanco | 1 cada, só no próprio hexágono | 2 t cada, 20 turnos |
 | **AMS de nave** | 1 | No teto da ponte | 2, só mísseis e torpedos, só no próprio hexágono | 3 t, 36 usos |
 
@@ -288,11 +292,11 @@ Uma no dorso, outra no ventre. Cada salva dá 4 impactos de 5, cada um num local
 | A pino, por cima | 4 | 4 | 2 | **10** |
 | A pino, por baixo | 4 | 4 | 0 | **8** |
 
-Atacar a pino custa ao caça 2 pontos de empuxo, como na ESC-22.
+De popa, a ponte e os motores tapam metade das *Picket*. Atacar a pino custa ao caça 2 pontos de empuxo, como na ESC-22.
 
 ### 6.7 Calor [JOGADOR quanto aos 30; DEDUÇÃO quanto ao resto]
 
-A nave dissipa **30 por turno**, por cinco radiadores de 6: dois em cada flanco, à frente dos escudos, e um no dorso da popa. A *Barringer* e as duas *Quadrantid* somam exatamente 30.
+A nave dissipa **30 por turno**, por cinco radiadores de 6, embutidos no casco atrás de grades com persianas: dois em cada flanco, à frente dos escudos, e um no dorso da popa. A *Barringer* e as duas *Quadrantid* somam exatamente 30.
 
 - **Um radiador a menos** tira 6: a nave escolhe entre a *Barringer* com uma só *Quadrantid* (18) e as duas *Quadrantid* sem a *Barringer* (24).
 - **Como se perde um radiador:** por ataque a sistemas de um caça, ou um de cada vez quando a seção dele perde metade da blindagem.
@@ -309,10 +313,10 @@ De frente, com tudo aberto e tudo acertando: 40 da *Barringer*, 120 dos torpedos
 
 | Seção | Tipo | Pontos | Massa | O que há nela |
 |---|---|---|---|---|
-| Proa | Endurecida | 900 | 75,000 t | *Barringer*, *Halley*, as duas *Picket* da frente |
-| Flanco esquerdo | Padrão | 850 | 53,125 t | *Quadrantid* dorsal, metade do *Radiant*, dois *Van Allen*, hangar, dois radiadores |
-| Flanco direito | Padrão | 850 | 53,125 t | *Quadrantid* ventral, a outra metade do *Radiant*, dois *Van Allen*, hangar, dois radiadores |
-| Popa | Padrão | 600 | 37,500 t | Motores, ponte, AMS, as duas *Picket* de trás, um radiador |
+| Proa | Endurecida | 900 | 75,000 t | *Barringer* e *Halley* |
+| Flanco esquerdo | Padrão | 850 | 53,125 t | *Quadrantid* dorsal, metade do *Radiant*, duas *Picket*, dois *Van Allen*, hangar, dois radiadores |
+| Flanco direito | Padrão | 850 | 53,125 t | *Quadrantid* ventral, a outra metade do *Radiant*, duas *Picket*, dois *Van Allen*, hangar, dois radiadores |
+| Popa | Padrão | 600 | 37,500 t | Motores, ponte, AMS, um radiador |
 | **Total** | | **3.200** | **218,750 t** | Estrutura: 700 |
 
 ### 7.2 As regras dos escudos laterais [JOGADOR quanto aos 300 pontos, à cobertura e à proteção contra crítico; ESTIMATIVA quanto ao resto]
@@ -339,7 +343,7 @@ De frente, com tudo aberto e tudo acertando: 40 da *Barringer*, 120 dos torpedos
 | 2D6 | Na Poleaxe |
 |---|---|
 | 2 a 5 | Nenhum |
-| 6 | Arma. Proa: a *Barringer*. Flanco: 1D6, com 1 a 3, a *Quadrantid* daquele lado; com 4 a 6, doze células do *Radiant*. Popa: uma *Picket*. Recolhida, sem efeito |
+| 6 | Arma. Proa: a *Barringer*. Flanco: 1D6, com 1 a 3, a *Quadrantid* daquele lado; com 4 a 6, doze células do *Radiant*. Popa: não há arma pesada; vale como 7. Recolhida, sem efeito |
 | 7 | Uma defesa de ponto da seção para. Recolhida, sem efeito |
 | 8 | Sensores: −1 para acertar; no segundo, só os passivos |
 | 9 | Hangar: a porta daquele flanco para. A do outro lado continua |
@@ -390,7 +394,7 @@ Com um destacamento de Marines em casa e o outro fora:
 
 ### 8.3 O silêncio [JOGADOR quanto às 72 e às 12 horas; ESTIMATIVA quanto ao resto]
 
-A nave fecha os cinco radiadores e guarda o calor em tanques de sal que derrete.
+A nave fecha as persianas dos cinco radiadores e guarda o calor em tanques de sal que derrete.
 
 - **Dura 72 horas.** Depois, são 12 horas de radiadores abertos para esvaziar os tanques. Quem ficou escondido metade do tempo solta o calor em metade do tempo.
 - **Em silêncio não se pode:** ligar radar, disparar arma de energia, usar os motores grandes nem recarregar o núcleo de salto. Lançar batedores, ouvir e falar por laser, pode.
@@ -664,12 +668,12 @@ A lista tem 40 nomes possíveis. Quais já estão em uso, e em qual nave, fica [
 
 ## 17. Notas para as imagens [INVENÇÃO sobre o JOGADOR]
 
-1. **Proporção:** cinco vezes mais comprida que larga, sem contar os escudos; mais baixa que larga.
-2. **Proa:** afina até uma ponta cega e octogonal, com uma única boca de canhão, grande, no centro, e uma porta de torpedo de cada lado.
-3. **Costelas:** a metade da frente mostra as juntas das placas em intervalos regulares, como vértebras. Nenhuma abertura.
-4. **Dorso, da proa à popa:** uma torreta de quatro canos (*Picket*), uma torre baixa de energia, a fenda com 24 tampas em quatro fileiras de seis, outra torreta de quatro canos, o bloco baixo da ponte.
-5. **Escudos:** dois, um de cada lado, curvos como lâminas de machado, presos por dois braços em treliça, com um vão largo por onde passa um caça. Lisos, sem janelas nem armas.
-6. **Ventre:** outra torreta de quatro canos na frente e outra atrás, uma torre de energia, duas tampas compridas de berço e o mastro.
+1. **A imagem aprovada manda.** Para uma vista nova por fora, use-a como referência.
+2. **Tamanhos, em fração do comprimento:** ponte, um nono; torretas *Picket*, um quarenta avos; torre da Pulse, um vigésimo; cano para fora, um doze avos. Peça grande demais encolhe a nave.
+3. **Proa:** longa e estreita, sem arma nenhuma além do canhão, na calha do topo, e das portas de torpedo nos lados.
+4. **Dorso:** torre de três canos, a fenda com 24 tampas em quatro fileiras de seis, a ponte baixa e as duas torretas pequenas nas bordas, ao lado dela.
+5. **Flancos:** a galeria de costelas com placas fechadas, as grades de dois radiadores e o escudo curvo, liso, com o sol e a espada.
+6. **Ventre:** outra torre de três canos, duas torretas pequenas nas bordas, duas tampas compridas de berço e o mastro.
 7. **Popa:** dois motores grandes e redondos, bem separados, e dois pequenos entre eles.
 8. **Sem** trem de pouso, asas, HPG, vela, colar de acoplamento ou pista aberta.
 
@@ -716,7 +720,7 @@ A referência de forma que o jogador enviou é de um jogo comercial. Serviu só 
 
 ### JOGADOR (24/12/2026)
 
-Três destróieres diferentes, um voltado aos caças, um ao comando e um de uso geral, e este primeiro; tudo fixo, sem módulos; 18.500 t, 180 m; hangar, assalto, escolta e precursor a bordo; setor refeito só em doca, 5 dias cada; fusão; sem atmosfera. Placas laterais como escudos do reator e de parte da ponte, endurecidas, de 300 pontos; caças pelo vão atrás delas; células verticais no dorso; mastro do precursor no ventre; canhão de 320 mm no eixo; costelas cobertas; dois motores grandes e dois pequenos; proa endurecida; um anel de gravidade. Quatro mísseis por turno; 24, 16 e 8; duas Pulse em torres; dois tubos na proa, com 16 torpedos; quatro *Picket*, quatro canhões e um AMS. Oito compactos, dois pesados e dois batedores; 96 Marines; tanques de sal por 72 horas; interferência com escuta; 30 de calor; centro de combate no meio do casco; 200 tripulantes. Nome, A.H.W. em Galax, 2998, 40 de 75, nomes de príncipes, primos e grandes famílias, carga para o grupo precursor, o defeito dos dois caças por turno, só para as AFFS.
+Três destróieres diferentes, um voltado aos caças, um ao comando e um de uso geral, e este primeiro; tudo fixo, sem módulos; 18.500 t, 180 m; hangar, assalto, escolta e precursor a bordo; setor refeito só em doca, 5 dias cada; fusão; sem atmosfera. Placas laterais como escudos do reator e de parte da ponte, endurecidas, de 300 pontos; caças pelo vão atrás delas; células verticais no dorso; mastro do precursor no ventre; canhão de 320 mm no eixo; costelas cobertas; dois motores grandes e dois pequenos; proa endurecida; um anel de gravidade. Quatro mísseis por turno; 24, 16 e 8; duas Pulse em torres; dois tubos na proa, com 16 torpedos; quatro *Picket*, quatro canhões e um AMS. Oito compactos, dois pesados e dois batedores; 96 Marines; tanques de sal por 72 horas; interferência com escuta; 30 de calor; centro de combate no meio do casco; 200 tripulantes. A forma da imagem: proa longa e fina, canhão fino e à vista, ponte e defesa de ponto pequenas. Nome, A.H.W. em Galax, 2998, 40 de 75, nomes de príncipes, primos e grandes famílias, carga para o grupo precursor, o defeito dos dois caças por turno, só para as AFFS.
 
 ### ESTIMATIVA
 
@@ -728,4 +732,4 @@ A história antes de 2998 e os números de produção; a pintura; os nomes das a
 
 ### A definir
 
-O caça batedor furtivo, o caça pesado e a nave de abordagem; os nomes já usados; o destróier porta-caças e o de comando; as imagens.
+O caça batedor furtivo, o caça pesado e a nave de abordagem; os nomes já usados; o destróier porta-caças e o de comando; as outras imagens.

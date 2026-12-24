@@ -47,9 +47,11 @@ Não há nada ali que outra Casa não saiba fazer. O que elas não fizeram foi d
 
 ---
 
-## 3. Os três capacetes: Sallet [JOGADOR]
+## 3. Os três capacetes: Sallet [JOGADOR; imagem]
 
-Casca de polímero balístico da Pelletier, de corte alto, que deixa a orelha livre para o abafador. Faixa de cerâmica por dentro da testa. *Sallet* era o elmo aberto do soldado comum do século 15.
+![Sallet A, Sallet B e Sallet C, da esquerda para a direita](imagens/AFFS_Gear_capacetes.png)
+
+Casca de polímero balístico da Pelletier, com faixa de cerâmica por dentro da testa. No A e no C, é de corte alto e deixa a orelha livre para o abafador; no B, desce até cobrir a orelha e a nuca. *Sallet* era o elmo aberto do soldado comum do século 15.
 
 ### 3.1 Sallet A, o padrão
 
@@ -63,7 +65,7 @@ Casca de polímero balístico da Pelletier, de corte alto, que deixa a orelha li
 
 ### 3.2 Sallet B, o de máscara
 
-No lugar do óculos, uma **máscara transparente que cobre o rosto inteiro,** com vedação de borracha preta em volta, dois filtros redondos nas laterais do queixo e uma ventoinha pequena na nuca, que mantém o ar lá dentro **sob pressão.** Se a borda descola, o ar sai, e não entra.
+No lugar do óculos, uma **máscara transparente que cobre o rosto inteiro,** com vedação de borracha preta em volta, dois filtros redondos nas laterais do queixo e uma ventoinha pequena na nuca, ligada por um tubo curto, que mantém o ar lá dentro **sob pressão.** Os fones do rádio ficam por dentro da casca. Se a borda descola, o ar sai, e não entra.
 
 | Item | Dado |
 |---|---|
@@ -215,6 +217,8 @@ O soldado leva **duas FI-G18 e uma das outras,** conforme a missão.
 ---
 
 ## 9. A mochila FI-P20
+
+![A mochila aberta, com seis rações fechadas e uma aberta](imagens/AFFS_Gear_mochila.png)
 
 Setenta litros, 1,5 kg, armação de titânio; solta-se com o puxão do colete. Dentro, cada coisa tem um lugar, e o recruta aprende a achá-las de olhos fechados.
 
@@ -428,4 +432,8 @@ Os códigos que o jogador não deu, os cardápios, o apelido e as falas do manua
 
 - Os trajes especiais: tripulante, piloto, paraquedista, mergulhador, frio extremo e camuflagem de atirador.
 - O kit do engenheiro e a bolsa do socorrista.
-- As imagens.
+- A imagem do soldado completo.
+
+### [imagem]
+
+As duas imagens do jogador, de 24/12/2026, definem a casca mais longa do Sallet B, o tubo da ventoinha, o lugar da câmera e da lanterna no C e a arrumação da mochila. Na da mochila, o sinalizador aparece com cinco cartuchos; valem os três da ficha.

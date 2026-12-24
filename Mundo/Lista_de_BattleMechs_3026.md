@@ -16,7 +16,7 @@
 - **Fichas resumidas** da maioria: armas, componentes, história breve e o que importa para a narrativa e para a simulação.
 - **Fichas aprofundadas** dos mais usados de cada Casa: quatro leves, quatro médios, quatro pesados e os de assalto.
 - **Cada modelo fica ligado a uma Casa.** Isso quer dizer maior uso por ela, e não exclusividade.
-- **As imagens são desenhos próprios,** e não cópias da arte oficial.
+- **As imagens são desenhos próprios,** e não cópias da arte oficial. A cor do laser e o tamanho das armas seguem `Regras_de_Combate.md`, seção 2.20.
 
 ---
 

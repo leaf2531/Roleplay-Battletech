@@ -57,6 +57,8 @@ Tudo [CÂNONE], exceto:
 
 Os autocanhões da tabela estão no perfil padrão. Calibres e perfis rápido e pesado: seção 2.5.
 
+**Cor do feixe.** Laser pequeno, vermelho; médio, verde; grande, azul. Medidas e regras: seção 2.20. [JOGADOR]
+
 **Mísseis.** O LRM da Esfera Interna é disparado em trajetória balística para ganhar alcance, e por isso perde precisão de perto: abaixo de 180 metros, quase não acerta. [CÂNONE] Nem todos os mísseis de uma salva atingem o alvo, e os que atingem se espalham pelo corpo do 'Mech; o SRM funciona como uma espingarda, devastador de perto. [NÃO VERIFICADO quanto à regra exata]
 
 **PPC.** O inibidor de campo impõe o alcance mínimo. Pilotos ousados desligam o inibidor para atirar de perto, sabendo que arriscam danificar a própria máquina. [CÂNONE]
@@ -512,6 +514,32 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 
 O giroscópio *Plumbline*, o cockpit *Keep* e os atuadores *Bayonet* são da Federação dos Sóis. Efeito, preço e montagem: `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 6.
 
+### 2.20 A cor dos lasers [JOGADOR quanto às três cores; INVENÇÃO quanto ao motivo; ESTIMATIVA quanto às medidas e às regras]
+
+Decisão do jogador, 24/12/2026: a cor do feixe diz a classe do laser. Vale para qualquer fabricante e qualquer Casa, porque cada classe trabalha num comprimento de onda próprio.
+
+| Classe | Cor do feixe | Peso | Dano e alcance (seção 2.1) | Largura do feixe em cena | Comprimento da arma | Boca |
+|---|---|---|---|---|---|---|
+| Laser pequeno | **Vermelho** | 0,5 t | 3, até 90 m | 3 cm: um fio | 1,2 m | 15 cm |
+| Laser médio | **Verde** | 1 t | 5, até 270 m | 6 cm | 2,5 m | 30 cm |
+| Laser grande | **Azul** | 5 t | 8, até 450 m | 12 cm: uma barra de luz | 4,5 m | 60 cm |
+
+- **Alcance estendido e pulso,** quando aparecem como lostech, têm a cor da classe [DEDUÇÃO]. O de pulso se vê como uma fila de traços curtos, e não como linha contínua.
+- **O PPC não é laser:** descarga branca, irregular e ramificada, nunca uma linha reta. Assim não se confunde com o laser grande [INVENÇÃO].
+
+**Regras:**
+
+| Situação | Efeito |
+|---|---|
+| **Quem vê o feixe sabe a classe** | Sem rolar: a cor entrega o dano e o alcance da arma. Um 'Mech ainda não identificado que dispara verde e azul já mostrou quase toda a carga |
+| **O tiro denuncia** | De noite, ou com chuva, névoa, fumaça ou poeira, o feixe brilha inteiro: quem tem visada para ele deixa de tratar o atirador como alvo não localizado (seção 2.15) até o fim do turno seguinte |
+| **De dia, com ar limpo** | O feixe mal aparece; vê-se a luz na boca e no ponto de impacto. O atirador só é denunciado a até 10 hexágonos (300 m) |
+| **No vácuo** | Nada no ar para brilhar: só o ponto de impacto, na cor da classe. O tiro não denuncia ninguém |
+
+**Nas imagens.** O prompt diz a classe, a cor e o tamanho da arma pela tabela, sempre em relação à altura do 'Mech. Num Stinger de 8,5 m, o laser médio tem menos de um terço da altura dele. Exemplo aprovado, com laser médio e duas metralhadoras:
+
+![Stinger das AFFS em batalha: laser médio, de feixe verde, e duas metralhadoras no antebraço esquerdo](Nacoes/Federated_Suns/BattleMechs/imagens/Stinger_batalha.png)
+
 ---
 
 ## 3. Calor
@@ -784,6 +812,7 @@ O bloco não entra na narrativa e só aparece quando algum valor mudou.
 - Classe de veículos superpesados, acima de 160 t (decisão do jogador, 23/12/2026; seção 2.17).
 - Variantes de miômero por fabricante e miômero civil em remendo (decisão do jogador, 23/12/2026; seção 2.18).
 - Giroscópio, cockpit e atuadores da Royal BattleMech Works (decisão do jogador, 23/12/2026; seção 2.19).
+- Cor do feixe por classe de laser: pequeno vermelho, médio verde, grande azul; quem vê o feixe sabe a classe, e o tiro denuncia o atirador de noite ou em ar sujo (decisão do jogador, 24/12/2026; seção 2.20).
 - Guardian reforçado: bolha de 600 m, anula a guiagem moderna, imune à interferência moderna, esconde da rede e dos drones (decisão do jogador, 19/12/2026; seção 2.16).
 
 ### Pendências

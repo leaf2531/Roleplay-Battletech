@@ -338,19 +338,21 @@ Com as portas abertas, uma nave de abordagem pode entrar voando. Por isso 32 dos
 
 Em viagem, da ponte, no andar do meio da ilha. No toque de postos de combate, o comando desce para o centro de combate, no casco. O controle de voo fica: é o único posto que não pode trabalhar sem janela [JOGADOR quanto à divisão]. A descida leva 1 turno. Na ponte ficam os dois pilotos, um navegador e o oficial de quarto [ESTIMATIVA, como na Poleaxe].
 
-### 8.2 A ponte [JOGADOR quanto ao tamanho, igual ao da Poleaxe; ESTIMATIVA quanto ao resto]
+### 8.2 A ponte [JOGADOR quanto ao tamanho, igual ao da Poleaxe; imagem; ESTIMATIVA quanto ao resto]
 
 Uma sala de 20 m de largura por 14 de fundo e 5 de altura, no andar do meio da ilha, em dois níveis. As janelas dão a volta pela frente e pelos dois lados, inclinadas para fora como as de uma torre de aeroporto: dali se vê o dorso inteiro, a pista de emergência e o bico da proa.
+
+![A ponte, da popa para a proa](imagens/Austringer_AUS-01_ponte.png)
 
 | Onde | Quem | Quantos |
 |---|---|---|
 | Nível de baixo, no centro, sob as janelas da frente | Pilotos | 2 |
-| Nível de baixo, a bombordo | Sensores, escuta e comunicações | 4 |
-| Nível de baixo, a estibordo | Engenharia, controle de avarias e portas do túnel | 4 |
+| Nível de baixo, a bombordo | Sensores, escuta e comunicações | 3 |
+| Nível de baixo, a estibordo | Engenharia, controle de avarias e portas do túnel | 3 |
 | Plataforma, na cadeira | O comandante | 1 |
 | Plataforma, na grade | Oficial de quarto | 1 |
 | Plataforma, na mesa da ala | Um navegador e o oficial da ala, em traje de voo | 2 |
-| **Por turno** | | **14** |
+| **Por turno** | | **12** |
 
 - **A mesa da ala** mostra os 54 caças no espaço. Os dois quadros da parede de trás, um de cada lado da porta, mostram os dez blocos: quais estão abertos, quais rearmam e quanto falta.
 - **A porta magnética** é a única da sala, no centro da parede de trás, e segue as regras da `Poleaxe_PLX-01.md`, seção 8.4: fecha num instante e vale +15; sem energia da nave, segura por 2 horas e depois vale +5.

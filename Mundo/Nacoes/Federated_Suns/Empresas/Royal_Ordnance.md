@@ -100,6 +100,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 2988 | Agincourt AGN-3D, tanque pesado | [INVENÇÃO, já no catálogo] |
 | 2990 | Skyguard SKG-3D, antiaéreo | [INVENÇÃO, já no catálogo] |
 | 2992 | Bastion BST-4D, veículo de combate de infantaria | [INVENÇÃO, já no catálogo] |
+| 2992 | **Percheron PRC-18D**, o helicóptero de transporte das AFFS | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
 | 2996 | Rochambeau RCB-2D, o tanque médio padrão das AFFS | [INVENÇÃO, já no catálogo] |
 | 3008 | **Churchill CHL-1D**, o tanque de batalha principal das AFFS | [JOGADOR] |
 | 3012 | **Bradley Mk II BRD-2D**, o veículo de combate de infantaria das AFFS; sai o último Bastion | [JOGADOR] |
@@ -164,7 +165,7 @@ A sede em Robinson dá aos Sandoval uma alavanca contra New Avalon. Eles usam a 
 
 | Instalação | Lugar | O que faz | Pessoal |
 |---|---|---|---|
-| **Sede e ROF Robinson** | Bueller e arredores, Robinson (Marca Draconis) | Sede, escritório de licenças, fábrica de helicópteros (Hunter, Pelican, Heron) e linha civil de helicópteros de resgate | 8.000 |
+| **Sede e ROF Robinson** | Bueller e arredores, Robinson (Marca Draconis) | Sede, escritório de licenças, fábrica de helicópteros (Hunter, Percheron, Pelican, Heron) e linha civil de helicópteros de resgate | 8.000 |
 | **Linha de munição de Robinson** | Robinson | Granadas de artilharia e foguetes | 6.500 |
 | Oficina de revisão de Robinson | Depósito regional do Intendente, Robinson | Revisão geral e reconstrução para a Marca Draconis | 17.000 |
 | **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Montgomery, Mammoth, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção e de mina | 13.500 |
@@ -207,7 +208,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Transporte e logística | Drover DRV-8D; Hauler HLR-10D | — | Ith | [INVENÇÃO] |
 | Veículo tático | A projetar | — | — | [JOGADOR] |
 | Helicóptero de ataque | A projetar (o Hotspur saiu do catálogo) | **Hunter HNT-1D** | Robinson | [JOGADOR] |
-| Helicóptero de transporte | Pelican PLC-6D | — | Robinson | [INVENÇÃO] |
+| Helicóptero de transporte | Pelican PLC-6D, para as milícias | **Percheron PRC-18D** (`../Veiculos/Percheron_PRC-18D.md`) | Robinson | [JOGADOR] |
 | Rotor inclinável | — | Heron HRN-2D | Robinson | [INVENÇÃO] |
 | Munição | Canhão, artilharia e foguetes | — | New Syrtis e Robinson | [JOGADOR] |
 | Civil | Caminhões, tratores, máquinas de construção, helicópteros de resgate | — | Ith, Kathil e Robinson | [JOGADOR quanto ao mercado civil] |
@@ -330,7 +331,7 @@ A pesquisa total, com os engenheiros da folha, soma 1,96 bilhão (10% do faturam
 |---|---|---|---|---|
 | Veículos de combate | 10.000 | 2.500 | 5.500 (cerca de 3.600 na GM) | 2.000 (modelos canônicos de outros fabricantes) |
 | Veículos de apoio | 60.000 | 4.800 | 24.000 | 31.200 |
-| Helicópteros do Exército | 720 | 360 (90 Hunter, 190 Pelican, 80 Heron) | — | 360 (Cal-Boeing, Lockheed-CBM e outros) |
+| Helicópteros do Exército | 720 | 360 (90 Hunter, 90 Percheron, 100 Pelican, 80 Heron) | — | 360 (Cal-Boeing, Lockheed-CBM e outros) |
 
 O Hellbringer, em Kathil, sai a cerca de setenta por ano (`../Veiculos/Hellbringer_HBG-80.md`).
 

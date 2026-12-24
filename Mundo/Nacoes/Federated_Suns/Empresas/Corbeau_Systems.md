@@ -126,7 +126,7 @@ Designação militar mais nome comercial [JOGADOR]:
 - **Munição de artilharia:** M- e o número.
 - **Nomes:** aves da noite e termos do olhar para os sensores; armas antigas e termos de caça para as armas [JOGADOR]. A família é de origem francesa, e os nomes são franceses por teimosia do fundador [INVENÇÃO].
 
-### 5.2 O conjunto do Hunter [JOGADOR quanto ao fornecimento; INVENÇÃO quanto aos números]
+### 5.2 O conjunto do Hunter e do Percheron [JOGADOR quanto ao fornecimento; INVENÇÃO quanto aos números]
 
 Ficha do helicóptero: `../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os sensores (`Royal_Aircraft_Works.md`, seção 5.2).
 
@@ -137,6 +137,9 @@ Ficha do helicóptero: `../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os senso
 | FS/AVS-12 | **Chevêche** (mocho-galego) | Visor no capacete do piloto e do atirador | O visor no capacete (`../../../Regras_de_Combate.md`, seção 2.10). No helicóptero, a torreta de queixo segue a cabeça do atirador: atira em qualquer arco, pairando ou em voo baixo, sem gastar o giro | 0 t | 35.000 |
 | FS/APR-75 e FS/AVR-16 | **Engoulevent** (bacurau) | Receptor de alerta de radar e de laser | O receptor de alerta de laser (`../../../Regras_de_Combate.md`, seção 2.15), também contra travas de radar: a tripulação sabe o quadrante e solta sinalizadores e chaff como reação, uma vez por turno: o míssil guiado por radar ou por laser leva +2 | 0 t | 40.000 |
 | FS/AAR-80 | **Vigie** (vigia) | Alerta ultravioleta de mísseis, com quatro sensores | Vê em 360° um míssil com o motor aceso a até 5 km e solta os sinalizadores no mesmo turno; precisa ser calibrado para cada mundo (`../Veiculos/Hunter_HNT-1D.md`, seção 10) | 0,02 t | 45.000 |
+| FS/AAQ-35 | **Ninoxe** (coruja-gavião do sul) | Câmera térmica fixa de nariz, do Percheron | Vê o terreno a 5 km e um veículo quente a 3; ignora o +2 da noite e o +1 da névoa para voar (`../Veiculos/Percheron_PRC-18D.md`, seção 10) | 0,06 t | 60.000 |
+| FS/APN-62 | **Pétrel** (a ave que anuncia a tempestade) | Radar de tempo e altímetro de radar | Vê a tempestade a 60 km e uma serra a 30; em pouso na poeira, só há batida com 2 em 2D6 | 0,07 t | 70.000 |
+| FS/APQ-70 | **Busard** (gavião que caça rente ao capim) | Radar que segue o terreno, do Percheron de forças especiais | Voo a 30 m do chão no escuro; o teste de voo rente só falha com 2; denuncia a 10 km | 0,08 t | 250.000 |
 | FS/ALQ-36 | **Frouée** (a caça em que se imita o pio da coruja para atrair as aves) | Interferidor aéreo de radar e de infravermelho | Ligado, +1 para acertar a aeronave com armas guiadas por radar ou por infravermelho; denuncia-a à goniometria a 20 km | 0,08 t | 90.000 |
 
 ### 5.3 Sensores e controle de tiro de veículos e de navios

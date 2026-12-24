@@ -167,8 +167,8 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 
 | Família | Designação atual | O que é | Potência | Massa | Preço em 3026 |
 |---|---|---|---|---|---|
-| **Mistral** | T9000-BP-900C | Turbina de eixo de helicóptero; a do Hunter | 2.500 shp | 185 kg | 90.000 |
-| Mistral N | T9000-BP-900N | Versão naval, protegida contra a maresia, para os helicópteros da Royal Dockyards | 2.500 shp | 195 kg | 105.000 |
+| **Mistral** | T9000-BP-900C | Turbina de eixo de helicóptero; a do Hunter e a do Percheron | 2.500 shp | 185 kg | 90.000 |
+| Mistral N | T9000-BP-900N | Versão naval, protegida contra a maresia, para o Sea Percheron e os outros helicópteros da Royal Dockyards | 2.500 shp | 195 kg | 105.000 |
 | **Tramontane** | T6150-BP-610B | Turbina a gás de tanque, com a unidade auxiliar Bise integrada | 1.500 hp | 1,1 t com redutor | 140.000 |
 | **Bise** | G120-BP-12 | Unidade de energia auxiliar: uma turbina pequena que alimenta torre, sensores, rádio e suporte de vida com o motor principal desligado | 120 kW | 0,25 t | 18.000 |
 | **Autan** | F4100-BP-410 | Turbofan com pós-combustão para caças e aviões de ataque da Royal Aircraft Works | 8 t de empuxo | 1,6 t | 160.000 |

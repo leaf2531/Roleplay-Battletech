@@ -37,7 +37,8 @@
 | BO-03 | Halberd HLB-6D | Bombardeiro | Segunda linha | — |
 | BO-04 | Vengeance VGN-2D | Bombardeiro | Segunda linha | — |
 | HE-02 | Hunter HNT-1D | Helicóptero | Principal | `Hunter_HNT-1D.md` |
-| HE-03 | Pelican PLC-6D | Helicóptero | — | — |
+| HE-03 | Pelican PLC-6D | Helicóptero | Segunda linha | — |
+| HE-11 | Percheron PRC-18D | Helicóptero | Principal | `Percheron_PRC-18D.md` |
 | VT-01 | Heron HRN-2D | VTOL | Segunda linha | — |
 | AE-01 | Sparrowhawk SPR-H5 | Caça aeroespacial | Principal | — |
 | AE-02 | Corsair CSR-V12 | Caça aeroespacial | Principal | — |
@@ -243,8 +244,15 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 **HE-03 · Pelican PLC-6D** [INVENÇÃO] · helicóptero de transporte · Royal Ordnance (ROF Robinson) · 2978 · 420.000 C-bills
 *Carga:* um esquadrão ou 3 toneladas; duas metralhadoras nas portas.
 *Aparência:* fuselagem gorda com rampa traseira e dois rotores em tandem.
-*Função:* transporte de tropas e evacuação médica.
+*Função:* transporte de tropas e evacuação médica das milícias; nas unidades de linha das AFFS, deu lugar ao Percheron (HE-11) [JOGADOR, 23/12/2026].
 *Variantes:* **PLC-6D-M**, ambulância aérea.
+
+**HE-11 · Percheron PRC-18D** [JOGADOR] · helicóptero de transporte (UH) · 16 t · Royal Ordnance (ROF Robinson) · 2992 · 2.450.000 C-bills, já em valor de 3026
+*Motor e carga:* três turbinas Mistral de 2.500 shp, uma delas desligada em cruzeiro; 250 km/h; 18 soldados, 3,5 t dentro ou 5 t no gancho; tripulação de 3; desarmado, com kit de duas ISM Gun 7,62 nas portas.
+*Aparência:* fuselagem alta e larga, com o nariz redondo e quatro janelas de cada lado; três escapes no dorso; cinco pás com a ponta larga como um remo; cauda alta, com o rotor inclinado; trem fixo de três pontos; rampa atrás.
+*Função e história:* o transporte de assalto das AFFS: três esquadrões saem por três portas em dez segundos. Um esquadrão de 20 por regimento.
+*Variantes:* **PRC-18D-N** *Sea Percheron*, naval, com dobra automática; kits **-C**, carga; **-M**, ambulância; **-S**, forças especiais; **-R**, resgate de tripulação.
+*Ficha completa:* `Percheron_PRC-18D.md`.
 
 ---
 

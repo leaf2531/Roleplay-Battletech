@@ -248,7 +248,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 **PV-03 · Classe Crucis** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2970 · 3 navios em serviço
 *Dados:* 26.000 t; 240 m; 52 km/h; turbinas; tripulação de 2.100; grupo aéreo de 36 aviões e 8 helicópteros.
 *Aparência:* convés angulado, ilha alta com o sol Davion na chaminé.
-*Grupo aéreo típico:* 16 Meteor navais, 12 Vengeance navais, 4 Tempest de reconhecimento, 4 aviões de alerta antecipado, 6 Pelican e 2 Albatros.
+*Grupo aéreo típico:* 16 Meteor navais, 12 Vengeance navais, 4 Tempest de reconhecimento, 4 aviões de alerta antecipado, 6 Sea Percheron e 2 Albatros.
 *Defesa:* dois lançadores Hale, com mísseis antiaéreos Parapet.
 *Função:* porta-aviões de frota das Marcas.
 *Variantes:* nenhuma.
@@ -301,7 +301,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 | AN-07 | Perun PRN-3M-N | Liga dos Mundos Livres | patrulha e ataque | Variante marítima do BO-10, com radar e torpedos |
 | AN-08 | Gabbiano GBN-2M | Liga dos Mundos Livres | hidroavião utilitário | Monomotor de flutuadores, Andurien AeroTech, 2980. Resgate e ligação entre ilhas |
 
-**Helicópteros embarcados:** Albatros ALB-4M (HE-10), Akrida AKR-2M-N (HE-09) e Pelican PLC-6D (HE-03).
+**Helicópteros embarcados:** Albatros ALB-4M (HE-10), Akrida AKR-2M-N (HE-09) e Pelican PLC-6D (HE-03); nas AFFS, o Sea Percheron PRC-18D-N (HE-11), de assalto.
 
 ---
 

@@ -218,6 +218,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Courser_CRS-6D.md` | 4.3, mina; 5.3 a 5.6, modos, silêncio, um motor só e escape frio; 7, altura e três rodas; 8, pneus e direção; 9.3, paraquedas; 11, trilho e estação; 12.1, painel de pelotão; 13, kits; 14.3, batalhão montado; 18, números de jogo |
 | `../Veiculos/Scania_SCN-16D.md` | 5.2, descida; 6.2, pneus; 7, braço e caixas; 8.2, saída da cápsula; 9.2, mina; 9.3, anel; 10.2, Halter; 12, trator e carreta; 17, números de jogo |
 | `../Veiculos/Saker_SKR-1D.md` | 4.2, turbina; 5.2, nivelar; 6, lançamento; 7, Watchtower e Barbican; 8, radar e horizonte; 9, Falconer; 10, rede; 11, rajadas, tempos e guarda; 17, números de jogo; 19, o que muda nas regras gerais |
+| `../Veiculos/Armiger_ARM-1D.md` | 3.3, paiol; 5.1, marcha de encosto; 7, braço; 8, tubo e espoleta; 9, kit do cliente, tempos de recarga e alarme; 11, o *Page;* 15, números de jogo |
 | `../Veiculos/Hellbringer_HBG-80.md` | 3, doutrina; 7, mobilidade; 8, armamento; 9, controle de tiro; 16, números de jogo |
 | `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |
 | `../Veiculos/Montgomery_MTG-1D.md` | 3.3, lâmina; 6.2, M-30R; 6.3, Hedgehog; 7, atirar e sair; 12, números de jogo |

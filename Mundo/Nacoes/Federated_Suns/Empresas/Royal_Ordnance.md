@@ -106,6 +106,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 3008 | **Churchill CHL-1D**, o tanque de batalha principal das AFFS | [JOGADOR] |
 | 3009 | **Courser CRS-6D**, veículo tático leve; a blindada, em 3011, quando sai o último Outrider | [JOGADOR quanto ao modelo e ao ano; INVENÇÃO quanto à blindada] |
 | 3012 | **Bradley Mk II BRD-2D**, o veículo de combate de infantaria das AFFS; sai o último Bastion | [JOGADOR] |
+| 3012 | **Armiger ARM-1D**, o remuniciador geral; saem de linha o HBG-80R e, em 3021, o MTG-1D-S | [JOGADOR] |
 | 3013 | Musketeer MSK-1D, aerodeslizador | [INVENÇÃO, já no catálogo] |
 | 3014 | Heron HRN-2D, rotor inclinável | [INVENÇÃO, já no catálogo] |
 | 3015 | **Montgomery MTG-1D**, lançador de foguetes e de mísseis | [JOGADOR quanto ao modelo; INVENÇÃO quanto ao ano] |
@@ -204,6 +205,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Antiaéreo móvel | Skyguard SKG-3D | — | Kathil | [INVENÇÃO] |
 | Artilharia | Hellbringer HBG-80 (rodas) | Thunderclap TCL-155D (lagartas) | Kathil | [INVENÇÃO] |
 | Lançador de foguetes e mísseis | — | **Montgomery MTG-1D** (`../Veiculos/Montgomery_MTG-1D.md`) | Kathil | [JOGADOR] |
+| Remuniciador geral | ***Page* SCN-16D-R**, sobre o Scania, para os mundos | **Armiger ARM-1D** (`../Veiculos/Armiger_ARM-1D.md`), 280 por ano | Kathil | [JOGADOR] |
 | Posto de comando superpesado | — | **Mammoth MTH-1D** (`../Veiculos/Mammoth_MTH-1D.md`), seis por ano | Kathil | [JOGADOR] |
 | Engenharia de combate | Sapper SAP-1D | — | Ith | [INVENÇÃO] |
 | Transporte blindado de tropas | **Slim SLM-36D** (`../Veiculos/Slim_SLM-36D.md`) | — | Ith; GM sob licença | [JOGADOR] |

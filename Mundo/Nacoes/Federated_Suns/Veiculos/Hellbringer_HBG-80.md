@@ -132,7 +132,7 @@ Baterias de outras Casas e de mercenários que compram o Hellbringer rolam pela 
 
 ### 3.6 Organização
 
-- **Na AFFS:** baterias de seis peças, com um HBG-80C de comando e dois HBG-80R de remuniciamento; três baterias formam um batalhão de artilharia, nos regimentos de blindados e nas Equipes de Combate Regimentais [INVENÇÃO; ver `../../../Estrutura_Militar_das_Grandes_Casas.md`].
+- **Na AFFS:** baterias de seis peças, com um HBG-80C de comando e dois remuniciadores, Armiger ou, nas que ainda não trocaram, HBG-80R; três baterias formam um batalhão de artilharia, nos regimentos de blindados e nas Equipes de Combate Regimentais [INVENÇÃO; ver `../../../Estrutura_Militar_das_Grandes_Casas.md`].
 - **Ao lado do Thunderclap:** o Thunderclap, de lagartas, acompanha as unidades de assalto; o Hellbringer cobre as frentes longas e as estradas. Os dois usam a mesma munição.
 - **Nas milícias:** o HBG-40 ainda é a artilharia principal de muitas milícias planetárias da Federação.
 
@@ -395,7 +395,7 @@ Todo este histórico é [INVENÇÃO], salvo o que estiver marcado.
 | **HBG-40** | 2940 | Obus de 105 mm Kathil **FH 105-L** *Gideon*, Field Howitzer leve: 10 no hexágono e 5 nos vizinhos, 11 km (15 com propulsão adicional), 2 disparos por turno, 6 t, 30 disparos por tonelada; carregamento manual, equipe de seis; ainda nas milícias. O nome é o do juiz que derrotou um exército com trezentos homens, trombetas e tochas |
 | **HBG-80** | 2980 | Modelo atual, descrito nesta ficha |
 | **HBG-80C** | 2984 | Comando de bateria, sem peça: posto de comando da rede de batalha; rádios de longo alcance e computadores balísticos para seis peças; lançador de catapulta com dois drones de asa fixa (2 t; 6 horas de voo, enlace de 50 km; observador da artilharia de longo alcance) e drone designador (1 t), que guia as granadas a laser; kit de quartel-general (0,5 t; +1 na iniciativa de uma força de até um batalhão) |
-| **HBG-80R** | 2984 | Remuniciamento, sem peça: guindaste e 120 disparos de reserva em 12 t; reabastece uma peça em 6 minutos, pelo braço do carregador, sem a tripulação da peça sair da cabine |
+| **HBG-80R** | 2984 | Remuniciamento, sem peça: guindaste e 120 disparos de reserva em 12 t; reabastece uma peça em 6 minutos, pelo braço do carregador, sem a tripulação da peça sair da cabine. Fora de produção desde 3012: o **Armiger** (`Armiger_ARM-1D.md`) o substitui, enche os 12 prontos em 2 minutos e meio e os 50 em 8 [JOGADOR, 24/12/2026] |
 | **HBG-80M** | 2995 | Versão de milícia e exportação, sem radar de contrabateria e sem rede de batalha, e mais barata: cerca de 560.000 C-bills; o peso do radar vira 10 disparos a mais |
 
 [INVENÇÃO; os nomes das peças, os drones do HBG-80C e os números das variantes são escolha do narrador, a pedido do jogador]

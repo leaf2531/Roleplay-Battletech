@@ -273,6 +273,10 @@ A **cápsula da tropa** é mais comprida, de **7,8 m,** porque homem não se emp
 
 Cozinha, oficina, hospital e lançador de mísseis cabem na medida, mas não são de série. As unidades montam as suas sobre a Box P, com o que têm.
 
+### 7.7 O *Page:* SCN-16D-R [JOGADOR, 24/12/2026]
+
+O braço de 8 t e o tubo de granadas do Armiger, fixos neste chassi, com um quadro de 7 t e quatro caixas de 1 t: 750.000 C-bills. Remunicia as baterias rebocadas do Saker e as milícias, sem ninguém fora (`Armiger_ARM-1D.md`, seção 11). O Scania comum abastece o Armiger: larga dois quadros no chão, a 5 km da frente, e não espera.
+
 ---
 
 ## 8. A cápsula da tropa: Box T

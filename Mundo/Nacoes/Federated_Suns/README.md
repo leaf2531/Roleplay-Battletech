@@ -24,6 +24,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | Documento | O que é |
 |---|---|
 | [Catálogo de veículos da Federação dos Sóis](Veiculos/Catalogo_de_Veiculos_Federated_Suns.md) | Todas as fichas curtas, com o índice por código |
+| [Armiger ARM-1D](Veiculos/Armiger_ARM-1D.md) | Remuniciador blindado |
 | [Bradley Mk II (BRD-2D)](Veiculos/Bradley_BRD-2D.md) | Veículo de combate de infantaria |
 | [Churchill CHL-1D](Veiculos/Churchill_CHL-1D.md) | Tanque de batalha principal |
 | [Courser CRS-6D](Veiculos/Courser_CRS-6D.md) | Veículo tático leve |

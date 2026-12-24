@@ -203,9 +203,9 @@ Os seis tubos vêm num bloco selado de 7 t. Em posição, o bloco se ergue até 
 
 ### 6.3 Recarregar
 
-Troca-se o **bloco inteiro** de seis tubos, ou de dois. O carro que faz isso é o **remuniciador geral** das AFFS, que serve também à artilharia e aos foguetes, e tem ficha própria [a definir] [JOGADOR, 24/12/2026]. Até ela existir, vale a regra geral: 30 minutos por lançador, com um caminhão e um guindaste (`../../../Regras_de_Combate.md`, seção 2.14).
+Troca-se o **bloco inteiro** de seis tubos, ou de dois. Quem faz isso é o **Armiger,** o remuniciador geral das AFFS (`Armiger_ARM-1D.md`) [JOGADOR, 24/12/2026]: **9 minutos por lançador,** sem ninguém fora. Na bateria dos mundos, é o *Page,* o mesmo braço num Scania: 10. Sem eles, vale a regra geral: 30 minutos, com um caminhão e um guindaste (`../../../Regras_de_Combate.md`, seção 2.14).
 
-O manual manda recarregar a 1 km da posição de tiro, e nunca dois lançadores juntos.
+O manual manda recarregar de 1 a 3 km da posição de tiro, e nunca dois lançadores juntos. Do último míssil até poder atirar de novo, são 20 minutos.
 
 ---
 
@@ -407,14 +407,14 @@ Rangers e sabotadores ficam por conta de quem estiver por perto: a bateria não 
 | Posto SKR-1D-C | 1 | 7 |
 | Peça AD-V | 2 | 6 |
 | Equipe do engano | 1 Scania | 6 |
-| Remuniciamento | 2 remuniciadores [a definir] | 6 |
+| Remuniciamento | 2 Armiger | 6 |
 | Oficina | 2 Scania | 8 |
 | Transporte e cozinha | 3 Scania | 7 |
 | Comando e ligação | 2 Courser | 4 |
 | **Total** | **6 Saker, 2 antiaéreos, 10 de apoio** | **60** |
 
 - **Comanda um Captain.** O posto fica com ele ou com o oficial tático, em turnos de 6 horas.
-- **24 mísseis prontos e 24 nos remuniciadores.**
+- **24 mísseis prontos e 24 nos dois Armiger.**
 
 ### 12.2 A rebocada [JOGADOR quanto a ser a dos mundos, ao preço e aos 25 minutos]
 
@@ -561,7 +561,7 @@ Das 800, umas 50 ainda esperam o blindado e andam em carretas.
 **Fracos**
 - O radar é um só.
 - Cega nos primeiros 2 km e atrás de qualquer morro.
-- Vinte e quatro tiros, e depois meia hora.
+- Vinte e quatro tiros, e depois vinte minutos.
 - Não intercepta foguete nem bomba.
 - Sem infantaria própria: um pelotão de Rangers acaba com ela.
 - Trinta segundos por rajada bastam para quem estava esperando.
@@ -669,7 +669,6 @@ Os códigos, as fábricas, as versões A1 a A3, o histórico, a tabela de críti
 
 ### [a definir]
 
-- O remuniciador geral das AFFS: a próxima ficha.
 - As baterias de longo alcance das outras Casas.
 - Os radares fixos de vigilância da Royal Aircraft Works.
 

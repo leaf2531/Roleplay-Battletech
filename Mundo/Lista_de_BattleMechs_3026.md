@@ -37,7 +37,7 @@ São 547 variantes ao todo, só de base tecnológica da Esfera Interna, feitas a
 
 ### 2.1 Os níveis [ESTIMATIVA]
 
-A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa.** "MC 20" na coluna da Federação, na linha do Enforcer, quer dizer: de cada cem médios das AFFS, uns vinte são Enforcers.
+A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa.** "MC 31" na coluna da Federação, na linha do Enforcer, quer dizer: de cada cem médios das AFFS, uns trinta são Enforcers.
 
 | Nível | Sigla | Fatia da classe |
 |---|---|---|
@@ -54,6 +54,7 @@ A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa
 2. Para 3026, tomei a média entre os dois anos, mais perto de 3028, e uma mistura de tropa: 10% de elite, 25% de primeira linha, 30% de linha, 20% de segunda e 15% de milícia.
 3. Somei tudo dentro de cada classe de peso e tirei a porcentagem.
 4. **Na Federação, a produção definida pelo jogador passa por cima** (`Nacoes/Federated_Suns/Empresas/Royal_BattleMech_Works.md`, seção 5.1). Os dez modelos encomendados pelas AFFS ganharam peso conforme a encomenda: o Enforcer, com 72 por ano, conta em triplo; o Dervish, com 36, em dobro; o Atlas, com 6, quase não muda.
+5. **Onde a ficha aprofundada já diz quantos existem, vale a ficha** [JOGADOR]: 900 Stingers em 2.700 leves e 1.100 Enforcers em 3.600 médios. Os outros da mesma classe dividem o resto.
 
 ### 2.3 Quanto cada Casa tem de cada classe [BASE; DEDUÇÃO quanto às porcentagens]
 
@@ -67,6 +68,8 @@ A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa
 | Periferia | 40% | 33% | 20% | 7% |
 
 A Federação e a Confederação usam a divisão geral da Esfera Interna, porque a base não dá uma própria a elas.
+
+**A Federação tem cerca de 9.000 'Mechs** [JOGADOR, 24/12/2026]: 2.700 leves, 3.600 médios, 1.800 pesados e 900 de assalto. É a porcentagem da coluna dela vezes esses números que diz quantos há de cada modelo.
 
 **Para montar uma força:** sorteie a classe por esta tabela e o modelo pela porcentagem da coluna da Casa.
 
@@ -82,19 +85,19 @@ A coluna da ComStar é **segredo do narrador:** quase ninguém em 3026 sabe que 
 
 | Modelo | Base | t | Ano | Var. | MUL | Fed. | Comb. | Lyran | Liga | Conf. | Com. | Merc. | Per. | Casa |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Wasp** | WSP-1A | 20 | 2471 | 7 | 3520 | MC 24 | MC 27 | MC 27 | MC 32 | MC 36 | C 5 | MC 30 | MC 19 | Confederação |
-| **Locust** | LCT-1V | 20 | 2499 | 10 | 1901 | MC 17 | MC 17 | MC 19 | MC 23 | MC 26 | I 4 | MC 15 | MC 19 | Lyran |
-| **Stinger** | STG-3R | 20 | 2479 | 5 | 3061 | MC 17 | MC 13 | MC 19 | MC 21 | MC 18 | C 5 | MC 22 | MC 19 | Federação |
-| **Firestarter** | FS9-H | 35 | 2703 | 4 | 1096 | C 6 | C 7 | MC 10 | C 8 | C 6 | I 4 | C 8 | MC 19 | Lyran |
-| **Javelin** | JVN-10N | 30 | 2751 | 4 | 1675 | C 9 | I 3 | I 4 | I 3 | R 1 | I 4 | I 4 | I 4 | Federação |
-| **Valkyrie** | VLK-QA | 30 | 2787 | 2 | 3372 | MC 15 | — | R 1 | — | — | — | I 3 | — | Federação |
+| **Wasp** | WSP-1A | 20 | 2471 | 7 | 3520 | MC 19 | MC 27 | MC 27 | MC 32 | MC 36 | C 5 | MC 30 | MC 19 | Confederação |
+| **Locust** | LCT-1V | 20 | 2499 | 10 | 1901 | MC 14 | MC 17 | MC 19 | MC 23 | MC 26 | I 4 | MC 15 | MC 19 | Lyran |
+| **Stinger** | STG-3R | 20 | 2479 | 5 | 3061 | MC 33 | MC 13 | MC 19 | MC 21 | MC 18 | C 5 | MC 22 | MC 19 | Federação |
+| **Firestarter** | FS9-H | 35 | 2703 | 4 | 1096 | I 4 | C 7 | MC 10 | C 8 | C 6 | I 4 | C 8 | MC 19 | Lyran |
+| **Javelin** | JVN-10N | 30 | 2751 | 4 | 1675 | C 7 | I 3 | I 4 | I 3 | R 1 | I 4 | I 4 | I 4 | Federação |
+| **Valkyrie** | VLK-QA | 30 | 2787 | 2 | 3372 | MC 12 | — | R 1 | — | — | — | I 3 | — | Federação |
 | **Commando** | COM-2D | 25 | 2486 | 9 | 670 | — | — | MC 14 | — | — | — | C 6 | I 3 | Lyran |
 | **UrbanMech** | UM-R60 | 30 | 2675 | 6 | 3354 | I 3 | I 2 | I 3 | I 2 | I 4 | I 4 | R 1 | C 5 | Confederação |
 | **Panther** | PNT-9R | 35 | 2759 | 3 | 2425 | MR | MC 13 | MR | — | R 1 | I 2 | R 1 | C 7 | Combine |
 | **Jenner** | JR7-D | 35 | 2785 | 4 | 1692 | MR | C 9 | R 1 | MR | R 1 | I 3 | R 1 | I 3 | Combine |
 | **Spider** | SDR-5V | 30 | 2650 | 3 | 3010 | R 1 | I 3 | R 1 | I 3 | R 1 | I 3 | MR | MR | Liga |
 | **Hermes** | HER-1A | 30 | 2856 | 4 | 1485 | — | R 1 | — | I 4 | I 2 | I 4 | — | — | Liga |
-| **Hornet** | HNT-151 | 20 | 2760 | 2 | 1545 | I 3 | — | — | — | — | — | C 5 | — | Federação |
+| **Hornet** | HNT-151 | 20 | 2760 | 2 | 1545 | I 2 | — | — | — | — | — | C 5 | — | Federação |
 | **Mongoose** | MON-67 | 25 | 2830 | 6 | 2210 | R 1 | R 1 | MR | MR | MR | C 5 | MR | — | Lyran |
 | **Ostscout** | OTT-7J | 35 | 2600 | 2 | 2366 | MR | MR | MR | R 1 | R 1 | C 5 | MR | R 1 | Liga |
 | **SuburbanMech** | UM-R90 | 30 | 3018 | 1 | 7928 | R 1 | — | — | — | — | — | — | — | Federação |
@@ -114,24 +117,24 @@ A coluna da ComStar é **segredo do narrador:** quase ninguém em 3026 sabe que 
 
 | Modelo | Base | t | Ano | Var. | MUL | Fed. | Comb. | Lyran | Liga | Conf. | Com. | Merc. | Per. | Casa |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Shadow Hawk** | SHD-2H | 55 | 2550 | 7 | 2901 | MC 13 | MC 19 | MC 13 | MC 14 | MC 17 | C 7 | MC 17 | MC 17 | Combine |
-| **Wolverine** | WVR-6R | 55 | 2575 | 7 | 3573 | MC 13 | MC 19 | MC 13 | MC 14 | MC 13 | C 8 | C 9 | MC 12 | Combine |
-| **Phoenix Hawk** | PXH-1 | 45 | 2568 | 7 | 2491 | C 8 | MC 12 | MC 13 | C 9 | MC 12 | C 7 | MC 13 | MC 12 | Combine |
-| **Griffin** | GRF-1N | 55 | 2492 | 7 | 1297 | C 7 | C 7 | MC 14 | C 5 | I 3 | I 3 | C 9 | C 6 | Lyran |
+| **Shadow Hawk** | SHD-2H | 55 | 2550 | 7 | 2901 | MC 11 | MC 19 | MC 13 | MC 14 | MC 17 | C 7 | MC 17 | MC 17 | Combine |
+| **Wolverine** | WVR-6R | 55 | 2575 | 7 | 3573 | MC 12 | MC 19 | MC 13 | MC 14 | MC 13 | C 8 | C 9 | MC 12 | Combine |
+| **Phoenix Hawk** | PXH-1 | 45 | 2568 | 7 | 2491 | C 7 | MC 12 | MC 13 | C 9 | MC 12 | C 7 | MC 13 | MC 12 | Combine |
+| **Griffin** | GRF-1N | 55 | 2492 | 7 | 1297 | C 6 | C 7 | MC 14 | C 5 | I 3 | I 3 | C 9 | C 6 | Lyran |
 | **Hunchback** | HBK-4G | 50 | 2572 | 6 | 1552 | I 4 | I 4 | C 6 | C 5 | C 5 | C 6 | C 8 | I 4 | Confederação |
 | **Trebuchet** | TBT-5N | 50 | 2799 | 5 | 3297 | R 1 | I 3 | I 3 | MC 14 | I 3 | C 8 | C 6 | I 4 | Liga |
-| **Centurion** | CN9-A | 50 | 2801 | 4 | 516 | C 9 | I 3 | I 3 | I 3 | I 3 | R 1 | I 4 | R 1 | Federação |
-| **Enforcer** | ENF-4R | 50 | 2777 | 1 | 976 | MC 20 | — | R 1 | — | — | — | I 3 | — | Federação |
+| **Centurion** | CN9-A | 50 | 2801 | 4 | 516 | C 8 | I 3 | I 3 | I 3 | I 3 | R 1 | I 4 | R 1 | Federação |
+| **Enforcer** | ENF-4R | 50 | 2777 | 1 | 976 | MC 31 | — | R 1 | — | — | — | I 3 | — | Federação |
 | **Hermes II** | HER-2S | 40 | 2798 | 4 | 1497 | — | I 3 | — | MC 11 | C 7 | — | I 4 | — | Liga |
 | **Vulcan** | VL-2T | 40 | 2777 | 5 | 3458 | R 1 | C 7 | C 9 | MR | MR | I 3 | I 4 | I 4 | Lyran |
-| **Cicada** | CDA-2A | 40 | 2740 | 4 | 591 | I 2 | I 3 | I 3 | I 3 | I 3 | R 1 | I 4 | C 6 | Liga |
-| **Blackjack** | BJ-1 | 45 | 2757 | 4 | 373 | I 4 | I 3 | I 3 | I 3 | I 3 | I 2 | I 3 | I 4 | Federação |
+| **Cicada** | CDA-2A | 40 | 2740 | 4 | 591 | R 1 | I 3 | I 3 | I 3 | I 3 | R 1 | I 4 | C 6 | Liga |
+| **Blackjack** | BJ-1 | 45 | 2757 | 4 | 373 | I 3 | I 3 | I 3 | I 3 | I 3 | I 2 | I 3 | I 4 | Federação |
 | **Wyvern** | WVE-6N | 45 | 2821 | 5 | 3599 | R 1 | I 3 | R 1 | I 4 | I 4 | C 9 | I 3 | C 8 | Liga |
 | **Vindicator** | VND-1R | 45 | 2826 | 4 | 3422 | — | — | — | — | MC 14 | — | R 1 | — | Confederação |
 | **Scorpion** | SCP-1N | 55 | 2570 | 1 | 2837 | R 1 | I 2 | R 1 | I 4 | I 4 | R 1 | I 3 | MC 12 | Confederação |
-| **Crab** | CRB-20 | 50 | 2810 | 4 | 715 | I 2 | R 1 | I 3 | I 2 | R 1 | MC 18 | I 3 | MR | Lyran |
+| **Crab** | CRB-20 | 50 | 2810 | 4 | 715 | R 1 | R 1 | I 3 | I 2 | R 1 | MC 18 | I 3 | MR | Lyran |
 | **Whitworth** | WTH-1 | 40 | 2689 | 3 | 3538 | R 1 | I 3 | I 2 | I 2 | I 2 | MR | R 1 | — | Combine |
-| **Dervish** | DV-6M | 55 | 2570 | 4 | 878 | C 7 | R 1 | R 1 | MR | R 1 | R 1 | MR | I 4 | Federação |
+| **Dervish** | DV-6M | 55 | 2570 | 4 | 878 | C 6 | R 1 | R 1 | MR | R 1 | R 1 | MR | I 4 | Federação |
 | **Sentinel** | STN-3L | 40 | 2652 | 6 | 2860 | — | MR | I 4 | — | — | C 8 | — | — | Lyran |
 | **Assassin** | ASN-21 | 40 | 2676 | 4 | 127 | R 1 | R 1 | R 1 | I 2 | — | R 1 | MR | MR | Liga |
 | **Hatchetman** | HCT-3F | 45 | 3023 | 3 | 1410 | R 1 | — | R 1 | — | — | — | — | — | Lyran |
@@ -246,7 +249,7 @@ Setenta e cinco modelos: quatro leves, quatro médios, quatro pesados e três de
 | **Liga** | Hermes, Spider, Flea*, Ostscout* | Hermes II, Trebuchet, Wyvern, Assassin | Orion, Quickdraw, Guillotine, Exterminator | Awesome, Banshee, Goliath |
 | **Confederação** | Raven*, Wasp, UrbanMech, Firebee* | Vindicator, Hunchback, Scorpion, Clint* | Catapult, Cataphract, Grasshopper, Ostsol | Longbow, Striker, Highlander* |
 
-**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788. A Federação tem 1.200 dos 5.000 [JOGADOR], e a coluna dela sobe quando o total de 'Mechs das AFFS estiver definido.
+**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`) e Enforcer (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788.
 
 **Em uso e só com ficha resumida:** Black Knight, Bombardier, Chameleon, Champion, Cicada, Crab, Hammerhands, King Crab, Kintaro, Koschei, Phoenix Hawk LAM, Stinger LAM, SuburbanMech, Viper, Wasp LAM.
 
@@ -280,5 +283,5 @@ A mistura de tropa, os cortes dos níveis, o peso extra da produção das AFFS, 
 ### A definir
 
 - O que a raridade muda nas regras: preço e prazo de compra, peças e reparo, e se um modelo típico de outra Casa chama atenção.
-- Quantos 'Mechs cada Casa tem ao todo, para trocar porcentagem por número de máquinas.
+- Quantos 'Mechs as outras quatro Casas têm ao todo. A Federação tem cerca de 9.000 [JOGADOR].
 - As linhas da General Motors e da Robinson Standard BattleWorks, que ainda não têm modelo e vão mexer nas colunas da Federação.

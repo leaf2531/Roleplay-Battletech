@@ -244,6 +244,8 @@ O número é o da seção, dentro da ficha.
 | `../Armas/FC-14.md` | 4, tiro; 5, oficiais, MechWarrior a pé, observação e duelo |
 | `../Armas/FI-M20.md` | 4, tiro; 9, números de jogo |
 | `../Armas/Whipcord.md` | 4, tiro e identificação de amigo ou inimigo |
+| `../Armas/M-60.md` | 4, tiro, granadas e espoleta; 5, o esquadrão MT; 8, números de jogo |
+| `../Armas/AFFS_Standard_Military_Gear.md` | 2, material capturado; 3, os três capacetes; 4, colete; 5, uniforme, camuflagem, bota e máscara; 6, rádio e visão; 7, granadas; 8, kit de ferido; 9, ração, água, abrigo e sobrevivência; 10, cargas e marcha |
 | `../Armas/Congreve_e_Hale.md` | 4, Congreve; 5, Hale; 6, munição anti-'Mech |
 
 ### 7.3 Naves

@@ -44,6 +44,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 
 | Documento | O que é |
 |---|---|
+| [AFFS Standard Military Gear](Armas/AFFS_Standard_Military_Gear.md) | O equipamento padrão do soldado |
 | [Congreve e Hale](Armas/Congreve_e_Hale.md) | Os lançadores de foguetes e de mísseis |
 | [DV-10 "Démonté"](Armas/DV-10.md) | Pistola de MechWarriors e pilotos |
 | [DV-12 "Enfant Perdu"](Armas/DV-12.md) | Escopeta compacta da Du Val's Division |
@@ -53,6 +54,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [FI-M20 "Mattock"](Armas/FI-M20.md) | Lança-foguetes de ombro |
 | [FI-M9](Armas/FI-M9.md) | Submetralhadora de defesa pessoal |
 | [KOW-76 "Drumfire"](Armas/KOW-76.md) | Metralhadora leve |
+| [M-60](Armas/M-60.md) | Morteiro leve de 60 mm da infantaria |
 | [M-84 "Stonewall"](Armas/M-84.md) | Metralhadora pesada de posição |
 | [FIM-68 "Whipcord"](Armas/Whipcord.md) | Míssil antiaéreo de ombro |
 

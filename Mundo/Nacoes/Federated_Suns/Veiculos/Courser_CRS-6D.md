@@ -35,7 +35,7 @@
 | Preço em 3026 | **60.000** C-bills | **130.000** C-bills | [ESTIMATIVA] |
 | Produção | 5.000 por ano; 68.000 em uso | 1.500 por ano; 22.000 em uso | [JOGADOR quanto às somas de 6.500 e 90.000; ESTIMATIVA quanto à divisão] |
 
-**Kits e variantes:** reconhecimento, comando, rebocador de morteiro, Rangers e sinais (seção 13) [JOGADOR].
+**Kits e variantes:** reconhecimento, comando, morteiro, Rangers e sinais (seção 13) [JOGADOR].
 
 ---
 
@@ -449,7 +449,7 @@ A defesa do Courser é não ser visto, e quem o compra precisa acreditar nisso.
 |---|---|---|---|---|
 | **Reconhecimento** (*Recon*) | -R | As duas; a leve é a regra | 4 horas | 68.000 |
 | **Comando e ligação** (*Command*) | -C | As duas; a Barded é a regra | 4 horas | 50.000 |
-| **Rebocador de morteiro** (*Mortar*) | -M | As duas; a leve é a regra | 1 hora | 3.300 |
+| **Morteiro** (*Mortar*) | -M | As duas; a leve é a regra | 1 hora | 3.300 |
 | **Sinais** (*Electronic*) | -E | Só a Barded | 4 horas | 110.000 |
 | **Rangers,** longo alcance (*Long Range*) | -L | De fábrica, sobre a leve | — | O carro inteiro, 79.000 |
 
@@ -484,19 +484,19 @@ Quatro a bordo: motorista, operador de rádio, oficial e ajudante. O banco do me
 
 **Regra:** o oficial comanda andando, até 7 PM, sem perder a rede. Um posto de comando de pelotão ou de grupo que só usa carros destes muda de lugar em 10 minutos. O da divisão continua precisando de barraca.
 
-### 13.3 Rebocador de morteiro, CRS-6D-M
+### 13.3 Morteiro, CRS-6D-M [JOGADOR, 24/12/2026, quanto ao M-60, às 32 e à saída do 120 mm]
 
 | Item | Dado |
 |---|---|
-| A bordo | A guarnição de seis e 8 granadas de 120 mm nas gavetas da caçamba |
-| No reboque, 1,5 t | O morteiro sobre rodas, com uns 600 kg, e 27 granadas |
-| Ao todo | 35 disparos: 17 turnos de fogo na cadência normal |
-| Velocidade | 8 PM em estrada; 4 no campo |
-| Pôr em posição | 2 minutos (12 turnos) |
-| Sair | 1 minuto (6 turnos) |
+| A bordo | O esquadrão MT, com o M-60 e as 38 granadas que ele leva a pé |
+| Nas gavetas da caçamba | Mais 32 granadas de 60 mm, à prova de estilhaço |
+| Ao todo | 70 disparos: 23 turnos de fogo |
+| Velocidade | A do carro: nada vai no reboque |
+| Pôr em posição | O esquadrão desce em 1 turno e atira no seguinte |
+| Sair | 1 turno |
 | Preço | 63.300 |
 
-Quatro formam o pelotão de artilharia da divisão de linha: um por peça MT. O morteiro de infantaria da Federação está [a definir]; os números valem para um de 120 mm rebocado. Sem morteiro, o mesmo engate puxa uma carreta de água, de munição ou um gerador G-60.
+Quatro formam o pelotão de artilharia da divisão de linha: um por peça MT. Até 3016, puxava um de 120 mm, que saiu das AFFS; o M-60 (`../Armas/M-60.md`) vai a bordo. O engate continua lá e puxa uma carreta de água, de munição ou um gerador G-60.
 
 ### 13.4 Rangers, CRS-6D-L
 
@@ -854,6 +854,5 @@ O nome Barded e a sigla B, os modos, a AT-250, a designação D200-BP-20B, os no
 
 ### [a definir]
 
-- O morteiro de infantaria que o -M reboca.
 - O avião de transporte que lança o Courser de paraquedas.
 - Uma ambulância leve: não foi pedida. O ferido do batalhão montado sai de Slim ou de Percheron.

@@ -12,12 +12,11 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
-| 2 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
-| 3 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
-| 4 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
-| 5 | Navios | A doutrina pede 700; o catálogo não bate com ela |
-| 6 | Unidades e bases | Usam tudo o que vem antes |
+| **Agora** | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
+| 2 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
+| 3 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
+| 4 | Navios | A doutrina pede 700; o catálogo não bate com ela |
+| 5 | Unidades e bases | Usam tudo o que vem antes |
 
 ---
 
@@ -25,10 +24,10 @@
 
 | Item | Situação |
 |---|---|
-| Uniforme, capacete e colete próprios da AFFS | Falta: hoje são os genéricos de todas as Casas |
-| Granadas de mão | Falta: o soldado leva três, sem modelo nem regra |
-| Rádios de esquadrão e de pelotão | Falta |
-| Visão noturna, binóculo e designador laser portátil | Falta: sem o designador, o pelotão tático não guia os mísseis |
+| Uniforme, capacete, colete e mochila próprios da AFFS | **Feito:** AFFS Standard Military Gear (`../Armas/AFFS_Standard_Military_Gear.md`) |
+| Granadas de mão | **Feito:** FI-G18 a FI-G23, na mesma ficha |
+| Rádios de esquadrão e de pelotão | **Feito:** FS/PRC-20, -24 e -30, na mesma ficha |
+| Visão noturna, binóculo e designador laser portátil | **Feito:** FS/PVS-16 e FS/PED-5, na mesma ficha |
 | Kit de engenheiro: demolição, detector de minas | Falta |
 | Kit de médico: bolsa, maca, tenda de tratamento | Falta |
 | Trajes: tripulante, piloto, paraquedista, mergulhador, frio, camuflagem de atirador | Falta |
@@ -37,7 +36,7 @@
 
 | Item | Situação |
 |---|---|
-| Morteiro do pelotão de artilharia | Falta |
+| Morteiro do pelotão de artilharia | **Feito:** M-60, de um homem só (`../Armas/M-60.md`) |
 | KOW-60 do granadeiro, M-102 Hammerhand, Spike, David, Longbow, os dois fuzis de atirador designado, pistola Warden | Curta |
 
 ## 4. Veículos de combate

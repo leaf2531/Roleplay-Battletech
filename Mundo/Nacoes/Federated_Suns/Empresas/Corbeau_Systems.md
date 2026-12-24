@@ -163,6 +163,9 @@ Ficha do helicóptero: `../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os senso
 | FS/SPS-70 | **Harfang N** | Radar naval de vigilância | Detecta navios a 40 km e aeronaves a 80 km; ligado, denuncia o navio a mísseis antirradiação | Na ficha do navio | 600.000 |
 | FS/SYQ-8 | **Regard** (olhar) | Sistema de combate naval: liga sensores, armas e rede de batalha do navio | Rede de batalha (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 9) entre o navio e os seus helicópteros e aeronaves; −1 para acertar com as armas do navio contra o alvo que outro sensor da rede acompanha | Na ficha do navio | 1.800.000 |
 | FS/PAS-14 | **Prunelle** (pupila) | Mira térmica de fuzil | O fuzileiro com ela ignora o +2 de escuridão e o +1 de névoa com aquela arma | 0,9 kg | 2.400 |
+| FS/PRC-20, FS/PRC-24 e FS/PRC-30 | Sem nome [JOGADOR] | Os rádios do soldado das AFFS: no abafador do capacete, do sargento e do pelotão | 1,5, 12 e 50 km; o último, na rede de batalha (`../Armas/AFFS_Standard_Military_Gear.md`, seção 6) | No capacete; 0,9 kg; 6 kg | 260; 2.900; 14.000 |
+| FS/PVS-16 | Sem nome [JOGADOR] | Monóculo de visão noturna do soldado: L, luz ampliada; T, térmica | Some o +2 de escuridão até 13 hexágonos, ou 30 com a térmica | 0,35 kg | 1.300; 2.500 |
+| FS/PED-5 | Sem nome [JOGADOR] | Binóculo térmico com telêmetro e designador, um por pelotão | Vê a 6 km e designa a 5 | 1,9 kg | 38.000 |
 | FS/PAS-18 | **Veilleur** (vigia) | Mira térmica de metralhadora pesada, para a M-84A4 da Federated Industries, entregue ao Intendente | Ignora o +2 de escuridão e o +1 de névoa; vê um homem a 1.500 m (`../Armas/M-84.md`, seção 6) | 1,6 kg | 3.800 |
 
 ### 5.4 Guerra eletrônica e drones

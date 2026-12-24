@@ -201,7 +201,7 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Armas:* a KOW-76 do esquadrão num trilho; na blindada, M-102 de 12,7 mm em estação remota, trocável.
 *Aparência:* largo, baixo e facetado, com o para-brisa muito inclinado, uma barra de luz estreita na frente, rodas grandes quase nos cantos e uma caçamba curta; a blindada é mais alta, de vidros pequenos, com a estação no teto.
 *Função:* leva a infantaria 500 km numa noite e a deixa a 2 km do inimigo. Entra no Percheron e cai de paraquedas. A leve não tem proteção nenhuma; a blindada tem 20 pontos e fundo em V contra minas.
-*Variantes:* **CRS-6D-B** *Barded*, a blindada; kits **-R**, reconhecimento; **-C**, comando; **-M**, rebocador de morteiro; **-E**, sinais; e **-L**, dos Rangers, com 1.200 km.
+*Variantes:* **CRS-6D-B** *Barded*, a blindada; kits **-R**, reconhecimento; **-C**, comando; **-M**, esquadrão de morteiro; **-E**, sinais; e **-L**, dos Rangers, com 1.200 km.
 *Ficha completa:* `Courser_CRS-6D.md`.
 
 **TR-13 · Scania SCN-16D** [JOGADOR] · caminhão pesado · 30 t cheio, 50 com reboque · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 2985 · 230.000 C-bills, já em valor de 3026

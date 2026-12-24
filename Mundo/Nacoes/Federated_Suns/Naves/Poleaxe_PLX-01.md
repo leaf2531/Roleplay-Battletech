@@ -590,7 +590,7 @@ Outras limitações vêm da forma: o canhão só atira para a frente; por baixo,
 | Emprego | Poleaxe | Porta-caças [a definir] | De comando [a definir] | Total |
 |---|---|---|---|---|
 | Quinze frotas | 30, duas por frota | 15, um por frota | 15, um por frota | 60 |
-| Reserva das Marcas | 5 | 3 | — | 8 |
+| Reserva geral, quatro esquadras | 5 | 3 | — | 8 |
 | Em doca | 4 | 2 | — | 6 |
 | Escola | 1 | — | — | 1 |
 | **Total** | **40** | **20** | **15** | **75** |

@@ -268,7 +268,7 @@ Cada peça tem uma sigla em inglês, usada nas ordens e nas fichas de jogo.
 
 | Sigla | Peça | Quem e com quê | Regra |
 |---|---|---|---|
-| **MT** | Morteiro (*Mortar*) | Um morteiro. O modelo de infantaria está [a definir]; até lá, o Field Mortar médio de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 4.2, rebocado | Responde ao pelotão em que está em 1 turno a menos |
+| **MT** | Morteiro (*Mortar*) | Um morteiro leve de 60 mm, que um só soldado leva (`../Armas/M-60.md`), e 38 granadas [JOGADOR, 24/12/2026]. Os outros esquadrões não têm | 4 no hexágono e 1 nos vizinhos, até 1.600 m, três por turno; além disso, os obuses. Responde ao pelotão em que está em 1 turno a menos |
 | **SG** | Sinais (*Signals*) | Interferidor num veículo leve, escuta, linha telefônica | +1 na rolagem de cegar; enquanto o fio existir, o pelotão não perde a voz |
 | **MD-C** | Recolhimento (*Medical, Collection*) | Seis padioleiros-socorristas | O ferido grave do pelotão sobrevive com 5 ou mais, se recolhido em 30 minutos |
 | **MD-T** | Tratamento (*Medical, Treatment*) | Um médico, dois enfermeiros, três auxiliares, uma tenda | Parte do pelotão médico (5.6) |
@@ -959,4 +959,3 @@ Composição e efetivos das unidades, todas as rolagens, perdas, distâncias, pr
 
 ### [a definir]
 - A defesa eletrônica e a doutrina de cada uma das outras Casas.
-- O morteiro de infantaria do pelotão de artilharia.

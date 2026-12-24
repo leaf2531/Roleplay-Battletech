@@ -789,6 +789,14 @@ Ceres Metals, Capella · 3021 · míssil filoguiado pesado de 152 mm · lançado
 *Aparência:* lançador de tripé com mira térmica rudimentar e um tubo de míssil longo pintado de verde, com uma faixa vermelha. O nome significa "flecha vermelha".
 *Uso:* equipe de três da CCAF. O míssil pesado pode furar a blindagem lateral de um 'Mech médio. Como no Basilisco, o atirador precisa acompanhar o alvo até o impacto.
 
+### 14.1 Morteiro leve
+
+**MO-01 · Ashcombe Ordnance M-60** [JOGADOR]
+Ashcombe Ordnance, New Syrtis · 3014 · 60 mm · carga pela boca · 5,4 kg · 8.400 C-bills, 48 a 58 cada granada
+*Aparência:* tubo curto de titânio, com uma plaquinha redonda no fundo, manga de tecido no meio e uma tela pequena no lado.
+*Uso:* um por esquadrão de morteiro das AFFS, levado e disparado por um só soldado. 4 no hexágono e 1 nos vizinhos, de 70 a 1.600 m, três por turno.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/M-60.md`.
+
 ---
 
 ## 15. Proteção corporal [INVENÇÃO]
@@ -850,6 +858,12 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 *Aparência:* colete porta-placas cinza-esverdeado, com placas de cerâmica da Lefèvre sobre suporte de polímero balístico da Pelletier, mais finas que as placas pesadas comuns.
 *Uso:* a proteção da Garde e dos Tirailleurs, vendida à Sirdar Capellan March Militia, a polícias e a empresas de segurança. **Regra:** dá N4 no tronco sem a penalidade do colete pesado (PC-05): quem o veste não anda mais devagar nem se cansa mais depressa que com o porta-placas comum.
 
+**PC-12 · AFFS Standard Military Gear** [JOGADOR]
+Federated Industries e Corbeau Systems · 3012 · N4 no peito e nas costas, N2 nos lados; capacete Sallet, N2 com N3 na testa · 22 kg em combate, com arma e munição · 1.980 C-bills; 3.880 com a visão noturna
+*Aparência:* colete liso de encaixes, capacete de corte alto com abafadores e óculos, uniforme em uma de três camuflagens, com o sol e a espada em tom apagado no ombro e no peito.
+*Uso:* todo soldado das AFFS. Três capacetes: o padrão, o de máscara transparente de rosto inteiro e o de acessórios. Rádio de esquadrão no abafador e visão noturna para todos.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/AFFS_Standard_Military_Gear.md`.
+
 ---
 ## 16. Loadouts das Grandes Casas [INVENÇÃO sobre CÂNONE]
 
@@ -882,10 +896,13 @@ O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo g
 | Tripulações de blindados | SM-13 FI-M9 | PI-01 Warden |
 | MechWarriors e pilotos | SM-13 FI-M9, em duas partes na bolsa do assento | PI-16 DV-10 Démonté |
 | Atirador de precisão | RP-01 Longbow; na elite, RP-11 FC-14 Braconnier | PI-01 Warden; na elite, SM-13 FI-M9 |
+| Morteiro, um por esquadrão MT | MO-01 M-60 | SM-13 FI-M9 |
 | Apoio do pelotão | MP-01 Hammerhand; MP-07 Stonewall, na defesa; AM-01 David | SM-13 FI-M9 |
 
-**Proteção:** PC-08 na linha; PC-03 nas tropas de apoio; PC-10 nas Marcas de atmosfera contaminada.
-**Granadas:** duas de fragmentação e uma de fumaça por homem; o granadeiro leva mais doze de 30 mm.
+**Proteção e equipamento** [JOGADOR, 24/12/2026]: o PC-12, *AFFS Standard Military Gear,* em todas as AFFS; PC-08 e a primeira versão do PC-12 nas milícias; PC-10 nas Marcas de atmosfera contaminada.
+**Granadas:** duas FI-G18 de fragmentação e uma de fumaça, atordoante, incendiária ou termobárica por homem; o granadeiro leva mais doze de 30 mm.
+
+As cargas, a mochila e a ração das AFFS estão na ficha do PC-12. **As de baixo são as das milícias** e das AFFS antes de 3012.
 
 **As cargas**
 | Carga | O que leva | Peso |

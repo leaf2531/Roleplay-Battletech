@@ -164,7 +164,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Sixiang_SXG-5L.md` | 3.3, manobras; 8, armamento; 9, controle de tiro e sensores; 10, guerra eletrônica; 12, módulos; 20, números de jogo |
 | `../Veiculos/Tiedun_TD-2L.md` | 3.2, manobras; 7, mobilidade; 8.1, canhões Houyi; 8.2, postura de escudo; 8.3, mísseis Tiebi; 9, sensores; 17, números de jogo |
 
-A corveta ESC-22 (`../../../Naves/ESC-22.md`), o Courier (`../../../Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
+A corveta ESC-22 (`../../Independentes/Naves/ESC-22.md`), o Courier (`../../Independentes/Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
 
 ---
 

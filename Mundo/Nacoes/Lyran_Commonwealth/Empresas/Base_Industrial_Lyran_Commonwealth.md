@@ -6,7 +6,7 @@
 >
 > Decisões do jogador de 23/12/2026. **Os dois documentos com os números:** `Armamentistas_Lyran_Commonwealth.md` (a Defiance, as seis complexas e as de meia cadeira) e `Cadeia_de_Recursos_Lyran_Commonwealth.md` (extração e refino).
 >
-> Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Draconis_Combine/Empresas/Base_Industrial_Draconis_Combine.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../Free_Worlds_League/Empresas/Base_Industrial_Free_Worlds_League.md`, `../../../Economia_3026.md` e `../../../Naves/ESC-22.md`.
+> Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Draconis_Combine/Empresas/Base_Industrial_Draconis_Combine.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../Free_Worlds_League/Empresas/Base_Industrial_Free_Worlds_League.md`, `../../../Economia_3026.md` e `../../Independentes/Naves/ESC-22.md`.
 
 ---
 

@@ -41,7 +41,7 @@ Tudo o que é só da Comunidade de Lyran fica aqui. O que serve a mais de uma Ca
 | Comando, patentes, academias e forças especiais da LCAF | [Estrutura Militar](../../Estrutura_Militar_das_Grandes_Casas.md), 3 |
 | Armas por função e cargas do soldado | [Infantaria](../../Armas_e_Equipamento_de_Infantaria.md), 16.2 |
 | Doutrina naval | [Forças Navais](../../Forcas_Navais.md), 3 |
-| Corveta ESC-22 e caça Courier, com a versão da Casa | [ESC-22](../../Naves/ESC-22.md) e [Courier](../../Veiculos/Courier_COU-001.md) |
+| Corveta ESC-22 e caça Courier, com a versão da Casa | [ESC-22](../Independentes/Naves/ESC-22.md) e [Courier](../Independentes/Veiculos/Courier_COU-001.md) |
 | Caça Starscream, com a versão da Casa | [Starscream](../Federated_Suns/Veiculos/Starscream_SCR-1.md) |
 
 ### Armas de infantaria da Casa

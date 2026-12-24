@@ -54,6 +54,7 @@ As condições e os efeitos das quatro manobras estão em `../../../Armas_de_Vei
 
 - **Casco abaixo** fica fora da lista: a tripulação das AFFS rola 2D6 para fazer, salvo se a ficha do veículo disser outra coisa [DEDUÇÃO].
 - **A companhia e o pelotão** têm regras próprias em `../Doutrina/Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
+- **Salto alternado,** manobra de 'Mech [JOGADOR, 24/12/2026]: dois Stingers a até 5 hexágonos, um salta enquanto o outro atira, e quem atira neles leva +1. Exige piloto das AFFS com 40 horas de curso (`../BattleMechs/Stinger_STG-3D.md`, seção 8.3).
 
 ---
 
@@ -204,11 +205,27 @@ Decisão do jogador, 23/12/2026. A estatal de 'Mechs da Federação faz um giros
 - **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS.
 - **O *Keep* não salva de cockpit esmagado:** acerto que destrói a cabeça mata como sempre.
 
+### 6.1 O cockpit compacto *Thimble*, da General Motors [JOGADOR, 24/12/2026; INVENÇÃO quanto ao nome]
+
+| Peça | Efeito | Preço da peça | Comum |
+|---|---|---|---|
+| **Cockpit GM C-25 *Thimble*,** 2,5 t em vez de 3 | Todo acerto na cabeça rola 1D6: com 1 a 3, vai para o torso central, do lado de onde veio. Mesmos 3 dias a bordo | 650.000 | 400.000 |
+
+- **Serve só em 'Mechs leves da General Motors,** até 35 t. A troca leva 6 dias.
+- **AFFS e milícias** compram a peça; mercenário, só com contrato ativo.
+- **Não se soma ao *Keep*.** Ficha: `../BattleMechs/Stinger_STG-3D.md`, seção 3.
+
 ---
 
 ## 7. Regras próprias nas fichas
 
 O número é o da seção, dentro da ficha.
+
+### 7.0 BattleMechs
+
+| Ficha | Regras próprias |
+|---|---|
+| `../BattleMechs/Stinger_STG-3D.md` | 2, tamanho e cobertura; 3, *Thimble* e painel da testa; 4.2, costas; 6, rifle laser, drone e assento do instrutor; 8.3, salto alternado; 12, defeitos do usado; 14, números de jogo |
 
 ### 7.1 Veículos
 

@@ -4,7 +4,7 @@
 >
 > A Poleaxe não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o primeiro dos três destróieres da Federação, o de uso geral; o segundo é o porta-caças, a Austringer (`Austringer_AUS-01.md`), e falta o de apoio à invasão. O jogador definiu a função, a forma, as armas, a proteção, a ala, a gente, a frota e o nome em cinco rodadas de perguntas, em 24/12/2026. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../../../Naves/ESC-22.md` (a torreta *Picket*), `Magnatar_MAG-01.md` (a família de armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
+> Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../../Independentes/Naves/ESC-22.md` (a torreta *Picket*), `Magnatar_MAG-01.md` (a família de armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
 ![Poleaxe PLX-01 em órbita, com as armas abertas](imagens/Poleaxe_PLX-01_voo.png)
 
@@ -285,7 +285,7 @@ Uma no dorso, outra no ventre, em torres baixas de três canos, que disparam em 
 | **PDC 30-R *Van Allen*** | 4 | Dois em cada flanco | 1 cada, só no próprio hexágono | 2 t cada, 20 turnos |
 | **AMS de nave** | 1 | No teto da ponte | 2, só mísseis e torpedos, só no próprio hexágono | 3 t, 36 usos |
 
-- **As *Picket*** seguem as regras de `../../../Naves/ESC-22.md`, seções 6.2, 6.4, 6.5 e 7: números-alvo, guarnição de três, cabine ejetável e radar de tiro. Aqui, cada torreta gira 360° no próprio lado da nave. É uma exceção à regra que reservava a *Picket* à ESC-22 [JOGADOR].
+- **As *Picket*** seguem as regras de `../../Independentes/Naves/ESC-22.md`, seções 6.2, 6.4, 6.5 e 7: números-alvo, guarnição de três, cabine ejetável e radar de tiro. Aqui, cada torreta gira 360° no próprio lado da nave. É uma exceção à regra que reservava a *Picket* à ESC-22 [JOGADOR].
 - **Uma Poleaxe conta como uma escolta** no limite de duas por nave protegida.
 - **Os números-alvo** dos outros sistemas são os de `../../../Regras_de_Combate_Espacial.md`, seção 6.
 

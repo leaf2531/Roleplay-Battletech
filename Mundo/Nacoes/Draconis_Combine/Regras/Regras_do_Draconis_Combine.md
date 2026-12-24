@@ -148,7 +148,7 @@ Decisão do jogador, 23/12/2026. As regras do ataque físico e o miômero civil 
 
 [a definir] A Casa ainda não tem ficha completa, só as fichas curtas do catálogo.
 
-A corveta ESC-22 (`../../../Naves/ESC-22.md`), o Courier (`../../../Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
+A corveta ESC-22 (`../../Independentes/Naves/ESC-22.md`), o Courier (`../../Independentes/Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
 
 ---
 

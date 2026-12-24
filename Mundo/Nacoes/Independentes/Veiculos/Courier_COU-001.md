@@ -2,9 +2,9 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[fonte secundária]** regra tirada de fonte não oficial; **[imagem]** tirado das ilustrações do jogador.
 >
-> O Courier é uma invenção do roleplay. No cânone, uma nave espacial de 150 t é uma nave auxiliar, não um caça; no roleplay, ele pertence à classe de caça aeroespacial pesado de transporte, de 100 a 200 t, criada por decisão do jogador (`../Regras_de_Combate.md`, seção 2.12). Desde 19/12/2026, as armas dele são da família de aeronave de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [RETCON]: os lançadores MRM/Aerospace, as munições /AIR e os mísseis ar-terra antigos saíram. A torreta, os sensores, as contramedidas e a decolagem vertical continuam nas seções 2.7 e 2.10. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. Todo equipamento tem efeito de regra.
+> O Courier é uma invenção do roleplay. No cânone, uma nave espacial de 150 t é uma nave auxiliar, não um caça; no roleplay, ele pertence à classe de caça aeroespacial pesado de transporte, de 100 a 200 t, criada por decisão do jogador (`../../../Regras_de_Combate.md`, seção 2.12). Desde 19/12/2026, as armas dele são da família de aeronave de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [RETCON]: os lançadores MRM/Aerospace, as munições /AIR e os mísseis ar-terra antigos saíram. A torreta, os sensores, as contramedidas e a decolagem vertical continuam nas seções 2.7 e 2.10. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada AE-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Viagem_e_Logistica_Espacial_3026.md` (a Union) e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../../../Veiculos_de_Combate.md` (entrada AE-11), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Regras_de_Combate.md`, `../../../Viagem_e_Logistica_Espacial_3026.md` (a Union) e `../../../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Courier COU-001, de frente](imagens/Courier_COU-001_frente.png)
 
@@ -101,7 +101,7 @@ Duas bombas comuns de queda livre, Iron Bomb pesadas, soltas das asas em altura:
 
 ### 3.4 Defesa contra caças
 
-O Courier não caça caças. Contra um interceptador, liga o radar e dispara os Highreach dos dois Quiver: −1 para acertar alvos em voo, +1 de dano pela espoleta de proximidade. Contra um caça aeroespacial, de blindagem de grau de 'Mech, os Highreach fazem um quarto, 2 por acerto: afastam, não derrubam (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.4). Contra helicópteros, VTOLs e aeronaves convencionais, fazem o dano cheio. Os sinalizadores e a manobra evasiva fazem o resto.
+O Courier não caça caças. Contra um interceptador, liga o radar e dispara os Highreach dos dois Quiver: −1 para acertar alvos em voo, +1 de dano pela espoleta de proximidade. Contra um caça aeroespacial, de blindagem de grau de 'Mech, os Highreach fazem um quarto, 2 por acerto: afastam, não derrubam (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.4). Contra helicópteros, VTOLs e aeronaves convencionais, fazem o dano cheio. Os sinalizadores e a manobra evasiva fazem o resto.
 
 ### 3.5 A doutrina de armas combinadas da AFFS
 
@@ -150,7 +150,7 @@ Do nariz à cauda [imagem; INVENÇÃO quanto ao interior]:
 
 ### 6.1 A blindagem
 
-Blindagem média [JOGADOR], de grau de 'Mech, como a de todo caça aeroespacial (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.2) [RETCON]:
+Blindagem média [JOGADOR], de grau de 'Mech, como a de todo caça aeroespacial (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.2) [RETCON]:
 
 | Local | Pontos |
 |---|---|
@@ -186,8 +186,8 @@ Blindagem média [JOGADOR], de grau de 'Mech, como a de todo caça aeroespacial 
 | Com a carga padrão nos pilones | 4 e 6: 2 G e 3 G | [RETCON: 6 pontos de carga externa tiram 1] |
 | Velocidade máxima na atmosfera | Mach 1,4 a grande altitude, cerca de 1.490 km/h | [INVENÇÃO] |
 | No espaço | Sem velocidade máxima: depende do tempo de queima. Dez minutos a 2,5 G dão cerca de 14,7 km/s (53.000 km/h); uma hora, cerca de 88 km/s (318.000 km/h) | [DEDUÇÃO sobre o empuxo] |
-| Combustível | 5 t: 3,3% do peso; cerca de 4 dias e 16 h fora de combate | [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5] |
-| Autonomia em combate | 8 horas; para um dia inteiro, precisaria de 15 t | [RETCON, `../Combustivel_e_Propulsao_3026.md`, seção 5] |
+| Combustível | 5 t: 3,3% do peso; cerca de 4 dias e 16 h fora de combate | [RETCON, `../../../Combustivel_e_Propulsao_3026.md`, seção 5] |
+| Autonomia em combate | 8 horas; para um dia inteiro, precisaria de 15 t | [RETCON, `../../../Combustivel_e_Propulsao_3026.md`, seção 5] |
 | Pouso e decolagem | Verticais, com bocais orientáveis; também em pista comum | [JOGADOR; RETCON] |
 | Decolagem vertical | Começa com velocidade 0 e acelera no máximo 2 por turno nos dois primeiros turnos | [RETCON] |
 | Lançamento da DropShip | Pela porta de caça; com a nave pousada, também | [RETCON] |
@@ -197,7 +197,7 @@ Blindagem média [JOGADOR], de grau de 'Mech, como a de todo caça aeroespacial 
 
 ## 8. Armamento
 
-Desde 19/12/2026, as armas do Courier são da família de aeronave de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [RETCON]. O jogador deixou ao narrador as escolhas e os nomes. Os nomes vêm do Magpie, o cargueiro de onde o Courier nasceu, e da cultura de fronteira da Vantwerp & Cole [INVENÇÃO: escolha do narrador, a pedido do jogador].
+Desde 19/12/2026, as armas do Courier são da família de aeronave de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [RETCON]. O jogador deixou ao narrador as escolhas e os nomes. Os nomes vêm do Magpie, o cargueiro de onde o Courier nasceu, e da cultura de fronteira da Vantwerp & Cole [INVENÇÃO: escolha do narrador, a pedido do jogador].
 
 | Arma | Designação | O que a designação diz | Nome |
 |---|---|---|---|
@@ -217,7 +217,7 @@ Desde 19/12/2026, as armas do Courier são da família de aeronave de `../Armas_
 | Preço | 90.000 C-bills o lançador | [ESTIMATIVA] |
 | Fechados | Os tubos ficam dentro da asa; o Quiver não ocupa pontos de carga externa e não tira empuxo | [INVENÇÃO] |
 
-**Os Highreach** (`../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.4 e 14.7) [RETCON]:
+**Os Highreach** (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.4 e 14.7) [RETCON]:
 
 | Item | Dado |
 |---|---|
@@ -228,7 +228,7 @@ Desde 19/12/2026, as armas do Courier são da família de aeronave de `../Armas_
 | Para acertar | −1 contra alvos em voo |
 | Peso e preço | 0,15 t; 40.000 C-bills cada |
 
-**Os foguetes** (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.9) [RETCON; INVENÇÃO: escolha do narrador, a pedido do jogador quanto à fragmentação]:
+**Os foguetes** (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.9) [RETCON; INVENÇÃO: escolha do narrador, a pedido do jogador quanto à fragmentação]:
 
 | Item | Dado |
 |---|---|
@@ -252,7 +252,7 @@ O oficial de armas escolhe, a cada turno, se cada Quiver dispara um míssil ou u
 | Dano | 2; contra infantaria a descoberto, 2D6 | [RETCON] |
 | Alcance | 500, 1.000 e 1.800 m (17, 33 e 60 hexágonos) | [RETCON] |
 | Peso | 0,5 t cada; torreta, 0,5 t; munição, meia tonelada: 100 rajadas | [RETCON] |
-| Giro | Livre: em voo baixo a velocidade 3 ou menos, pousado ou pairando, atira em qualquer arco contra alvos no solo; em voo normal, só no arco frontal | [JOGADOR; RETCON, seção 2.10 de `../Regras_de_Combate.md`] |
+| Giro | Livre: em voo baixo a velocidade 3 ou menos, pousado ou pairando, atira em qualquer arco contra alvos no solo; em voo normal, só no arco frontal | [JOGADOR; RETCON, seção 2.10 de `../../../Regras_de_Combate.md`] |
 | Munição | Comum, 600 C-bills por tonelada; traçante, 900 | [RETCON] |
 | Preço | 2.000 C-bills cada; torreta, 15.000 | [RETCON] |
 
@@ -267,7 +267,7 @@ As metralhadoras servem ao apoio aproximado e à supressão no desembarque [JOGA
 | Beak | Contra o solo e contra aeronaves no alcance | Faixa curta, contra naves e caças, a um quarto |
 | Mísseis ar-terra e bombas | Contra o solo | Não servem |
 
-[RETCON, `../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.1 e 6.12]
+[RETCON, `../../../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.1 e 6.12]
 
 A regra antiga, de munição atmosférica e espacial escolhida antes de decolar, saiu com o MRM.
 
@@ -278,9 +278,9 @@ A regra antiga, de munição atmosférica e espacial escolhida antes de decolar,
 | Míssil ar-terra Lookdown | 4 | Ground Attack médio, TV, dispare e esqueça; o modelo da Federação dos Sóis | 14 num só local; um quarto contra grau de 'Mech | 1 a 20 km | — | 0,3 t cada | 1 cada | 35.000 cada |
 | Iron Bomb pesada | 2 | Bomba de queda livre | 10 no hexágono [CÂNONE]; um quarto contra grau de 'Mech | Solta sobre o alvo | +2; se errar, cai a 1D6 hexágonos | 1 t cada [CÂNONE] | 1 cada | 2.000 cada |
 
-[JOGADOR quanto à carga; RETCON quanto aos números, `../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.5, 6.8 e 14.7]
+[JOGADOR quanto à carga; RETCON quanto aos números, `../../../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.5, 6.8 e 14.7]
 
-São 6 pontos de carga externa, de até 8: o empuxo cai de 5/8 para 4/6 enquanto a carga estiver nos pilones (seção 2.8 de `../Regras_de_Combate.md`). Trocas comuns:
+São 6 pontos de carga externa, de até 8: o empuxo cai de 5/8 para 4/6 enquanto a carga estiver nos pilones (seção 2.8 de `../../../Regras_de_Combate.md`). Trocas comuns:
 - **Kabutowari**, o Heavy Attack Missile médio do Combine, no lugar dos Lookdown: 15 de dano cheio, anti-'Mech, ignora a reativa (0,5 t, 1 ponto cada). É a carga para quando há 'Mechs na zona de pouso.
 - **Nachtjäger**, à noite e na fumaça; **Martello**, contra casamatas.
 - **Cluster Bomb** no lugar das bombas comuns, contra formações de infantaria: 5 em cada unidade do hexágono, 2 nos vizinhos, dobrado contra infantaria a descoberto.
@@ -288,7 +288,7 @@ São 6 pontos de carga externa, de até 8: o empuxo cai de 5/8 para 4/6 enquanto
 
 ### 8.5 Calor
 
-Mísseis, foguetes e metralhadoras não geram calor a controlar (`../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.4). Os dez dissipadores do motor sobram [NÃO VERIFICADO quanto ao número].
+Mísseis, foguetes e metralhadoras não geram calor a controlar (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.4). Os dez dissipadores do motor sobram [NÃO VERIFICADO quanto ao número].
 
 ---
 
@@ -315,7 +315,7 @@ Mísseis, foguetes e metralhadoras não geram calor a controlar (`../Armas_de_Ve
 | Mestre de carga | Sergeant | Rampa, travas, embarque e desembarque da tropa e do veículo |
 | Médico de combate | Corporal | Posto médico de duas macas; atende a tropa no chão e no voo de volta |
 
-[JOGADOR quanto aos cinco; patentes da AFFS conforme `../Estrutura_Militar_das_Grandes_Casas.md`, CÂNONE]
+[JOGADOR quanto aos cinco; patentes da AFFS conforme `../../../Estrutura_Militar_das_Grandes_Casas.md`, CÂNONE]
 
 ---
 
@@ -433,7 +433,7 @@ Cada Casa fez a sua a partir do chassi original [JOGADOR]. Nomes e designações
 | Empuxo | 5 seguro, 8 máximo; 4 e 6 com a carga padrão | [JOGADOR; RETCON] |
 | Motor | Fusão; 150 × 5 × 0,065 = 48,75 t | [fonte secundária quanto à fórmula] |
 | Integridade estrutural | 7 | [RETCON] |
-| Combustível | 5 t: 8 horas de combate | [RETCON, `../Combustivel_e_Propulsao_3026.md`] |
+| Combustível | 5 t: 8 horas de combate | [RETCON, `../../../Combustivel_e_Propulsao_3026.md`] |
 | Dissipadores | 10 | [NÃO VERIFICADO] |
 | Blindagem | Grau de 'Mech, 171: nariz 49, asas 43 e 43, cauda 36 | [RETCON; INVENÇÃO: escolha do narrador, a pedido do jogador] |
 | Asas | Um WL-70M *Quiver* em cada: 4 Highreach nos tubos e 4 de recarga; 19 foguetes de 70 mm e duas salvas de recarga | [INVENÇÃO: escolha do narrador, a pedido do jogador] |
@@ -443,7 +443,7 @@ Cada Casa fez a sua a partir do chassi original [JOGADOR]. Nomes e designações
 | Equipamento | Radar multimodo, enlace de dados, sinalizadores (10), bocais orientáveis, posto médico | [RETCON] |
 | Tripulação | 5 | [JOGADOR] |
 
-**Distribuição do peso** [seção 2.12 de `../Regras_de_Combate.md`; o resto RETCON ou ESTIMATIVA]:
+**Distribuição do peso** [seção 2.12 de `../../../Regras_de_Combate.md`; o resto RETCON ou ESTIMATIVA]:
 
 | Componente | Peso | Cálculo |
 |---|---|---|
@@ -479,7 +479,7 @@ A carga dos pilones é externa e não entra no peso de construção; tira empuxo
 
 - Naves auxiliares: toda nave espacial de 100 a 200 t, que viaja numa baia de nave auxiliar; acima de 200 t, DropShip; a K-1 DropShuttle tem 200 t; o Ares Landing Craft, transporte de carga armado de 2438, tem 200 t — https://cfw.sarna.net/wiki/Small_Craft , https://www.sarna.net/wiki/Small_Craft e https://www.sarna.net/wiki/Ares_Landing_Craft
 - Union: 3.600 t, 12 'Mechs, 2 caças e 74 t de carga — https://server6.sarna.net/wiki/Union
-- Metralhadora: tabela 2.1 de `../Regras_de_Combate.md`.
+- Metralhadora: tabela 2.1 de `../../../Regras_de_Combate.md`.
 
 ### Fonte secundária
 
@@ -487,10 +487,10 @@ A carga dos pilones é externa e não entra no peso de construção; tira empuxo
 
 ### RETCON
 
-- Classe de caça aeroespacial pesado de transporte, de 100 a 200 t: `../Regras_de_Combate.md`, seção 2.12.
-- Lançadores /AIR, munições, mísseis ar-terra e bombas: seções 2.7, 2.8 e 2.11, substituídas em 19/12/2026 pela família de aeronave de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.
+- Classe de caça aeroespacial pesado de transporte, de 100 a 200 t: `../../../Regras_de_Combate.md`, seção 2.12.
+- Lançadores /AIR, munições, mísseis ar-terra e bombas: seções 2.7, 2.8 e 2.11, substituídas em 19/12/2026 pela família de aeronave de `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.
 - Torreta de queixo, sensores, contramedidas e decolagem vertical: seções 2.7 e 2.10, que continuam.
-- Blindagem de grau de 'Mech nos caças aeroespaciais: `../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.2.
+- Blindagem de grau de 'Mech nos caças aeroespaciais: `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 1.2.
 
 ### NÃO VERIFICADO
 

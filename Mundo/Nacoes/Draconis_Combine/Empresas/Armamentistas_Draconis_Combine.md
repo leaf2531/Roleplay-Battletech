@@ -2,7 +2,7 @@
 
 > A empresa de BattleMechs e os seis arsenais do Estado: direção, fábricas, pessoal, produção, faturamento, fornecedores e pontos fracos. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para o jogador.
 >
-> Decisões do jogador de 23/12/2026. Relacionados: `Base_Industrial_Draconis_Combine.md` (regras comuns), `Cadeia_de_Recursos_Draconis_Combine.md` (quem fornece), `../Veiculos/Catalogo_de_Veiculos_Draconis_Combine.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Armas_e_Equipamento_de_Infantaria.md`, `../../../Naves/ESC-22.md` e `../../../Precos_de_BattleMechs_3026.md`.
+> Decisões do jogador de 23/12/2026. Relacionados: `Base_Industrial_Draconis_Combine.md` (regras comuns), `Cadeia_de_Recursos_Draconis_Combine.md` (quem fornece), `../Veiculos/Catalogo_de_Veiculos_Draconis_Combine.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Armas_e_Equipamento_de_Infantaria.md`, `../../Independentes/Naves/ESC-22.md` e `../../../Precos_de_BattleMechs_3026.md`.
 
 ---
 

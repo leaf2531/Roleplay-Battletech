@@ -2,9 +2,9 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança de regra ou de cânone aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[imagem]** tirado da ilustração do jogador; **[a definir]** fica para o jogador ou para outra ficha.
 >
-> A ESC-22 é uma Line Ship da subclasse corveta, uma Combat Ship com colar (`../Frota_Espacial_3026.md`, seção 3). Não existe no cânone. O jogador definiu o porte, a função, as cinco torretas, os arcos, a guarnição, os casulos, a origem e o modelo das versões em 23/12/2026; o narrador completou a engenharia. Todo equipamento tem efeito de regra.
+> A ESC-22 é uma Line Ship da subclasse corveta, uma Combat Ship com colar (`../../../Frota_Espacial_3026.md`, seção 3). Não existe no cânone. O jogador definiu o porte, a função, as cinco torretas, os arcos, a guarnição, os casulos, a origem e o modelo das versões em 23/12/2026; o narrador completou a engenharia. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../Regras_de_Combate_Espacial.md`, `../Economia_das_Frotas_3026.md`, `../Combustivel_e_Propulsao_3026.md`, `../Estacoes_Orbitais_3026.md`, `../Nacoes/Federated_Suns/Naves/Magnatar_MAG-01.md` e as bases industriais das cinco Casas em `../Nacoes/`.
+> Relacionados: `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Estacoes_Orbitais_3026.md`, `../../Federated_Suns/Naves/Magnatar_MAG-01.md` e as bases industriais das cinco Casas em `../../`.
 
 ![ESC-22 da AFFS, a Iron Shield, em órbita](imagens/ESC-22_voo.png)
 
@@ -170,7 +170,7 @@ A ESC-22 foi montada no vácuo e vive nele. Não tem escudo térmico, trem de po
 
 ### 6.1 O conjunto Mk 22 *Picket* [JOGADOR quanto aos quatro canhões e à cabine; INVENÇÃO e ESTIMATIVA quanto ao resto]
 
-Fora da ESC-22, só duas naves das AFFS levam torretas destas, quatro cada: o destróier Poleaxe (`../Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`) e o cruzador Bannerman (`../Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md`) [JOGADOR, 24/12/2026].
+Fora da ESC-22, só duas naves das AFFS levam torretas destas, quatro cada: o destróier Poleaxe (`../../Federated_Suns/Naves/Poleaxe_PLX-01.md`) e o cruzador Bannerman (`../../Federated_Suns/Naves/Bannerman_BNM-01.md`) [JOGADOR, 24/12/2026].
 
 *Picket* é o posto avançado que vigia o acampamento e, na marinha, a nave que fica à frente da frota para dar o alarme.
 
@@ -201,7 +201,7 @@ Fora da ESC-22, só duas naves das AFFS levam torretas destas, quatro cada: o de
 | Caça, bombardeiro, Boarding Craft ou nave auxiliar de até 200 t | 8 de dano com 8 ou mais | 8 de dano com 8 ou mais | 8 de dano com 9 ou mais |
 | DropShip, Line Ship, estação | Nenhum dano | Nenhum dano | Nenhum dano |
 
-[JOGADOR quanto aos alcances e à falta de efeito em naves; os números-alvo são os do canhão rotativo de defesa, `../Regras_de_Combate_Espacial.md`, seção 6; ESTIMATIVA quanto ao 9 a 2 hexágonos]
+[JOGADOR quanto aos alcances e à falta de efeito em naves; os números-alvo são os do canhão rotativo de defesa, `../../../Regras_de_Combate_Espacial.md`, seção 6; ESTIMATIVA quanto ao 9 a 2 hexágonos]
 
 - **Uma interceptação, um alvo.** Antes dos dados, o jogador divide as interceptações entre mísseis e caças.
 - **A perícia conta:** guarnição verde, +1 no número-alvo; veterana, −1; de elite, −2.
@@ -253,7 +253,7 @@ Cada torreta é operada de dentro da própria cabine. Três homens, assentos com
 
 ### 6.5 Quando a torreta é atingida [ESTIMATIVA]
 
-- Um caça pode atacar a torreta como sistema: +3 para acertar (`../Regras_de_Combate_Espacial.md`, seção 9). O dano come primeiro os 16 pontos da cabine; só o acerto seguinte causa o crítico.
+- Um caça pode atacar a torreta como sistema: +3 para acertar (`../../../Regras_de_Combate_Espacial.md`, seção 9). O dano come primeiro os 16 pontos da cabine; só o acerto seguinte causa o crítico.
 - **No crítico, a torreta para,** e rola-se 1D6 pela guarnição: 1 ou 2, todos vivos; 3 ou 4, um fora de combate; 5, dois; 6, os três.
 - **Cabine ejetável:** quando a torreta ou a nave se perde, a cabine se solta com 6 ou mais em 2D6. Tem ar para 48 horas e um radiofarol.
 
@@ -275,7 +275,7 @@ Cada torreta é operada de dentro da própria cabine. Três homens, assentos com
 - **Interferência de nave** (raio de 6 hexágonos): +2 no número-alvo de tudo o que estiver a 1 ou 2 hexágonos; no próprio hexágono, a mira óptica resolve, sem penalidade.
 - **Ligado, denuncia a nave** a 50 hexágonos, como qualquer radar de Line Ship.
 
-O resto é o padrão da subclasse: radar de longo alcance e sensores passivos (`../Regras_de_Combate_Espacial.md`, seção 7). Não tem interferência própria.
+O resto é o padrão da subclasse: radar de longo alcance e sensores passivos (`../../../Regras_de_Combate_Espacial.md`, seção 7). Não tem interferência própria.
 
 ---
 
@@ -379,7 +379,7 @@ Blindagem padrão, 16 pontos por tonelada. Fica no limite de baixo da subclasse:
 | **Total** | **3,87** | **9,26** |
 
 - **Carga pronta:** 20 t, 200.000 C-bills; com o paiol, 400.000.
-- **Construção:** 1 ano, em berço de Combat Ship (`../Economia_das_Frotas_3026.md`, seção 2).
+- **Construção:** 1 ano, em berço de Combat Ship (`../../../Economia_das_Frotas_3026.md`, seção 2).
 
 ---
 
@@ -440,7 +440,7 @@ Uma *Buckler* de 2994, montada em Galax. Verde-oliva, com o sol e a espada em am
 
 ### RETCON
 
-A corveta de escolta: troca as duas baterias e os dois lançadores da subclasse por dez canhões de defesa e o alcance estendido (`../Frota_Espacial_3026.md`, seção 3.1).
+A corveta de escolta: troca as duas baterias e os dois lançadores da subclasse por dez canhões de defesa e o alcance estendido (`../../../Frota_Espacial_3026.md`, seção 3.1).
 
 ### INVENÇÃO E ESTIMATIVA
 
@@ -449,4 +449,4 @@ O número do requisito, as datas, a troca do computador por dois homens, o conju
 ### Pendências
 
 - As imagens das outras quatro versões.
-- As doutrinas espaciais das outras quatro Casas, que vão dizer quantas escoltas acompanham cada força. Na AFFS, é uma por esquadra de 6 e duas por nave-mãe (`../Nacoes/Federated_Suns/Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 4).
+- As doutrinas espaciais das outras quatro Casas, que vão dizer quantas escoltas acompanham cada força. Na AFFS, é uma por esquadra de 6 e duas por nave-mãe (`../../Federated_Suns/Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 4).

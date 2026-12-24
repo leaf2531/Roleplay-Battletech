@@ -24,6 +24,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | Documento | O que é |
 |---|---|
 | [Enforcer ENF-4D](BattleMechs/Enforcer_ENF-4D.md) | BattleMech médio de linha, cidade e comando |
+| [JagerMech JM6-S](BattleMechs/JagerMech_JM6-S.md) | BattleMech pesado antiaéreo e de apoio de fogo |
 | [Stinger STG-3D](BattleMechs/Stinger_STG-3D.md) | BattleMech leve de reconhecimento, milícia e escola |
 
 ## Veículos e aeronaves

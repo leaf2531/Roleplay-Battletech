@@ -56,6 +56,7 @@ As condições e os efeitos das quatro manobras estão em `../../../Armas_de_Vei
 - **A companhia e o pelotão** têm regras próprias em `../Doutrina/Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
 - **Salto alternado,** manobra de 'Mech [JOGADOR, 24/12/2026]: dois Stingers a até 5 hexágonos, um salta enquanto o outro atira, e quem atira neles leva +1. Exige piloto das AFFS com 40 horas de curso (`../BattleMechs/Stinger_STG-3D.md`, seção 8.3).
 - **As quatro manobras do Enforcer** [JOGADOR, 24/12/2026]: Barragem, +2 no teste do alvo para não cair; Beco, emboscada com o 'Mech desligado; Perímetro, sem flanco nem costas; Retirada em degraus, +1 para quem persegue atirar. Condições e efeitos em `../BattleMechs/Enforcer_ENF-4D.md`, seção 8. São 40 horas de curso cada, só para pilotos das AFFS.
+- **As duas manobras do JagerMech** [INVENÇÃO, 24/12/2026]: Teto, atirar na aeronave antes que ela solte a carga, e +2 no ataque dela se for atingida; Crista, pernas cobertas e +1 para quem responde, por 2 turnos. Condições em `../BattleMechs/JagerMech_JM6-S.md`, seção 8. São 40 horas cada, só para pilotos das AFFS.
 
 ---
 
@@ -228,6 +229,7 @@ O número é o da seção, dentro da ficha.
 |---|---|
 | `../BattleMechs/Stinger_STG-3D.md` | 2, tamanho e cobertura; 3, *Thimble* e painel da testa; 4.2, costas; 6, rifle laser, drone e assento do instrutor; 8.3, salto alternado; 12, defeitos do usado; 14, números de jogo |
 | `../BattleMechs/Enforcer_ENF-4D.md` | 2, punho de cano; 5, calor; 6, carregadores e engasgo; 7, rádio de comando; 8, as quatro manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
+| `../BattleMechs/JagerMech_JM6-S.md` | 2, sem mãos e tiro para trás; 3.2, paióis; 5.2, harmonização; 5.3, paiol comum e munição do M-35; 6, tiro contra aeronaves; 8, as duas manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
 
 ### 7.1 Veículos
 

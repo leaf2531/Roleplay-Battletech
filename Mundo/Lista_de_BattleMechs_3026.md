@@ -54,7 +54,7 @@ A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa
 2. Para 3026, tomei a média entre os dois anos, mais perto de 3028, e uma mistura de tropa: 10% de elite, 25% de primeira linha, 30% de linha, 20% de segunda e 15% de milícia.
 3. Somei tudo dentro de cada classe de peso e tirei a porcentagem.
 4. **Na Federação, a produção definida pelo jogador passa por cima** (`Nacoes/Federated_Suns/Empresas/Royal_BattleMech_Works.md`, seção 5.1). Os dez modelos encomendados pelas AFFS ganharam peso conforme a encomenda: o Enforcer, com 72 por ano, conta em triplo; o Dervish, com 36, em dobro; o Atlas, com 6, quase não muda.
-5. **Onde a ficha aprofundada já diz quantos existem, vale a ficha** [JOGADOR]: 900 Stingers em 2.700 leves e 1.100 Enforcers em 3.600 médios. Os outros da mesma classe dividem o resto.
+5. **Onde a ficha aprofundada já diz quantos existem, vale a ficha** [JOGADOR]: 900 Stingers em 2.700 leves e 1.100 Enforcers em 3.600 médios. Os 200 JagerMechs saíram da fatia de 11% dos 1.800 pesados [DEDUÇÃO]. Os outros da mesma classe dividem o resto.
 
 ### 2.3 Quanto cada Casa tem de cada classe [BASE; DEDUÇÃO quanto às porcentagens]
 
@@ -249,7 +249,7 @@ Setenta e cinco modelos: quatro leves, quatro médios, quatro pesados e três de
 | **Liga** | Hermes, Spider, Flea*, Ostscout* | Hermes II, Trebuchet, Wyvern, Assassin | Orion, Quickdraw, Guillotine, Exterminator | Awesome, Banshee, Goliath |
 | **Confederação** | Raven*, Wasp, UrbanMech, Firebee* | Vindicator, Hunchback, Scorpion, Clint* | Catapult, Cataphract, Grasshopper, Ostsol | Longbow, Striker, Highlander* |
 
-**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`) e Enforcer (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788.
+**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`), Enforcer (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`) e JagerMech (`Nacoes/Federated_Suns/BattleMechs/JagerMech_JM6-S.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788.
 
 **Em uso e só com ficha resumida:** Black Knight, Bombardier, Chameleon, Champion, Cicada, Crab, Hammerhands, King Crab, Kintaro, Koschei, Phoenix Hawk LAM, Stinger LAM, SuburbanMech, Viper, Wasp LAM.
 

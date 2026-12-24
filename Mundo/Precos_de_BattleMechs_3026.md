@@ -257,6 +257,8 @@ Stinger: a linha é a do STG-3R antigo. As versões das AFFS custam de 3.335.000
 
 Enforcer: a linha é a do ENF-4R de um carregador. O ENF-4D das AFFS, com o conjunto da R.B.W., custa de 12.625.000 a 12.815.000 (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`, seção 13).
 
+JagerMech: a linha é a do JM6-S. O JM6-A, de mísseis, custa 22.873.000 (`Nacoes/Federated_Suns/BattleMechs/JagerMech_JM6-S.md`, seção 13).
+
 ¹ Hatchetman: prêmio de modelo novo, ×1,75 no chassi (seção 1.3). De 3028 a 3032, custa 16.494.000; a partir de 3033, 12.742.000.
 
 Ostsol: o MUL dá 5.032.960, e o Sarna, 5.017.600. Vale o MUL.

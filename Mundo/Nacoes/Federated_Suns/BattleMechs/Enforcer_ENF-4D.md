@@ -6,6 +6,8 @@
 >
 > Relacionados: `../Empresas/Royal_BattleMech_Works.md` (projeto e encomenda), `../Regras/Regras_da_Federated_Suns.md` (peças da R.B.W.), `../../../Regras_de_Combate.md` (seções 2.5, calibres, e 2.20, cor dos lasers), `../../../Precos_de_BattleMechs_3026.md` e `Stinger_STG-3D.md`.
 
+![ENF-4D de linha, no hangar](imagens/Enforcer_hangar.png)
+
 ---
 
 ## 0. Cartão
@@ -13,7 +15,7 @@
 | Campo | Dado | Marca |
 |---|---|---|
 | Nome e designação | Enforcer ENF-4D (linha), ENF-4D-U (cidade) e ENF-4D-C (comando) | [JOGADOR quanto às variantes; INVENÇÃO quanto aos códigos] |
-| Classe | Médio, 50 t; 11 m de altura | [CÂNONE quanto às 50 t; ESTIMATIVA quanto à altura] |
+| Classe | Médio, 50 t; 11 m de altura | [CÂNONE quanto às 50 t; JOGADOR quanto à altura] |
 | Projeto | Royal BattleMech Works, 2777, a partir dos planos do Enfield | [CÂNONE quanto ao ano e aos planos; RETCON quanto a quem] |
 | Fabricante | Achernar BattleMechs, em New Avalon, sob licença: 72 por ano | [JOGADOR] |
 | Motor e movimento | Nissan 200; 4/6/4: anda a 43 km/h, corre a 65, salta 120 m | [CÂNONE] |
@@ -40,11 +42,17 @@ A fábrica atravessou três séculos de guerra quase sem parar [CÂNONE], e isso
 
 | | |
 |---|---|
-| Altura | 11 m [ESTIMATIVA]. Um homem em pé chega à metade da canela |
-| Braços | Sem mãos [CÂNONE; JOGADOR]. O antebraço direito é o canhão, com cano de 4 m; o esquerdo, o laser, de 4,5 m, com boca de 60 cm |
-| Jatos | Quatro, dois em cada perna [BASE] |
+| Altura | 11 m [JOGADOR]. Um homem em pé chega à metade da canela |
+| Porte | Alto e enxuto: ombros de uns 4,5 m, pernas de metade da altura, tronco compacto [JOGADOR; imagem] |
+| Cabeça | Em domo, de placas hexagonais, baixa entre os ombros; cerca de 2 m de largura [imagem; ESTIMATIVA quanto à medida] |
+| Para-brisa | Sete vidros âmbar em moldura de metal: um grande no centro e três de cada lado [imagem] |
+| Braços | Sem mãos [CÂNONE; JOGADOR]. O antebraço direito é o canhão, de cano redondo com 4 m; o esquerdo, o laser, numa caixa reta e escura de 4,5 m, com boca de 60 cm |
+| Jatos | Quatro, dois atrás de cada canela; a chama segue a direção da perna [BASE; imagem] |
+| Ombros | Um par de sensores em cada um, uma antena no alto da cabeça e luzes de posição vermelhas [imagem] |
 | Costas | Alçapão dos carregadores, do lado direito, na altura do ombro |
 | Pintura das AFFS | Verde e bege em manchas grandes; sol creme nos dois ombros; "AFFS" em preto no peito |
+
+![ENF-4D saltando um cânion](imagens/Enforcer_campo.png)
 
 **O punho de cano** [JOGADOR]. O soco faz 5 de dano com qualquer braço, sem penalidade e sem estragar a arma: a camisa do canhão e o corpo do laser foram feitos para isso. O preço é não ter mãos. O Enforcer não carrega, não agarra, não levanta um companheiro caído e não escala: ou salta, ou dá a volta.
 
@@ -63,6 +71,24 @@ Outros 'Mechs das AFFS recebem estas peças quando sobra. O Enforcer nasce com e
 | **Atuadores *Bayonet*** | Atuador trocado em 1 dia, em vez de 2 a 7 |
 
 Custa 366.100 C-bills a mais. É por isso que um regimento de Enforcers volta à luta antes dos outros.
+
+### 3.1 O cockpit por dentro [imagem; INVENÇÃO quanto às funções; ESTIMATIVA quanto às regras]
+
+![O cockpit com o para-brisa no lugar](imagens/Enforcer_cockpit.png)
+
+![O cockpit sem o para-brisa, vazio](imagens/Enforcer_interior.png)
+
+| O que se vê | Para que serve |
+|---|---|
+| **Assento sobre duas colunas** | É o *Keep*: as colunas se amassam no lugar das costelas do piloto, uma vez. Trocá-las leva 4 horas |
+| **Neuro-capacete no assento** | Sintonizado no dono. Sem ele, ou no de outro piloto, o 'Mech não anda |
+| **Duas alavancas de comando** | A direita aponta o canhão; a esquerda, o laser. Os braços miram em separado: dá para dividir o fogo entre dois alvos, com +1 na dificuldade do segundo |
+| **Alavanca vermelha, à esquerda do piloto** | Destrava o alimentador do canhão: é nela que se faz a rolagem de 7 ou mais (seção 6.2) |
+| **Três telas na parede de trás** | São da manutenção: estado da máquina, calor e munição, lidos de fora. Com o para-brisa aberto, o técnico acha o defeito em 10 minutos, sem ligar o reator. O piloto vê os dados no visor do capacete e no próprio vidro |
+| **Armário, à direita do piloto** | Água, ração e kit médico: 3 dias (`../../../Regras_de_Combate.md`, seção 4.4) |
+| **Bolsa ao lado do assento** | Sobrevivência, com uma FI-M9 |
+
+**Trocar o para-brisa:** 2 horas e 40.000 C-bills o conjunto. Um vidro só, 40 minutos e 6.000.
 
 ---
 
@@ -226,6 +252,8 @@ New Avalon, cidade evacuada. Enforcers avulsos, sobras de unidades desfeitas, fo
 
 Duraram onze dias. Foram todos destruídos, e custaram ao Combine vinte e três 'Mechs e a semana de que a Federação precisava para se reagrupar.
 
+![Enforcer na avenida de Selby](imagens/Enforcer_batalha.png)
+
 ### 9.4 Capra [ORIGINAL quanto ao fato e ao tenente; INVENÇÃO quanto aos números]
 
 Os 2nd Crucis Lancers puseram vinte e quatro Enforcers numa crista e os fizeram atirar juntos, no mesmo alvo, um alvo de cada vez. Em quarenta minutos o inimigo recuou. O tenente Cyril Sombelbime não parou quando o alarme do canhão tocou. A arma superaqueceu e explodiu com ele dentro.
@@ -374,7 +402,7 @@ O de cidade e o de comando não se vendem.
 
 ### JOGADOR (24/12/2026)
 
-Base canônica refeita; dois carregadores de 10, com troca em 1 turno, sem o laser pequeno e com 136 pontos; canhão de 105 mm; 4/6/4; variantes de linha, cidade e comando; sem mãos, com punho de cano; 1.100 na Federação, dos 9.000 'Mechs dela; Selby, Capra, Tannil e a fuga de Delavan; engasgo como defeito; conjunto da R.B.W. de série; AC/20 de 203 mm na cidade; rádio e drone no comando; 770, 220 e 110; as quatro manobras; Lyran, mercenários e capturados; os quatro pilotos.
+Base canônica refeita; dois carregadores de 10, com troca em 1 turno, sem o laser pequeno e com 136 pontos; canhão de 105 mm; 4/6/4; variantes de linha, cidade e comando; sem mãos, com punho de cano; 1.100 na Federação, dos 9.000 'Mechs dela; Selby, Capra, Tannil e a fuga de Delavan; engasgo como defeito; conjunto da R.B.W. de série; AC/20 de 203 mm na cidade; rádio e drone no comando; 770, 220 e 110; as quatro manobras; Lyran, mercenários e capturados; os quatro pilotos; 11 m de altura, porte alto e enxuto, de ombros estreitos; as cinco imagens.
 
 ### CÂNONE verificado (24/12/2026)
 
@@ -393,6 +421,5 @@ Divisão da blindagem do ENF-4R e lugar dos jatos: MegaMek Data (C) 2025-2026 Th
 
 ### A definir
 
-- As imagens.
 - A escala de níveis dos MechWarriors, que confirma os dos quatro pilotos.
 - A unidade de McBurnham, de Tredwell e de Hathersage.

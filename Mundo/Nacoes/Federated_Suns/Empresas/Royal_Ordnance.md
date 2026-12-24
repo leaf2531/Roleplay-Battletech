@@ -97,6 +97,7 @@ Em 2860, as três Royals criaram o Joint Board e a lista de peças comuns (ver a
 | 2981 | Thunderclap TCL-155D, obus de lagartas | [INVENÇÃO, já no catálogo] |
 | 2983 | Drover DRV-8D, 8×8 | [INVENÇÃO, já no catálogo] |
 | 2984 | Sapper SAP-1D, engenharia de combate | [INVENÇÃO, já no catálogo] |
+| 2985 | **Scania SCN-16D**, caminhão pesado | [JOGADOR] |
 | 2988 | Agincourt AGN-3D, tanque pesado | [INVENÇÃO, já no catálogo] |
 | 2990 | Skyguard SKG-3D, antiaéreo | [INVENÇÃO, já no catálogo] |
 | 2992 | Bastion BST-4D, veículo de combate de infantaria | [INVENÇÃO, já no catálogo] |
@@ -170,7 +171,7 @@ A sede em Robinson dá aos Sandoval uma alavanca contra New Avalon. Eles usam a 
 | **Linha de munição de Robinson** | Robinson | Granadas de artilharia e foguetes | 6.500 |
 | Oficina de revisão de Robinson | Depósito regional do Intendente, Robinson | Revisão geral e reconstrução para a Marca Draconis | 17.000 |
 | **ROF Kathil**, apelidada **Kathil Heavy Vehicles** | Muran, o continente industrial de Kathil (Marca Capelana) | Veículos médios, aerodeslizadores, veículos de combate de infantaria, antiaéreos e artilharia (Churchill, Bradley, Montgomery, Mammoth, Musketeer, Skyguard, Thunderclap, Hellbringer); máquinas civis de construção e de mina | 13.500 |
-| **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, veículo tático, engenharia e transporte (Churchill, Fusilier, Courser, Sapper, Slim, Drover, Hauler); caminhões e tratores civis | 15.800 |
+| **ROF Ith**, apelidada **Achernar Heavy Vehicles** | Ith, no continente de Brunswick, New Avalon (Marca Crucis) | Tanque pesado, tanque leve, veículo tático, engenharia e transporte (Churchill, Fusilier, Courser, Sapper, Slim, Drover, Scania); caminhões e tratores civis | 15.800 |
 | **ROF New Syrtis** e oficina de revisão de New Syrtis | New Syrtis, capital da Marca Capelana | Munição de canhão e de artilharia; revisão geral para a Marca Capelana | 26.100 |
 | Oficina de revisão de New Avalon | Depósito regional do Intendente, New Avalon | Revisão geral para a Marca Crucis | 15.100 |
 | **Ordnance Field Detachments**, as equipes de reparo de campanha | Baseadas nas três oficinas; acompanham as forças em guerra | Reparo pesado a poucos quilômetros da frente, com oficinas sobre rodas e guindastes | 12.000 |
@@ -206,7 +207,8 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 | Posto de comando superpesado | — | **Mammoth MTH-1D** (`../Veiculos/Mammoth_MTH-1D.md`), seis por ano | Kathil | [JOGADOR] |
 | Engenharia de combate | Sapper SAP-1D | — | Ith | [INVENÇÃO] |
 | Transporte blindado de tropas | **Slim SLM-36D** (`../Veiculos/Slim_SLM-36D.md`) | — | Ith; GM sob licença | [JOGADOR] |
-| Transporte e logística | Drover DRV-8D; Hauler HLR-10D | — | Ith | [INVENÇÃO] |
+| Caminhão pesado | **Scania SCN-16D** (`../Veiculos/Scania_SCN-16D.md`); substituiu o Hauler HLR-10D, fora de produção | — | Ith; GM sob licença | [JOGADOR] |
+| Transporte das milícias | Drover DRV-8D | — | Ith | [INVENÇÃO] |
 | Veículo tático leve | **Courser CRS-6D** (`../Veiculos/Courser_CRS-6D.md`), aberto ou blindado sobre o mesmo chassi | — | Ith; GM sob licença | [JOGADOR] |
 | Helicóptero de ataque | A projetar (o Hotspur saiu do catálogo) | **Hunter HNT-1D** | Robinson | [JOGADOR] |
 | Helicóptero de transporte | Pelican PLC-6D, para as milícias | **Percheron PRC-18D** (`../Veiculos/Percheron_PRC-18D.md`) | Robinson | [JOGADOR] |
@@ -246,6 +248,13 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 - **Produção:** 6.500 por ano: 1.000 em Ith e 5.500 na General Motors [JOGADOR quanto ao total; ESTIMATIVA quanto à divisão]. Conta entre os veículos de apoio da seção 7.4.
 - **A civil,** *Courser Estate*, só a diesel, sai por 38.000 C-bills.
 - **Ficha própria:** `../Veiculos/Courser_CRS-6D.md`.
+
+### 5.3.5 O Scania [JOGADOR]
+
+- **Designação:** Scania SCN-16D; caminhão 8×8 de 16 t de carga e 30 soldados; em serviço desde 2985; 230.000 C-bills em 3026.
+- **Produção:** 10.000 por ano: 2.500 em Ith e 7.500 na General Motors [JOGADOR quanto ao total; ESTIMATIVA quanto à divisão]. Conta entre os veículos de apoio da seção 7.4.
+- **O civil,** com motor Trent, sai da mesma linha por 150.000 C-bills, 9.000 por ano, e entra no mercado civil.
+- **Ficha própria:** `../Veiculos/Scania_SCN-16D.md`.
 
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 

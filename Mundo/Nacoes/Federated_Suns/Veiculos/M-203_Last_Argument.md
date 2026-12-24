@@ -153,7 +153,7 @@ O último argumento do Last Argument. O tubo se abaixa, e a peça atira no que e
 | Recolher tudo e engatar, com o trator já ali | 45 minutos |
 | Recolher às pressas, deixando munição e redes | 20 minutos |
 
-**O trator.** Um Drover 8×8 ou outro caminhão de 20 t puxa a peça a 50 km/h em estrada e a 15 fora dela. As baterias têm um trator para cada duas peças: mudar todas ao mesmo tempo não é possível, e ninguém finge que é.
+**O trator.** O Scania SCN-16D-T (`Scania_SCN-16D.md`, seção 12) puxa a peça, com a guarnição e 40 disparos, a 60 km/h em estrada e a 20 fora dela [JOGADOR quanto ao trator, 24/12/2026]. As milícias usam o Drover, a 50 e a 15. As baterias têm um trator para cada duas peças: mudar todas ao mesmo tempo não é possível, e ninguém finge que é.
 
 **Por via aérea,** só em DropShip. Nenhum helicóptero da Federação a ergue.
 
@@ -196,7 +196,7 @@ Uma ou duas peças num entroncamento, com um pelotão misto e um pelotão de inf
 |---|---|
 | Peças M-203 | 4 |
 | Tratores | 2 |
-| Caminhões de munição | 4, com 40 disparos cada |
+| Caminhões de munição | 2 Scania, com 140 disparos cada; mais 40 em cada trator |
 | Posto de tiro | 1, com 9 pessoas |
 | Radar de contrabateria | 1 |
 | Pessoal | 62 |
@@ -282,7 +282,7 @@ Quase cinco M-203 pelo preço de um Hellbringer; nove pelo de um Thunderclap.
 - Não sai do lugar a tempo.
 - Nenhuma blindagem; a guarnição trabalha a céu aberto.
 - Cega sem o posto de tiro.
-- Cada disparo pesa 100 kg, e quatro caminhões levam só 160.
+- Cada disparo pesa 100 kg: tudo o que a bateria carrega, 360 disparos, dura cerca de uma semana de campanha.
 - Longe de quem a protege, é um alvo de 17 toneladas.
 
 ---

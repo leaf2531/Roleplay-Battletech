@@ -56,7 +56,7 @@ William Slim, general britânico do século XX, assumiu na Birmânia um exércit
 
 ### 2.2 O problema [INVENÇÃO]
 
-Até 3012, o transporte da Federação era o Drover DRV-8D, com um esquadrão por carro, ou o caminhão Hauler, com vinte homens atrás de uma chapa. A reforma do esquadrão para seis (`../Doutrina/Doutrina_da_AFFS.md`, seção 2) deixou o Drover com lugar vazio e o pelotão espalhado por quatro carros. O Intendente pediu cinco coisas:
+Até 3012, o transporte da Federação era o Drover DRV-8D, com um esquadrão por carro, ou o caminhão: o Hauler, com vinte homens atrás de uma chapa, e depois o Scania, com trinta, que para longe da linha. A reforma do esquadrão para seis (`../Doutrina/Doutrina_da_AFFS.md`, seção 2) deixou o Drover com lugar vazio e o pelotão espalhado por quatro carros. O Intendente pediu cinco coisas:
 
 1. dois esquadrões por carro;
 2. a tropa inteira no chão em um turno, por trás;
@@ -77,7 +77,7 @@ A primeira versão do requisito tinha uma sexta linha, o fundo contra minas. Cus
 | 3019 | A estação remota ganha o anel comum, que aceita o lança-granadas |
 | 3021 | Os módulos de flanco, até então um kit, passam a vir de fábrica |
 | 3023 | Versão de reconhecimento |
-| 3026 | Duas em cada três divisões de linha têm Slim; as outras andam de Hauler |
+| 3026 | Duas em cada três divisões de linha têm Slim; as outras vão de Scania até a retaguarda e fazem o resto a pé |
 
 O Drover continua em produção, com um esquadrão por carro, para as milícias e para quem não precisa de doze lugares.
 

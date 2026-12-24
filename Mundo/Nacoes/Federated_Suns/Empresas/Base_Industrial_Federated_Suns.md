@@ -228,7 +228,7 @@ Os veículos inventados da Federação no catálogo passam para as estatais; os 
 | Hunter HNT-1D, Percheron PRC-18D | — | Royal Ordnance, fábrica de Robinson; o Sea Percheron é montado pela Royal Dockyards, em Megiddo |
 | Bradley Mk II BRD-2D | — | Royal Ordnance, fábrica de Kathil, e General Motors, sob licença |
 | Montgomery MTG-1D e Mammoth MTH-1D | — | Royal Ordnance, fábrica de Kathil |
-| Slim SLM-36D e Courser CRS-6D | — | Royal Ordnance, fábrica de Ith, e General Motors, sob licença |
+| Slim SLM-36D, Courser CRS-6D e Scania SCN-16D | — | Royal Ordnance, fábrica de Ith, e General Motors, sob licença |
 | Hotspur HSP-2D | Federated-Boeing | **Sai do catálogo** |
 | Halberd HLB-6D e Boeing Jump Bomber | Federated-Boeing | Royal Aircraft Works, Galax. O Jump Bomber guarda o nome Boeing porque o projeto é anterior à tomada de Galax [RETCON quanto ao fabricante] |
 | Tempest TMP-4D e Vengeance VGN-2D | Jalastar Aerospace | Royal Aircraft Works, Galax |

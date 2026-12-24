@@ -12,7 +12,7 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Cruzador de comando; depois, destróier de apoio à invasão, cruzador de linha e fragata espacial; nave de abordagem; caça batedor furtivo e caça pesado | 245 das 500 naves não têm modelo |
+| **Agora** | Destróier de apoio à invasão; depois, cruzador de linha e fragata espacial; nave de abordagem; caça batedor furtivo e caça pesado | 224 das 500 naves não têm modelo |
 | 2 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
 | 3 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
 | 4 | Navios | A doutrina pede 700; o catálogo não bate com ela |
@@ -85,7 +85,7 @@
 | Destróier de uso geral | 40 | **Feito:** Poleaxe PLX-01 (`../Naves/Poleaxe_PLX-01.md`) |
 | Destróier porta-caças | 20 | **Feito:** Austringer AUS-01 (`../Naves/Austringer_AUS-01.md`) |
 | Destróier de apoio à invasão | 15 | Falta |
-| Cruzador de comando | 21 | Em criação |
+| Cruzador de comando | 21 | **Feito:** Bannerman BNM-01 (`../Naves/Bannerman_BNM-01.md`) |
 | Cruzador de linha | 29 | Falta |
 | Nave-mãe e NT-Ship | — | Falta |
 | Nave de abordagem | — | Falta. A Poleaxe tem dois berços à espera dela: até 200 t e 48 lugares |

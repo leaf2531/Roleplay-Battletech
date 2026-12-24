@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
 >
-> A Poleaxe não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o primeiro dos três destróieres da Federação, o de uso geral; o segundo é o porta-caças, a Austringer (`Austringer_AUS-01.md`), e falta o de comando. O jogador definiu a função, a forma, as armas, a proteção, a ala, a gente, a frota e o nome em cinco rodadas de perguntas, em 24/12/2026. Todo equipamento tem efeito de regra.
+> A Poleaxe não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o primeiro dos três destróieres da Federação, o de uso geral; o segundo é o porta-caças, a Austringer (`Austringer_AUS-01.md`), e falta o de apoio à invasão. O jogador definiu a função, a forma, as armas, a proteção, a ala, a gente, a frota e o nome em cinco rodadas de perguntas, em 24/12/2026. Todo equipamento tem efeito de regra.
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../../../Naves/ESC-22.md` (a torreta *Picket*), `Magnatar_MAG-01.md` (a família de armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
@@ -630,7 +630,7 @@ Outras limitações vêm da forma: o canhão só atira para a frente; por baixo,
 
 ### 16.1 Onde estão [JOGADOR quanto à divisão dos 75; DEDUÇÃO quanto ao resto]
 
-| Emprego | Poleaxe | Porta-caças (Austringer) | De comando [a definir] | Total |
+| Emprego | Poleaxe | Porta-caças (Austringer) | De apoio à invasão [a definir] | Total |
 |---|---|---|---|---|
 | Quinze frotas | 30, duas por frota | 15, um por frota | 15, um por frota | 60 |
 | Reserva geral, quatro esquadras | 5 | 3 | — | 8 |
@@ -638,7 +638,7 @@ Outras limitações vêm da forma: o canhão só atira para a frente; por baixo,
 | Escola | 1 | — | — | 1 |
 | **Total** | **40** | **20** | **15** | **75** |
 
-Não sobra destróier de comando: quando um vai para a doca, o cruzador da frota assume o serviço dele.
+Não sobra destróier de apoio à invasão: quando um vai para a doca, a frota sai sem ele. O comando da frota fica num cruzador, e não num destróier [JOGADOR, 24/12/2026].
 
 ### 16.2 Os nomes das naves [JOGADOR quanto ao critério; INVENÇÃO quanto às regras]
 
@@ -759,7 +759,7 @@ A referência de forma que o jogador enviou é de um jogo comercial. Serviu só 
 
 ### JOGADOR (24/12/2026)
 
-Três destróieres diferentes, um voltado aos caças, um ao comando e um de uso geral, e este primeiro; tudo fixo, sem módulos; 18.500 t, 180 m; hangar, assalto, escolta e precursor a bordo; setor refeito só em doca, 5 dias cada; fusão; sem atmosfera. Placas laterais como escudos do reator e de parte da ponte, endurecidas, de 300 pontos; caças pelo vão atrás delas; células verticais no dorso; mastro do precursor no ventre; canhão de 320 mm no eixo; costelas cobertas; dois motores grandes e dois pequenos; proa endurecida; um anel de gravidade. Quatro mísseis por turno; 24, 16 e 8; duas Pulse em torres; dois tubos na proa, com 16 torpedos; quatro *Picket*, quatro canhões e um AMS. Oito compactos, dois pesados e dois batedores; 96 Marines; tanques de sal por 72 horas; interferência com escuta; 30 de calor; centro de combate no meio do casco; 200 tripulantes. A forma da imagem: proa longa e fina, canhão fino e à vista, ponte e defesa de ponto pequenas por fora; casco fino, sem barriga; a ponte por dentro, grande, moderna, com a porta magnética atrás. Nome, A.H.W. em Galax, 2998, 40 de 75, nomes de príncipes, primos e grandes famílias, carga para o grupo precursor, o defeito dos dois caças por turno, só para as AFFS.
+Três destróieres diferentes, um voltado aos caças, um ao comando (trocado no mesmo dia por um de apoio à invasão) e um de uso geral, e este primeiro; tudo fixo, sem módulos; 18.500 t, 180 m; hangar, assalto, escolta e precursor a bordo; setor refeito só em doca, 5 dias cada; fusão; sem atmosfera. Placas laterais como escudos do reator e de parte da ponte, endurecidas, de 300 pontos; caças pelo vão atrás delas; células verticais no dorso; mastro do precursor no ventre; canhão de 320 mm no eixo; costelas cobertas; dois motores grandes e dois pequenos; proa endurecida; um anel de gravidade. Quatro mísseis por turno; 24, 16 e 8; duas Pulse em torres; dois tubos na proa, com 16 torpedos; quatro *Picket*, quatro canhões e um AMS. Oito compactos, dois pesados e dois batedores; 96 Marines; tanques de sal por 72 horas; interferência com escuta; 30 de calor; centro de combate no meio do casco; 200 tripulantes. A forma da imagem: proa longa e fina, canhão fino e à vista, ponte e defesa de ponto pequenas por fora; casco fino, sem barriga; a ponte por dentro, grande, moderna, com a porta magnética atrás. Nome, A.H.W. em Galax, 2998, 40 de 75, nomes de príncipes, primos e grandes famílias, carga para o grupo precursor, o defeito dos dois caças por turno, só para as AFFS.
 
 ### ESTIMATIVA
 
@@ -771,4 +771,4 @@ A história antes de 2998 e os números de produção; a pintura; os nomes das a
 
 ### A definir
 
-O caça batedor furtivo, o caça pesado e a nave de abordagem; os nomes já usados; o destróier de comando.
+O caça batedor furtivo, o caça pesado e a nave de abordagem; os nomes já usados; o destróier de apoio à invasão.

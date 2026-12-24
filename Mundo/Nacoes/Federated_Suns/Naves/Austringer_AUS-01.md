@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
 >
-> A Austringer não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o segundo dos três destróieres da Federação; o primeiro é a Poleaxe, de uso geral (`Poleaxe_PLX-01.md`), e falta o de comando. O jogador definiu a função, o porte, o hangar, a forma, as armas, a proteção, a ala, a gente, o nome e a frota em quatro rodadas de perguntas, em 24/12/2026, e no mesmo dia trocou as duas galerias por um túnel único e o bloco chato pelo casco da imagem. Todo equipamento tem efeito de regra.
+> A Austringer não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o segundo dos três destróieres da Federação; o primeiro é a Poleaxe, de uso geral (`Poleaxe_PLX-01.md`), e falta o de apoio à invasão. O jogador definiu a função, o porte, o hangar, a forma, as armas, a proteção, a ala, a gente, o nome e a frota em quatro rodadas de perguntas, em 24/12/2026, e no mesmo dia trocou as duas galerias por um túnel único e o bloco chato pelo casco da imagem. Todo equipamento tem efeito de regra.
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Regras_de_Combate.md` (caças e célula compacta), `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `Magnatar_MAG-01.md` (as armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
@@ -338,19 +338,21 @@ Com as portas abertas, uma nave de abordagem pode entrar voando. Por isso 32 dos
 
 Em viagem, da ponte, no andar do meio da ilha. No toque de postos de combate, o comando desce para o centro de combate, no casco. O controle de voo fica: é o único posto que não pode trabalhar sem janela [JOGADOR quanto à divisão]. A descida leva 1 turno. Na ponte ficam os dois pilotos, um navegador e o oficial de quarto [ESTIMATIVA, como na Poleaxe].
 
-### 8.2 A ponte [JOGADOR quanto ao tamanho, igual ao da Poleaxe; ESTIMATIVA quanto ao resto]
+### 8.2 A ponte [JOGADOR quanto ao tamanho, igual ao da Poleaxe; imagem; ESTIMATIVA quanto ao resto]
 
 Uma sala de 20 m de largura por 14 de fundo e 5 de altura, no andar do meio da ilha, em dois níveis. As janelas dão a volta pela frente e pelos dois lados, inclinadas para fora como as de uma torre de aeroporto: dali se vê o dorso inteiro, a pista de emergência e o bico da proa.
+
+![A ponte, da popa para a proa](imagens/Austringer_AUS-01_ponte.png)
 
 | Onde | Quem | Quantos |
 |---|---|---|
 | Nível de baixo, no centro, sob as janelas da frente | Pilotos | 2 |
-| Nível de baixo, a bombordo | Sensores, escuta e comunicações | 4 |
-| Nível de baixo, a estibordo | Engenharia, controle de avarias e portas do túnel | 4 |
+| Nível de baixo, a bombordo | Sensores, escuta e comunicações | 3 |
+| Nível de baixo, a estibordo | Engenharia, controle de avarias e portas do túnel | 3 |
 | Plataforma, na cadeira | O comandante | 1 |
 | Plataforma, na grade | Oficial de quarto | 1 |
 | Plataforma, na mesa da ala | Um navegador e o oficial da ala, em traje de voo | 2 |
-| **Por turno** | | **14** |
+| **Por turno** | | **12** |
 
 - **A mesa da ala** mostra os 54 caças no espaço. Os dois quadros da parede de trás, um de cada lado da porta, mostram os dez blocos: quais estão abertos, quais rearmam e quanto falta.
 - **A porta magnética** é a única da sala, no centro da parede de trás, e segue as regras da `Poleaxe_PLX-01.md`, seção 8.4: fecha num instante e vale +15; sem energia da nave, segura por 2 horas e depois vale +5.
@@ -538,7 +540,7 @@ Não entram a munição da ala, as perdas e o reparo. Mais da metade do custo em
 - **Os batedores** saem primeiro e voltam por último.
 - **Se o inimigo se aproxima,** ela recua cedo. Virar custa o dobro, e a decisão tem que vir antes do perigo.
 
-**Na frota** [DEDUÇÃO]: duas Poleaxe e uma Austringer somam 46 cubículos. A doutrina conta 48 para os quatro destróieres; os dois que faltam cabem ao de comando.
+**Na frota** [DEDUÇÃO]: duas Poleaxe e uma Austringer somam 46 cubículos. A doutrina conta 48 para os quatro destróieres; os dois que faltam cabem ao de apoio à invasão.
 
 ---
 
@@ -639,4 +641,4 @@ A história antes de 3006 e a frase do almirante; a pintura; os dez blocos como 
 
 ### A definir
 
-O caça pesado e o caça batedor furtivo; os nomes já usados; o destróier de comando; as outras imagens.
+O caça pesado e o caça batedor furtivo; os nomes já usados; o destróier de apoio à invasão; as outras imagens.

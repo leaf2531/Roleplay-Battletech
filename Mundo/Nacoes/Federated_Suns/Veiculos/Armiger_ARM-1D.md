@@ -517,7 +517,7 @@ O código, a fábrica, o nome *Page,* o histórico, a tabela de críticos e as r
 
 ### [imagem]
 
-As duas imagens do jogador, de 24/12/2026, definem o antebraço, os três painéis de alívio, o tubo em duas seções e, no *Page,* as quatro sapatas, a base do braço atrás do paiol e a roda sobressalente. Na do *Page,* a moldura pende de um gancho com cabos; vale o antebraço rígido, igual ao do Armiger.
+As duas imagens do jogador, de 24/12/2026, definem o antebraço, os três painéis de alívio, o tubo em duas seções e, no *Page,* as quatro sapatas, a base do braço atrás do paiol e a roda sobressalente. O antebraço rígido é igual nos dois.
 
 ### [a definir]
 

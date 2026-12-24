@@ -92,7 +92,7 @@ Acima delas, e fora da conta, estão os **mercenários** sob contrato.
 | Marshal | Marechal | Comando de teatro | [CÂNONE] |
 | Field Marshal | Marechal de Campo | Comando de Marca; a patente mais alta | [CÂNONE] |
 
-**Na Marinha de Superfície e na Marinha Espacial** [CÂNONE]: o Contra-Almirante equivale ao Leftenant General; o Comodoro usa a mesma dragona do Coronel. As demais equivalências navais seguem o padrão [INVENÇÃO].
+**Na Marinha Espacial e na Marinha de Superfície:** Vice Admiral (Major General), Rear Admiral (Leftenant General), Commodore (Colonel) e Light Commodore (Leftenant Colonel) [CÂNONE]; Commander (Major) e Leftenant Commander (Captain) [INVENÇÃO]; Admiral (General) [NÃO VERIFICADO nas AFFS]. Quem comanda o quê no espaço: `Nacoes/Federated_Suns/Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 5.1.
 
 Os soldos estão em `Economia_3026.md`, seção 4.2.
 

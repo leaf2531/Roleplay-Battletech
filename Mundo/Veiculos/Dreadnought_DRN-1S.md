@@ -4,7 +4,7 @@
 >
 > O Dreadnought é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O reator de fusão é do catálogo canônico de 3026. O sistema de defesa de ponto Igel segue a regra da casa de `../Regras_de_Combate.md`, seção 2.4. O Mark I não leva lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada TP-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `Aegis_AEG-3M.md`, `Sixiang_SXG-5L.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Lyran_Commonwealth.md` (entrada TP-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `Aegis_AEG-3M.md`, `Sixiang_SXG-5L.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Dreadnought DRN-1S](imagens/Dreadnought_DRN-1S.png)
 

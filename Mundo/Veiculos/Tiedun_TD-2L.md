@@ -4,7 +4,7 @@
 >
 > O Tiedun é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]: os canhões passam a Storm Gun e os LRM-5, que ficam com os 'Mechs, dão lugar ao míssil superfície-ar capelão Tiebi. A cópia primitiva do Ultra AC/5 e o tiro antimíssil manual continuam como regra da casa (`../Regras_de_Combate.md`, seção 2.4), com os números novos. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entradas BV-12 e BV-22), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `Sixiang_SXG-5L.md`, `Dreadnought_DRN-1S.md`, `../Regras_de_Combate.md` e `../Economia_3026.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Capellan_Confederation.md` (entradas BV-12 e BV-22), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `Sixiang_SXG-5L.md`, `Dreadnought_DRN-1S.md`, `../Regras_de_Combate.md` e `../Economia_3026.md`.
 
 ![Tiedun TD-2L](imagens/Tiedun_TD-2L.png)
 

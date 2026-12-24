@@ -5,7 +5,7 @@
 > A Lilith é uma invenção do roleplay. Desde 19/12/2026, as armas dela são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O motor de combustão é do catálogo canônico de 3026. Nada nela é lostech.
 >
 > Relacionados:
-> - `../Veiculos_de_Combate.md`, entrada TM-12.
+> - `../Catalogo_de_Veiculos_Free_Worlds_League.md`, entrada TM-12.
 > - `../Armas_de_Veiculos_e_Aeronaves.md`.
 > - `Aegis_AEG-3M.md`.
 > - `../Regras_de_Combate.md`.

@@ -8,7 +8,7 @@
 >
 > **Reforma de 19/12/2026:** o laser grande deu lugar a um canhão revólver de 27 mm, o *Schachmatt*, e os três lançadores /AIR, a duas baias de asa e uma baia ventral com mísseis ar-ar da família nova. As 4 t que sobraram foram para a blindagem furtiva e para o combustível [INVENÇÃO: escolha do narrador, a pedido do jogador].
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada CA-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Viagem_e_Logistica_Espacial_3026.md` (a Union) e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Lyran_Commonwealth.md` (entrada CA-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Viagem_e_Logistica_Espacial_3026.md` (a Union) e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Mörder MRD-16, de frente](imagens/Morder_MRD-16_frente.png)
 

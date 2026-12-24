@@ -233,7 +233,7 @@ Os navios das `Forcas_Navais.md` custam muito menos que as Line Ships: são veí
 
 ### CÂNONE (já registrado no repositório)
 
-- Preços dos caças aeroespaciais canônicos: `Veiculos_de_Combate.md`, seção 13.
+- Preços dos caças aeroespaciais canônicos: `Veiculos_de_Combate.md`, seção 13, e os catálogos das nações indicados nela.
 - Navios mais baratos que as naves espaciais: `Forcas_Navais.md`, seção 1.
 
 ### RETCON e decisões do jogador (19/12/2026)

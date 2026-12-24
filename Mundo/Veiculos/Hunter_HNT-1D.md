@@ -4,7 +4,7 @@
 >
 > O projeto, a mecânica, os sensores, as armas, a cabine e os procedimentos são do texto técnico do jogador de 22/12/2026, com as correções combinadas com ele (seção 19). Os efeitos de regra, as massas e os preços são do narrador, salvo marca em contrário.
 >
-> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (turbina), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (sensores), `../Empresas/Nacoes/Federated_Suns/Royal_Aircraft_Works.md` (IA Huntress), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md` e `../Veiculos_de_Combate.md` (HE-02).
+> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (turbina), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (sensores), `../Empresas/Nacoes/Federated_Suns/Royal_Aircraft_Works.md` (IA Huntress), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md` e `../Catalogo_de_Veiculos_Federated_Suns.md` (HE-02).
 
 ![Hunter HNT-1D](imagens/Hunter_HNT-1D.png)
 

@@ -2,7 +2,7 @@
 
 > Ficha de empresa. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado a partir de outros; **[DEDUÇÃO]** consequência direta de dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para o jogador.
 >
-> Decisões do jogador de 23/12/2026. Regras comuns às estatais: `Base_Industrial_Federated_Suns.md`. Fornecedores: `Ecossistema_Industrial_Federated_Suns.md` e `Cadeia_de_Recursos_Federated_Suns.md`. Preços: `../../../Precos_de_BattleMechs_3026.md`. Efeitos de regra: `../../../Regras_de_Combate.md`, seção 2.19.
+> Decisões do jogador de 23/12/2026. Regras comuns às estatais: `Base_Industrial_Federated_Suns.md`. Fornecedores: `Ecossistema_Industrial_Federated_Suns.md` e `Cadeia_de_Recursos_Federated_Suns.md`. Preços: `../../../Precos_de_BattleMechs_3026.md`. Efeitos de regra: `../../../Regras_da_Federated_Suns.md`, seção 6.
 
 ---
 

@@ -4,7 +4,7 @@
 >
 > Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado a partir de outros; **[DEDUÇÃO]** consequência direta de dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado.
 >
-> Decisões do jogador de 22/12/2026. Relacionados: `../../../Veiculos_de_Combate.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Forcas_Navais.md`, `../../../Economia_3026.md`, `../../../Precos_de_BattleMechs_3026.md` e `../../../Estrutura_Militar_das_Grandes_Casas.md`.
+> Decisões do jogador de 22/12/2026. Relacionados: `../../../Catalogo_de_Veiculos_Federated_Suns.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Forcas_Navais.md`, `../../../Economia_3026.md`, `../../../Precos_de_BattleMechs_3026.md` e `../../../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ---
 

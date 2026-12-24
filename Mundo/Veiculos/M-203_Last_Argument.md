@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 22/12/2026.
 >
-> Relacionados: `../Armas_de_Veiculos_e_Aeronaves.md` (Field Howitzer, seção 4.1; munições, 4.3; pedido de fogo, 4.4; obras de campo, 12.4), `../Regras_de_Combate.md` (seções 2.6 e 2.15), `Hellbringer_HBG-80.md`, `Churchill_CHL-1D.md` e `../Veiculos_de_Combate.md` (ART-12).
+> Relacionados: `../Armas_de_Veiculos_e_Aeronaves.md` (Field Howitzer, seção 4.1; munições, 4.3; pedido de fogo, 4.4; obras de campo, 12.4), `../Regras_de_Combate.md` (seções 2.6 e 2.15), `Hellbringer_HBG-80.md`, `Churchill_CHL-1D.md` e `../Catalogo_de_Veiculos_Federated_Suns.md` (ART-12).
 
 ![M-203 "Last Argument", em posição](imagens/M-203.png)
 

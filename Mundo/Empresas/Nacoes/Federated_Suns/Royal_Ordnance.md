@@ -2,7 +2,7 @@
 
 > Ficha de empresa. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado a partir de outros; **[DEDUÇÃO]** consequência direta de dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado.
 >
-> Decisões do jogador de 22/12/2026. Regras comuns às três estatais, frota da Federação e gastos anuais: `Base_Industrial_Federated_Suns.md`. Veículos: `../../../Veiculos_de_Combate.md` e `../../../Veiculos/`.
+> Decisões do jogador de 22/12/2026. Regras comuns às três estatais, frota da Federação e gastos anuais: `Base_Industrial_Federated_Suns.md`. Veículos: `../../../Catalogo_de_Veiculos_Federated_Suns.md` e `../../../Veiculos/`.
 
 ---
 

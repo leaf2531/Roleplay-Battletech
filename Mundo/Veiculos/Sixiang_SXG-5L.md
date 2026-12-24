@@ -4,7 +4,7 @@
 >
 > O Sixiang é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes das armas; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada TM-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `Aegis_AEG-3M.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Capellan_Confederation.md` (entrada TM-11), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `Aegis_AEG-3M.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Sixiang SXG-5L](imagens/Sixiang_SXG-5L.png)
 

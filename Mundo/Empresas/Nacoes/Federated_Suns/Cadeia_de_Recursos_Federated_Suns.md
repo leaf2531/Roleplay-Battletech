@@ -207,7 +207,7 @@ O miômero é um feixe de tubos microscópicos de poliacetileno, recheados por f
 | **Brackley Myomer Works** | BR-2 *Hessian* | 15% mais barato; −10% de dano físico | 5.100 × tonelagem | 255.000 |
 
 - **O efeito só vale com o 'Mech inteiro** no mesmo miômero. Misturado, funciona como o comum, sem ganho e sem perda.
-- **O dano de base e o arredondamento** estão em `../../../Regras_de_Combate.md`, seção 2.18. Um 'Mech de 50 t chuta com 10; com o *Stevedore*, 11; com o *Hessian*, 9.
+- **O dano de base** está em `../../../Regras_de_Combate.md`, seção 2.18; **o efeito e o arredondamento,** em `../../../Regras_da_Federated_Suns.md`, seção 5. Um 'Mech de 50 t chuta com 10; com o *Stevedore*, 11; com o *Hessian*, 9.
 - **O 'Mech de fábrica** vem com o miômero comum da montadora, sem bônus. O preço de base é o de `../../../Precos_de_BattleMechs_3026.md`, seção 2.1.
 - **Os nomes:** *Stevedore* é o estivador; *Fleuve*, o rio, que leva o calor embora; *Hessian*, a juta grossa dos sacos.
 

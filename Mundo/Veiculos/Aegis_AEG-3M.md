@@ -4,7 +4,7 @@
 >
 > O Aegis é uma invenção do roleplay. Desde 19/12/2026, a arma e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada BV-21 e o Hoplon, BV-06), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `../Armas_e_Equipamento_de_Infantaria.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Free_Worlds_League.md` (entrada BV-21 e o Hoplon, BV-06), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `../Armas_e_Equipamento_de_Infantaria.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Aegis AEG-3M](imagens/Aegis_AEG-3M.png)
 
@@ -53,7 +53,7 @@ Não é a melhor máquina em nenhuma coisa isolada. O Bastion davionista é mais
 
 ### 2.1 O problema: o Hoplon e a guerra civil (3006–3015)
 
-O Hoplon HPL-2M entrou em serviço em 3006, como o VCI sobre rodas padrão da FWLM: 30 toneladas, seis rodas, placas de blindagem aparafusadas, um canhão médio e uma metralhadora numa torre central, sete soldados atrás [INVENÇÃO; ver `Veiculos_de_Combate.md`, BV-06]. Era rápido, bem armado para o peso e barato. Nas incursões de fronteira com a Comunidade de Lyran, nos últimos anos da Terceira Guerra de Sucessão, funcionou como se esperava.
+O Hoplon HPL-2M entrou em serviço em 3006, como o VCI sobre rodas padrão da FWLM: 30 toneladas, seis rodas, placas de blindagem aparafusadas, um canhão médio e uma metralhadora numa torre central, sete soldados atrás [INVENÇÃO; ver `../Catalogo_de_Veiculos_Free_Worlds_League.md`, BV-06]. Era rápido, bem armado para o peso e barato. Nas incursões de fronteira com a Comunidade de Lyran, nos últimos anos da Terceira Guerra de Sucessão, funcionou como se esperava.
 
 A guerra civil mudou o julgamento. De 22 de maio de 3014 a maio de 3015, Janos Marik enfrentou a rebelião do irmão Anton, com apoio secreto de Liao e da ComStar aos rebeldes [CÂNONE; ver `Estado_do_Universo_Marco_3026.md`]. Foi uma guerra de Hoplon contra Hoplon, travada em cidades e estradas da própria Liga, e as fraquezas do veículo apareceram todas de uma vez [INVENÇÃO]:
 

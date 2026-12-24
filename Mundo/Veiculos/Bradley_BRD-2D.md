@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 22/12/2026, em quatro rodadas de perguntas. Ilustrações do jogador, da mesma data.
 >
-> Relacionados: `Churchill_CHL-1D.md` (o tanque que ele acompanha), `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras e guerra eletrônica), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md` e `../Veiculos_de_Combate.md`.
+> Relacionados: `Churchill_CHL-1D.md` (o tanque que ele acompanha), `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras e guerra eletrônica), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md` e `../Catalogo_de_Veiculos_Federated_Suns.md`.
 
 ![Bradley Mk II BRD-2D](imagens/Bradley_BRD-2D.png)
 

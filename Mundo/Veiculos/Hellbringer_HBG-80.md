@@ -4,7 +4,7 @@
 >
 > O Hellbringer é uma invenção do roleplay. Desde 19/12/2026, a peça, as munições e a proteção dele são da família de veículos de `../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]; a peça Sniper do cânone fica com os 'Mechs. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo de 3026. Nada nele é lostech.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entradas ART-11 e ART-03), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Federated_Suns.md` (entradas ART-11 e ART-03), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Combustivel_e_Propulsao_3026.md`, `../Regras_de_Combate.md`, `../Economia_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Hellbringer HBG-80](imagens/Hellbringer_HBG-80.png)
 
@@ -66,7 +66,7 @@ A Royal Ordnance respondeu em 2940 com o **HBG-40**: um caminhão 8×8 com um ob
 
 ### 2.3 O HBG-80
 
-Em 2979, a Kathil terminou a peça de 155 mm **FH 155-H**, chamada de *Jericho*, que equipa também o obus sobre lagartas Thunderclap TCL-155D [INVENÇÃO; ver ART-03 em `../Veiculos_de_Combate.md`]. Em 2980 saiu o **HBG-80**, com quatro mudanças:
+Em 2979, a Kathil terminou a peça de 155 mm **FH 155-H**, chamada de *Jericho*, que equipa também o obus sobre lagartas Thunderclap TCL-155D [INVENÇÃO; ver ART-03 em `../Catalogo_de_Veiculos_Federated_Suns.md`]. Em 2980 saiu o **HBG-80**, com quatro mudanças:
 
 1. **A peça de 155 mm Jericho**, com o dobro do peso de explosivo por disparo e quase o triplo do alcance.
 2. **O carregador semiautomático**, que tirou três serventes da equipe.

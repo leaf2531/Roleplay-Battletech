@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 22/12/2026, em seis rodadas de perguntas.
 >
-> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras), `../Empresas/Nacoes/Federated_Suns/Ecossistema_Industrial_Federated_Suns.md` (fornecedores), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `Hunter_HNT-1D.md`, `Bradley_BRD-2D.md` e `../Veiculos_de_Combate.md`.
+> Relacionados: `../Empresas/Nacoes/Federated_Suns/Royal_Ordnance.md` (fabricante), `../Empresas/Nacoes/Federated_Suns/Beaumont_Propulsion.md` (motor e transmissão), `../Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md` (miras), `../Empresas/Nacoes/Federated_Suns/Ecossistema_Industrial_Federated_Suns.md` (fornecedores), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Combustivel_e_Propulsao_3026.md`, `Hunter_HNT-1D.md`, `Bradley_BRD-2D.md` e `../Catalogo_de_Veiculos_Federated_Suns.md`.
 
 ![Churchill CHL-1D](imagens/Churchill_CHL-1D.png)
 

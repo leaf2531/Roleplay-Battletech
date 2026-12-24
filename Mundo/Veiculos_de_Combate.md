@@ -8,9 +8,18 @@
 
 ## 0. Como ler as fichas
 
+- **Cada nação tem o seu catálogo** [JOGADOR, 23/12/2026]. O que uma Casa fabrica ou tem como padrão só dela está na pasta da nação:
+  - Federação dos Sóis: `Catalogo_de_Veiculos_Federated_Suns.md`
+  - Comunidade de Lyran: `Catalogo_de_Veiculos_Lyran_Commonwealth.md`
+  - Combine Draconis: `Catalogo_de_Veiculos_Draconis_Combine.md`
+  - Confederação Capelana: `Catalogo_de_Veiculos_Capellan_Confederation.md`
+  - Liga dos Mundos Livres: `Catalogo_de_Veiculos_Free_Worlds_League.md`
+
+- **Aqui ficam** as regras de leitura, o panorama, os modelos que servem a mais de uma Casa, a tabela por Casa (seção 14) e as fontes. Cada seção termina com a lista do que foi para as nações, para que todo código continue achável. Os códigos não mudaram.
+
 - **RETCON de 19/12/2026:** as armas do cânone ficaram só para os BattleMechs. As famílias próprias dos veículos e das aeronaves estão em `Armas_de_Veiculos_e_Aeronaves.md`. A conversão deste catálogo, inclusive dos canônicos, vem numa etapa seguinte, peso por peso (seção 15 daquele documento); até lá, as armas listadas aqui valem como estão.
 
-- **Empresas e preços de 3026** [JOGADOR, 22/12/2026]: os veículos inventados da Federação dos Sóis passaram às três estatais da Federação (`Empresas/Nacoes/Federated_Suns/`). Os preços deste catálogo ainda são os antigos; em 3026, o material das empresas de defesa vale ×1,5 sobre eles, até o documento próprio de preços de veículos (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5).
+- **Preços de 3026** [JOGADOR, 22/12/2026]: os preços deste catálogo e dos catálogos das nações ainda são os antigos, salvo onde a ficha diz "já em valor de 3026". Em 3026, o material das empresas de defesa vale ×1,5 sobre eles, até o documento próprio de preços de veículos (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5).
 
 - **Cada ficha** traz código, nome e designação, peso, locomoção, fabricante, ano de entrada em produção e, quando o cânone dá, o custo. Depois vêm aparência, função, história e variantes.
 - **Nos veículos canônicos**, os números de peso, motor, velocidade, armas, ano, fabricante e custo são do cânone; aparência e variantes marcadas [INVENÇÃO] são do roleplay e não contradizem o cânone.
@@ -62,41 +71,15 @@
 *Função e história:* tanque de linha resistente e simples, de manutenção fácil. O laser dispensa munição, o que agrada a quem luta longe dos depósitos.
 *Variantes* [INVENÇÃO]: **Bulldog "Cão de Guarda"**, com duas metralhadoras extras para proteção contra infantaria.
 
-**TP-06 · Agincourt AGN-3D** [INVENÇÃO] · 70 t · lagartas · Royal Ordnance (ROF Ith, New Avalon) · 2988 · 1.950.000 C-bills
-*Motor e armas:* combustão de 280; 54 km/h; tripulação de 5; AC/10, LRM-10, duas metralhadoras.
-*Aparência:* torre angulosa e baixa, casco alto com o sol Davion pintado na frente e grades de aço na traseira para proteger o motor.
-*Função e história:* obsoleto; substituído pelo Churchill (TM-13) nas unidades de linha, fora de produção desde 3012, serve nas milícias e com mercenários [JOGADOR, 22/12/2026]. Foi criado para dar às Marcas Capelana e Draconis um tanque pesado barato e fabricado dentro da Federação. O nome lembra uma batalha antiga da Terra, vencida por arqueiros contra cavaleiros: os davionenses gostam de vencer quem tem mais nobreza.
-*Variantes:* **AGN-3D-L**, troca o AC/10 por dois LRM-15 para apoio de fogo; **AGN-3D-E**, versão de engenharia com lâmina e guincho.
+**Nos catálogos das nações:**
 
-**TP-07 · Hagen HGN-2S** [INVENÇÃO] · 85 t · lagartas · Alarion Panzerwerke, Alarion · 3002 · 2.700.000 C-bills
-*Motor e armas:* combustão de 255; 43 km/h; tripulação de 5; AC/20, dois LRM-10 e um SRM-4.
-*Aparência:* casco enorme e polido, com o punho armado dos Steiner em relevo na frente da torre e esteiras largas para a neve de Tharkad.
-*Função e história:* a Comunidade pagou caro para ter um tanque de assalto próprio. O nome vem do guerreiro da lenda dos Nibelungos.
-*Variantes:* **HGN-2S-F**, versão de comando de batalhão; **HGN-3S**, com blindagem extra e motor maior, 3019.
-
-**TP-08 · Kongō KNG-4K** [INVENÇÃO] · 75 t · lagartas · Ōmi Jūkōgyō, Ashio · 2979 · 2.200.000 C-bills
-*Motor e armas:* combustão de 300; 54 km/h; tripulação de 4; LRM-15, AC/10 e dois lasers médios.
-*Aparência:* torre alta de linhas retas, pintada de cinza-escuro, com o dragão de Kurita em vermelho de cada lado e um estandarte do regimento preso à antena.
-*Função e história:* o tanque pesado padrão da DCMS. "Kongō" é diamante: inquebrável.
-*Variantes:* **KNG-4K-C**, de comando; **KNG-4K-R**, que troca o LRM por um segundo AC/10 para defesa de prefeitura.
-
-**TP-09 · Tiejia TJ-80L** [INVENÇÃO] · 80 t · lagartas · Hellespont Industrials, Capella · 2995 · 1.700.000 C-bills
-*Motor e armas:* combustão de 240; 32 km/h; tripulação de 5; dois AC/10 e um LRM-20.
-*Aparência:* simples e feio, de soldas aparentes, pintado de verde com o emblema da Confederação em amarelo.
-*Função e história:* "Tiejia" é armadura de ferro. A Confederação fabrica esse tanque em massa, mais barato que qualquer outro de peso parecido. Morre com facilidade, mas sempre há outro.
-*Variantes:* **TJ-80L-H**, que troca o LRM-20 por um obus de 155 mm de elevação limitada e vira artilharia de assalto.
-
-**TP-10 · Bogatyr BGT-5M** [INVENÇÃO] · 65 t · lagartas · Zbrojovka Stewart, divisão de blindados, Stewart · 3009 · 2.050.000 C-bills
-*Motor e armas:* combustão de 260; 54 km/h; tripulação de 4; PPC, LRM-10 e duas metralhadoras.
-*Aparência:* torre redonda como um capacete eslavo, com a ponta da antena enfeitada com uma fita nas cores da província.
-*Função e história:* tanque de linha das forças federais e de várias províncias da Liga. O nome é o dos heróis das lendas eslavas.
-*Variantes:* **BGT-5M-A**, versão anfíbia com flutuadores para os mundos de muitos rios da Liga.
-
-**TP-11 · Dreadnought DRN-1S "Mark I"** [INVENÇÃO] · 100 t · lagartas · Alarion Panzerwerke, Alarion · 2966 · 5.600.000 C-bills
-*Motor e armas:* reator de fusão de 300; 54 km/h; tripulação de 7; Giantslayer G 155-H anti-'Mech (perfil rápido), Rapid Gun RG-40S numa torre menor à esquerda do casco, Lineguide Missile LMM-HMK2 e o sistema de defesa de ponto Igel (RETCON) na torre principal [armas novas desde 19/12/2026]; blindagem Bollwerk de grau de 'Mech, interferência, paiol isolado.
-*Aparência:* casco enorme de placas chanfradas, canhão longo com freio de boca, torre principal com a estação giratória do Igel e o lançador de mísseis no teto, torre menor na frente esquerda do casco, sete rodas de apoio de cada lado.
-*Função e história:* "o Atlas sobre lagartas". Tanque de assalto, de rompimento e de comando tático de linha de frente das lanças de assalto da LCAF, com o mesmo peso e a mesma velocidade do Atlas; blindagem igual na frente e na traseira, suporte de vida para semanas, posto de comando da rede de batalha, rádios de longo alcance, radar, goniometria, drone designador e tenda de quartel-general alimentada pelo reator. Caro pelo reator, barato de manter. Os planos vazaram em 2991, e há pelo menos oito versões catalogadas, inclusive cópias de combustão.
-*Ficha completa:* `Veiculos/Dreadnought_DRN-1S.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | TP-06 Agincourt AGN-3D |
+| Comunidade de Lyran | TP-07 Hagen HGN-2S; TP-11 Dreadnought DRN-1S "Mark I" |
+| Combine Draconis | TP-08 Kongō KNG-4K |
+| Confederação Capelana | TP-09 Tiejia TJ-80L |
+| Liga dos Mundos Livres | TP-10 Bogatyr BGT-5M |
 
 ---
 
@@ -120,68 +103,18 @@
 *Função e história:* canhão de assalto barato para mundos que não valem uma guarnição completa [CÂNONE]. Pensado para esperar escondido e disparar uma vez, de perto.
 *Variantes* [INVENÇÃO]: **Hetzer "Toupeira"**, com lâmina para cavar a própria posição.
 
-**TM-04 · Rochambeau RCB-2D** [INVENÇÃO] · 50 t · lagartas · Royal Ordnance (ROF Kathil) · 2996 · 1.400.000 C-bills
-*Motor e armas:* combustão de 250; 64 km/h; tripulação de 4; AC/10 e SRM-4.
-*Aparência:* torre arredondada e comprida, casco liso com placas laterais removíveis, pintura de camuflagem em manchas.
-*Função e história:* o tanque médio padrão da AFFS até ser substituído pelo Churchill (TM-13), a partir de 3008. O último saiu em 3014; em 3026, serve nas milícias e com mercenários [JOGADOR, 22/12/2026]. Batizado em honra de um general francês da Terra antiga, como manda a tradição da Federação.
-*Variantes:* **RCB-2D-M**, porta-morteiro de 120 mm; **RCB-2D-A**, antiaéreo com dois AC/2.
+**Nos catálogos das nações:**
 
-**TM-05 · Musketeer MSK-1D** [INVENÇÃO] · 45 t · aerodeslizador · Royal Ordnance (ROF Kathil) · 3013 · 1.100.000 C-bills
-*Motor e armas:* combustão de 175; 118 km/h; tripulação de 3; LRM-10 e dois lasers médios.
-*Aparência:* casco em cunha com saia de borracha, torre baixa e um ventilador grande na traseira.
-*Função e história:* cavalaria rápida das Marcas, para responder a incursões antes que os invasores tenham tempo de se entrincheirar.
-*Variantes:* **MSK-1D-R**, com sensores e rádio de longo alcance para reconhecimento.
-
-**TM-06 · Landsturm LST-4S** [INVENÇÃO] · 50 t · lagartas · Alarion Panzerwerke, Alarion · 2985 · 1.350.000 C-bills
-*Motor e armas:* combustão de 250; 64 km/h; tripulação de 4; AC/5, LRM-10 e metralhadora.
-*Aparência:* casco alto e retangular, pintado de cinza-azulado, com caixas de ferramentas nos para-lamas e uma metralhadora no teto da torre.
-*Função e história:* tanque de linha das tropas de reserva e de defesa territorial liranas. O nome é o da antiga milícia germânica de todos os homens válidos.
-*Variantes:* **LST-4S-B**, de recuperação leve; **LST-4S-F**, de comando de companhia.
-
-**TM-07 · Kiba KBA-3K** [INVENÇÃO] · 45 t · lagartas · Ōmi Jūkōgyō, Ashio · 3004 · 1.250.000 C-bills
-*Motor e armas:* combustão de 225; 64 km/h; tripulação de 3; AC/10 e SRM-6.
-*Aparência:* baixo e anguloso, com a torre deslocada para trás e o canhão saindo dela como um dente.
-*Função e história:* "Kiba" é presa, dente de fera. Tanque de choque das unidades de infantaria mecanizada do Combine, feito para avançar com a infantaria e atirar de perto.
-*Variantes:* **KBA-3K-T**, que leva quatro soldados no compartimento traseiro.
-
-**TM-08 · Huben HBN-4L** [INVENÇÃO] · 45 t · lagartas · Hellespont Industrials, Capella · 2991 · 950.000 C-bills
-*Motor e armas:* combustão de 225; 54 km/h; tripulação de 4; AC/5, SRM-4 e lança-chamas.
-*Aparência:* torre redonda e baixa, pintura verde-oliva gasta, o tubo do lança-chamas preso ao lado do canhão.
-*Função e história:* o tanque médio comum da CCAF. "Huben" eram os guardas de elite dos imperadores chineses; o tanque não faz jus ao nome, mas é numeroso.
-*Variantes:* **HBN-4L-S**, sem lança-chamas e com mais munição de SRM.
-
-**TM-09 · Condottiere CDT-2M** [INVENÇÃO] · 55 t · lagartas · Oriente Mezzi Corazzati, Oriente · 2998 · 1.650.000 C-bills
-*Motor e armas:* combustão de 275; 64 km/h; tripulação de 4; laser grande, LRM-10 e metralhadora.
-*Aparência:* linhas elegantes, torre longa e um acabamento que os outros exércitos achariam vaidoso: a heráldica da província pintada à mão.
-*Função e história:* o tanque médio das forças federais da Liga. O nome é o dos chefes mercenários da Itália antiga, o que diz algo sobre a Liga.
-*Variantes:* **CDT-2M-B**, com dois PPC no lugar do laser e do LRM, de 3021.
-
-**TM-10 · Strelec STR-3M** [INVENÇÃO] · 45 t · rodas · Zbrojovka Stewart, Stewart · 3010 · 900.000 C-bills
-*Motor e armas:* combustão de 200; 75 km/h; tripulação de 3; dois LRM-10 e metralhadora.
-*Aparência:* caminhão blindado de oito rodas com duas caixas de mísseis basculantes sobre a cabine.
-*Função e história:* "Strelec" é arqueiro. Apoio de fogo barato para as forças provinciais.
-*Variantes:* **STR-3M-T**, transporte de munição; **STR-3M-S**, com SRM no lugar dos LRM para defesa de cidade.
-
-**TM-11 · Sixiang SXG-5L** [INVENÇÃO] · 55 t · quatro lagartas · Hellespont Industrials, Capella · 3017 (SXG-4L em 3008) · 1.120.000 C-bills
-*Motor e armas:* combustão a diesel de 220; 72 km/h em estrada; tripulação de 4; Tank Gun TG 75-LA *Baihu*, de 75 mm, com rajada curta; lançador termobárico TL 120-LD *Xuanwu*, de oito tubos em dois blocos, *Gui* (termobárico) e *She* (fragmentação); duas ISM 12,7-RD em estações remotas, *Heng* e *Ha*; dois lançadores de fumaça [armas novas desde 19/12/2026]; blindagem modular de 184 pontos, paiol isolado.
-*Aparência:* casco alto e chanfrado sobre quatro unidades de lagarta, uma em cada canto; torre de canhão longo com a caixa de foguetes atrás, à esquerda, e duas estações de metralhadora no teto.
-*Função e história:* "o tanque médio flexível multitarefa" da CCAF. "Sixiang" são os Quatro Símbolos, os guardiões dos pontos cardeais. Torre modular trocável por lança-pontes de 20 m (SXG-5L-Q) ou por módulo de recuperação e reboque (SXG-5L-T); kits frontais de desminagem e de lâmina; canhão trocável pela Storm Gun SG-50S *Zhuque*, de 50 mm, ou pelos antiaéreos RG 40-A *Hushi*, de 40 mm, e LG 30-A *Tiangou*, de 30 mm; variantes de caçador de blindados (SXG-5L-H, com o míssil HJ-9) e de comando (SXG-5L-C). Feito para pântano, floresta, areia e pedra; manutenção rigorosa, peças fáceis de trocar.
-*Ficha completa:* `Veiculos/Sixiang_SXG-5L.md`.
-
-**TM-12 · Lilith LTH-2** [INVENÇÃO] · 45 t · lagartas · Arsenal de Atreus · 2986 (LTH-1 em 2978) · 880.000 C-bills
-*Motor e armas:* combustão a diesel de 135; 54 km/h em estrada; tripulação de 3; compartimento para um esquadrão de 7; Light Gun de 35 mm (Spatha) em torre remota, ISM Gun 7,62 coaxial e ISM Gun 12,7 em estação remota, dois grupos de lançadores de granadas [armas novas desde 19/12/2026].
-*Aparência:* casco cinza de placas chanfradas e aparafusadas, frente longa e inclinada, cinco rodas grandes de cada lado; traseira elevada, com as grelhas do motor nas laterais; torre remota de canhão longo com freio de boca, estação de metralhadora e duas antenas altas no teto.
-*Função e história:* carro de combate urbano de apoio à infantaria da FWLM, apelidado pelos soldados de *The Little Slut*. Blindagem modular máxima do chassi, por igual em volta, com teto reforçado; placas reativas não explosivas nos flancos, que não ferem a infantaria; paiol isolado; lâmina de engenharia, câmeras 360°, telefone de infantaria, detector de atiradores, drone designador, radares de vigilância e antidrone, rede de batalha e mira térmica estabilizada. Lutou dos dois lados na guerra civil de Marik.
-*Ficha completa:* `Veiculos/Lilith_LTH-2.md`.
-
-**TM-13 · Churchill CHL-1D** [JOGADOR] · 55 t · lagartas · Royal Ordnance (ROF Ith e ROF Kathil) e General Motors, sob licença · 3008 · 2.400.000 C-bills, já em valor de 3026
-*Motor e armas:* diesel Medway de 1.200 cv; 65 km/h; tripulação de 4; Tank Gun M-118A1 de 115 mm, ISM Gun 7,62 coaxial e ISM Gun 12,7 em estação remota.
-*Aparência:* frente longa e muito inclinada, torre angulosa com paiol saliente atrás, cano grosso com freio de boca, saias laterais, seis rodas de cada lado; camuflagem verde, cinza e bege.
-*Função e história:* o tanque de batalha principal das AFFS, apelidado de *Bulldog*. Duas miras térmicas, paiol úmido, motor trocado em uma hora. Substituiu o Rochambeau e o Agincourt nas unidades de linha.
-*Variantes:* **CHL-1D-G**, anti-'Mech, 60 t; **CHL-1D-F**, antiaéreo com a IA Falconer; **CHL-1D-R**, recuperação; **CHL-1D-P**, lança-pontes; **CHL-1D-E**, engenharia; **CHL-1D-C**, comando.
-*Ficha completa:* `Veiculos/Churchill_CHL-1D.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | TM-04 Rochambeau RCB-2D; TM-05 Musketeer MSK-1D; TM-13 Churchill CHL-1D |
+| Comunidade de Lyran | TM-06 Landsturm LST-4S |
+| Combine Draconis | TM-07 Kiba KBA-3K |
+| Confederação Capelana | TM-08 Huben HBN-4L; TM-11 Sixiang SXG-5L |
+| Liga dos Mundos Livres | TM-09 Condottiere CDT-2M; TM-10 Strelec STR-3M; TM-12 Lilith LTH-2 |
 
 ---
+
 ## 4. Tanques leves (até 35 toneladas)
 
 **TL-01 · Scorpion** · 25 t · lagartas · Quikscell · 2807 [CÂNONE; data e fabricante de fonte secundária]
@@ -189,12 +122,6 @@
 *Aparência* [INVENÇÃO]: pequeno, de torre minúscula e canhão desproporcional, com esteiras estreitas que rangem.
 *Função e história:* tanque leve barato e numeroso, de patrulha e guarnição.
 *Variantes* [INVENÇÃO]: **Scorpion "Ferrão"**, que troca o AC/5 por um SRM-4 e duas metralhadoras para caçar infantaria.
-
-**TL-02 · Galleon GAL-100** · 30 t · lagartas · Brooks Incorporated, Kendall (Liga) [CÂNONE]
-*Motor e armas* [CÂNONE]: combustão GTEM 180; laser médio no modelo base (uma fonte secundária acrescenta dois lasers pequenos).
-*Aparência* [INVENÇÃO]: casco liso e arredondado, torre baixa com o laser saindo como um tubo fino.
-*Função e história:* tanque leve da Liga, sem munição para explodir e sem dependência de depósitos.
-*Variantes* [INVENÇÃO]: **GAL-100-R**, de reconhecimento, com sensores e rádio de longo alcance.
 
 **TL-03 · Pegasus** · 35 t · aerodeslizador · Exeter Organization e Scarborough Manufacturers · 2791 · 835.125 C-bills [CÂNONE]
 *Motor e armas* [CÂNONE]: combustão GM 105; 129,6 km/h; tripulação de 3; dois SRM-6 e laser médio. A versão do Combine não tem as comunicações avançadas.
@@ -208,51 +135,25 @@
 *Função e história:* o último aerodeslizador médio da Scarborough [CÂNONE]. Aparece em alta velocidade, dispara um tiro de AC/20 a queima-roupa e foge antes da resposta.
 *Variantes:* **Saladin (Armor)** [CÂNONE].
 
-**TL-05 · Striker** · 35 t · rodas · Valiant Vehicles · 3006 · 563.315 C-bills [CÂNONE]
-*Motor e armas* [CÂNONE]: combustão InterComBust 155; 86,4 km/h; tripulação de 3; LRM-10 e SRM-6 numa torre.
-*Aparência* [INVENÇÃO]: carro de seis rodas grandes, torre quadrada com as duas caixas de mísseis lado a lado.
-*Função e história:* um dos esteios da AFFS [CÂNONE], barato e versátil.
-*Variantes* [CÂNONE]: de 3011, com quatro SRM-2; de 3022, com LRM-15.
-
-**TL-06 · Fusilier FSL-1D** [INVENÇÃO] · 30 t · lagartas · Royal Ordnance (ROF Ith, New Avalon) · 2979 · 620.000 C-bills
-*Motor e armas:* combustão de 150; 64 km/h; tripulação de 3; AC/5 e duas metralhadoras.
-*Aparência:* compacto, de casco inclinado, com saias de borracha nas esteiras contra a poeira.
-*Função e história:* tanque leve das milícias da Federação. Projetado para os mundos de poeira das Marcas; é o tanque que a milícia de Schedar tem, quando tem algum.
-*Variantes:* **FSL-1D-A**, ambulância blindada; **FSL-1D-P**, com lâmina e metralhadoras, para polícia de choque.
-
-**TL-07 · Wiesel WSL-1S** [INVENÇÃO] · 20 t · lagartas · Gewehrfabrik Donegal, divisão de veículos, Donegal · 3000 · 480.000 C-bills
-*Motor e armas:* combustão de 120; 75 km/h; tripulação de 2; AC/2 ou dois SRM-2, conforme a versão.
-*Aparência:* minúsculo, quase um brinquedo, com o motorista sentado ao lado do motor e uma torre de um homem só.
-*Função e história:* "Wiesel" é doninha. Pode ser levado por um VTOL de carga pesada e desembarcado atrás das linhas.
-*Variantes:* **WSL-1S-AC** (AC/2); **WSL-1S-R** (SRM-2); **WSL-1S-Funk**, de comunicações.
-
-**TL-08 · Kitsune KTS-2K** [INVENÇÃO] · 25 t · aerodeslizador · Nagumo Seiki, divisão de veículos, Pesht · 2994 · 650.000 C-bills
-*Motor e armas:* combustão de 120; 129 km/h; tripulação de 2; laser médio e SRM-2.
-*Aparência:* casco liso e estreito, pintado de cinza com listras irregulares, que somem no mato baixo.
-*Função e história:* reconhecimento do Combine. "Kitsune" é raposa: ver sem ser visto.
-*Variantes:* **KTS-2K-D**, desarmado, com sensores e um posto de observador de artilharia.
-
-**TL-09 · Lieren LRN-3L** [INVENÇÃO] · 30 t · rodas · Hellespont Industrials, Capella · 3005 · 420.000 C-bills
-*Motor e armas:* combustão de 145; 75 km/h; tripulação de 3; AC/5 e SRM-2.
-*Aparência:* carro de quatro rodas grandes, torre pequena, para-choques reforçados.
-*Função e história:* "Lieren" é caçador. Patrulha e caça a guerrilheiros nos mundos ocupados pela Confederação.
-*Variantes:* **LRN-3L-J**, com lança-chamas no lugar do SRM, para incendiar esconderijos.
-
-**TL-10 · Velite VLT-1M** [INVENÇÃO] · 20 t · rodas · Arsenal de Atreus, divisão de veículos, Atreus · 2987 · 380.000 C-bills
-*Motor e armas:* combustão de 110; 97 km/h; tripulação de 2; laser médio e metralhadora.
-*Aparência:* carro blindado baixo, de quatro rodas, com a torre do laser e um farol de busca.
-*Função e história:* os vélites eram a infantaria ligeira de Roma. Reconhecimento e escolta de comboios da FWLM.
-*Variantes:* **VLT-1M-E**, de escolta, com duas metralhadoras em vez do laser.
-
 **TL-11 · Centrella CTL-6A** [INVENÇÃO] · 30 t · lagartas · Crimson Vehicle Works, Canopus IV (Magistrado de Canopus) · 2996 (CTL-1A em 2926) · 520.000 C-bills
 *Motor e armas:* combustão a diesel de 150, na frente do casco; 86 km/h; tripulação de 2, no casco; Storm Gun SG-57P de 57 mm, ISM 7,62-C coaxial e ISM 12,7-R em estação remota, numa torre remota [armas novas desde 19/12/2026]; proteção de interferência, paiol isolado, rede de batalha.
 *Aparência:* casco baixo e chanfrado, de 2,1 m de altura, cinco rodas grandes de cada lado, torre pequena sem tripulantes com estação remota de metralhadora e mastro de radar atrás.
 *Função e história:* flanqueamento e corte de rotas de fuga. Um dos poucos tanques padronizados da Periferia, em serviço há cem anos no Magistrado e há trinta na Esfera Interna, barato e comum em milícias e mercenários; blindagem compósita fina (36 pontos), radar de vigilância, drone e mira térmica estabilizada. O nome é o da casa reinante do Magistrado.
 *Ficha completa:* `Veiculos/Centrella_CTL-6A.md`.
 
+**Nos catálogos das nações:**
+
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | TL-05 Striker; TL-06 Fusilier FSL-1D |
+| Comunidade de Lyran | TL-07 Wiesel WSL-1S |
+| Combine Draconis | TL-08 Kitsune KTS-2K |
+| Confederação Capelana | TL-09 Lieren LRN-3L |
+| Liga dos Mundos Livres | TL-02 Galleon GAL-100; TL-10 Velite VLT-1M |
+
 ---
 
-## 5. Blindados variados (23)
+## 5. Blindados variados
 
 **BV-01 · SRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell (mesmo chassi do LRM Carrier)
 *Motor e armas* [CÂNONE]: o chassi do LRM Carrier: combustão InterComBust 180, 54 km/h, tripulação de 4; lançadores de SRM e quatro toneladas de munição.
@@ -260,144 +161,19 @@
 *Função:* emboscada a curta distância. Uma salva completa desmonta um 'Mech médio; depois, o veículo precisa fugir ou morrer.
 *Variantes* [INVENÇÃO]: **SRM Carrier "Inferno"**, carregado só com munição Inferno, para incendiar 'Mechs e veículos.
 
-**BV-02 · Bastion BST-4D** [INVENÇÃO] · veículo de combate de infantaria · 35 t · lagartas · Royal Ordnance (ROF Kathil) · 2992 · 780.000 C-bills
-*Armas e carga:* AC/2 numa torre pequena e metralhadora; leva um esquadrão de sete atrás.
-*Aparência:* casco alto e retangular, rampa traseira, seteiras laterais para os soldados atirarem de dentro.
-*Função:* levar a infantaria da AFFS até o combate e apoiá-la depois do desembarque.
-*Variantes:* **BST-4D-M**, porta-morteiro de 120 mm; **BST-4D-L**, que perde o esquadrão e ganha dois LRM-5; **BST-4D-H**, ambulância.
-*Situação em 3026:* fora de produção desde 3012, nas milícias e entre mercenários; nas AFFS de linha, deu lugar ao Bradley Mk II (BV-23) [JOGADOR].
+**Nos catálogos das nações:**
 
-**BV-03 · Marder MRD-3S** [INVENÇÃO] · veículo de combate de infantaria · 30 t · lagartas · Alarion Panzerwerke · 2989 · 720.000 C-bills
-*Armas e carga:* AC/2 e SRM-2; leva sete soldados.
-*Aparência:* casco baixo e anguloso com a torre deslocada para a frente; a rampa traseira tem uma porta para o soldado sair sem baixá-la.
-*Função:* infantaria mecanizada da LCAF.
-*Variantes:* **MRD-3S-Flak**, antiaéreo com dois AC/2; **MRD-3S-Pi**, de engenharia, com equipamento de demolição.
-
-**BV-04 · Kabuto KBT-2K** [INVENÇÃO] · veículo de combate de infantaria · 30 t · lagartas · Ōmi Jūkōgyō · 2997 · 690.000 C-bills
-*Armas e carga:* laser médio e metralhadora; leva sete soldados.
-*Aparência:* torre arredondada que lembra o capacete samurai que lhe dá nome, casco escuro com a insígnia do regimento.
-*Função:* infantaria mecanizada da DCMS.
-*Variantes:* **KBT-2K-S**, com um SRM-4 no lugar do laser.
-
-**BV-05 · Tianma TM-6L** [INVENÇÃO] · veículo de combate de infantaria · 25 t · rodas · Hellespont Industrials · 3003 · 400.000 C-bills
-*Armas e carga:* AC/2 e metralhadora; leva oito soldados apertados.
-*Aparência:* oito rodas, casco em forma de barco, pintura verde.
-*Função:* infantaria motorizada da CCAF. "Tianma" é o cavalo celeste.
-*Variantes:* **TM-6L-F**, anfíbio; **TM-6L-Z**, posto de comando de batalhão.
-
-**BV-06 · Hoplon HPL-2M** [INVENÇÃO] · veículo de combate de infantaria · 30 t · rodas · Oriente Mezzi Corazzati · 3006 · 640.000 C-bills
-*Armas e carga:* AC/5 e metralhadora; leva sete soldados.
-*Aparência:* seis rodas, laterais com placas de blindagem aparafusadas, torre central.
-*Função:* infantaria motorizada da FWLM. O hóplon era o escudo do hoplita grego.
-*Variantes:* **HPL-2M-A**, antitanque, com o míssil filoguiado Basilisco montado na torre.
-*Sucessor:* o Aegis AEG-3M (BV-21), de 3018, mais pesado e mais blindado, nascido das lições da guerra civil de Marik.
-
-**BV-07 · Outrider OTR-1D** [INVENÇÃO] · carro de reconhecimento · 10 t · rodas · Royal Ordnance (ROF Ith) · 2970 · 190.000 C-bills
-*Armas:* metralhadora; tripulação de 3.
-*Aparência:* carro blindado leve de quatro rodas, com um mastro de antena dobrável.
-*Função:* reconhecimento, ligação e escolta de oficiais na AFFS. É o veículo militar mais comum nas estradas de Schedar.
-*Variantes:* **OTR-1D-C**, com rádio de longo alcance; **OTR-1D-AT**, com um lançador de mísseis Spike de quatro tubos.
-
-**BV-08 · Späher SPH-2S** [INVENÇÃO] · carro de reconhecimento · 12 t · rodas · Gewehrfabrik Donegal · 2996 · 260.000 C-bills
-*Armas:* metralhadora; tripulação de 3.
-*Aparência:* seis rodas, casco baixo, periscópio de observação elevável.
-*Função:* reconhecimento da LCAF. "Späher" é batedor.
-*Variantes:* **SPH-2S-Art**, de observação de artilharia.
-
-**BV-09 · Mimizuku MZK-1K** [INVENÇÃO] · carro de reconhecimento · 10 t · aerodeslizador · Nagumo Seiki · 3008 · 280.000 C-bills
-*Armas:* metralhadora; tripulação de 2.
-*Aparência:* pequeno, de casco arredondado e um sensor que gira em cima como uma cabeça de coruja, que é o que o nome quer dizer.
-*Função:* reconhecimento e perseguição de infiltrados.
-*Variantes:* nenhuma de série.
-
-**BV-10 · Skyguard SKG-3D** [INVENÇÃO] · antiaéreo · 40 t · lagartas · Royal Ordnance (ROF Kathil) · 2990 · 980.000 C-bills
-*Armas:* dois AC/2 numa torre de giro rápido e radar de busca.
-*Aparência:* torre larga com dois canos longos e um prato de radar dobrável na traseira.
-*Função:* defesa contra VTOLs, aviões e caças aeroespaciais em voo baixo.
-*Variantes:* **SKG-3D-L**, com dois LRM-10 no lugar de um dos canhões.
-
-**BV-11 · Wirbelwind WBW-2S** [INVENÇÃO] · antiaéreo · 45 t · lagartas · Alarion Panzerwerke · 3007 · 1.100.000 C-bills
-*Armas:* quatro AC/2 numa torre aberta e radar.
-*Aparência:* casco de tanque médio com uma torre baixa de quatro canos que giram juntos. O nome é redemoinho.
-*Função:* defesa antiaérea de colunas blindadas liranas.
-*Variantes:* nenhuma de série.
-
-**BV-12 · Fangkong FK-4L** [INVENÇÃO] · antiaéreo · 35 t · rodas · Hellespont Industrials · 3000 · 560.000 C-bills
-*Armas:* dois AC/2 e metralhadora pesada.
-*Aparência:* caminhão blindado de seis rodas com a torre antiaérea atrás da cabine.
-*Função:* defesa antiaérea capelana. "Fangkong" significa, simplesmente, defesa aérea.
-*Variantes:* **FK-4L-M**, com quatro metralhadoras pesadas, contra VTOLs.
-*Sucessor nas formações de lagartas:* o Tiedun TD-2L (BV-22), de 3018.
-
-**BV-13 · Yari-Sha YRS-3K** [INVENÇÃO] · caça-tanques · 40 t · rodas · Ōmi Jūkōgyō · 2986 · 700.000 C-bills
-*Armas:* AC/20 em casamata.
-*Aparência:* casco baixo, comprido, com o canhão projetando-se como uma lança.
-*Função:* emboscada de 'Mechs e tanques na DCMS. A equipe é treinada para disparar e mudar de posição em menos de um minuto.
-*Variantes:* **YRS-3K-L**, com dois LRM-10 no lugar do canhão.
-
-**BV-14 · Doru DRU-2M** [INVENÇÃO] · caça-tanques · 40 t · lagartas · Oriente Mezzi Corazzati · 3011 · 820.000 C-bills
-*Armas:* PPC em casamata e metralhadora.
-*Aparência:* casco baixo e largo com o PPC numa casamata blindada.
-*Função:* emboscada na FWLM. "Doru" é a lança do hoplita.
-*Variantes:* **DRU-2M-A**, com AC/10 para mundos onde a manutenção de armas de energia é difícil.
-
-**BV-15 · Sapper SAP-1D** [INVENÇÃO] · engenharia de combate · 50 t · lagartas · Royal Ordnance (ROF Ith) · 2984 · 900.000 C-bills
-*Armas e equipamento:* metralhadora; lâmina de trator, guindaste, escavadeira e cargas de demolição.
-*Aparência:* casco de tanque sem torre, com a lâmina enorme na frente e o braço do guindaste dobrado em cima.
-*Função:* abre caminhos, cava posições, retira obstáculos e destrói fortificações da AFFS.
-*Variantes:* **SAP-1D-M**, limpa-minas, com arados e correntes giratórias na frente.
-
-**BV-16 · Bergepanzer BGP-6S** [INVENÇÃO] · recuperação pesada · 70 t · lagartas · Alarion Panzerwerke · 2993 · 1.400.000 C-bills
-*Armas e equipamento:* metralhadora; guincho de 100 toneladas, guindaste e ferramentas de solda.
-*Aparência:* casco de tanque pesado sem torre, com um guindaste grande e duas pás de ancoragem na traseira.
-*Função:* arrastar do campo veículos e 'Mechs avariados. Numa Casa onde um 'Mech vale uma fortuna de família, o veículo que o recupera vale quase o mesmo.
-*Variantes:* nenhuma de série.
-
-**BV-17 · Asklepios ASK-1M** [INVENÇÃO] · ambulância blindada · 20 t · rodas · Arsenal de Atreus · 2999 · 350.000 C-bills
-*Armas:* nenhuma.
-*Aparência:* caixa alta de seis rodas, pintada com a cruz vermelha sobre fundo branco e o bastão de Asclépio.
-*Função:* evacuação de feridos na FWLM. Leva quatro macas e um médico.
-*Variantes:* nenhuma.
-
-**BV-18 · Huolong HL-2L** [INVENÇÃO] · lança-chamas · 30 t · lagartas · Hellespont Industrials · 2988 · 480.000 C-bills
-*Armas:* dois lança-chamas e metralhadora.
-*Aparência:* tanque leve com dois bocais na torre e tanques de combustível blindados atrás.
-*Função:* "Huolong" é dragão de fogo. Limpa trincheiras, bunkers e mato. Contra 'Mechs, aquece; contra infantaria, aterroriza.
-*Variantes:* nenhuma de série.
-
-**BV-19 · Hashi HSH-1K** [INVENÇÃO] · lança-pontes · 45 t · lagartas · Ōmi Jūkōgyō · 2981 · 850.000 C-bills
-*Armas:* metralhadora.
-*Aparência:* casco de tanque com uma ponte dobrada de 20 metros sobre o teto, que se desdobra em dois minutos.
-*Função:* atravessar rios e valas sem esperar a engenharia.
-*Variantes:* nenhuma.
-
-**BV-20 · Qianli Yan QLY-3L** [INVENÇÃO] · guerra eletrônica · 25 t · rodas · Hellespont Industrials · 3024 · 2.300.000 C-bills
-*Armas:* metralhadora.
-*Aparência:* caminhão blindado de seis rodas com mastros, antenas e um gerador barulhento.
-*Função:* "Qianli Yan" é o olho que enxerga mil léguas. Escuta, interfere e engana rádios inimigos. A Confederação apresentou um novo equipamento de guerra eletrônica em 3025 [CÂNONE, ver Estado do Universo]; o roleplay o põe num veículo como este [INVENÇÃO].
-*Variantes:* nenhuma conhecida fora da Confederação.
-
-**BV-21 · Aegis AEG-3M** [INVENÇÃO] · veículo de combate de infantaria · 40 t · rodas (6×6) · Oriente Mezzi Corazzati · 3018 · 780.000 C-bills
-*Armas e carga:* um canhão automático de 30 mm, a Saetta, Light Gun, na torre, e nenhuma outra arma [armas novas desde 19/12/2026]; blindagem modular, placas reativas não explosivas nos flancos, proteção ativa de interferência, paiol isolado, drone leve; leva nove, um oficial e oito soldados, além do motorista e do atirador; só o oficial tem a tela das câmeras externas; motor de combustão policarburante de 8 km/L.
-*Aparência:* seis rodas grandes, cabine com para-brisas blindados e persianas, placas aparafusadas por todo o casco, torre de um lugar com mira panorâmica e seis lançadores de fumígenos de cada lado.
-*Função:* VCI pesado da FWLM, licenciado à Ceres Metals (AEG-3L, 3024) e, desde 3025, à Hellespont Industrials e vendido a mercenários, milícias e à Periferia; transporte protegido, apoio de fogo, redução de fortificações e evacuação de feridos sob fogo. Aegis é a égide, o escudo de Zeus que Atena levava para a batalha.
-*Ficha completa:* `Veiculos/Aegis_AEG-3M.md`.
-
-**BV-22 · Tiedun TD-2L** [INVENÇÃO] · antiaéreo · 50 t · lagartas · Hellespont Industrials, Capella · 3018 (TD-1L em 3014) · 1.240.000 C-bills
-*Armas:* dois canhões rotativos de 57 mm SG 57-RA *Houyi*, Storm Gun antiaérea, cópias capelãs primitivas do UAC/5 com quatro canos rotativos e rajada longa (RETCON), e um lançador quádruplo do míssil superfície-ar Tiebi, com 8 mísseis de recarga [armas novas desde 19/12/2026]; blindagem compósita de 88 pontos, paiol isolado, rede de batalha; motor de combustão; 54 km/h; tripulação de 3.
-*Aparência:* casco de lagartas com seis rodas de cada lado, torre larga com um canhão rotativo de cada lado, a caixa do lançador de mísseis no teto e uma cabeça de sensores entre os canhões.
-*Função:* "escudo de ferro". Antiaéreo das formações blindadas capelãs: canhões contra helicópteros e VTOLs, mísseis contra caças e a postura de escudo, um tiro antimíssil manual contra salvas de foguetes e mísseis guiados, que protege os veículos a até 90 metros. Blindagem leve; não é veículo de combate direto.
-*Ficha completa:* `Veiculos/Tiedun_TD-2L.md`.
-
-**BV-23 · Bradley Mk II BRD-2D** [JOGADOR] · veículo de combate de infantaria · 40 t · lagartas · Royal Ordnance (ROF Kathil) e General Motors, sob licença · 3012 · 1.960.000 C-bills, já em valor de 3026
-*Motor, armas e carga:* diesel Loire de 900 cv, na frente; 86 km/h; Light Gun M-230 de 30 mm com alimentação dupla e lançador duplo do FGM-71 Lancer; nenhuma metralhadora; tripulação de 4, com um operador de guerra eletrônica, e 6 soldados.
-*Aparência:* frente longa e inclinada, casco alto e reto atrás, torre angulosa de dois homens com a caixa dos mísseis à esquerda, seis rodas de cada lado, rampa traseira.
-*Função e história:* o par do Churchill, apelidado de *Brad*. Interferidores, goniometria e rede de batalha em todos os carros, com blindagem de só 64 pontos. Substituiu o Bastion nas unidades de linha.
-*Variante:* **BRD-2D-A**, ambulância blindada, sem torre.
-*Ficha completa:* `Veiculos/Bradley_BRD-2D.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | BV-02 Bastion BST-4D; BV-07 Outrider OTR-1D; BV-10 Skyguard SKG-3D; BV-15 Sapper SAP-1D; BV-23 Bradley Mk II BRD-2D |
+| Comunidade de Lyran | BV-03 Marder MRD-3S; BV-08 Späher SPH-2S; BV-11 Wirbelwind WBW-2S; BV-16 Bergepanzer BGP-6S |
+| Combine Draconis | BV-04 Kabuto KBT-2K; BV-09 Mimizuku MZK-1K; BV-13 Yari-Sha YRS-3K; BV-19 Hashi HSH-1K |
+| Confederação Capelana | BV-05 Tianma TM-6L; BV-12 Fangkong FK-4L; BV-18 Huolong HL-2L; BV-20 Qianli Yan QLY-3L; BV-22 Tiedun TD-2L |
+| Liga dos Mundos Livres | BV-06 Hoplon HPL-2M; BV-14 Doru DRU-2M; BV-17 Asklepios ASK-1M; BV-21 Aegis AEG-3M |
 
 ---
-## 6. Artilharia (12)
+
+## 6. Artilharia
 
 **ART-01 · LRM Carrier** [CÂNONE] · 60 t · lagartas · Quikscell · 2470 · 1.872.000 C-bills
 *Motor e armas* [CÂNONE]: combustão InterComBust 180; 54 km/h; tripulação de 4; três LRM-20 voltados para a frente.
@@ -411,75 +187,25 @@
 *Função:* artilharia pesada de longo alcance. Precisa de estrada e de tempo para entrar em posição.
 *Variantes* [INVENÇÃO]: **Long Tom de casamata** (ver ART-08).
 
-**ART-03 · Thunderclap TCL-155D** [INVENÇÃO] · obus autopropulsado · 65 t · lagartas · Royal Ordnance (ROF Kathil) · 2981 · 1.600.000 C-bills
-*Armas:* obus de 155 mm numa torre grande; metralhadora.
-*Aparência:* torre retangular enorme com o tubo comprido e um freio de boca de duas câmaras; caixas de munição presas nos lados.
-*Função:* artilharia de divisão da AFFS. Dispara, muda de posição e dispara de novo antes da resposta.
-*Variantes:* **TCL-155D-C**, de controle de tiro de bateria; **TCL-105D**, versão leve com obus de 105 mm sobre o chassi do Rochambeau.
-
-**ART-04 · Nebelwerfer NBW-30S** [INVENÇÃO] · lança-foguetes múltiplo · 40 t · lagartas · Alarion Panzerwerke · 2995 · 980.000 C-bills
-*Armas:* trinta foguetes não guiados de 150 mm num lançador giratório; metralhadora.
-*Aparência:* chassi de tanque médio com uma caixa de trinta tubos que se ergue em ângulo. A salva completa deixa um rastro de fumaça visível a quilômetros.
-*Função:* saturar uma área em segundos. Impreciso, devastador contra infantaria e posições, ineficaz contra um 'Mech em movimento.
-*Variantes:* **NBW-30S-Rauch**, com foguetes de fumaça para cobrir avanços.
-
-**ART-05 · Ōzutsu ŌZT-2K** [INVENÇÃO] · obus autopropulsado · 70 t · lagartas · Ōmi Jūkōgyō · 2990 · 1.750.000 C-bills
-*Armas:* obus de 203 mm e metralhadora.
-*Aparência:* casco longo, tubo grosso e curto como um morteiro gigante, pintado de cinza com a insígnia do Distrito Militar.
-*Função:* "Ōzutsu" é o grande canhão. Destrói fortificações. Lento, de alcance médio, mas cada tiro derruba um prédio.
-*Variantes:* nenhuma de série.
-
-**ART-06 · Huoshen HS-40L** [INVENÇÃO] · lança-foguetes múltiplo · 45 t · rodas · Hellespont Industrials · 2998 · 720.000 C-bills
-*Armas:* quarenta foguetes de 122 mm em quatro fileiras.
-*Aparência:* caminhão blindado de oito rodas com o lançador atrás e escudos dobráveis que protegem a cabine da chama do disparo.
-*Função:* "Huoshen" é o deus do fogo. A Confederação compensa a falta de precisão com quantidade.
-*Variantes:* **HS-40L-Z**, de reabastecimento, que leva quarenta foguetes de reserva e um guindaste.
-
-**ART-07 · Bombarda BMB-2M** [INVENÇÃO] · morteiro autopropulsado · 30 t · rodas · Arsenal de Atreus · 3005 · 520.000 C-bills
-*Armas:* morteiro de 120 mm no compartimento traseiro aberto; metralhadora.
-*Aparência:* blindado de seis rodas com o teto traseiro que se abre como uma concha.
-*Função:* apoio imediato aos batalhões de infantaria da FWLM.
-*Variantes:* **BMB-2M-P**, com morteiro pesado de 160 mm.
-
 **ART-08 · Casamata Gibraltar GBT-1** [INVENÇÃO] · artilharia fixa · Armstrong Industries (peças) e engenharia local
 *Armas:* uma peça Long Tom ou um obus de 203 mm numa casamata de concreto e aço, com paiol enterrado.
 *Aparência:* uma cúpula baixa de concreto, coberta de terra, com uma fenda de onde sai o tubo. De longe, parece uma colina.
 *Função:* defesa de capitais, portos espaciais e fábricas. Não se move; resiste a quase tudo, menos à artilharia orbital e ao tempo.
 *Variantes:* **GBT-2**, costeira, para defesa de portos navais (ver `Forcas_Navais.md`).
 
-**ART-09 · Feldhaubitze FH-105S** [INVENÇÃO] · obus rebocado · 2,1 t · rebocado por caminhão · Alarion Panzerwerke · 2965 · 85.000 C-bills
-*Armas:* obus de 105 mm com escudo.
-*Aparência:* a peça clássica de duas rodas, com escudo de aço e conteiras que se abrem em V.
-*Função:* artilharia das milícias e das tropas de montanha liranas. Barata, leve e içável por VTOL.
-*Variantes:* **FH-105S-G**, desmontável em oito cargas para transporte por animais em terreno montanhoso.
+**Nos catálogos das nações:**
 
-**ART-10 · Grad GRD-40M** [INVENÇÃO] · lança-foguetes múltiplo · 18 t · rodas · Zbrojovka Stewart · 2978 · 260.000 C-bills
-*Armas:* quarenta foguetes de 122 mm.
-*Aparência:* caminhão de seis rodas sem blindagem, com o lançador atrás. Fabricado aos milhares.
-*Função:* "Grad" é granizo. É a artilharia das forças provinciais da Liga, das milícias e dos mercenários pobres.
-*Variantes:* **GRD-20M**, versão de vinte tubos sobre um caminhão leve.
-
-**ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Royal Ordnance (ROF Kathil) · 2980 (HBG-40 em 2940) · 830.000 C-bills
-*Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 Kathil FH 155-H *Jericho* (Field Howitzer com os números da classe pesada: 20 e 10 de dano a 30 km, 45 com propulsão adicional), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa [armas novas desde 19/12/2026]; paiol isolado; rede de batalha; disparar e sair e supressão de doutrina.
-*Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
-*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento; **HBG-80M**, de milícia.
-*Ficha completa:* `Veiculos/Hellbringer_HBG-80.md`.
-
-**ART-12 · M-203 "Last Argument"** [JOGADOR] · obus rebocado · 17 t · rebocado por caminhão 8×8 · Ashcombe Ordnance · 2927; versão A3 de 3011 · 260.000 C-bills, já em valor de 3026
-*Armas:* obus de 203 mm, Field Howitzer pesada: 20 e 10 de dano, 30 km, 45 com propulsão adicional; calha automática para o projétil, pólvora à mão; guarnição de 5.
-*Aparência:* tubo muito comprido com freio de boca, sobre uma plataforma giratória com dois balcões, painel e antena; três eixos, dois macacos dentados atrás e um varal de reboque.
-*Função:* artilharia de posição das AFFS, em acampamentos e postos de controle protegidos. Barata e devastadora contra fortificações; sem blindagem e quase incapaz de mudar de lugar.
-*Ficha completa:* `Veiculos/M-203_Last_Argument.md`.
-
-**ART-13 · Montgomery MTG-1D** [JOGADOR] · carro lançador de foguetes ou de mísseis · 60 t · lagartas · Royal Ordnance (ROF Kathil) · 3015 · 2.620.000 C-bills com o Congreve; 3.450.000 com o Hale; já em valor de 3026
-*Armas:* lançador Congreve, 64 foguetes de 160 mm a 45 km, ou Hale, 8 ou 12 mísseis; canhão rotativo de 30 mm M-30R; seis bancos de morteiros curtos Hedgehog.
-*Aparência:* casco largo e baixo com grade e lâmina na proa, pequena torre de canhão à esquerda, e em cima dois blocos de tubos com escudos laterais e uma cabeça de sensores no meio.
-*Função:* arma tática das AFFS, em destacamento grande ou na defesa de base. Uma salva enorme, e dez minutos para recarregar, com o carro MTG-1D-S. Lento; depende de escolta.
-*Ficha completa:* `Veiculos/Montgomery_MTG-1D.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | ART-03 Thunderclap TCL-155D; ART-11 Hellbringer HBG-80; ART-12 M-203 "Last Argument"; ART-13 Montgomery MTG-1D |
+| Comunidade de Lyran | ART-04 Nebelwerfer NBW-30S; ART-09 Feldhaubitze FH-105S |
+| Combine Draconis | ART-05 Ōzutsu ŌZT-2K |
+| Confederação Capelana | ART-06 Huoshen HS-40L |
+| Liga dos Mundos Livres | ART-07 Bombarda BMB-2M; ART-10 Grad GRD-40M |
 
 ---
 
-## 7. Transportes de pessoal (11)
+## 7. Transportes de pessoal
 
 **TR-01 · Hover APC** [CÂNONE] · 10 t · aerodeslizador · vários fabricantes
 *Armas e carga* [CÂNONE]: duas metralhadoras; leva um esquadrão; é 30 km/h mais rápido que o Heavy Hover APC.
@@ -498,58 +224,19 @@
 *Função e história:* o modelo pelo qual se medem os transportes de tropas da Esfera Interna [CÂNONE].
 *Variantes* [INVENÇÃO]: **Maxim "Martelo"**, que troca o pelotão por quatro LRM-5 e dois SRM-6; **Maxim "Comando"**, posto de comando de batalhão.
 
-**TR-04 · Drover DRV-8D** [INVENÇÃO] · 18 t · rodas (8×8) · Royal Ordnance (ROF Ith) · 2983 · 240.000 C-bills
-*Armas e carga:* metralhadora pesada no teto; leva um esquadrão.
-*Aparência:* caixa blindada alta sobre oito rodas, para-brisa estreito de vidro grosso.
-*Função:* transporte da infantaria motorizada da AFFS e das milícias da Federação. Anda bem em estrada e sofre na lama.
-*Variantes:* **DRV-8D-M**, porta-morteiro; **DRV-8D-AT**, com lançador de mísseis filoguiados; **DRV-8D-LRM**, com dois LRM-5 num lançador retrátil.
+**Nos catálogos das nações:**
 
-**TR-05 · Hauler HLR-10D** [INVENÇÃO] · caminhão de tropas blindado · 12 t · rodas (6×6) · Royal Ordnance (ROF Ith) · 2950 · 85.000 C-bills
-*Armas e carga:* metralhadora opcional na cabine; leva vinte soldados ou dez toneladas de carga.
-*Aparência:* caminhão militar de cabine blindada e carroceria com laterais de chapa e lona por cima.
-*Função:* logística e transporte de tropas em áreas seguras. É o veículo mais numeroso de qualquer exército.
-*Variantes:* **HLR-10D-T**, tanque de combustível; **HLR-10D-W**, tanque de água, essencial nos mundos de deserto.
-
-**TR-06 · Wagenburg WGB-3S** [INVENÇÃO] · 28 t · lagartas · Alarion Panzerwerke · 2991 · 520.000 C-bills
-*Armas e carga:* metralhadora; leva dez soldados.
-*Aparência:* casco baixo e largo, porta traseira dupla e uma escotilha de teto que se abre em quatro partes.
-*Função:* transporte de tropas lirano. "Wagenburg" é o forte de carroças: quatro deles em círculo formam uma posição defensiva.
-*Variantes:* **WGB-3S-L**, que troca as tropas por um LRM-15; **WGB-3S-San**, ambulância.
-
-**TR-07 · Kübel KBL-1S** [INVENÇÃO] · utilitário ligeiro · 1,8 t · rodas (4×4) · Gewehrfabrik Donegal · 2940 · 6.500 C-bills
-*Armas e carga:* suporte para metralhadora ou lançador antitanque; leva quatro homens.
-*Aparência:* jipe aberto de linhas retas, para-brisa rebatível e pneus largos.
-*Função:* ligação, reconhecimento e transporte de oficiais na LCAF. Copiado por todo mundo.
-*Variantes:* **KBL-1S-AT**, com lançador Eisenfaust; **KBL-1S-Funk**, com rádio de longo alcance.
-
-**TR-08 · Kago KGO-2K** [INVENÇÃO] · 25 t · lagartas · Ōmi Jūkōgyō · 2987 · 450.000 C-bills
-*Armas e carga:* metralhadora; leva oito soldados.
-*Aparência:* casco baixo e comprido, pintado de cinza com faixas vermelhas.
-*Função:* transporte da DCMS. O nome é o da antiga liteira japonesa: o soldado vai carregado até a luta.
-*Variantes:* **KGO-2K-M**, porta-morteiro; **KGO-2K-F**, lança-chamas.
-
-**TR-09 · Luoma LM-6L** [INVENÇÃO] · caminhão blindado · 14 t · rodas (6×6) · Hellespont Industrials · 2975 · 70.000 C-bills
-*Armas e carga:* metralhadora; leva dezesseis soldados.
-*Aparência:* caminhão de cabine blindada e carroceria de chapa com seteiras.
-*Função:* "Luoma" é mula de carga. É o transporte básico da infantaria capelana e de suas milícias.
-*Variantes:* **LM-6L-H**, com lança-foguetes de vinte tubos; **LM-6L-J**, com metralhadora pesada Tie Bi na carroceria, a "técnica" das milícias.
-
-**TR-10 · Delfino DLF-2M** [INVENÇÃO] · anfíbio · 22 t · rodas e hidrojatos · Oriente Mezzi Corazzati · 3001 · 380.000 C-bills
-*Armas e carga:* metralhadora pesada; leva dez soldados.
-*Aparência:* casco em forma de barco, com proa alta e dois jatos d'água na popa.
-*Função:* atravessar rios e desembarcar em praias. Usado pelas tropas costeiras e pela infantaria naval da Liga (ver `Forcas_Navais.md`).
-*Variantes:* **DLF-2M-C**, de comando de companhia de desembarque.
-
-**TR-11 · Slim SLM-36D** [JOGADOR] · transporte blindado de tropas · 24 t · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 3016 · 850.000 C-bills, já em valor de 3026
-*Armas e carga:* metralhadora M-102 de 12,7 mm em estação remota, trocável por um lança-granadas de 40 mm; leva doze soldados e 1 t.
-*Aparência:* cunha alta sobre oito rodas, nariz comprido e inclinado, caixas chanfradas de blindagem nos flancos, duas cúpulas de vidro âmbar e uma rampa larga atrás.
-*Função:* transporte das divisões de linha das AFFS. Três levam um pelotão inteiro. 97 km/h, 64 pontos de blindagem, vau de 1,5 m; sem fundo contra minas.
-*Variantes:* **SLM-36D-A**, ambulância; **SLM-36D-R**, reconhecimento, com mastro de sensores e 600 km de autonomia.
-*Ficha completa:* `Veiculos/Slim_SLM-36D.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | TR-04 Drover DRV-8D; TR-05 Hauler HLR-10D; TR-11 Slim SLM-36D |
+| Comunidade de Lyran | TR-06 Wagenburg WGB-3S; TR-07 Kübel KBL-1S |
+| Combine Draconis | TR-08 Kago KGO-2K |
+| Confederação Capelana | TR-09 Luoma LM-6L |
+| Liga dos Mundos Livres | TR-10 Delfino DLF-2M |
 
 ---
 
-## 8. Veículos de comando (6)
+## 8. Veículos de comando
 
 **QG-01 · Mobile HQ** [CÂNONE] · 25 t · rodas
 *Armas* [CÂNONE; fonte secundária]: laser médio.
@@ -557,170 +244,54 @@
 *Função:* posto de comando móvel de batalhão ou regimento. Usado por todas as Casas, e a Federação o usa como padrão.
 *Variantes* [INVENÇÃO]: **Mobile HQ "Médico"**, posto médico avançado.
 
-**QG-02 · Gefechtsstand GFS-1S** [INVENÇÃO] · 45 t · lagartas · Alarion Panzerwerke · 2998 · 1.200.000 C-bills
-*Armas:* duas metralhadoras.
-*Aparência:* chassi de tanque médio com uma superestrutura alta, quatro mastros telescópicos e uma tenda que se estende para os lados.
-*Função:* posto de comando de regimento da LCAF. Os liranos gostam de comandar com conforto, e o Gefechtsstand tem até uma cozinha.
-*Variantes:* **GFS-1S-Luft**, de controle aéreo.
+**Nos catálogos das nações:**
 
-**QG-03 · Honjin HJN-1K** [INVENÇÃO] · 40 t · lagartas · Ōmi Jūkōgyō · 3000 · 1.000.000 C-bills
-*Armas:* metralhadora e laser médio.
-*Aparência:* casco blindado alto, sóbrio, com o estandarte do comandante preso a um mastro atrás.
-*Função:* "Honjin" era o acampamento do general na guerra antiga. Comando de regimento da DCMS.
-*Variantes:* nenhuma.
-
-**QG-04 · Shuai SHU-2L** [INVENÇÃO] · 35 t · rodas · Hellespont Industrials · 3002 · 800.000 C-bills
-*Armas:* metralhadora pesada.
-*Aparência:* blindado de oito rodas com uma antena alta e uma sala interna dividida: de um lado, o comandante; do outro, o comissário político.
-*Função:* "Shuai" é o general, a peça mais importante do xadrez chinês. Comando de batalhão e regimento da CCAF.
-*Variantes:* nenhuma.
-
-**QG-05 · Strategos STG-1M** [INVENÇÃO] · 50 t · lagartas · Oriente Mezzi Corazzati · 2994 · 1.250.000 C-bills
-*Armas:* duas metralhadoras e um SRM-4.
-*Aparência:* casco grande com a águia dos Marik pintada no teto, para os pilotos amigos saberem o que não bombardear.
-*Função:* comando de regimento da FWLM.
-*Variantes:* **STG-1M-P**, versão de luxo para os comandantes provinciais, com sala de reuniões.
-
-**QG-06 · Mammoth MTH-1D** [JOGADOR] · posto de comando móvel superpesado · 400 t · rodas (8×8) · Royal Ordnance (ROF Kathil) · 3022 · 40.700.000 C-bills, já em valor de 3026
-*Motor e carga:* fusão de 400, com um motor elétrico em cada roda; 40 km/h em estrada, 25 no campo; flutua; leva 48 soldados e um blindado de até 100 t.
-*Armas:* dois anéis trocáveis no teto: canhão duplo de 30 mm, lançador Congreve ou lançador Hale.
-*Aparência:* casco de 25 × 10 m sobre oito pneus de 4 m, proa de vidro blindado atrás de grades grossas, varandas nos flancos, prato e mastros no teto, e uma rampa atrás por onde sai um blindado inteiro.
-*Função:* leva o comandante de um regimento ou de um exército para a linha de frente e mantém o comando sob a pior interferência. Raro, caro e o primeiro alvo dos 'Mechs inimigos; anda com guarda própria.
-*Ficha completa:* `Veiculos/Mammoth_MTH-1D.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | QG-06 Mammoth MTH-1D |
+| Comunidade de Lyran | QG-02 Gefechtsstand GFS-1S |
+| Combine Draconis | QG-03 Honjin HJN-1K |
+| Confederação Capelana | QG-04 Shuai SHU-2L |
+| Liga dos Mundos Livres | QG-05 Strategos STG-1M |
 
 ---
-## 9. Caças atmosféricos (11)
+
+## 9. Caças atmosféricos
 
 Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroespacial e são o grosso da força aérea de qualquer planeta [INVENÇÃO sobre CÂNONE].
-
-**CA-01 · Meteor (Heavy Strike Fighter)** [CÂNONE] · caça convencional pesado · Jalastar Aerospace (Panpour, Federação) e Wingman Enterprises · 2665 · 1.499.461 C-bills
-*O que diz o cânone:* projeto federado; é o padrão pelo qual se julgam todos os caças convencionais pesados da Esfera Interna e da Periferia. Foi pensado para o mercado de exportação, onde concorre com o Angel e o Defender.
-*Aparência* [INVENÇÃO]: bimotor de asa baixa e reta, nariz longo e cabine em bolha, pintado de cinza-claro por baixo e de verde por cima.
-*Função:* ataque ao solo e combate aéreo. Vendido a planetas, a Casas e a mercenários.
-*Variantes* [INVENÇÃO]: **Meteor "Naval"**, com gancho de pouso e asas dobráveis (ver `Forcas_Navais.md`).
-
-**CA-02 · Colt** [CÂNONE] · caça convencional médio · Comunidade de Lyran
-*O que diz o cânone:* criado no início da Comunidade, numa época de caos político e economia próspera, para ser caça e avião de ataque ao mesmo tempo, com tripulação de quatro.
-*Aparência* [INVENÇÃO]: bimotor robusto de cauda dupla, com cabine dianteira para piloto e artilheiro e uma torre de metralhadora traseira.
-*Função:* apoio aéreo e ao solo nas forças liranas de segunda linha.
-*Variantes* [INVENÇÃO]: **Colt-B**, que troca a torre traseira por um compartimento de bombas.
-
-**CA-03 · Mosquito Light Fighter** [CÂNONE] · caça convencional leve, de tecnologia primitiva · AeroTech Industries, Andurien
-*O que diz o cânone:* muito usado na Confederação Capelana e na Liga dos Mundos Livres, e licenciado a fabricantes menores.
-*Aparência* [INVENÇÃO]: monomotor pequeno de asa alta, muito simples.
-*Função:* treino, patrulha e defesa de mundos pobres.
-*Variantes* [INVENÇÃO]: **Mosquito-T**, de dois lugares, para instrução.
 
 **CA-04 · MechBuster** · caça convencional de ataque · Wingman Enterprises Limited, Pinard [CÂNONE quanto ao nome, ao fabricante e à existência de versões com laser e com SRM]; desempenho e aparência [INVENÇÃO]
 *Aparência:* avião de ataque de asa reta e grossa, cabine blindada e um canhão longo sob o nariz.
 *Função:* caçar 'Mechs. Ataca por cima e por trás, onde a blindagem é mais fina.
 *Variantes:* a versão com laser e a versão com SRM aparecem no cânone; suas datas ficam [NÃO VERIFICADO].
 
-**CA-05 · Angel** · caça convencional de exportação · Andurien AeroTech [CÂNONE quanto ao nome e ao fabricante]; o resto é [INVENÇÃO]
-*Aparência:* monomotor elegante de asa em delta, pintado de branco nas versões de demonstração.
-*Função:* caça leve de interceptação, vendido pela Liga a planetas e a Estados da Periferia.
-*Variantes:* **Angel-T**, biposto de treino.
+**Nos catálogos das nações:**
 
-**CA-06 · Defender** · caça convencional de exportação · Imstar Aerospace [CÂNONE quanto ao nome e ao fabricante]; o resto é [INVENÇÃO]
-*Aparência:* bimotor de asa média, robusto e sem graça.
-*Função:* defesa aérea planetária. Barato de manter.
-*Variantes:* **Defender-N**, de patrulha marítima.
-
-**CA-07 · Tempest TMP-4D** [INVENÇÃO] · caça médio · Royal Aircraft Works, Galax · 2993 · 900.000 C-bills
-*Armas:* dois AC/2 e pilones para foguetes e bombas.
-*Aparência:* monomotor de asa enflechada, tomada de ar sob o nariz.
-*Função:* superioridade aérea nas Marcas da Federação.
-*Variantes:* **TMP-4D-R**, de reconhecimento fotográfico.
-
-**CA-08 · Habicht HBT-2S** [INVENÇÃO] · caça médio · Lockheed-CBM, divisão atmosférica, Gibbs · 2987 · 950.000 C-bills
-*Armas:* dois AC/2 e dois lançadores de foguetes.
-*Aparência:* bimotor de asa alta e cauda em T, pintado de azul-acinzentado.
-*Função:* interceptação e escolta nas forças liranas. "Habicht" é gavião.
-*Variantes:* **HBT-2S-N**, caça noturno com radar.
-
-**CA-09 · Hayate HYT-1K** [INVENÇÃO] · caça leve · Wakazashi Enterprises, divisão atmosférica · 2999 · 700.000 C-bills
-*Armas:* AC/2 e duas metralhadoras.
-*Aparência:* monomotor leve e ágil, com o círculo vermelho do Combine nas asas.
-*Função:* "Hayate" é vento veloz. Defesa aérea de mundos do Combine.
-*Variantes:* **HYT-1K-B**, caça-bombardeiro com uma bomba sob a fuselagem.
-
-**CA-10 · Jianji JJ-9L** [INVENÇÃO] · caça leve · Saroyan Special Productions, Sian · 2996 · 620.000 C-bills
-*Armas:* AC/2 e foguetes.
-*Aparência:* monomotor de asa em delta, simples e numeroso.
-*Função:* "Jianji" quer dizer caça. A Confederação o fabrica em grandes lotes para as forças planetárias.
-*Variantes:* **JJ-9L-J**, de treino.
-
-**CA-11 · Mörder MRD-16** [INVENÇÃO] · caça atmosférico furtivo leve · 35 t · Hagedorn Flugzeugwerke, Alarion · 2768 (MRD-10 em 2741) · 5.100.000 C-bills
-*Motor e armas:* fusão de 245; empuxo de 7/11; um piloto; canhão revólver de 27 mm ACN 27-MR *Schachmatt* no nariz, atrás de uma porta que não anula a furtividade; quatro mísseis ar-ar Rundblick nas baias retráteis das asas e seis Fernblick na baia ventral [armas novas desde 19/12/2026].
-*Aparência:* asa delta facetada, duas derivas inclinadas para fora, capota de um lugar; a cúpula do sistema de tiro brilha em azul no nariz.
-*Função e história:* projeto da Liga Estelar que sobreviveu à perda de tecnologia na fábrica de Alarion; um dos caças mais velozes, letais e caros da Esfera Interna. Blindagem furtiva aeronáutica de 80 pontos, infravermelho passivo, enlace de dados, visor no capacete, sinalizadores, decolagem vertical e lançamento de Union. Apelidado de *Läufer* pela equipe de solo que o rearma em menos de dez minutos. Incomum, só da LCAF.
-*Ficha completa:* `Veiculos/Morder_MRD-16.md`.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | CA-01 Meteor (Heavy Strike Fighter); CA-07 Tempest TMP-4D |
+| Comunidade de Lyran | CA-02 Colt; CA-08 Habicht HBT-2S; CA-11 Mörder MRD-16 |
+| Combine Draconis | CA-09 Hayate HYT-1K |
+| Confederação Capelana | CA-10 Jianji JJ-9L |
+| Liga dos Mundos Livres | CA-03 Mosquito Light Fighter; CA-05 Angel; CA-06 Defender |
 
 ---
 
-## 10. Bombardeiros (10)
+## 10. Bombardeiros
 
-**BO-01 · Boeing Jump Bomber** · Royal Aircraft Works, Galax [CÂNONE quanto ao nome; RETCON quanto ao fabricante, que no cânone é a Federated-Boeing Interstellar]; o resto é [INVENÇÃO]
-*Aparência:* bimotor de asa alta, com motores a jato que podem ser girados para decolar de pistas curtas.
-*Função:* bombardeiro tático da Federação, capaz de operar de pistas improvisadas.
-*Variantes:* **Jump Bomber-E**, de guerra eletrônica.
+**Nos catálogos das nações:**
 
-**BO-02 · Saroyan Jump Bomber** · Saroyan Special Productions, Sian [CÂNONE quanto ao nome e ao fabricante]; o resto é [INVENÇÃO]
-*Aparência:* versão capelana do mesmo conceito, mais pesada e mais lenta.
-*Função:* bombardeiro tático da CCAF.
-*Variantes:* nenhuma conhecida.
-
-**BO-03 · Halberd HLB-6D** [INVENÇÃO] · bombardeiro pesado · Royal Aircraft Works, Galax · 2975 · 3.200.000 C-bills
-*Carga e defesa:* 20 toneladas de bombas; duas torres de metralhadoras pesadas.
-*Aparência:* quadrimotor de asa longa, cauda alta, nariz envidraçado para o bombardeador.
-*Função:* destruir fábricas, pontes e portos. Lento; sem escolta, é morto por qualquer caça.
-*Variantes:* **HLB-6D-T**, de transporte de paraquedistas.
-
-**BO-04 · Vengeance VGN-2D** [INVENÇÃO] · bombardeiro de mergulho · Royal Aircraft Works · 3001 · 1.100.000 C-bills
-*Carga:* 2 toneladas de bombas; um AC/2.
-*Aparência:* monomotor robusto de asa em gaivota invertida, com freios aerodinâmicos que se abrem no mergulho.
-*Função:* bombardeio de precisão contra veículos e posições.
-*Variantes:* **VGN-2D-N**, naval, com gancho de pouso.
-
-**BO-05 · Donar DNR-4S** [INVENÇÃO] · bombardeiro pesado · Lockheed-CBM, divisão atmosférica · 2982 · 3.800.000 C-bills
-*Carga e defesa:* 25 toneladas de bombas; três torres de defesa.
-*Aparência:* hexamotor enorme de asa voadora, pintado de preto por baixo para voos noturnos.
-*Função:* "Donar" é o nome germânico de Thor. Bombardeio estratégico.
-*Variantes:* nenhuma.
-
-**BO-06 · Sturmvogel STV-3S** [INVENÇÃO] · avião de ataque ao solo · Lockheed-CBM, divisão atmosférica · 3012 · 1.300.000 C-bills
-*Armas:* AC/5 sob o nariz, foguetes e bombas.
-*Aparência:* bimotor de cabine blindada em banheira de aço, asas retas e grossas.
-*Função:* apoio aéreo aproximado. "Sturmvogel" é ave de tempestade.
-*Variantes:* **STV-3S-P**, caça-tanques com um AC/10 sob a fuselagem.
-
-**BO-07 · Ginga GNG-2K** [INVENÇÃO] · bombardeiro médio · Wakazashi Enterprises, divisão atmosférica · 2990 · 1.600.000 C-bills
-*Carga:* 6 toneladas de bombas ou dois torpedos.
-*Aparência:* bimotor esguio, nariz envidraçado, pintado de verde-escuro.
-*Função:* "Ginga" é a Via Láctea. Bombardeio tático e ataque naval.
-*Variantes:* **GNG-2K-T**, torpedeiro (ver `Forcas_Navais.md`).
-
-**BO-08 · Fugaku FGK-1K** [INVENÇÃO] · bombardeiro pesado · Wakazashi Enterprises · 3008 · 4.100.000 C-bills
-*Carga:* 22 toneladas de bombas.
-*Aparência:* hexamotor gigantesco, de asa longa, com o nome do monte Fuji pintado no nariz.
-*Função:* bombardeio estratégico de mundos rebeldes. Raro; o Combine tem poucos.
-*Variantes:* nenhuma.
-
-**BO-09 · Fenghuo FH-7L** [INVENÇÃO] · bombardeiro médio · Saroyan Special Productions · 2984 · 1.400.000 C-bills
-*Carga:* 8 toneladas de bombas.
-*Aparência:* bimotor de asa média, com uma torre traseira de metralhadoras.
-*Função:* "Fenghuo" são as fogueiras de sinal da Grande Muralha. Bombardeio tático da CCAF.
-*Variantes:* **FH-7L-Y**, de reconhecimento.
-
-**BO-10 · Perun PRN-3M** [INVENÇÃO] · bombardeiro pesado · Andurien AeroTech · 2996 · 3.500.000 C-bills
-*Carga:* 20 toneladas de bombas.
-*Aparência:* quadrimotor de asa média, com a águia dos Marik e a heráldica da província do esquadrão.
-*Função:* Perun é o deus eslavo do trovão. Bombardeio estratégico da FWLM.
-*Variantes:* **PRN-3M-N**, de patrulha marítima, com radar e torpedos.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | BO-01 Boeing Jump Bomber; BO-03 Halberd HLB-6D; BO-04 Vengeance VGN-2D |
+| Comunidade de Lyran | BO-05 Donar DNR-4S; BO-06 Sturmvogel STV-3S |
+| Combine Draconis | BO-07 Ginga GNG-2K; BO-08 Fugaku FGK-1K |
+| Confederação Capelana | BO-02 Saroyan Jump Bomber; BO-09 Fenghuo FH-7L |
+| Liga dos Mundos Livres | BO-10 Perun PRN-3M |
 
 ---
 
-## 11. Helicópteros (10)
+## 11. Helicópteros
 
 **HE-01 · Warrior H-7** [CÂNONE] · VTOL de rotor (helicóptero) de apoio de fogo · Lockheed-CBM Corporation · produção em 2957 (primeiro exemplar em 2950) · 548.250 C-bills
 *Armas* [CÂNONE]: autocanhão Sarlon (AC/2) como arma principal.
@@ -728,139 +299,45 @@ Aviões que só voam dentro da atmosfera. Custam muito menos que um caça aeroes
 *Função e história:* comum em toda a Esfera Interna [CÂNONE]. Acompanha colunas blindadas e caça veículos leves.
 *Variantes:* **H-7C** [CÂNONE]: troca o canhão por um LRM-10 com 2 toneladas de recarga.
 
-**HE-02 · Hunter HNT-1D** [JOGADOR] · helicóptero de ataque (AH) · 12 t · Royal Ordnance (ROF Robinson) · 2966 · 3.500.000 C-bills, já em valor de 3026
-*Armas:* canhão M-680E1 de 30 mm sob o nariz; até 16 mísseis AGM-163 Bodkin, guiados por laser ou por radar; casulos Quiver de foguetes de 80 mm.
-*Aparência:* cabine blindada em tandem, artilheiro na frente e piloto atrás e acima; cúpula do radar no topo do mastro do rotor; torre óptica no nariz; rotor de cauda em tesoura.
-*Função:* helicóptero de ataque de elite das AFFS, com a IA Huntress; 300 km/h, 3 horas de voo.
-*Variantes:* sem a cúpula do radar, por 3.130.000; **HNT-1D-T**, de instrução. O Hotspur HSP-2D, que ocupava este código, saiu do catálogo [JOGADOR, 22/12/2026].
-*Ficha completa:* `Veiculos/Hunter_HNT-1D.md`.
+**Nos catálogos das nações:**
 
-**HE-03 · Pelican PLC-6D** [INVENÇÃO] · helicóptero de transporte · Royal Ordnance (ROF Robinson) · 2978 · 420.000 C-bills
-*Carga:* um esquadrão ou 3 toneladas; duas metralhadoras nas portas.
-*Aparência:* fuselagem gorda com rampa traseira e dois rotores em tandem.
-*Função:* transporte de tropas e evacuação médica.
-*Variantes:* **PLC-6D-M**, ambulância aérea.
-
-**HE-04 · Sperber SPB-3S** [INVENÇÃO] · helicóptero de reconhecimento · Lockheed-CBM · 2995 · 310.000 C-bills
-*Armas:* metralhadora.
-*Aparência:* pequeno, de cabine em bolha, com sensor acima do rotor que permite espiar por cima das árvores sem expor a fuselagem.
-*Função:* reconhecimento e observação de artilharia para a LCAF. "Sperber" é gavião-da-europa.
-*Variantes:* **SPB-3S-AT**, com dois mísseis filoguiados.
-
-**HE-05 · Lastesel LSE-8S** [INVENÇÃO] · helicóptero de carga pesada · Lockheed-CBM · 2988 · 1.100.000 C-bills
-*Carga:* até 20 toneladas penduradas por cabo.
-*Aparência:* rotor enorme, fuselagem fina como uma libélula, sem compartimento de carga: tudo vai pendurado.
-*Função:* "Lastesel" é burro de carga. Leva tanques leves Wiesel, peças de artilharia e peças de 'Mech.
-*Variantes:* nenhuma.
-
-**HE-06 · Kamakiri KMK-2K** [INVENÇÃO] · helicóptero de ataque · Wakazashi Enterprises · 3010 · 690.000 C-bills
-*Armas:* dois lasers médios e foguetes.
-*Aparência:* cabine angulosa, braços de armas dobrados à frente, como os de um louva-a-deus.
-*Função:* ataque e caça a veículos da DCMS.
-*Variantes:* **KMK-2K-S**, com SRM-4 no lugar dos lasers.
-
-**HE-07 · Tombo TMB-1K** [INVENÇÃO] · helicóptero de observação · Wakazashi Enterprises · 2980 · 260.000 C-bills
-*Armas:* nenhuma ou uma metralhadora.
-*Aparência:* minúsculo, com cauda longa e fina. "Tombo" é libélula.
-*Função:* observação, ligação e transporte de oficiais.
-*Variantes:* **TMB-1K-Med**, com uma maca externa.
-
-**HE-08 · Wuzhi WZ-12L "Pili"** [INVENÇÃO] · helicóptero de ataque · Saroyan Special Productions · 3012 · 580.000 C-bills
-*Armas:* AC/2 e dois SRM-2.
-*Aparência:* fuselagem estreita, pintura verde, uma estrela amarela na cauda.
-*Função:* "Pili" é relâmpago. Apoio à infantaria capelana.
-*Variantes:* **WZ-12L-Y**, de reconhecimento.
-
-**HE-09 · Akrida AKR-2M** [INVENÇÃO] · helicóptero de ataque · Andurien AeroTech · 3006 · 650.000 C-bills
-*Armas:* laser médio e SRM-4.
-*Aparência:* fuselagem curta e gorda, com trem de pouso de esquis e um nariz com sensores em forma de olhos de inseto. "Akrida" é gafanhoto, em grego.
-*Função:* ataque e escolta da FWLM.
-*Variantes:* **AKR-2M-N**, naval, antissubmarino.
-
-**HE-10 · Albatros ALB-4M** [INVENÇÃO] · helicóptero utilitário · Andurien AeroTech · 2985 · 380.000 C-bills
-*Carga:* oito soldados ou 2 toneladas; metralhadora na porta.
-*Aparência:* fuselagem média, rotor de cinco pás, flutuadores dobráveis para pousar na água.
-*Função:* transporte, resgate e busca no mar.
-*Variantes:* **ALB-4M-SAR**, de resgate, com guincho.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | HE-02 Hunter HNT-1D; HE-03 Pelican PLC-6D |
+| Comunidade de Lyran | HE-04 Sperber SPB-3S; HE-05 Lastesel LSE-8S |
+| Combine Draconis | HE-06 Kamakiri KMK-2K; HE-07 Tombo TMB-1K |
+| Confederação Capelana | HE-08 Wuzhi WZ-12L "Pili" |
+| Liga dos Mundos Livres | HE-09 Akrida AKR-2M; HE-10 Albatros ALB-4M |
 
 ---
 
-## 12. VTOLs de rotor inclinável, ventoinha ou jato (3)
+## 12. VTOLs de rotor inclinável, ventoinha ou jato
 
 No roleplay [INVENÇÃO], **VTOL** nesta seção designa aeronaves de decolagem e pouso verticais que não são helicópteros: rotores que se inclinam para a frente em voo, ventoinhas carenadas ou jatos direcionáveis. No cânone, a palavra VTOL também cobre os helicópteros, como o Warrior.
 
-**VT-01 · Heron HRN-2D** [INVENÇÃO] · rotor inclinável · Royal Ordnance (ROF Robinson) · 3014 · 1.600.000 C-bills
-*Carga e armas:* um esquadrão e meio ou 4 toneladas; metralhadora na rampa.
-*Aparência:* asa alta com um rotor grande em cada ponta, que fica vertical para pousar e se inclina para a frente para voar como avião.
-*Função:* transporte rápido de tropas de longa distância. Duas vezes mais rápido que um helicóptero, metade da capacidade.
-*Variantes:* **HRN-2D-G**, armado com dois SRM-4 para escolta.
+**Nos catálogos das nações:**
 
-**VT-02 · Libelle LBL-1S** [INVENÇÃO] · ventoinhas carenadas · Lockheed-CBM · 3018 · 1.900.000 C-bills
-*Carga e armas:* oito soldados; duas metralhadoras e um SRM-2.
-*Aparência:* fuselagem blindada baixa com quatro ventoinhas grandes protegidas por aros, uma em cada canto.
-*Função:* assalto aéreo em cidades e florestas, onde um helicóptero bateria o rotor.
-*Variantes:* nenhuma.
-
-**VT-03 · Tengu TNG-3K** [INVENÇÃO] · jato de sustentação · Wakazashi Enterprises · 3015 · 2.400.000 C-bills
-*Armas:* dois lasers médios e foguetes.
-*Aparência:* avião pequeno de asa curta, com bocais de jato que giram para baixo; pintura cinza e uma máscara de tengu pintada no nariz.
-*Função:* ataque rápido a partir de clareiras e de navios sem pista. Bebe combustível como nenhum outro.
-*Variantes:* nenhuma.
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | VT-01 Heron HRN-2D |
+| Comunidade de Lyran | VT-02 Libelle LBL-1S |
+| Combine Draconis | VT-03 Tengu TNG-3K |
 
 ---
-## 13. Caças aeroespaciais (12)
 
-Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12 são invenções do roleplay. Os dados técnicos são do cânone; a aparência é invenção do roleplay. Variantes posteriores a 3026 foram omitidas.
+## 13. Caças aeroespaciais
 
-**AE-01 · Sparrowhawk SPR-H5** · caça leve, 30 t [peso de fonte secundária]
-*O que diz o cânone:* escolta de aeronaves maiores e de DropShips. A Federação adquiriu linhas de produção do Sparrowhawk na Primeira Guerra de Sucessão, e ele tirou o lugar do Centurion, o primeiro caça aeroespacial davionense.
-*Aparência* [INVENÇÃO]: pequeno e afilado, de asas curtas em delta e um único motor grande.
-*Uso em 3026:* o caça leve padrão da Federação.
-
-**AE-02 · Corsair CSR-V12** · caça médio, 50 t · introduzido em 2779 [data de fonte secundária]
-*O que diz o cânone:* projetado pela SLDF para ser fácil de reformar, tornou-se muito comum e é o caça médio favorito da Federação.
-*Aparência* [INVENÇÃO]: fuselagem larga, asas de enflechamento moderado e duas derivas.
-*Uso em 3026:* esteio das alas aeroespaciais davionenses e de muitas unidades mercenárias.
+Aqui ficam os que servem a mais de uma Casa. Os dados técnicos dos canônicos são do cânone; a aparência é invenção do roleplay. Variantes posteriores a 3026 foram omitidas.
 
 **AE-03 · Stuka STU-K5** · caça pesado (100 t) · Lycomb IntroTechnologies · 2530 · 6.156.000 C-bills [CÂNONE; o peso vem da miniatura oficial]
 *Armas* [CÂNONE]: no nariz, um LRM-20 Simpson, um SRM-4 Holly e um laser médio Martell; dois lasers grandes ExoStar em cada asa; dois lasers médios voltados para trás.
 *Aparência* [INVENÇÃO]: enorme e anguloso, de asas grossas e retas, com as caixas de mísseis embutidas no nariz.
 *Uso em 3026:* caça de assalto e de ataque ao solo, temido por 'Mechs e DropShips.
 
-**AE-04 · Thunderbird TRB-D36** · caça pesado, 100 t · Alliance Aerospace Group, Pinard Protectorates e Taurus Territorial Industries · 2480 · 6.610.500 C-bills [CÂNONE]
-*O que diz o cânone:* nasceu de uma aliança entre a Lockheed, de Gibbs, e a CBM Aerospace, de Donegal, que depois se fundiram na Lockheed-CBM, para a LCAF. Caça de assalto, bom para ataque ao solo e escolta de DropShips.
-*Aparência* [INVENÇÃO]: fuselagem pesada e comprida, de asas largas em flecha, com o punho armado dos Steiner nos estabilizadores.
-*Uso em 3026:* o caça pesado da Comunidade de Lyran.
-
-**AE-05 · Shilone SL-17** · caça médio · Wakazashi Enterprises; também Wingman Enterprises Limited, em Pinard [CÂNONE]
-*O que diz o cânone:* em fontes secundárias, é o principal caça aeroespacial do Combine, famoso pelo poder de fogo para o tamanho.
-*Aparência* [INVENÇÃO]: perfil de punhal, asas curtas em delta e cabine recuada.
-*Uso em 3026:* o caça de linha da DCMS.
-
-**AE-06 · Slayer SL-15** · caça pesado · Wakazashi Enterprises · 2657 · 4.454.053 C-bills [CÂNONE]
-*O que diz o cânone:* caça pesado do Combine, anterior à queda da Liga Estelar, conhecido pela autonomia e pela blindagem; vinte dissipadores simples.
-*Aparência* [INVENÇÃO]: fuselagem grossa e asas grandes de ponta quadrada, pintura escura com o dragão na deriva.
-*Uso em 3026:* escolta de DropShips e ataques de longo alcance do Combine.
-
 **AE-07 · Sabre SB-27** · caça leve · Jalastar Aerospace, Majesty Metals and Manufacturing e Wakazashi Enterprises · 2519 [CÂNONE]
 *O que diz o cânone:* o caça de serviço mais longo do Combine, robusto, de guarnição, e infame pelo papel num dos maiores projetos de inteligência da história do Combine, o "Anel Raimei".
 *Aparência* [INVENÇÃO]: pequeno, de asas médias e retas, com um nariz arredondado.
 *Uso em 3026:* defesa de mundos de segunda linha do Combine e, por ser fabricado também fora dele, de outros exércitos.
-
-**AE-08 · Lightning LTN-G15** · caça médio, 50 t · Tengo Aerospace · 2511 [CÂNONE]
-*O que diz o cânone:* resultado de um programa capelano de emergência para levar um AC/10 obtido por engenharia reversa da Hegemonia Terrana. A Tengo o produz em Sarna e St. Ives para a CCAF; também foi fabricado pela Lycomb-Davion IntroTech, em New Avalon, e pela Taurus Territorial Industries.
-*Aparência* [INVENÇÃO]: fuselagem estreita com o canhão saindo da raiz da asa e duas derivas inclinadas.
-*Uso em 3026:* esteio aeroespacial da Confederação; também aparece na Federação e na Concordata Tauriana.
-
-**AE-09 · Stingray F-90** · caça médio, 60 t · Gutierrez Aerospace e Andurien AeroTech · 2762 · 2.979.080 C-bills [CÂNONE]
-*O que diz o cânone:* experimental pouco antes da queda da Liga Estelar, com asa inspirada num caça terrano do século XXI; comum na Liga dos Mundos Livres e, em menor número, em todos os Estados Sucessores. Notável pela manobrabilidade e pela estabilidade; não é rápido, mas é mortal. Em 3025, ele e o Riever eram os dois caças mais populares da Liga.
-*Aparência* [INVENÇÃO sobre CÂNONE]: as asas de enflechamento invertido, apontadas para a frente, são a marca do Stingray [CÂNONE, blog oficial da Catalyst]; fuselagem limpa e cabine alta.
-*Uso em 3026:* o caça médio da FWLM.
-
-**AE-10 · Cheetah F-10** · caça leve · Imstar Aerospace · 2630 · 1.669.463 C-bills [CÂNONE]
-*O que diz o cânone:* projetado para a Liga Estelar como caça leve de apoio e reconhecimento; depois da queda, a Liga dos Mundos Livres copiou o projeto e ele se tornou o caça leve padrão da FWLM, presente em quase toda formação aérea. Leva um laser pequeno no nariz e um laser médio em cada asa.
-*Aparência* [INVENÇÃO]: pequeno e liso, de asas em delta e nariz pontudo.
-*Uso em 3026:* o caça leve da Liga.
 
 **AE-11 · Courier COU-001** [INVENÇÃO] · caça aeroespacial pesado de transporte · 150 t · Vantwerp & Cole Orbital, estaleiro independente · 2855 · 6.450.000 C-bills
 *Motor e armas:* fusão; empuxo de 5/8 (4/6 com a carga padrão nos pilones); tripulação de 5; dois lançadores de asa WL-70M *Quiver*, cada um com 8 mísseis ar-ar Highreach e três salvas de 19 foguetes de 70 mm; duas ISM 12,7-CT *Beak* numa torreta de queixo; 4 mísseis ar-terra Lookdown e 2 Iron Bomb pesadas nos pilones [armas novas desde 19/12/2026]; blindagem de grau de 'Mech, 171 pontos.
@@ -868,13 +345,17 @@ Os dez primeiros são canônicos e estão em serviço em 3026; o AE-11 e o AE-12
 *Função e história:* transporte em primeiro lugar, apoio aproximado em segundo e bombardeio em terceiro: 20 soldados e um veículo de até 55 t, do espaço ao chão, com pouso vertical e compartimento pressurizado. Derivado do Magpie, um cargueiro civil barato de comércio entre os planetas de um sistema. Viaja numa DropShip ocupando dois cubículos de caça (classe da seção 2.12 de `Regras_de_Combate.md`). Comum: cada Casa tem a sua variante, o Herald HRL-3D da Federação, o Fährmann FMN-2S da Comunidade, o Hakobune HKB-1K do Combine, o Argonauta ARG-4M da Liga e o Yunche YC-2L da Confederação. Na Terceira Guerra de Sucessão, o Herald foi peça da doutrina de armas combinadas da AFFS.
 *Ficha completa:* `Veiculos/Courier_COU-001.md`.
 
-**AE-12 · Starscream SCR-1** [INVENÇÃO] · caça aeroespacial leve multifunção · 45 t · Corrigan Aerospace, Robinson · 2849 · 3.540.000 C-bills
-*Motor e armas:* fusão 225; empuxo de 7/11; um tripulante; Tankbuster leve TB 30-LT *Echo*, anti-'Mech, com um cano de 30 mm sob cada raiz de asa; dois berços retráteis RB-4 sob as asas, com até 16 mísseis escolhidos antes de cada decolagem [armas novas desde 19/12/2026]; blindagem de grau de 'Mech, 80 pontos; radar multimodo, infravermelho passivo, enlace de dados, visor no capacete e sinalizadores; decolagem vertical; sem pilones.
-*Aparência:* pequeno, estreito e facetado, de asas curtas em flecha, canopi longo, duas naceles grandes e duas derivas inclinadas; os berços de quatro mísseis de pontas vermelhas giram para dentro das asas.
-*Função e história:* primeiro caça de célula compacta, dois por cubículo (seção 2.13 de `Regras_de_Combate.md`): dobra a ala aeroespacial de qualquer nave, ao preço de lançar o par pela mesma porta, um por turno. Nasceu de um requisito de batedor leve de frota da AFFS, de 2843, ficou pesado demais, deu melhor como generalista e nunca é empregado como batedor: vê menos longe que as naves que o lançam. Comum: cada Casa tem a sua versão, o Starscream SCR-1 original na Federação, o Schreiadler SRA-2S na Comunidade, o Hototogisu HTG-1K no Combine, o Mingdi MGD-3L na Confederação e o Rondone RND-4M na Liga; variantes de treino, interceptador e caça-naves.
-*Ficha completa:* `Veiculos/Starscream_SCR-1.md`.
-
 **Outros caças canônicos em serviço em 3026** [CÂNONE]: Seydlitz SYD-21 (leve; Shipil Company e United Outworlders; 2504; interceptor de defesa planetária usado sobretudo pela Casa Steiner, com um único laser grande no nariz); Lucifer LCF-R15 (médio; Lockheed-CBM, Donegal); Centurion CNT-1D (leve; primeiro caça davionense; Jalastar e Lockheed-CBM); Sholagar SL-21 (leve; Mangon Aeronautics, Combine; 2803; a empresa estava em crise em 3025 e disputava um contrato do Almirantado); Transgressor TR-13 (pesado; Saroyan Special Productions, Confederação); Riever F-100 (pesado; Andurien AeroTech, Liga); Samurai SL-25 (Fairchild Dornier; 2472).
+
+**Nos catálogos das nações:**
+
+| Nação | Fichas |
+|---|---|
+| Federação dos Sóis | AE-01 Sparrowhawk SPR-H5; AE-02 Corsair CSR-V12; AE-12 Starscream SCR-1 |
+| Comunidade de Lyran | AE-04 Thunderbird TRB-D36 |
+| Combine Draconis | AE-05 Shilone SL-17; AE-06 Slayer SL-15 |
+| Confederação Capelana | AE-08 Lightning LTN-G15 |
+| Liga dos Mundos Livres | AE-09 Stingray F-90; AE-10 Cheetah F-10 |
 
 ---
 

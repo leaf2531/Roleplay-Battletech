@@ -397,7 +397,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 |---|---|---|---|---|---|---|---|
 | **Portátil** | Equipe de dois soldados: atirador e municiador | Unidade de disparo reutilizável e tubo de um míssil; a equipe leva três | Escala de solo: 50 / 100 / 167 hex (1.500 / 3.000 / 5.000 m), mínimo de 200 m [JOGADOR, 22/12/2026; antes, 180 / 360 / 540 m] | 3.000 m | 6 | Unidade de disparo, 5 kg; tubo com míssil, 11 kg | Unidade 3.000; míssil 2.500 |
 | **Curto alcance** | Veículo antiaéreo ou navio | Lançador quádruplo, 2,5 t, 4 mísseis prontos; recarga de 1 t = 8 mísseis; dispara 1 ou 2 por turno, cada um com rolagem própria | Escala de solo: 83 / 167 / 333 hex (2.500 / 5.000 / 10.000 m), mínimo de 300 m; na escala naval, 2 / 5 / 10 hex [JOGADOR, 22/12/2026; antes, 240 / 480 / 720 m] | 6.000 m | 8 | 2,5 t; radar de busca do veículo, 1 t, para a guiagem por radar | Lançador 120.000; míssil 8.000; radar 150.000 |
-| **Médio alcance** (só a Federação, por enquanto) [JOGADOR, 23/12/2026] | Montgomery, torre fixa, navio ou nave, com o lançador modular *Hale* | 12 canistros; dispara 1 ou 2 por turno | Escala naval: curta 1–6 km, média 7–15, longa 16–25; mínimo de 1 km | 18.000 m | 14 | Lançador 5,2 t; míssil 0,35 t; radar 1 t | Lançador 480.000; radar 600.000; míssil 30.000 (`Armas/Congreve_e_Hale.md`) |
+| **Médio alcance** (só a Federação, por enquanto) | Lançador modular *Hale* | `Regras_da_Federated_Suns.md`, seção 4 | idem | idem | idem | idem | idem |
 | **Longo alcance** | Bateria fixa, rebocada ou em caminhões | Lançador séxtuplo de 12 t, com 6 mísseis de 1 t; recarga dos 6 em 30 minutos com o veículo de recarga | Escala naval: curta 2–10 km, média 11–25 km, longa 26–40 km; mínimo de 2 km | 25.000 m | 20 | Lançador 12 t; radar de busca e tiro 6 t; posto de controle 2 t | Lançador 400.000; radar 1.500.000; posto 300.000; míssil 60.000 |
 
 - **Bateria de longo alcance típica:** um radar, um posto de controle e quatro lançadores: 24 mísseis prontos. Sem o radar, os lançadores não disparam, salvo os modelos de guiagem infravermelha.
@@ -407,7 +407,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 
 | Casa | Portátil | Curto alcance | Longo alcance |
 |---|---|---|---|
-| **Federação dos Sóis** | **Whipcord**: infravermelho de todos os aspectos, com identificação de amigo ou inimigo; sinalizadores, +2; preço ×1,3 [JOGADOR, 22/12/2026]; ficha em `Armas/Whipcord.md` | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
+| **Federação dos Sóis** | **Whipcord**; `Regras_da_Federated_Suns.md`, seção 4 | **Palisade**; a mesma seção | **Watchtower**; a mesma seção |
 | **Comunidade de Lyran** | **Stachel**: infravermelho de todos os aspectos; sinalizadores, +2; preço ×1,3 | **Wachhund**: radar ativo, dispara e esquece; manobra do alvo, +1; preço ×1,5 | **Himmelswacht**: radar ativo terminal; o radar da bateria pode desligar depois do disparo; manobra do alvo, +1; preço ×1,5 |
 | **Combine Draconis** | **Tsubute**: infravermelho de imagem; sinalizadores, só +1; preço ×1,5 | **Yumitori**: infravermelho de imagem; dispensa radar, e o veículo não emite nada; sinalizadores, +1 | **Tenshu**: duas ogivas de 10 em sequência; se a primeira errar, a segunda rola de novo com +2 |
 | **Confederação Capelense** | **Fengwei**: infravermelho simples; +1 para acertar; sinalizadores, +2; metade do preço | **Tiebi**: radar semiativo com ogiva de fragmentação; +2 de dano no lugar do +1 da espoleta | **Tianmen**: de saturação; cada lançamento dispara 2 mísseis de 12, com rolagens próprias; faixa longa só até 30 km; metade do preço por míssil |
@@ -494,7 +494,7 @@ Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 
 
 ### 2.18 Ataque físico e variantes de miômero [CÂNONE quanto aos modificadores de acerto; RETCON quanto às variantes]
 
-Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Empresas/Nacoes/Federated_Suns/Cadeia_de_Recursos_Federated_Suns.md`, seção 5; a do Combine, em `Empresas/Nacoes/Draconis_Combine/Cadeia_de_Recursos_Draconis_Combine.md`, seção 6.5; a da Confederação Capelana, em `Empresas/Nacoes/Capellan_Confederation/Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.5; a da Liga dos Mundos Livres, em `Empresas/Nacoes/Free_Worlds_League/Cadeia_de_Recursos_Free_Worlds_League.md`, seção 6.5; a da Comunidade de Lyran, em `Empresas/Nacoes/Lyran_Commonwealth/Cadeia_de_Recursos_Lyran_Commonwealth.md`, seção 6.5.
+Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Regras_da_Federated_Suns.md`, seção 5 (os fabricantes, em `Empresas/Nacoes/Federated_Suns/Cadeia_de_Recursos_Federated_Suns.md`, seção 5); a do Combine, em `Empresas/Nacoes/Draconis_Combine/Cadeia_de_Recursos_Draconis_Combine.md`, seção 6.5; a da Confederação Capelana, em `Empresas/Nacoes/Capellan_Confederation/Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.5; a da Liga dos Mundos Livres, em `Empresas/Nacoes/Free_Worlds_League/Cadeia_de_Recursos_Free_Worlds_League.md`, seção 6.5; a da Comunidade de Lyran, em `Empresas/Nacoes/Lyran_Commonwealth/Cadeia_de_Recursos_Lyran_Commonwealth.md`, seção 6.5.
 
 **O ataque físico de base.**
 
@@ -511,9 +511,7 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 | Miômero | Efeito | Preço da peça |
 |---|---|---|
 | Comum, da montadora | Nenhum | 6.000 × t |
-| De força (Atherton *Stevedore*) | +10% de dano físico, arredondado para cima | 6.000 × t |
-| De calor (Vauquelin *Fleuve*) | O 'Mech dissipa 1 ponto de calor a mais por turno | 6.000 × t |
-| Barato (Brackley *Hessian*) | −10% de dano físico, arredondado para baixo | 5.100 × t |
+| De força (Atherton *Stevedore*), de calor (Vauquelin *Fleuve*) e barato (Brackley *Hessian*), da Federação | `Regras_da_Federated_Suns.md`, seção 5 | idem |
 | De velocidade (Metals of the Earth Type 24 *Hayase*), só da DCMS | +1 de movimento ao correr; +1 de calor no turno em que correr | 4.800 × t |
 | Frio (Jinsi Xianwei JX-26 *Dongmian*), da CCAF | Com o 'Mech parado, mira e sensor térmico inimigos só o acham na metade do alcance. Andando, nenhum ganho; depois de atirar, o efeito some até o fim do turno seguinte | 6.000 × t |
 | Regulável (Vlákna Sedláček VS-2 *Výhybka*) | Em 1 hora de oficina, com o 'Mech desligado, o técnico escolhe um dos dois: +10% de dano físico, arredondado para cima, ou 1 ponto de calor a mais dissipado por turno. Vale até a próxima regulagem | 7.500 × t |
@@ -521,21 +519,11 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 | Civil, em remendo | Perna: −1 de movimento. Braço: −20% de dano físico daquele braço, arredondado para baixo. Em qualquer um, +1 de calor por turno | 3.000 × t |
 
 - As sete variantes militares só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
-- Num 'Mech de 50 t: soco de 5, chute de 10. Com o de força, 6 e 11; com o barato, 4 e 9; com um braço remendado, soco de 4.
+- Num 'Mech de 50 t: soco de 5, chute de 10; com um braço remendado, soco de 4.
 
 ### 2.19 Peças de chassi da Royal BattleMech Works [RETCON]
 
-Decisão do jogador, 23/12/2026. A estatal de 'Mechs da Federação faz um giroscópio, um cockpit e um jogo de atuadores melhores que os comuns (`Empresas/Nacoes/Federated_Suns/Royal_BattleMech_Works.md`, seção 5.3). Valem separados, pesam o mesmo que os comuns e servem em qualquer 'Mech da tonelagem certa.
-
-| Peça | Efeito | Preço da peça | Comum |
-|---|---|---|---|
-| **Giroscópio BW-G4 *Plumbline*** | −1 na dificuldade do teste para não cair depois de levar dano. Não vale para queda por terreno, por salto ou por perna perdida | 720.000 × (motor ÷ 100, arredondado para cima) | 600.000 × o mesmo |
-| **Cockpit BW-C7 *Keep*** | O primeiro ferimento do piloto, em cada batalha, é ignorado. Depois, a proteção só volta com a troca da coluna do assento: 4 horas e 40.000 C-bills | 500.000 | 400.000 |
-| **Atuadores BW-A3 *Bayonet*** | Trocar um atuador leva 1 dia, em vez de 2 a 7 (seção 7). Não vale para o membro inteiro | 4.002 × t | 3.480 × t |
-
-- **Montagem num 'Mech usado:** 10 dias o giroscópio, 4 o cockpit, 1 cada atuador.
-- **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS.
-- **O *Keep* não salva de cockpit esmagado:** acerto que destrói a cabeça mata como sempre.
+O giroscópio *Plumbline*, o cockpit *Keep* e os atuadores *Bayonet* são da Federação dos Sóis. Efeito, preço e montagem: `Regras_da_Federated_Suns.md`, seção 6.
 
 ---
 
@@ -673,7 +661,7 @@ O catálogo completo, com calibres, tipos de munição, níveis de proteção, l
 | Blindagem arranhada | Horas | Placas e solda |
 | Blindagem perdida numa seção | 1 dia | Precisa de placas no estoque |
 | Arma destruída | 1 a 3 dias | Só se houver arma de reposição |
-| Atuador ou membro | 2 a 7 dias; 1 dia o atuador *Bayonet* (seção 2.19) | Peças raras em mundos de grau baixo |
+| Atuador ou membro | 2 a 7 dias; 1 dia o atuador *Bayonet* (`Regras_da_Federated_Suns.md`, seção 6) | Peças raras em mundos de grau baixo |
 | Giroscópio ou motor | Semanas | Muitas vezes é mais barato vender o 'Mech como sucata |
 
 - **Salvado.** Num campo de batalha, o que sobra vale dinheiro. Quem fica com o salvado é decidido pelo contrato. [CÂNONE quanto à existência da cláusula; detalhes em Economia, seção 8]

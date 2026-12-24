@@ -103,9 +103,9 @@ Os atuadores, por unidade:
 | Perna inferior | 80 × t | 240 × t |
 | Pé | 120 × t | 360 × t |
 
-O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18.
+O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18; os da Federação, em `Regras_da_Federated_Suns.md`, seção 5.
 
-O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Regras_de_Combate.md`, seção 2.19. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
+O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Regras_da_Federated_Suns.md`, seção 6. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
 
 O motor é a peça mais cara de quase todo chassi. O de um Centurion, sozinho, custa 1,33 milhão; o giroscópio, 1,2 milhão.
 

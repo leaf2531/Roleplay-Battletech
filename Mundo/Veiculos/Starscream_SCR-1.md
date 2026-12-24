@@ -4,7 +4,7 @@
 >
 > O Starscream é uma invenção do roleplay. É o primeiro caça de célula compacta, a regra que deixa guardar dois caças leves num só cubículo (`../Regras_de_Combate.md`, seção 2.13). Desde 19/12/2026, as armas dele são da família de aeronave de `../Armas_de_Veiculos_e_Aeronaves.md`, seção 6 [RETCON]: os AC/2 e os MRM/Aerospace saíram. Os sensores, os sinalizadores, os compartimentos retráteis e a decolagem vertical continuam nas seções 2.7 e 2.10; o ataque a naves segue `../Regras_de_Combate_Espacial.md`, seção 9. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../Veiculos_de_Combate.md` (entrada AE-12), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Regras_de_Combate_Espacial.md`, `../Frota_Espacial_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
+> Relacionados: `../Catalogo_de_Veiculos_Federated_Suns.md` (entrada AE-12), `../Armas_de_Veiculos_e_Aeronaves.md`, `../Regras_de_Combate.md`, `../Regras_de_Combate_Espacial.md`, `../Frota_Espacial_3026.md` e `../Estrutura_Militar_das_Grandes_Casas.md`.
 
 ![Starscream SCR-1, vistas de cima e de lado](imagens/Starscream_SCR-1_vistas.png)
 
@@ -331,7 +331,7 @@ As regras dos mísseis (`../Armas_de_Veiculos_e_Aeronaves.md`, seções 6.4 a 6.
 
 ### 8.3 Cargas por missão
 
-Não há carga padrão [JOGADOR]. As combinações que as alas da AFFS mais usam [ESTIMATIVA; RETCON quanto aos mísseis, seção 14.7 de `../Armas_de_Veiculos_e_Aeronaves.md`]:
+Não há carga padrão [JOGADOR]. As combinações que as alas da AFFS mais usam [ESTIMATIVA; RETCON quanto aos mísseis, seção 3.7 de `../Regras_da_Federated_Suns.md`]:
 
 | Missão | Carga dos dois berços | Peso | Por quê |
 |---|---|---|---|
@@ -463,7 +463,7 @@ No espírito da fórmula de preço do TechManual, que fica [NÃO VERIFICADO], co
 | Célula compacta: +50% | 3.537.188 |
 | **Preço de tabela** | **3.540.000 C-bills** |
 
-Sem munição, sem mísseis e sem combustível. Para comparar, o Stingray F-90, caça médio de 60 t, custa 2.979.080 C-bills, e o Cheetah F-10, caça leve, 1.669.463 [CÂNONE, `../Veiculos_de_Combate.md`, AE-09 e AE-10]. Um terço do preço do Starscream é a célula compacta.
+Sem munição, sem mísseis e sem combustível. Para comparar, o Stingray F-90, caça médio de 60 t, custa 2.979.080 C-bills, e o Cheetah F-10, caça leve, 1.669.463 [CÂNONE, `../Catalogo_de_Veiculos_Free_Worlds_League.md`, AE-09 e AE-10]. Um terço do preço do Starscream é a célula compacta.
 
 | Item | Preço [ESTIMATIVA] |
 |---|---|
@@ -699,7 +699,7 @@ Não existe variante de reconhecimento. Ninguém pediu outra vez [INVENÇÃO].
 - Nenhuma unidade canônica chamada Starscream no Sarna (busca de 19/12/2026).
 - Union com dois cubículos de caça: registro de `../Regras_de_Combate.md` (18/12/2026).
 - AC/2 de perfil padrão, a arma da versão anterior desta ficha, que desde 19/12/2026 fica com os 'Mechs: tabela 2.1 de `../Regras_de_Combate.md`. O AC/5, referência do Tankbuster leve: registro do mesmo documento.
-- Preços do Stingray F-90 e do Cheetah F-10 — `../Veiculos_de_Combate.md`, AE-09 e AE-10.
+- Preços do Stingray F-90 e do Cheetah F-10 — `../Catalogo_de_Veiculos_Free_Worlds_League.md`, AE-09 e AE-10.
 
 ### Fonte secundária
 

@@ -191,7 +191,7 @@ Os drones só observam, ajustam o tiro e designam: a proibição do drone armado
 | FC-27 | **Mousquet** (mosquete) | Fuzil de assalto da concorrência IW-30 | `../../../Armas_e_Equipamento_de_Infantaria.md`, AR-21, e a seção 6 desta ficha | 1.450 nas provas; 950 em série |
 | — | **Vénerie** (montaria, a caça com cães) | Linha civil de fuzis de caça, carabinas e lunetas | Civil; vendida sob as Seis Liberdades da Federação, que incluem o direito de portar armas | 300 a 4.000 |
 
-Na seção 14 de `../../../Armas_de_Veiculos_e_Aeronaves.md`, o Affût e o Hallali entram como modelos a mais da Federação, ao lado dos da Delacroix e da Ashcombe.
+Na seção 3.4 de `../../../Regras_da_Federated_Suns.md`, o Affût e o Hallali entram como modelos a mais da Federação, ao lado dos da Delacroix e da Ashcombe.
 
 ---
 

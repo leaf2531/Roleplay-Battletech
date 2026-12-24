@@ -30,8 +30,8 @@
 | Blindagem | Compósita, 112 pontos, e 12 em cada escudo do lançador | [JOGADOR quanto ao nível; ESTIMATIVA] |
 | Armas | Lançador Congreve ou Hale; canhão rotativo de 30 mm M-30R; seis bancos de morteiros curtos Hedgehog | [JOGADOR; INVENÇÃO quanto aos nomes] |
 | Preço em 3026 | Congreve, 2.620.000 C-bills; Hale, 3.450.000; remuniciamento, 1.830.000 | [ESTIMATIVA] |
-| Produção | 130 por ano: 70 C, 25 H e 35 S | [ESTIMATIVA] |
-| Em serviço em 3026 | Uns 780 C, 260 H e 380 S | [ESTIMATIVA] |
+| Produção | 95 por ano: 70 C e 25 H; o S saiu de linha em 3021 | [ESTIMATIVA; JOGADOR quanto à saída do S] |
+| Em serviço em 3026 | Uns 780 C, 260 H e 230 S | [ESTIMATIVA] |
 
 ---
 
@@ -201,7 +201,9 @@ Seis bancos, três em cada flanco, com **dez tubos curtos de 60 mm** cada um. At
 
 ## 8. A recarga [JOGADOR quanto à troca do bloco com carro próprio]
 
-O **MTG-1D-S** tem o mesmo casco, sem lançador: um guindaste de 5 t, dois jogos completos de blocos e uma metralhadora remota de 12,7 mm.
+**O Armiger** (`Armiger_ARM-1D.md`), o remuniciador geral das AFFS, tomou o lugar do MTG-1D-S em duas de cada três baterias [JOGADOR, 24/12/2026]: 10 minutos também, mas sem ninguém fora, e com 128 foguetes por viagem.
+
+O **MTG-1D-S,** feito até 3021, tem o mesmo casco, sem lançador: um guindaste de 5 t, dois jogos completos de blocos e uma metralhadora remota de 12,7 mm.
 
 | Como | Tempo | Gente |
 |---|---|---|
@@ -226,7 +228,7 @@ Arma tática: trabalha dentro de um **destacamento grande** ou na **defesa de um
 | **RK** | Foguetes (*Rocket*) | Dois MTG-1D-C | Uma salva cobre 32 hexágonos em 40 segundos |
 | **ML** | Mísseis (*Missile Launcher*) | Dois MTG-1D-H | A regra do míssil que estiver no bloco |
 
-**A bateria** (*Barrage Battery*): duas peças RK, ou uma RK e uma ML, dois MTG-1D-S, um veículo de comando: 36 pessoas, comandadas por um Captain. Fica na divisão de artilharia ou na reserva do regimento.
+**A bateria** (*Barrage Battery*): duas peças RK, ou uma RK e uma ML, dois remuniciadores (Armiger ou MTG-1D-S), um veículo de comando: 36 pessoas, comandadas por um Captain. Fica na divisão de artilharia ou na reserva do regimento.
 
 ### 9.2 Quem precisa estar perto
 

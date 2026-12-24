@@ -12,14 +12,13 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Remuniciador geral | Um só, para a bateria antiaérea, os obuses, os foguetes e todos os que dependem de um [JOGADOR, 24/12/2026] |
-| 2 | Anfíbio da infantaria naval | A doutrina marítima pede 300 por batalhão |
-| 3 | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
-| 4 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
-| 5 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
-| 6 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
-| 7 | Navios | A doutrina pede 700; o catálogo não bate com ela |
-| 8 | Unidades e bases | Usam tudo o que vem antes |
+| **Agora** | Anfíbio da infantaria naval | A doutrina marítima pede 300 por batalhão |
+| 2 | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
+| 3 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
+| 4 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
+| 5 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
+| 6 | Navios | A doutrina pede 700; o catálogo não bate com ela |
+| 7 | Unidades e bases | Usam tudo o que vem antes |
 
 ---
 
@@ -59,7 +58,7 @@
 | Item | Situação |
 |---|---|
 | Caminhão pesado e de comboio | **Feito:** Scania (`../Veiculos/Scania_SCN-16D.md`) |
-| Remuniciador geral | Falta: hoje, a caixa de munição do Scania, o HBG-80R e o MTG-1D-S fazem cada um uma parte |
+| Remuniciador geral | **Feito:** Armiger, e o *Page* para os mundos (`../Veiculos/Armiger_ARM-1D.md`) |
 | Recuperador, carreta e oficina de 'Mechs | Têm números, sem modelo |
 | Recuperação de veículos sobre rodas | Falta |
 | Escavadeira blindada, ponte flutuante e lança-minas | Têm números, sem modelo |

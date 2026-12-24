@@ -227,7 +227,7 @@ Os veículos inventados da Federação no catálogo passam para as estatais; os 
 | Pelican PLC-6D, Heron HRN-2D | Federated-Boeing | Royal Ordnance, fábrica de Robinson (ROF Robinson) |
 | Hunter HNT-1D, Percheron PRC-18D | — | Royal Ordnance, fábrica de Robinson; o Sea Percheron é montado pela Royal Dockyards, em Megiddo |
 | Bradley Mk II BRD-2D | — | Royal Ordnance, fábrica de Kathil, e General Motors, sob licença |
-| Montgomery MTG-1D e Mammoth MTH-1D | — | Royal Ordnance, fábrica de Kathil |
+| Montgomery MTG-1D, Armiger ARM-1D e Mammoth MTH-1D | — | Royal Ordnance, fábrica de Kathil |
 | Saker SKR-1D | — | Royal Aircraft Works, Albion, com o casco da Royal Ordnance, fábrica de Kathil |
 | Slim SLM-36D, Courser CRS-6D e Scania SCN-16D | — | Royal Ordnance, fábrica de Ith, e General Motors, sob licença |
 | Hotspur HSP-2D | Federated-Boeing | **Sai do catálogo** |
@@ -246,7 +246,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **O documento de preços dos veículos de 3026,** com o fator ×1,5 aplicado ao catálogo.
 - **A média de preço dos helicópteros do Exército** (seção 4.1), calculada antes da ficha do Percheron: a conta anual do Exército sobe cerca de 1%.
 - **A ficha da Federated-Boeing civil,** com a história refeita.
-- **Os produtos das três Royals a projetar:** a artilharia móvel da Federação; a linha de massa do helicóptero de ataque; o helicóptero caçador de submarinos; os quatro blindados de vácuo; os radares fixos de vigilância; o remuniciador geral.
+- **Os produtos das três Royals a projetar:** a artilharia móvel da Federação; a linha de massa do helicóptero de ataque; o helicóptero caçador de submarinos; os quatro blindados de vácuo; os radares fixos de vigilância.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.
 - **Se a Norse BattleMech Works** compra ações da Royal BattleMech Works ou continua só com o contrato (`Royal_BattleMech_Works.md`, Pendências).
 - **As outras Casas:** as bases industriais estão prontas, uma por pasta (`../../Lyran_Commonwealth/Empresas/`, `../../Draconis_Combine/Empresas/`, `../../Capellan_Confederation/Empresas/`, `../../Free_Worlds_League/Empresas/`), cada uma com as armamentistas e a cadeia de recursos; faltam as fichas longas das empresas.

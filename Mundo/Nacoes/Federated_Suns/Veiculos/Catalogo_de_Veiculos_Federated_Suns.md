@@ -33,6 +33,7 @@
 | TR-11 | Slim SLM-36D | Transporte | Principal | `Slim_SLM-36D.md` |
 | TR-12 | Courser CRS-6D | Veículo tático leve | Principal | `Courser_CRS-6D.md` |
 | TR-13 | Scania SCN-16D | Caminhão pesado | Principal | `Scania_SCN-16D.md` |
+| TR-14 | Armiger ARM-1D | Remuniciador blindado | Principal | `Armiger_ARM-1D.md` |
 | QG-06 | Mammoth MTH-1D | Comando | Principal | `Mammoth_MTH-1D.md` |
 | CA-01 | Meteor (Heavy Strike Fighter) | Caça atmosférico | Principal | — |
 | CA-07 | Tempest TMP-4D | Caça atmosférico | Principal | — |
@@ -155,7 +156,7 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 **ART-11 · Hellbringer HBG-80** [INVENÇÃO] · obuseiro autopropulsado · 60 t · rodas (8×8) · Royal Ordnance (ROF Kathil) · 2980 (HBG-40 em 2940) · 830.000 C-bills
 *Motor e armas:* combustão a diesel de 220; 65 km/h em estrada; tripulação de 3; obus de 155 mm L/52 Kathil FH 155-H *Jericho* (Field Howitzer com os números da classe pesada: 20 e 10 de dano a 30 km, 45 com propulsão adicional), o mesmo do Thunderclap, com carregador semiautomático de 12 disparos prontos e 50 disparos ao todo; nenhuma arma de defesa [armas novas desde 19/12/2026]; paiol isolado; rede de batalha; disparar e sair e supressão de doutrina.
 *Aparência:* caminhão blindado de oito rodas, cabine chanfrada com dois para-brisas grandes; o reparo da peça na traseira, com o tubo longo deitado para a frente sobre a cabine; armários de munição nos lados.
-*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento; **HBG-80M**, de milícia.
+*Função e história:* a peça de artilharia mais numerosa da AFFS, apelidada pela infantaria de *The Savior*. Atira para a frente num arco limitado, firmado por pás hidráulicas; entra em posição em um minuto e sai em quarenta segundos. Computador balístico com navegação inercial, radar de boca e radar de contrabateria. Blindagem compósita só na cabine. Variantes: **HBG-40**, com o FH 105-L *Gideon*; **HBG-80C**, de comando de bateria, com drones de asa fixa; **HBG-80R**, de remuniciamento, fora de produção; **HBG-80M**, de milícia.
 *Ficha completa:* `Hellbringer_HBG-80.md`.
 
 **ART-12 · M-203 "Last Argument"** [JOGADOR] · obus rebocado · 17 t · rebocado por caminhão 8×8 · Ashcombe Ordnance · 2927; versão A3 de 3011 · 260.000 C-bills, já em valor de 3026
@@ -167,7 +168,7 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 **ART-13 · Montgomery MTG-1D** [JOGADOR] · carro lançador de foguetes ou de mísseis · 60 t · lagartas · Royal Ordnance (ROF Kathil) · 3015 · 2.620.000 C-bills com o Congreve; 3.450.000 com o Hale; já em valor de 3026
 *Armas:* lançador Congreve, 64 foguetes de 160 mm a 45 km, ou Hale, 8 ou 12 mísseis; canhão rotativo de 30 mm M-30R; seis bancos de morteiros curtos Hedgehog.
 *Aparência:* casco largo e baixo com grade e lâmina na proa, pequena torre de canhão à esquerda, e em cima dois blocos de tubos com escudos laterais e uma cabeça de sensores no meio.
-*Função:* arma tática das AFFS, em destacamento grande ou na defesa de base. Uma salva enorme, e dez minutos para recarregar, com o carro MTG-1D-S. Lento; depende de escolta.
+*Função:* arma tática das AFFS, em destacamento grande ou na defesa de base. Uma salva enorme, e dez minutos para recarregar, com o Armiger ou o antigo MTG-1D-S. Lento; depende de escolta.
 *Ficha completa:* `Montgomery_MTG-1D.md`.
 
 ---
@@ -210,6 +211,15 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função:* o caminhão de suprimento e de comboio de infantaria das AFFS, feito para ser produzido em massa: 220.000 em uso. Não tem fumaça, alerta nem interferidor.
 *Variantes:* caixas de tropa, munição, combustível e plataforma; **SCN-16D-T**, trator do obus de 203 mm e da carreta de tanque; o civil, com motor Trent, por 150.000.
 *Ficha completa:* `Scania_SCN-16D.md`.
+
+**TR-14 · Armiger ARM-1D** [JOGADOR] · remuniciador blindado · 62 t cheio · lagartas · Royal Ordnance (ROF Kathil) · 3012 · 2.110.000 C-bills, já em valor de 3026
+*Motor e carga:* diesel Medway de 1.200 cv, o do Churchill; 54 km/h. Leva 20 t: dois quadros de 7 t e seis caixas de 1 t.
+*Como trabalha:* braço telescópico de 8 t, que troca um bloco de mísseis em 8 minutos e alcança o paiol de um 'Mech de pé; tubo blindado de 4 m, que passa 8 granadas por minuto. Ninguém sai.
+*Armas:* M-102 em estação remota.
+*Aparência:* cabine larga e baixa na frente, bloco do motor atrás dela e um paiol comprido e reto, com o braço dobrado sobre o teto; sete rodas de apoio de cada lado.
+*Função:* remunicia o Saker, os obuses, o Montgomery, tanques, helicópteros e 'Mechs, de 1 a 3 km atrás da linha. Dois por bateria.
+*Variantes:* ***Page* SCN-16D-R,** o mesmo braço num Scania, para os mundos e as milícias, por 750.000.
+*Ficha completa:* `Armiger_ARM-1D.md`.
 
 ---
 

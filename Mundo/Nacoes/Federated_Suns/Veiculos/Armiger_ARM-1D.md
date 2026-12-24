@@ -6,6 +6,10 @@
 >
 > Relacionados: `Saker_SKR-1D.md`, `Hellbringer_HBG-80.md`, `Montgomery_MTG-1D.md`, `M-203_Last_Argument.md`, `Churchill_CHL-1D.md` (os clientes), `Scania_SCN-16D.md` (quem o abastece, e a versão sobre rodas), `../Doutrina/Doutrina_da_AFFS.md` (seções 6, 11 e 16), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `../../../Armas_de_Veiculos_e_Aeronaves.md` (munição por tonelada).
 
+| Armiger ARM-1D | *Page* SCN-16D-R |
+|---|---|
+| ![Armiger ARM-1D, com o braço erguido e o tubo esticado](imagens/Armiger_ARM-1D.png) | ![Page SCN-16D-R, a versão sobre o Scania](imagens/Armiger_Page_SCN-16D-R.png) |
+
 ---
 
 ## 0. Cartão de identificação
@@ -95,13 +99,13 @@ Não tem canhão nem aparece em desfile. Os artilheiros guardam para ele o melho
 - **Com 7 a 9,** um quadro ou três caixas ficam inutilizados.
 - **Vazio,** não detona. Muito chefe roda com a tampa aberta na volta, para que se veja de cima que não vale uma bomba.
 
-### 3.4 Aparência [INVENÇÃO]
+### 3.4 Aparência [imagem]
 
 - **Frente e cabine:** as do Saker: chapas inclinadas, dois vidros grossos com viseira, porta de cada lado, quatro tubos de fumaça em cada canto.
 - **Motor:** bloco da altura da cabine, com grade larga de cada lado.
-- **Paiol:** caixa comprida e reta, um pouco mais alta que a cabine, com duas folhas no teto e painéis lisos no alto dos lados.
-- **Braço:** sai da traseira e volta dobrado sobre o teto, até quase a cabine; na ponta, uma moldura quadrada com quatro travas.
-- **Traseira:** uma porta redonda, de onde sai o tubo.
+- **Paiol:** caixa comprida e reta, de bordas chanfradas, um pouco mais alta que a cabine, com duas folhas no teto e três painéis lisos no alto de cada lado.
+- **Braço:** sai da traseira e volta dobrado sobre o teto, até quase a cabine; na ponta, um antebraço que dobra no cotovelo e segura, firme, uma moldura quadrada com quatro travas.
+- **Traseira:** o tubo, redondo e grosso, em duas seções, com um anel de encaixe na ponta.
 - **Lagartas:** sete rodas de apoio de cada lado, largas, com saia curta.
 - **Pintura:** verde e bege da AFFS, em manchas; sol creme atrás da porta; "AFFS" em preto. Perto da traseira, um quadrado branco com quatro pontos: a marca que a câmera do outro procura.
 
@@ -183,7 +187,7 @@ Medem 1,2 × 1 × 1 m. Cabe em cada uma o que a regra diz de uma tonelada de mun
 
 ### 7.1 O que ele faz [JOGADOR quanto ao tipo, ao peso e aos alcances; ESTIMATIVA quanto às regras]
 
-Três caixas de aço, uma dentro da outra, sobre uma base que gira 360°.
+Três caixas de aço, uma dentro da outra, sobre uma base que gira 360°. Na ponta há um **antebraço** com cotovelo e punho [imagem]: ele mantém a moldura na horizontal e empurra o bloco para o lugar, sem gancho nem cabo. A carga não balança.
 
 | Distância | Ergue |
 |---|---|
@@ -511,7 +515,10 @@ Medidas, massas, preços, custos, tempos que o jogador não fixou e divisão dos
 
 O código, a fábrica, o nome *Page,* o histórico, a tabela de críticos e as regras. O MTG-1D-S fica com data de fim, 3021, para caber na substituição.
 
+### [imagem]
+
+As duas imagens do jogador, de 24/12/2026, definem o antebraço, os três painéis de alívio, o tubo em duas seções e, no *Page,* as quatro sapatas, a base do braço atrás do paiol e a roda sobressalente. Na do *Page,* a moldura pende de um gancho com cabos; vale o antebraço rígido, igual ao do Armiger.
+
 ### [a definir]
 
 - O remuniciamento dos blindados das outras Casas.
-- A imagem.

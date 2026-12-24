@@ -196,7 +196,7 @@ Para o preço de um 'Mech completo, some o equipamento (seção 2.2). Ele vai de
 
 ## 4. Os 50 modelos de base [CÂNONE quanto à tonelagem, ao motor e ao preço canônico; RETCON quanto ao preço de 3026]
 
-A variante de base de cada modelo. O preço canônico foi conferido no Sarna e, onde indicado, no MUL. Chassi e equipamento estão em C-bills de 3026, arredondados ao milhar.
+A variante de base de cada modelo. A lista completa, com a raridade por Casa, está em `Lista_de_BattleMechs_3026.md`. O preço canônico foi conferido no Sarna e, onde indicado, no MUL. Chassi e equipamento estão em C-bills de 3026, arredondados ao milhar.
 
 O equipamento é o que sobra do preço canônico depois de tirado o chassi [DEDUÇÃO]. Modelos sem mão ou sem antebraço num braço, como o Awesome, ou sem braços, como o Locust, levam essa diferença para o equipamento. Ela fica sempre abaixo de 0,5% do preço.
 

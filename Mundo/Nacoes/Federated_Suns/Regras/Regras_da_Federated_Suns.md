@@ -206,6 +206,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |
 | `../Veiculos/Montgomery_MTG-1D.md` | 3.3, lâmina; 6.2, M-30R; 6.3, Hedgehog; 7, atirar e sair; 12, números de jogo |
 | `../Veiculos/Mammoth_MTH-1D.md` | 3, classe superpesada; 4.3, varandas e galerias; 5.2, reator em combate; 6.3, chão; 7, Relais; 8.2, reboques; 10.3, ataque de 'Mechs; 11, quem recebe; 16, números de jogo |
+| `../Veiculos/Percheron_PRC-18D.md` | 3.3, queda; 4.2 e 4.3, motor que dorme e motor morto; 5.2, transmissão; 7, carga, alcance e gravidade; 9, desembarque; 10, poeira; 12, kits; 13.2, zona de pouso; 17, números de jogo |
 | `../Veiculos/Hunter_HNT-1D.md` | 3.4, queda; 4.2 e 4.3, temperatura e um motor só; 8.5, Huntress; 9.1, radar do mastro; 10.1, defesas; 11.3 e 11.4, Quiver e suportes articulados; 17, números de jogo |
 | `../Veiculos/Starscream_SCR-1.md` | 7, mobilidade; 8, armamento. A célula compacta está em `../../../Regras_de_Combate.md`, seção 2.13, porque serve a todas as Casas |
 

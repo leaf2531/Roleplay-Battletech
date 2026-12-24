@@ -384,7 +384,7 @@ Os 5.400 anfíbios que sobram são dos planetas.
 |---|---|---|
 | **−20 h** | Dois caça-minas abrem um canal de 10 km | Campo médio: 20 horas de trabalho, sob cobertura |
 | **−2 h** | Foguetes e canhões batem nas baterias e nas estradas | De até 80 km, com observador já em terra |
-| **−1 h 30** | A primeira leva de helicópteros pousa atrás da praia, no escuro | 28 aparelhos de 6 lugares, três levas de 30 minutos |
+| **−1 h** | Os helicópteros pousam atrás da praia, no escuro | 27 aparelhos de 18 lugares, três por navio: 486 numa leva só |
 | **−40 min** | Os anfíbios saem dos navios, a 10 km | 15 km/h na água |
 | **0** | Os anfíbios chegam. Quem está na praia já tem gente nas costas | |
 | **+2 h a +6 h** | Tanques e 'Mechs, de uma ilha ou baía a até 50 km | 20 tanques ou 4 'Mechs por navio |
@@ -403,7 +403,7 @@ Os 5.400 anfíbios que sobram são dos planetas.
 | Praia minada sem canal aberto | −2 |
 | Mar grosso | −1 |
 
-**Se a divisão de helicóptero for descoberta na primeira leva,** as outras duas não decolam. Os 170 que desceram são dela para tirar de lá: o desembarque vai para outra praia, e o helicóptero volta para buscá-los.
+**Todos vão juntos.** Os 486 chegam no mesmo minuto ou não chegam. Se a zona de pouso estiver ocupada, os helicópteros descem na segunda, já escolhida, a pelo menos 5 km. Se ela também estiver, a praia muda, e os anfíbios não saem dos navios.
 
 ---
 
@@ -464,8 +464,8 @@ O que decidiu foi o que chegou primeiro e ninguém viu.
 | **Fragata** | Lançador modular de 8 mísseis e hangar de um helicóptero |
 | **Submarino** | 30 dias de autonomia, minas pelos tubos, menos de 10 km/h sem ruído; até 3.000 t |
 | **Caça-minas** | 600 t, casco que não atraia mina, viagem em NT-Ship |
-| **Helicóptero naval** | Dois torpedos leves e boias, ou radar; troca de equipamento em 30 minutos. O projeto está [a definir] |
-| **Helicóptero de assalto** | De 12 a 18 lugares. Com os 6 de hoje, uma divisão pede 84 viagens; com 18, pede 28 |
+| **Helicóptero caçador** | Dedicado [JOGADOR]: dois torpedos leves e boias, ou radar; troca de equipamento em 30 minutos; cabe no hangar da fragata. O projeto está [a definir] |
+| **Helicóptero de assalto** | 18 lugares, dobra em 4 minutos, flutua: a célula naval do transporte do Exército [JOGADOR] |
 | **Avião de alerta antecipado** | Radar de 200 km e 6 horas no ar, de porta-aviões ou de pista curta |
 | **Anfíbio** | 10 soldados e 15 km/h na água. O veículo da Federação está [a definir] |
 | **Navio de desembarque** | Três helicópteros no convés, 33 anfíbios ou 20 tanques |
@@ -500,7 +500,7 @@ O nome e o ano do manual, o nome *Sea Fusiliers* e o comando de mar.
 
 ### [a definir]
 
-- Os helicópteros navais, o de assalto e o avião de alerta antecipado.
+- O helicóptero caçador de submarinos e o avião de alerta antecipado.
 - O veículo anfíbio da infantaria naval.
 - As classes de navio que faltam para chegar aos números da seção 3.3: o catálogo tem só parte delas.
 - Quais são os 12 mundos-chave.

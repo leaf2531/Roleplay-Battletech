@@ -323,7 +323,7 @@ O nome do pelotão segue a maioria das peças de base. Com anexos, diz-se o que 
 | **Atravessar um rio** | 3 AS, BR | BG, MT | 40 | 1 lança-pontes |
 | **Caçar um 'Mech** | AS, MN, 2 AM | — | 28 | 1 caminhão |
 | **Segurar uma ponte** | AS, AM, 2 PO | MN, AD-I | 40 | 1 caminhão |
-| **Golpe aerotransportado** | 4 AS | BR, AD-I | 40 | 4 helicópteros de 12 lugares |
+| **Golpe aerotransportado** | 4 AS | BR, AD-I | 40 | 3 helicópteros de 18 lugares |
 | **Pelotão misto** | 4 AS, com 2 IF que os levam | 2 TK | 24 a pé e 32 tripulantes | 4 tanques, 4 blindados de infantaria |
 | **Escolta de comboio** | 2 TK | AS, AD-V | 28 | 4 tanques, 2 antiaéreos |
 | **Escolta de uma lança** | A lança | AD-V; IF com 2 AS | 30 | 4 'Mechs, 4 blindados |
@@ -467,7 +467,7 @@ As duas têm os mesmos limites:
 - Suporte, engenharia e médico são o estoque de peças da divisão (seção 5.7). As antiaéreas blindadas vêm do batalhão; na blindada e na mecanizada, que já estão em 30, cada AD-V entra no lugar de uma dupla.
 - A de artilharia tem ainda seis antiaéreos ou blindados de guarda, tripulados pelas baterias: 24 blindados ao todo. Cabe nela uma bateria de barragem, que leva a conta a 28.
 - **De linha motorizada:** a de linha com 24 transportes do batalhão, três por pelotão de assalto, e os 72 tripulantes: 572 pessoas. Anda 400 km por dia em coluna, contra 25 a pé; muda de setor em horas; gasta 7 t de combustível a mais por dia de combate.
-- A aerotransportada leva 240 homens por viagem, com 20 aeronaves de 12 lugares: chega em três levas, com o material leve.
+- A aerotransportada leva 360 homens por viagem, com os 20 helicópteros de 18 lugares do regimento: chega em duas levas, com o material leve.
 
 ### 7.5 Uma companhia típica [INVENÇÃO; ESTIMATIVA]
 
@@ -493,7 +493,7 @@ Com doze 'Mechs, a companhia costuma passar de 700 pessoas.
 |---|---|---|---|
 | **Divisão ou companhia** | 200 a 1.000 | Captain, até 500; Major, acima | A seção 7 |
 | **Batalhão** (*Battalion*) | 2.000 a 5.000 | Leftenant Colonel | Uma seção de helicópteros de ataque [JOGADOR], a reserva de peças da seção 5.7, oficina |
-| **Regimento** (*Regiment*) | 5.000 a 15.000 | Colonel | Uma ala de caças [JOGADOR], artilharia pesada, hospital, depósito |
+| **Regimento** (*Regiment*) | 5.000 a 15.000 | Colonel | Uma ala de caças [JOGADOR], um esquadrão de 20 helicópteros de transporte [JOGADOR, 23/12/2026], artilharia pesada, hospital, depósito |
 | **Exército** (*Army*) | 2 a 10 regimentos | Leftenant General, até 4; General, acima | Antiaérea de longo alcance, Rangers, uma Line Ship em apoio |
 | **Teatro** (*Theater*) | 1 a 5 exércitos | Marshal [CÂNONE quanto à patente] | A campanha de um planeta, ou de vários |
 | **Alto Comando de Invasão** (*Invasion High Command*) | Tudo | Field Marshal, nomeado pelo Primeiro Príncipe | Junta o Exército, a aviação, a Marinha e a Marinha Espacial [JOGADOR] |
@@ -904,7 +904,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Posto de comando** | Monta e desmonta em 30 minutos |
 | **Posto de comando superpesado** | Comanda andando; pelo menos três caminhos de comunicação que o interferidor não corta; aguenta 3 turnos de uma lança de assalto |
 | **Helicóptero de ataque** | Seção de 4; atira sem aparecer |
-| **Helicóptero de transporte** | 12 lugares; 20 levam a aerotransportada em três viagens |
+| **Helicóptero de transporte** | **18 lugares,** três esquadrões; sai em 1 turno; paira carregado com um motor morto; 20 levam a aerotransportada em duas viagens |
 | **Caça** | Ala de 20; opera de pista curta |
 | **Avião de ataque** | Resposta em 10 minutos, saindo do solo |
 

@@ -30,6 +30,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [M-203 "Last Argument"](Veiculos/M-203_Last_Argument.md) | Obus rebocado de 203 mm |
 | [Mammoth (MTH-1D)](Veiculos/Mammoth_MTH-1D.md) | Posto de comando móvel superpesado |
 | [Montgomery (MTG-1D)](Veiculos/Montgomery_MTG-1D.md) | Carro lançador de foguetes e de mísseis |
+| [Percheron PRC-18D](Veiculos/Percheron_PRC-18D.md) | Helicóptero de transporte |
 | [Slim (SLM-36D)](Veiculos/Slim_SLM-36D.md) | Transporte blindado de tropas |
 | [Starscream SCR-1](Veiculos/Starscream_SCR-1.md) | Caça aeroespacial leve multifunção |
 

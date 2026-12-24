@@ -149,12 +149,13 @@ Sobrevivência da tripulação e reparo em campo valem para tudo: compartimentos
 | Desembarque | Classe Normandie | — | East Sea | [INVENÇÃO sobre o catálogo] |
 | Destróier | — (os Rapier, do cânone, são mantidos pela Royal Dockyards) | — | Kathil | [CÂNONE quanto ao Rapier; INVENÇÃO quanto à manutenção] |
 | Submarino | — (os Neptune, do cânone, são mantidos pela Royal Dockyards) | — | East Sea | [CÂNONE quanto ao Neptune; INVENÇÃO quanto à manutenção] |
-| Helicóptero naval | A projetar; hoje as Marinhas usam o Pelican e o Albatros | — | Megiddo | [JOGADOR] |
+| Helicóptero naval de assalto | — | **Sea Percheron** PRC-18D-N, célula naval do Percheron, 15 por ano (`../Veiculos/Percheron_PRC-18D.md`) | Megiddo | [JOGADOR] |
+| Helicóptero caçador de submarinos | A projetar; hoje as Marinhas usam o Pelican e o Albatros | — | Megiddo | [JOGADOR] |
 | Veículo anfíbio dos fuzileiros navais | A projetar | — | Megiddo | [JOGADOR] |
 | Defesa costeira | Baterias de mísseis antinavio e de canhões | — | Kathil | [JOGADOR] |
 | Navios civis | Mineraleiros, petroleiros, balsas, navios-fábrica de pesca | — | Os três | [JOGADOR quanto ao mercado civil] |
 
-- **Os aviões dos porta-aviões** são versões navalizadas dos aviões da Royal Aircraft Works [JOGADOR]. O grupo aéreo típico de um Crucis tem Meteor navais, Vengeance navais, Tempest de reconhecimento, aviões de alerta antecipado, Pelican e Albatros (`../../../Forcas_Navais.md`).
+- **Os aviões dos porta-aviões** são versões navalizadas dos aviões da Royal Aircraft Works [JOGADOR]. O grupo aéreo típico de um Crucis tem Meteor navais, Vengeance navais, Tempest de reconhecimento, aviões de alerta antecipado, Sea Percheron e Albatros (`../../../Forcas_Navais.md`).
 - **Os fuzileiros navais** desembarcam em praias e não se confundem com os Marines, que tomam naves no espaço (`../../../Marines_3026.md`).
 - **A IA dos navios grandes** é a Chatelaine, da Royal Aircraft Works (`Royal_Aircraft_Works.md`, seção 5.2) [INVENÇÃO].
 

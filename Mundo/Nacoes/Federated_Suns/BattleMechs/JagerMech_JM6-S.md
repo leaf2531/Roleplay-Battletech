@@ -1,10 +1,12 @@
 # JagerMech JM6-S — BattleMech pesado antiaéreo e de apoio de fogo
 
-> Ficha técnica avançada. Marcas: **[JOGADOR]** decisão do jogador; **[CÂNONE]** conferido no Sarna ou no MUL; **[ORIGINAL]** do texto original do modelo, lido em fonte secundária (seção 16); **[BASE]** dado da base aberta do MegaMek; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[ESTIMATIVA]** número do narrador; **[INVENÇÃO]** criação do roleplay; **[a definir]** falta decidir.
+> Ficha técnica avançada. Marcas: **[JOGADOR]** decisão do jogador; **[CÂNONE]** conferido no Sarna ou no MUL; **[ORIGINAL]** do texto original do modelo, lido em fonte secundária (seção 16); **[BASE]** dado da base aberta do MegaMek; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[ESTIMATIVA]** número do narrador; **[INVENÇÃO]** criação do roleplay; **[imagem]** visto nas imagens aprovadas; **[a definir]** falta decidir.
 >
 > **Este modelo fica como no cânone** [JOGADOR, 24/12/2026]: massa, motor, armas, blindagem, munição, calor, variantes e datas não mudam. O jogador deixou o resto por conta do narrador. Tudo o que é novo está marcado e se soma ao cânone, sem trocar nada dele.
 >
 > Relacionados: `../Empresas/Royal_BattleMech_Works.md` (encomenda), `../Regras/Regras_da_Federated_Suns.md`, `../../../Regras_de_Combate.md` (seção 2.5, calibres e tiro contra alvos em voo), `../../../Precos_de_BattleMechs_3026.md`, `Enforcer_ENF-4D.md` e `Stinger_STG-3D.md`.
+
+![JM6-S parado em campo](imagens/JagerMech_campo.png)
 
 ---
 
@@ -14,7 +16,8 @@
 |---|---|---|
 | Nome e designação | JagerMech JM6-S (canhões) e JM6-A (mísseis) | [CÂNONE] |
 | Apelido na tropa | *Four-in-Hand*: a carruagem de quatro cavalos guiada por um cocheiro só. Quatro canhões, um piloto | [INVENÇÃO] |
-| Classe | Pesado, 65 t; 12 m de altura | [CÂNONE quanto às 65 t; ESTIMATIVA quanto à altura] |
+| Classe | Pesado, 65 t; 12 m de altura, com a antena | [CÂNONE quanto às 65 t; ESTIMATIVA quanto à altura; imagem] |
+| Cockpit | No peito: não tem cabeça | [JOGADOR; imagem] |
 | Projeto | Kallon Industries, 2774, para corrigir o Rifleman | [CÂNONE] |
 | Fabricante | Kallon Weapon Industries, em Talon: 23 por ano para as AFFS | [CÂNONE quanto à fábrica; ESTIMATIVA quanto ao número] |
 | Motor e movimento | Magna 260; 4/6/0: anda a 43 km/h, corre a 65, não salta | [CÂNONE] |
@@ -49,16 +52,32 @@ Hanse Davion gosta dele. Junta todos os que consegue para os regimentos e os mis
 
 ## 2. O corpo
 
-A aparência é do jogador [a definir: vem da imagem]. O que já está decidido:
+A aparência é do jogador [JOGADOR; imagem].
+
+![JM6-S de frente](imagens/JagerMech_frente.png)
 
 | | |
 |---|---|
-| Altura | 12 m [ESTIMATIVA]. Um homem em pé bate no meio da canela |
-| Braços | Só ombro e braço superior: **sem antebraço e sem mão** [BASE]. Cada braço é um berço de dois canhões, o grosso e o fino, um ao lado do outro |
-| Canos | O de 75 mm tem 4,5 m; o de 35 mm, 3,2 m [ESTIMATIVA] |
-| Lasers | Um em cada lado do peito, com boca de 30 cm; feixe **verde** (`../../../Regras_de_Combate.md`, seção 2.20) |
-| Cockpit | Comum, 3 t: 3 dias a bordo |
-| Pintura das AFFS | Verde e bege em manchas grandes; sol creme nos ombros; "AFFS" em preto no peito [igual à do Stinger e do Enforcer] |
+| Altura | 12 m até a antena [ESTIMATIVA; imagem]. Um homem em pé bate no meio da canela |
+| Porte | Largo e quadrado: tronco baixo e cheio, pernas grossas, dois ombros que são caixas de blindagem [imagem] |
+| Antena | Uma barra de 4 m sobre o tronco: é a da mira Garret D2j. Embaixo dela, o disco do rádio [imagem; INVENÇÃO quanto às funções] |
+| Braços | Só ombro e braço superior: **sem antebraço e sem mão** [BASE]. Cada braço é um berço de dois canhões, um acima do outro [imagem] |
+| Canos | O de 75 mm, embaixo, tem 4,5 m; o de 35 mm, em cima, 3,2 m [ESTIMATIVA; imagem quanto ao lugar] |
+| Lasers | Um em cada canto de baixo do tronco, com boca de 30 cm; feixe **verde** (`../../../Regras_de_Combate.md`, seção 2.20) [imagem] |
+| Pintura das AFFS | Verde e bege em manchas grandes; sol creme nos ombros; "AFFS" em preto acima do cockpit; faixa amarela em cada cano, que marca até onde ele entra no encaixe [imagem; INVENÇÃO quanto à faixa] |
+
+### 2.1 O cockpit no peito [JOGADOR; imagem; ESTIMATIVA quanto às regras]
+
+![O cockpit, com o piloto a bordo](imagens/JagerMech_cockpit.png)
+
+O piloto senta dentro do tronco, a 9 m do chão, atrás de uma janela de vidro cinza de 75 por 35 cm. Dos dois lados, blocos de sensores; embaixo, uma câmera. É um cockpit comum, de 3 t, com 3 dias a bordo.
+
+- **A regra não muda:** a janela é o local "cabeça", com 9 pontos.
+- **Ver custa mostrar o peito.** Atrás de uma elevação de mais de 9 m, o piloto não enxerga e não atira.
+- **A antena fica acima de tudo.** Atrás de uma elevação de 10 m, só ela aparece: o JagerMech acha aeronaves sem se mostrar a quem está no chão.
+- **Sensores atingidos:** a antena se perde com eles. Some o −2 contra alvo em voo, até a oficina repor: 110.000 C-bills, 2 dias.
+
+### 2.2 Sem mãos
 
 **O que a falta de mãos custa** [ORIGINAL quanto ao soco e ao chute; DEDUÇÃO quanto ao resto]:
 - **não soca.** Chuta, com 13 de dano, e investe com o corpo;
@@ -151,7 +170,7 @@ Os canhões de um braço são regulados para cruzar os tiros numa distância. A 
 
 - **Efeito:** quando o AC/5 e o AC/2 **do mesmo braço** acertam o mesmo alvo dentro da faixa, os dois batem no mesmo lugar. Rola-se um local só: **7 pontos juntos,** em vez de 5 num lugar e 2 em outro.
 - **Para que serve:** 7 atravessam o torso lateral de um Stinger, que tem 6. Cinco não atravessam.
-- **Trocar a regulagem:** 2 horas, dois técnicos e um alvo pintado.
+- **Trocar a regulagem:** 2 horas, dois técnicos e um alvo pintado. Canhão trocado perde a regulagem.
 - **Perde-se** quando o braço leva um crítico, até a oficina refazer.
 
 ### 5.3 O paiol comum [ORIGINAL quanto à partilha em Demeter; ESTIMATIVA quanto aos tempos]
@@ -165,7 +184,17 @@ O AC/5 do Rifleman das AFFS come a mesma munição de 75 mm. Um JagerMech é tam
 
 **O 35 mm** serve também de outro jeito: é o calibre do canhão antiaéreo M-35 das AFFS. No aperto, o Model D dispara a munição do blindado: contra aeronave, vale igual; contra 'Mech, faz **um quarto** [INVENÇÃO].
 
-### 5.4 Os lasers
+**Um tiro da ficha é uma rajada de quatro cartuchos** de 90 cm e 12 kg: uma tonelada são 80 cartuchos [ESTIMATIVA; imagem quanto ao tamanho].
+
+### 5.4 A oficina [imagem; ESTIMATIVA quanto às regras]
+
+![O braço esquerdo sem os canhões e o paiol aberto](imagens/JagerMech_manutencao.png)
+
+- **O canhão sai inteiro,** com a culatra, de um encaixe quadrado no braço. Trocar um leva **1 dia** com ponte rolante, 2 com o caminhão-guindaste em campo; quatro técnicos nos dois casos. É o mínimo da regra geral, de 1 a 3 dias.
+- **A munição entra pela porta do peito,** uma em cada torso lateral. Duas plataformas enchem os dois paióis de 75 mm em 40 minutos.
+- **Com a porta aberta,** aquele torso lateral está sem blindagem na frente, e o que acertar ali acerta a munição. Ninguém remunicia um JagerMech ao alcance do inimigo por vontade própria.
+
+### 5.5 Os lasers
 
 Dois médios, 5 de dano cada, 90 / 180 / 270 m, calor 3 cada. São a última defesa. Quando um JagerMech os usa, alguma coisa já deu errado.
 
@@ -288,6 +317,8 @@ Do outro lado da serra, quatro JagerMechs faziam prova de tiro. Walter Penhallow
 | **3ª** | As naves chegam sem escolta. A primeira perde um motor e desvia; a segunda vai atrás |
 
 Pousaram a 70 km da fábrica, em 45 graus de calor, numa lua sem água de beber. Renderam-se em nove dias. Penhallow perdeu uma máquina e dois homens, voltou para a prancheta e escreveu em quatro páginas a manobra Teto.
+
+![Tiro contra aeronaves em Talon, com Wernke no horizonte](imagens/JagerMech_batalha.png)
 
 ### 9.4 Demeter, abril de 2993 [ORIGINAL quanto ao fato e à data; INVENÇÃO quanto aos números]
 
@@ -412,6 +443,8 @@ Encher um JagerMech de canhões custa um sexto do que custa encher o de mísseis
 | **Contra leves** | A harmonização curta. Cada braço tira um pedaço inteiro |
 | **Alguém chegou perto** | Anda para trás, com os lasers. Se há um companheiro, passa por ele e continua atirando com os braços virados |
 
+![Em marcha, com a coluna](imagens/JagerMech_marcha.png)
+
 **Nunca sai sem escolta.** Um Enforcer ou um Centurion fica entre ele e o inimigo.
 
 **O que o mata:** Jenner ou Phoenix Hawk que dá a volta; AC/10 num braço; artilharia, porque ele fica parado; e qualquer comandante que olhe os quatro canhões e esqueça os 96 pontos.
@@ -441,7 +474,7 @@ Encher um JagerMech de canhões custa um sexto do que custa encher o de mísseis
 
 ### JOGADOR (24/12/2026)
 
-O cânone fica inteiro; o narrador inventa o resto com liberdade; a aparência é do jogador.
+O cânone fica inteiro; o narrador inventa o resto com liberdade; a aparência é do jogador: cockpit no peito, sem cabeça, antena em barra sobre o tronco, dois canhões em cada braço; as seis imagens.
 
 ### CÂNONE verificado (24/12/2026)
 
@@ -466,6 +499,5 @@ Divisão da blindagem, lugar da munição, atuadores e o Rifleman RFL-3N: MegaMe
 
 ### A definir
 
-- A aparência e a imagem.
 - A escala de níveis dos MechWarriors, que confirma os dos cinco pilotos.
 - A unidade de Diana Cheung em 3026.

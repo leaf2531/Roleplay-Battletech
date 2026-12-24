@@ -1,10 +1,14 @@
 # Courser CRS-6D — veículo tático leve da Federação dos Sóis
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[a definir]** lacuna.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[imagem]** tirado das ilustrações do jogador; **[a definir]** lacuna.
 >
 > O conceito, a mecânica, as armas, as variantes, o emprego, a venda e o nome são escolhas do jogador de 23/12/2026 (seção 20). Os números de engenharia, os efeitos de regra, as massas e os preços são do narrador, salvo marca em contrário.
 >
 > Relacionados: `../Doutrina/Doutrina_da_AFFS.md` (peças RC, MT e SG; o batalhão montado), `Percheron_PRC-18D.md` (o helicóptero que o leva), `Slim_SLM-36D.md` (o irmão grande), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motores e transmissão), `../Empresas/Corbeau_Systems.md` (sensores), `../Armas/KOW-76.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.6, 2.7, 10, 12.1 e 13).
+
+| Courser CRS-6D | Barded Courser CRS-6D-B |
+|---|---|
+| ![Courser CRS-6D, a versão leve, com a KOW-76 no trilho](imagens/Courser_CRS-6D.png) | ![Barded Courser CRS-6D-B, a blindada, com a estação remota](imagens/Courser_CRS-6D-B.png) |
 
 ---
 
@@ -122,22 +126,22 @@ Tudo o que anda está numa peça só: uma caixa rasa de aço de alta resistênci
 |---|---|---|
 | Comprimento | 4,90 m | 5,10 m |
 | Largura | 2,15 m | 2,20 m |
-| Altura | 1,80 m; **1,65 abaixada** | 2,00 m; 2,45 com a estação |
+| Altura | 1,80 m; **1,65 abaixada** | 2,00 m; 2,60 com a estação |
 | Entre os eixos | 3,10 m | 3,10 m |
 | Livre do chão | 40 cm; de 25 a 45 | 40 cm; de 25 a 45 |
 | Ângulo de entrada e de saída | 48° e 42° | 46° e 38° |
 | Degrau e vala | 45 e 60 cm | 45 e 60 cm |
 | Caçamba | 1,30 × 1,75 m | 0,60 × 1,75 m, fechada |
 
-### 3.4 Aparência [JOGADOR quanto ao estilo; INVENÇÃO quanto aos detalhes]
+### 3.4 Aparência [JOGADOR quanto ao estilo; imagem]
 
 Largo, baixo e facetado, com cara de máquina do século 22 e não de jipe.
 
-- **Frente:** nariz curto e chato, sem grade à vista; uma barra de luz estreita que atravessa o carro inteiro, com capa de blecaute; duas argolas de reboque.
-- **Lado:** rodas quase nos cantos, com arcos angulosos que passam da lataria; vão grande entre o pneu e o arco, porque a roda sobe 35 cm; linha de cintura baixa.
+- **Frente:** nariz curto e chato, sem grade à vista; uma barra de luz estreita que atravessa o carro inteiro e dobra nos cantos, com capa de blecaute; saída do radiador em cima do capô; duas argolas de reboque.
+- **Lado:** rodas quase nos cantos, com arcos angulosos que passam da lataria; vão grande entre o pneu e o arco, porque a roda sobe 35 cm; estribo de aço sob as portas. As rodas de trás têm o cubo fechado por uma tampa: é o motor elétrico.
 - **Cabine:** para-brisa largo e muito inclinado, em uma peça; colunas finas; o trilho da metralhadora em volta do vão do teto. Na Barded, vidros menores, cantos chanfrados, costuras de placa e a estação no meio.
-- **Traseira:** caçamba curta com laterais lisas, dois galões de cada lado, o escape escondido sob o para-choque.
-- **Pintura:** verde e bege da AFFS, em manchas retas; sol creme na porta; números pretos.
+- **Traseira:** na leve, caçamba curta com laterais lisas, os quatro galões de pé atrás dos bancos e as mochilas em ganchos do lado de fora. Na Barded, um baú curto, com dois galões presos em cada lado. O escape fica escondido sob o para-choque.
+- **Pintura:** verde e bege da AFFS, em manchas retas; sol creme na porta da frente da Barded e logo à frente dela na leve; letras pretas.
 
 ---
 
@@ -345,14 +349,14 @@ Quatro discos ventilados, dentro dos cubos, longe da lama. Nas frenagens leves, 
 |---|---|---|
 | Gasto em estrada, por 100 km | 16 L | 22 L |
 | Com 110 L | 690 km; 345 fora de estrada | 500 km; 250 fora |
-| Quatro galões de 20 L, nos suportes | Mais 500 km | Mais 360 km |
+| Quatro galões de 20 L, na caçamba da leve ou nos lados da Barded | Mais 500 km | Mais 360 km |
 | Encher | 28 C-bills | 28 C-bills |
 
 Um tanque só, atravessado sob o piso, com parede que incha e fecha o furo de uma bala. **Regra:** um crítico de combustível tira 10% do tanque; incêndio só com 2 em 2D6. Os galões de fora não têm essa parede: com eles cheios, incêndio com 2 a 4.
 
 ### 9.2 Água [JOGADOR quanto ao vau]
 
-**Vau de 1,5 m,** a 1 PM por hexágono, na altura *alta.* O diesel respira por uma tomada no alto da coluna do para-brisa; o resto é vedado. Na leve, a tropa atravessa molhada até o peito. Na Barded, a água fica do lado de fora por 10 minutos, e depois começa a entrar pelas portas.
+**Vau de 1,5 m,** a 1 PM por hexágono, na altura *alta.* O diesel respira por uma tomada embutida no alto da coluna do para-brisa, que passa por dentro do tubo da gaiola; o resto é vedado. Na leve, a tropa atravessa molhada até o peito. Na Barded, a água fica do lado de fora por 10 minutos, e depois começa a entrar pelas portas.
 
 ### 9.3 No ar [JOGADOR]
 
@@ -836,6 +840,10 @@ As buscas no Sarna, em 23/12/2026, não trouxeram veículo, 'Mech nem nave chama
 
 Duas versões no mesmo chassi, 3 e 5 t, com 75% das peças iguais; seis lugares, três e três, com o motorista; largo e baixo, com aparência de ficção científica moderna, do século 22; 1,25 t de blindagem, 20 pontos e fundo em V; reconhecimento e mobilidade muito rápida da infantaria; comando e ligação, rebocador de morteiro e Rangers; o Outrider nas milícias e na polícia militar; em serviço desde 3009. Diesel na frente e elétrico atrás; automática de 6 marchas com reduzida; suspensão independente de gás e óleo; prancha comum e célula trocável; pneu com anel interno e pressão regulável; quatro rodas que viram; 110 L sob o piso; vau de 1,5 m e paraquedas. Nome Courser; uma 7,62 num trilho na leve; estação remota com encaixe trocável na blindada; visão noturna, painel de mapa e rádio de 30 km; só o escape frio como defesa; um batalhão montado por regimento de infantaria; sinais como kit da blindada; AFFS primeiro, o resto na fila.
 
+### [imagem]
+
+As duas imagens do jogador, de 24/12/2026, definem o lugar dos galões e da insígnia, os estribos, a dobra da barra de luz e a altura da estação. Nelas não se veem a tomada de ar da coluna, o fundo em V nem a lona de trás; valem os das seções 9.2, 4.3 e 3.2.
+
 ### ESTIMATIVA E DEDUÇÃO
 
 Medidas, massas, preços, custos, divisão da frota e da produção. Contas feitas por script: 20 e 12 km no elétrico, com 7,2 kWh úteis e pista de terra; rampa de 60% com 3 e 5 t; 690 e 500 km com 16 e 22 L por 100 km; preço pela cadeia do Slim (20%, 9% e 4%). O número de regimentos de infantaria, uns 90, é estimado: o repositório não tem o total das AFFS.
@@ -849,4 +857,3 @@ O nome Barded e a sigla B, os modos, a AT-250, a designação D200-BP-20B, os no
 - O morteiro de infantaria que o -M reboca.
 - O avião de transporte que lança o Courser de paraquedas.
 - Uma ambulância leve: não foi pedida. O ferido do batalhão montado sai de Slim ou de Percheron.
-- A imagem.

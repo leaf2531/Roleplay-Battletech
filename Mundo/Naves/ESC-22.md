@@ -333,7 +333,7 @@ Blindagem padrão, 16 pontos por tonelada. Fica no limite de baixo da subclasse:
 
 ## 11. Doutrina [INVENÇÃO sobre o papel dado pelo JOGADOR]
 
-- **Quantas:** uma por destróier ou cruzador, duas por nave-mãe, uma a cada quatro naves num comboio.
+- **Quantas:** o ideal é uma por destróier ou cruzador, duas por nave-mãe, uma a cada quatro naves num comboio. Nenhuma Casa tem tantas; a AFFS leva uma por esquadra.
 - **Onde:** no hexágono da protegida ou um à frente, do lado de onde vem a ameaça, com a proa para ela.
 - **Paliçada:** duas ESC-22 em planos de tiro cruzados, uma de pé e outra deitada. Fecham os setores de zero uma da outra.
 - **Revezamento de munição:** com três naves, uma sai da linha a cada 10 turnos para encher as torretas.
@@ -447,4 +447,4 @@ O número do requisito, as datas, a troca do computador por dois homens, o conju
 ### Pendências
 
 - As imagens das outras quatro versões.
-- As doutrinas espaciais das Casas, que vão dizer quantas escoltas acompanham cada força.
+- As doutrinas espaciais das outras quatro Casas, que vão dizer quantas escoltas acompanham cada força. Na AFFS, é uma por esquadra de 6 e duas por nave-mãe (`../Nacoes/Federated_Suns/Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 4).

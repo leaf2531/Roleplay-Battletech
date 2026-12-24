@@ -520,7 +520,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Viagem_e_Logistica_Espacial_3026.md:** saltos, recargas, tempos de viagem, custos e comunicações.
 - **Mundo/Regras_de_Combate.md:** armas, calor, dano, neuro-capacete, combate pessoal e o registro técnico.
 - **Mundo/Regras_de_Combate_Espacial.md:** escala, armas de nave, munições, defesa de ponto, sensores, blindagens, críticos, caças contra naves, bombardeio e abordagem.
-- **Mundo/Frota_Espacial_3026.md:** o motor K-F leve, as Line Ships (Combat Ships e Assault Ships), as naves-mãe, as NT-Ships, as Boarding Craft, os números por Casa e o direito de presa.
+- **Mundo/Frota_Espacial_3026.md:** o motor K-F leve, as Line Ships (Combat Ships e Assault Ships), as naves-mãe, as NT-Ships, as Boarding Craft, os números por Casa, o direito de presa e as leis da batalha espacial (órbita proibida, 12 horas, recuo e trégua das JumpShips).
 - **Mundo/Marines_3026.md:** os fuzileiros de abordagem: corpos das Casas, organização, trajes, armas, combate a bordo e soldo.
 - **Mundo/Estacoes_Orbitais_3026.md:** as estações de comércio e controle, de defesa e os estaleiros: porte, armas, docas, preços, quantidades, regras de combate e leis.
 - **Mundo/Economia_das_Frotas_3026.md:** preços, tempos de construção, manutenção, tripulação, combustível, munição, custo anual por subclasse, orçamento naval de uma Casa e a marinha oceânica.
@@ -539,7 +539,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Nacoes/:** uma pasta por nação, cada uma com um índice, o README. **Ao tratar de uma nação, comece pelo índice dela.** As subpastas têm sempre os mesmos nomes: `Doutrina`, `Regras`, `Veiculos`, `Armas`, `Naves` e `Empresas`. As cinco Casas têm as três primeiras. Toda ficha nova entra na pasta de quem fabrica; `Mundo/Nacoes/README.md` diz o que fazer com as compartilhadas.
 - **Mundo/Nacoes/Federated_Suns/:**
   - **Regras:** as regras que só valem para a Federação (manobras, modelos de armas, mísseis superfície-ar, miômero de fabricante, peças da Royal BattleMech Works e o índice das regras de cada ficha).
-  - **Doutrina:** a doutrina de guerra terrestre da AFFS, a única completa: esquadrão de 6, o catálogo de esquadrões que se encaixam nos pelotões, companhia (com 'Mechs) e divisão (sem 'Mechs), quem manda em quem, as fases da campanha, as operações e a defesa.
+  - **Doutrina:** duas, as únicas completas. A terrestre: esquadrão de 6, o catálogo de esquadrões que se encaixam nos pelotões, companhia (com 'Mechs) e divisão (sem 'Mechs), quem manda em quem, as fases da campanha, as operações e a defesa. A espacial: as leis da batalha (zona legal a 200.000 km e 12 horas de prazo), esquadra, frota, armada e força-tarefa, onde estão as 500 naves, a estimativa, o conselho, o farol, os caças, a presa, o recuo e a defesa por Marca.
   - **Veículos:** o catálogo com 30 fichas curtas e as fichas completas de Hellbringer HBG-80, Starscream SCR-1, Hunter HNT-1D, Churchill CHL-1D, Bradley Mk II BRD-2D, Montgomery MTG-1D, Slim SLM-36D, Mammoth MTH-1D e o obus rebocado M-203.
   - **Armas:** fuzil FI-M12, submetralhadora FI-M9, escopeta DV-12, metralhadora leve KOW-76, metralhadora pesada M-84, míssil anti-'Mech DV-M5, lança-foguetes FI-M20, míssil antiaéreo Whipcord, rifle de precisão FC-14, pistola DV-10 e os lançadores Congreve e Hale.
   - **Naves:** a corveta Magnatar MAG-01, com as variantes, e o cruzador de comando Evelyn Kerensky EVK C-001, com Lostech da ComStar, os dois da A.H.W.

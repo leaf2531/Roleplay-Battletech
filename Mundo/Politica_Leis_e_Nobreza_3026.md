@@ -448,6 +448,8 @@ As leis variam por Casa e por planeta. Aqui ficam as regras gerais e como elas m
   - o objetivo era reduzir as mortes de civis com um código de conduta na guerra;
   - a adesão foi quase universal e reduziu os custos humanos e econômicos da guerra;
   - não são mais obrigatórias, mas ainda são vistas como o guia da guerra civilizada.
+- **No espaço** [JOGADOR, 23/12/2026; RETCON]: as Convenções proíbem batalha na órbita de um planeta. A zona legal começa a 200.000 km; o defensor tem 12 horas para lutar, recuar ou se render; quem recua não pode ser atacado (`Frota_Espacial_3026.md`, seção 8).
+- **JumpShips:** desde o Armistício de Van Diemen IV, de 2905, as Casas não as atacam, por acordo informal [CÂNONE].
 - Na Terceira Guerra de Sucessão, as regras de combate eram parecidas: as forças, normalmente de 'Mechs, lutavam por instalações industriais, com restrições aos ataques a essas instalações e a civis [CÂNONE].
 - **Costumes de 3026** [INVENÇÃO]: rendição honrosa; prisioneiros trocados ou resgatados por dinheiro; HPGs e hospitais fora dos alvos.
 - **O exemplo do que não se faz:** o Massacre de Kentares, que matou mais de 90% da população do planeta [CÂNONE; ver Planetas, seção 12.3].

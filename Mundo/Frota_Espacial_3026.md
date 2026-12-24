@@ -135,7 +135,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 ### 4.1 As camadas de defesa de um mundo rico [JOGADOR; INVENÇÃO quanto aos detalhes]
 
 1. **Os pontos de salto:** corvetas de piquete e estações. Avisam o planeta e atrasam o invasor; a recarga 50% mais lenta das Assault Ships o prende ali mais tempo.
-2. **A órbita:** estações militares, fragatas, caças aeroespaciais e espaciais. A linha principal de defesa.
+2. **A zona legal,** a 200.000 km do planeta ou mais: estações de defesa, fragatas, caças aeroespaciais e espaciais. A linha principal de defesa. Na órbita, a frota do defensor só espera: ali é proibido lutar (seção 8.1) [JOGADOR, 23/12/2026].
 3. **A atmosfera:** caças atmosféricos, defesa antiaérea e a marinha de oceano.
 4. **O solo:** tropas, blindados, artilharia e, por último, os 'Mechs.
 
@@ -153,6 +153,8 @@ O defensor não sabe onde vem o próximo golpe. Espalha as Combat Ships pelos si
 - Abordar vale mais que destruir: desligar as armas do inimigo, tomá-lo e somá-lo à própria frota. Não existem escudos de energia.
 
 ### 4.4 Uma força de invasão de grande porte [JOGADOR]
+
+Na AFFS, isto é uma frota; uma armada tem três (`Nacoes/Federated_Suns/Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 3).
 
 | Naves | Quantidade |
 |---|---|
@@ -235,13 +237,30 @@ Os caças de transporte, como o Hakobune HKB-1K do Combine, também abordam, com
 
 ## 8. Leis e direito de presa [JOGADOR; RETCON sobre o CÂNONE das Convenções de Ares]
 
-- As Convenções de Ares valem para as Line Ships como valem para qualquer nave de guerra.
+- As Convenções de Ares valem para as Line Ships como valem para qualquer nave militar.
 - **Autodestruição:** as Convenções proíbem armar a autodestruição de uma nave. Algumas Casas quebram a regra, como a Kurita e a Liao.
 - **Presa:** uma nave capturada pertence a quem o contrato disser; para tropas das Casas, à Casa.
 - **Nave tomada de piratas por mercenários:** para ficar com ela, a unidade mercenária precisa:
   1. comprometer-se com as Convenções de Ares no que tratam de naves de guerra;
   2. registrar a nave na ComStar, como qualquer nave de unidade mercenária;
   3. pagar um imposto de uso à Casa que era dona da nave, de 5% do valor da nave por ano [ESTIMATIVA quanto à taxa]. Se o dono original não for descoberto, ou se os próprios piratas a construíram, o imposto vai para a ComStar.
+
+### 8.1 A órbita e a zona legal [JOGADOR, 23/12/2026; RETCON sobre as Convenções de Ares]
+
+- **É proibido travar batalha na órbita de um planeta.** A zona de combate legal começa a **200.000 km** dele. Da órbita até lá são cerca de 2 horas e meia a 1 G [DEDUÇÃO].
+- **O atacante desafia; o defensor tem 12 horas** para lutar, recuar ou se render. Para lutar, vai à zona legal. Vencido o prazo sem resposta, quem ficou na órbita perde a proteção.
+- **Muitas frotas de defesa ficam paradas sobre o planeta** por isso: ali não há ataque surpresa, porque o defensor pode alegar que não teve tempo de chegar à zona legal.
+- **As estações dedicadas à defesa** geralmente ficam na zona legal. Quem já está nela não tem direito às 12 horas [DEDUÇÃO].
+
+### 8.2 Quem recua [JOGADOR, 23/12/2026; ESTIMATIVA quanto às condições]
+
+- **Nave que recua não pode ser atacada.** A frota de defesa que desiste deixa o planeta e segue para os pontos de salto.
+- **A proteção dura até o salto,** enquanto a nave mantém o rumo, as armas travadas, o radar de tiro desligado e os caças a bordo. Quem atira, ou finge recuar e volta, a perde.
+- **Poucas recuam.** A Confederação e o Combine punem quem entrega um planeta sem fazer o inimigo sangrar no espaço, e a pena é pior que a batalha.
+
+### 8.3 As JumpShips [CÂNONE quanto à trégua; JOGADOR quanto às Line Ships]
+
+Desde o Armistício de Van Diemen IV, de 2905, entre a Federação e a Confederação, as Casas não atacam JumpShips. É um costume, aceito por todas sem assinatura [CÂNONE]. Ele não cobre as Assault Ships nem as naves-mãe, mesmo com motor de salto próprio [JOGADOR para a AFFS; a leitura das outras Casas fica [a definir]].
 
 ---
 
@@ -250,6 +269,15 @@ Os caças de transporte, como o Hakobune HKB-1K do Combine, também abordam, com
 ### CÂNONE verificado (19/12/2026)
 
 Os fatos da seção 1, com as fontes da tabela.
+
+### CÂNONE verificado (23/12/2026)
+
+- Armistício de Van Diemen IV, 2905: ninguém ataca JumpShips, por acordo informal entre os Estados Sucessores, até a Quarta Guerra de Sucessão — https://cfw.sarna.net/wiki/Armistice_of_Van_Diemen_IV
+- Convenções de Ares: não há no cânone regra de batalha em órbita, de prazo ou de recuo; o artigo IV trata da passagem segura sob trégua — https://cfw.sarna.net/wiki/Ares_Convention
+
+### RETCON (decisões do jogador, 23/12/2026)
+
+- A proibição de batalha na órbita, a zona legal a 200.000 km, as 12 horas e a proteção de quem recua.
 
 ### RETCON (decisões do jogador, 19/12/2026)
 

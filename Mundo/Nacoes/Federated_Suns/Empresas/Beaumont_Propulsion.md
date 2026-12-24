@@ -284,7 +284,7 @@ A Beaumont compra quase metade do que fatura (seção 8.3). Os fornecedores crí
 | Segmento | Pessoas |
 |---|---|
 | Propulsão militar do Exército | 20.200 |
-| Propulsão da Armada de Superfície | 4.900 |
+| Propulsão da Marinha de Superfície | 4.900 |
 | Propulsão da aviação | 8.800 |
 | Naves (núcleo leve, motores de fusão, fissão, química, revisão) | 17.100 |
 | Motores civis na Federação | 101.800 |
@@ -309,7 +309,7 @@ Com previdência, saúde e férias, cada empregado custa 25% a mais: em média, 
 
 | Segmento | C-bills | Como foi estimado |
 |---|---|---|
-| Propulsão militar | 7,07 bilhões | Metade da propulsão militar da Federação, de 14,14 bilhões: 20% da compra e 25% da manutenção do Exército, 15% e 20% da Armada, 20% e 20% da aviação (base industrial, seção 4.2) |
+| Propulsão militar | 7,07 bilhões | Metade da propulsão militar da Federação, de 14,14 bilhões: 20% da compra e 25% da manutenção do Exército, 15% e 20% da Marinha, 20% e 20% da aviação (base industrial, seção 4.2) |
 | Naves | 2,93 bilhões | Metade dos núcleos leves de 2 cruzadores e 5 destróieres por ano (0,27 bilhão); metade da revisão de núcleos da frota (0,31); núcleos de JumpShips mercantes (0,10); 40% dos motores de Line Ships (0,38); motores de DropShips (0,40); 45% da revisão de propulsão das Line Ships e das naves-mãe (0,67); fissão, química e propulsão civil (0,80). Orçamento naval de uma Casa típica: `../../../Economia_das_Frotas_3026.md`, seção 8 |
 | Motores civis na Federação | 25,00 bilhões | Cerca de 20% do mercado de motores civis |
 | Exportação civil | 4,00 bilhões | Motores de carro e de caminhão para a Comunidade de Lyran e a Periferia |

@@ -6,6 +6,10 @@
 >
 > Relacionados: `../../../Regras_de_Combate.md` (seções 2.7, 2.14 e 2.15), `../Regras/Regras_da_Federated_Suns.md` (seção 4), `../Doutrina/Doutrina_da_AFFS.md` (seções 6, 10.3, 11 e 12), `../Empresas/Royal_Aircraft_Works.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `Churchill_CHL-1D.md` (seção 18.2, a IA Falconer), `Scania_SCN-16D.md` (a carreta e a versão rebocada), `../Armas/Congreve_e_Hale.md` (o Parapet e o Fireship).
 
+| Lançador, SKR-1D-L | Radar, SKR-1D-R | Posto, SKR-1D-C |
+|---|---|---|
+| ![Saker SKR-1D-L, com os seis tubos quase em pé](imagens/Saker_SKR-1D-L.png) | ![Saker SKR-1D-R, com o braço levantado e recolhido](imagens/Saker_SKR-1D-R.png) | ![Saker SKR-1D-C, o posto de controle](imagens/Saker_SKR-1D-C.png) |
+
 ---
 
 ## 0. Cartão de identificação
@@ -79,7 +83,7 @@ Dois terços das baterias rebocadas já receberam o radar e o míssil da terceir
 | Largura | 3,4 m |
 | Altura, com os tubos deitados | 3,1 m |
 | Altura, com os tubos em pé | 7,1 m |
-| Altura da antena erguida | 12 m |
+| Altura da antena | 5 m com o braço recolhido; 12 com ele estendido |
 | Livre do chão | 45 cm; de 25 a 55 |
 
 **Trocar um carro de função** leva 2 dias de oficina: a plataforma tem os mesmos engates nos três. A cabine, o motor e as lagartas não mudam.
@@ -100,15 +104,17 @@ Dois terços das baterias rebocadas já receberam o radar e o míssil da terceir
 - **Os tubos** são de aço e aguentam fuzil. Um acerto de 2 ou mais no bloco: 2D6; com 9 ou mais, um míssil queima dentro do tubo, e o carro perde o bloco inteiro. O motor e a antepara salvam a tripulação, salvo com 12.
 - **A antena** erguida aguenta 4 pontos. Destruída, o radar fica cego até trocá-la: 6 horas, com guindaste.
 
-### 3.3 Aparência [INVENÇÃO]
+### 3.3 Aparência [imagem]
 
-- **Frente:** casco de chapa inclinada; cabine larga e baixa, com dois vidros grossos e uma viseira de aço erguida sobre cada um; estação remota pequena no meio do teto.
-- **Atrás da cabine:** bloco do motor, da mesma altura, com grades largas nos dois lados e o escape da turbina para cima.
-- **O lançador:** seis tubos quadrados de aço, em duas filas de três, deitados para trás; para atirar, o bloco gira 90° e fica em pé na traseira. Com o Barbican, dois tubos grossos no mesmo lugar.
-- **O radar:** uma placa lisa de 3 × 2,6 m, dobrada sobre o teto; erguida, fica na ponta de um braço articulado em dois.
-- **O posto:** uma cabine blindada fechada, com antenas pequenas de prato nos cantos.
-- **Lagartas:** seis rodas de apoio de cada lado, saias curtas.
-- **Pintura:** verde e bege da AFFS, em manchas; sol creme na lateral da cabine.
+- **Frente:** casco de chapas inclinadas, com rebites à mostra; dois faróis embutidos e dois ganchos de reboque.
+- **Cabine:** larga e baixa, com dois vidros grossos e uma viseira de aço erguida sobre cada um. De cada lado, uma porta blindada com janela pequena e espelho; no teto, uma escotilha redonda, a estação remota no meio e um grupo de quatro tubos de fumaça em cada canto da frente.
+- **Atrás da cabine:** o bloco do motor, da mesma altura, com uma grade larga de cada lado e o escape para cima. No radar, dois escapes.
+- **O lançador:** seis tubos quadrados de aço, com nervuras e tampa lisa, em duas filas de três, deitados num berço, com a ponta para a cabine. Para atirar, dois pistões erguem o bloco, que gira na borda de trás da plataforma até ficar em pé. Com o Barbican, dois tubos grossos no mesmo lugar.
+- **O radar:** uma placa lisa de 3 × 2,6 m, quadriculada de perto, na ponta de um braço de aço sobre uma base que gira; entre ela e o motor, o armário da eletrônica.
+- **O posto:** uma caixa blindada sem janela, com as bordas de cima chanfradas; porta com degrau na lateral, filtro de ar na frente; no teto, uma antena pequena de prato em cada canto e duas varetas atrás.
+- **Lados:** o tanque comprido sobre a lagarta, o carretel de fibra, pá, picareta e cabo de reboque.
+- **Lagartas:** seis rodas de apoio de cada lado, roda motriz na frente; saias curtas, que muita guarnição tira.
+- **Pintura:** verde e bege da AFFS, em manchas; sol creme atrás da porta da cabine; "AFFS" em preto, perto da traseira.
 
 ---
 
@@ -282,17 +288,17 @@ Uma placa de 3 × 2,6 m com 5.000 elementos pequenos. O feixe muda de direção 
 
 ### 8.2 O horizonte [DEDUÇÃO]
 
-A Terra é redonda, e os outros mundos também. O braço ergue a placa a 12 m.
+A Terra é redonda, e os outros mundos também. O braço é **telescópico:** três caixas de aço, uma dentro da outra. Levantado e ainda recolhido, segura a placa a 5 m; estendido, a **12.**
 
-| Alvo voa a | Com o braço erguido, aparece a | Com a placa no teto |
+| Alvo voa a | Braço estendido, aparece a | Braço recolhido |
 |---|---|---|
-| 30 m | 37 km | 31 km |
+| 30 m | 37 km | 32 km |
 | 100 m | 55 km | 50 km |
-| 300 m | 86 km | 80 km |
-| 1.000 m | 145 km | 139 km |
+| 300 m | 86 km | 81 km |
+| 1.000 m | 145 km | 140 km |
 
-- **Subir ou baixar o braço:** 40 segundos.
-- **Vento acima de 90 km/h:** fica baixo.
+- **Subir e estender o braço, ou guardá-lo:** 40 segundos.
+- **Vento acima de 90 km/h:** só recolhido. Estendido, a placa se perde com 9 ou mais em 2D6 por hora.
 - **Serra e prédio** cortam o horizonte antes. O capitão escolhe a posição pelo que a placa vê, e os Rangers inimigos sabem disso.
 
 ### 8.3 Quanto tempo se tem [DEDUÇÃO]
@@ -666,4 +672,7 @@ Os códigos, as fábricas, as versões A1 a A3, o histórico, a tabela de críti
 - O remuniciador geral das AFFS: a próxima ficha.
 - As baterias de longo alcance das outras Casas.
 - Os radares fixos de vigilância da Royal Aircraft Works.
-- A imagem.
+
+### [imagem]
+
+As três imagens do jogador, de 24/12/2026, definem a frente, as portas, a escotilha, o lugar do tanque, do carretel e das ferramentas, o berço dos tubos, o armário do radar e a forma do posto. A do radar mostra o braço levantado e recolhido, com a placa a uns 5 m: por isso ele passou a ser telescópico, e não articulado em dois. A do lançador pega o bloco nos últimos graus da subida; nela, os tubos parecem mais curtos que os 5,5 m, e valem os da ficha.

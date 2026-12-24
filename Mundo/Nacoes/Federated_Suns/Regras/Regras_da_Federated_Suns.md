@@ -229,7 +229,7 @@ O número é o da seção, dentro da ficha.
 |---|---|
 | `../BattleMechs/Stinger_STG-3D.md` | 2, tamanho e cobertura; 3, *Thimble* e painel da testa; 4.2, costas; 6, rifle laser, drone e assento do instrutor; 8.3, salto alternado; 12, defeitos do usado; 14, números de jogo |
 | `../BattleMechs/Enforcer_ENF-4D.md` | 2, punho de cano; 5, calor; 6, carregadores e engasgo; 7, rádio de comando; 8, as quatro manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
-| `../BattleMechs/JagerMech_JM6-S.md` | 2, sem mãos e tiro para trás; 3.2, paióis; 5.2, harmonização; 5.3, paiol comum e munição do M-35; 6, tiro contra aeronaves; 8, as duas manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
+| `../BattleMechs/JagerMech_JM6-S.md` | 2.1, cockpit no peito e antena; 2.2, sem mãos e tiro para trás; 3.2, paióis; 5.2, harmonização; 5.3, paiol comum e munição do M-35; 5.4, troca de canhão e porta do paiol; 6, tiro contra aeronaves; 8, as duas manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
 
 ### 7.1 Veículos
 

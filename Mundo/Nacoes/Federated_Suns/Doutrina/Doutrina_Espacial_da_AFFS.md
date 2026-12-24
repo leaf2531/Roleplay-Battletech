@@ -172,7 +172,7 @@ Três frotas: **uma ataca, uma segura, uma fica fora.** É a regra do terço da 
 | **Total** | **50** | **75** | **180** | **125** | **70** | **500** |
 
 - **Custo de operar,** em paz: 10,7 bilhões por ano, sem contar naves-mãe, estações e construção [DEDUÇÃO].
-- **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de comando. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de comando. A tabela da seção 3.1 usa a média da subclasse, até os três terem ficha.
+- **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de comando. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de comando. A tabela da seção 3.1 usa a média da subclasse, 12 cubículos por destróier, até os três terem ficha. O de uso geral leva 8, e o porta-caças, 30: dois do primeiro e um do segundo já somam 46 dos 48 cubículos que a tabela dá aos quatro destróieres da frota.
 - **O destróier é o gargalo.** Cada esquadra leva dois, e só sobram sete fora das frotas e da reserva. É ele, e não o cruzador, que decide quantas frotas a Federação tem.
 - **As corvetas dos governos planetários** não entram na conta.
 
@@ -457,7 +457,7 @@ O que decidiu não foi a salva. Foi tirar o defensor de perto da estação.
 | **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar. Modelo e sistema [a definir] |
 | **Cruzador** | Sala de conselho e comando de ala; enlace de dados para a frota inteira |
 | **Destróier de uso geral** | Salto próprio, porões para o grupo precursor, silêncio e sensores de precursor, defesa que cubra as vizinhas, Marines para abordar sem ficar vazio |
-| **Destróier porta-caças** | Salto próprio e hangar completo. Um por frota [a definir] |
+| **Destróier porta-caças** | Salto próprio, 30 cubículos, radar que guie a ala e resgate de pilotos. Um por frota, sempre atrás da linha e com escolta |
 | **Destróier de comando** | Salto próprio, sala de conselho e enlace para a esquadra. Um por frota [a definir] |
 | **Fragata** | Barata, com quatro lançadores; o corpo das forças-tarefa |
 | **Corveta** | Autonomia longa e assinatura fria para o piquete |

@@ -158,6 +158,7 @@ Ficha do helicóptero: `../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os senso
 | FS/GYK-30 | **Nyctale** (coruja-de-Tengmalm) | Computador balístico, navegação inercial e radar de velocidade de boca para artilharia | O da tabela | 0,5 t | 120.000 |
 | FS/PSQ-9 | **Petit-Duc** (mocho-d'orelhas) | Detector de atiradores | O da tabela. Versão portátil de 2 kg para o esquadrão: localiza no mesmo instante quem atira no esquadrão a até 300 m | 0 t; 2 kg a portátil | 12.000; 4.000 a portátil |
 | FS/VAS-6 | **Moyen-Duc** (bufo-pequeno) | Câmeras 360° | As da tabela | 0 t | 20.000 |
+| FS/SPY-54 | **Fauconnier** (falcoeiro) | Radar de direção de caças para naves, do destróier Austringer | Segue 120 alvos; caça amigo a até 20 hexágonos espaciais, com o enlace de pé, tem −1 contra caças; ligado, denuncia a nave a 50 (`../Naves/Austringer_AUS-01.md`, seção 8) | 45 t | 9 milhões |
 | FS/SQS-40 | **Bihoreau** (savacu) | Sonar de casco para os navios da Royal Dockyards | O sonar de `../../../Regras_de_Combate_Naval.md`, seção 6, com 2 hexágonos navais a mais de alcance no passivo | Na ficha do navio | 900.000 |
 | FS/AQS-22 | **Bihoreau H** | Sonar de imersão de helicóptero naval | Sonar passivo de 4 hexágonos navais em volta do helicóptero pairando, ou ativo de 6, que denuncia o helicóptero a 12 | 0,4 t | 220.000 |
 | FS/SPS-70 | **Harfang N** | Radar naval de vigilância | Detecta navios a 40 km e aeronaves a 80 km; ligado, denuncia o navio a mísseis antirradiação | Na ficha do navio | 600.000 |

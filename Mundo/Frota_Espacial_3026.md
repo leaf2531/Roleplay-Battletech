@@ -78,6 +78,7 @@ O motor que sobreviveu à Queda recebe, dentro do mundo, o nome que a Liga Estel
 
 - **Exceção, a corveta de escolta** [JOGADOR, 23/12/2026]: abre mão das baterias, dos lançadores e dos caças e leva até dez canhões de defesa de ponto, em torretas tripuladas, com alcance maior que o próprio hexágono. A única é a ESC-22 (`Naves/ESC-22.md`).
 - **Exceção, o destróier Poleaxe** [JOGADOR, 24/12/2026]: quatro dos oito canhões de defesa de ponto dele são torretas *Picket*, as da ESC-22, e cobrem também as naves vizinhas; leva ainda um AMS de nave (`Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`).
+- **Exceção, o destróier porta-caças Austringer** [JOGADOR, 24/12/2026]: leva 30 cubículos, e não 12, e quatro baterias leves; em troca, abre mão da bateria pesada, das duas de energia e dos tubos de torpedo. Leva também um AMS de nave (`Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md`).
 - Nada de pilhas de torres: um cruzador tem no máximo uma bateria principal [JOGADOR].
 - A coluna de caças conta cubículos. Caças de célula compacta, como o Starscream SCR-1, vão dois por cubículo (`Regras_de_Combate.md`, seção 2.13) [RETCON].
 - As armas de nave só funcionam no vácuo. Uma nave que dá fogo de apoio às tropas precisa de armas atmosféricas de nave embaixo do casco, fora desses limites, pagando a massa (`Armas_Atmosfericas_de_Nave.md`) [JOGADOR].
@@ -128,6 +129,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 | **Magnatar MAG-01** e variantes (*Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim*) | Corveta | Aerospace Heavy Works (A.H.W.), Federação dos Sóis | `Nacoes/Federated_Suns/Naves/Magnatar_MAG-01.md` |
 | **ESC-22** (*Buckler*, *Schildwache*, *Izuna*, *Longgui*, *Scudiero*) | Corveta de escolta: defesa de ponto da frota | Projeto da Hegemonia; uma linha por Casa: A.H.W., Tessmann-Nordgren Schwerwerften, Chatham Kaigun Kōshō, Rashpur-Owens, Andurien AeroTech e Ionus | `Naves/ESC-22.md` |
 | **Poleaxe PLX-01** | Destróier de uso geral | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md` |
+| **Austringer AUS-01** | Destróier porta-caças | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md` |
 | **Evelyn Kerensky EVK C-001** (*Evelyn Kerensky*, *Kōtei-ryū*, *Steinadler* e outras cinco) | Cruzador de comando, com Lostech da ComStar | Aerospace Heavy Works (A.H.W.), Federação dos Sóis; vendida só à ComStar | `Nacoes/Federated_Suns/Naves/Evelyn_Kerensky_EVK_C-001.md` |
 
 ---

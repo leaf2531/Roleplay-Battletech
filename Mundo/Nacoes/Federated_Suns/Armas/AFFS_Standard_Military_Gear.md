@@ -6,6 +6,8 @@
 >
 > Relacionados: `../../../Armas_e_Equipamento_de_Infantaria.md` (níveis de proteção, seção 4.1; o conjunto genérico das outras Casas, seção 15; as cargas, 16.1), `../Doutrina/Doutrina_da_AFFS.md` (o esquadrão, seção 3), `FI-M12.md` (o fuzil), `M-60.md` (o morteiro leve), `../Empresas/Corbeau_Systems.md` (a eletrônica).
 
+![Sargento das AFFS com o equipamento padrão: em combate, de frente, e em marcha, de costas](imagens/AFFS_Gear_soldado.png)
+
 ---
 
 ## 0. Cartão de identificação
@@ -96,8 +98,8 @@ Pesa 1,8 kg nu e 2,1 com os três primeiros; 340 C-bills sem eles. **Quem usa:**
 ## 4. O colete FI-V20 [JOGADOR quanto aos níveis, ao peso e ao puxão; código, JOGADOR]
 
 - **Placas** de carbeto de boro, curvas, de 2,1 kg cada: **N4** na frente e nas costas. Fibra **N2** dos lados e no ombro.
-- **Um puxão** numa alça no peito solta tudo: o colete cai em três partes, com a mochila junto. **1 segundo,** para quem caiu na água ou precisa ser operado.
-- **Levar:** oito carregadores na frente; granadas à esquerda; **o kit de ferido sempre à direita, na cintura;** rádio nas costas; a lata de sobrevivência atrás.
+- **Um puxão** na alça preta do lado esquerdo do peito solta tudo: o colete cai em três partes, com a mochila junto. **1 segundo,** para quem caiu na água ou precisa ser operado.
+- **Levar:** oito carregadores na frente; à esquerda, uma FI-G18 e a granada da missão, à mão, e a segunda FI-G18 num bolso fechado; **o kit de ferido sempre à direita, na cintura;** rádio nas costas; a lata de sobrevivência atrás.
 - **Placa atingida:** segura três tiros de fuzil comum ou um de perfurante no mesmo palmo. Depois, vale N2.
 - **Peso e preço:** 8,5 kg; 520 C-bills; cada placa de reserva, 140.
 
@@ -432,8 +434,7 @@ Os códigos que o jogador não deu, os cardápios, o apelido e as falas do manua
 
 - Os trajes especiais: tripulante, piloto, paraquedista, mergulhador, frio extremo e camuflagem de atirador.
 - O kit do engenheiro e a bolsa do socorrista.
-- A imagem do soldado completo.
 
 ### [imagem]
 
-As duas imagens do jogador, de 24/12/2026, definem a casca mais longa do Sallet B, o tubo da ventoinha, o lugar da câmera e da lanterna no C e a arrumação da mochila. Na da mochila, o sinalizador aparece com cinco cartuchos; valem os três da ficha.
+As três imagens do jogador, de 24/12/2026, definem o lugar da alça, das granadas, do kit de ferido e da tela no antebraço do sargento, a casca mais longa do Sallet B, o tubo da ventoinha, o lugar da câmera e da lanterna no C e a arrumação da mochila. Na da mochila, o sinalizador aparece com cinco cartuchos; valem os três da ficha.

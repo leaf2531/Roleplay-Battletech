@@ -316,7 +316,7 @@ Dois pilotos lado a lado, o comandante à direita, com comandos duplos. Quatro t
 | Assentos | 18, em duas filas de nove, **costas com costas,** virados para fora |
 | Portas | Duas laterais de correr, de 1,7 m |
 | Rampa | 2,3 m de largura; suporta 3 t; para em qualquer ângulo |
-| Pela rampa cabe | Um veículo leve de até 3 t e 2,2 m de largura |
+| Pela rampa cabe | Um veículo leve de até 3 t e 2,2 m de largura: o Courser CRS-6D (`Courser_CRS-6D.md`, seção 9.3) |
 | Cordas | Duas, presas ao teto junto às portas |
 | Interfone | Três tomadas: uma para cada sargento |
 
@@ -522,7 +522,7 @@ Três por navio de desembarque (`../Doutrina/Doutrina_Maritima_da_AFFS.md`, seç
 
 - **Não fica.** Dois turnos parado é o começo do relatório de perda.
 - **Não entra onde há antiaérea de radar viva.** Dezesseis pontos não são defesa.
-- **Não leva blindado.** Três toneladas pela rampa, cinco no gancho.
+- **Não leva blindado.** Três toneladas pela rampa, cinco no gancho: um Courser em cada caso, o aberto dentro ou o blindado fora.
 - **Não desce sozinho.** Um par, no mínimo: o segundo busca o primeiro.
 
 ---
@@ -716,7 +716,6 @@ O ano de entrada em serviço, os blocos, os nomes Ninoxe, Pétrel e Busard, o hi
 
 - O helicóptero caçador de submarinos.
 - A aeronave que reabastece o PRC-18D-S em voo.
-- O veículo leve que entra pela rampa: até 3 t e 2,2 m de largura.
 - A média de preço da frota de helicópteros do Exército (`../Empresas/Base_Industrial_Federated_Suns.md`, seção 4.1) foi calculada antes desta ficha. Com ela, a conta anual do Exército sobe cerca de 1%.
 
 ### Inspiração real (fora do universo)

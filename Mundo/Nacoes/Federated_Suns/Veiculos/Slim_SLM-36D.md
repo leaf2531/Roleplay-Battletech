@@ -382,7 +382,7 @@ Seis lugares, para um esquadrão RC. No espaço dos outros seis vão o mastro, o
 - **Só escutando e olhando,** com o radar desligado, conta como não localizado (+2) mesmo depois do primeiro pedido de fogo, como a peça que leva.
 - **Um par,** a 1 km um do outro, cruza marcações e acha emissores com 100 m de erro.
 
-O Outrider OTR-1D, de 10 t, continua: é menor, mais quieto e vai aonde o Slim não passa.
+O Courser de reconhecimento (`Courser_CRS-6D.md`, seção 13.1), de 3 t, faz o resto: é menor, anda 20 km em silêncio e vai aonde o Slim não passa. O Outrider ficou com as milícias e a polícia militar [JOGADOR, 23/12/2026].
 
 ---
 

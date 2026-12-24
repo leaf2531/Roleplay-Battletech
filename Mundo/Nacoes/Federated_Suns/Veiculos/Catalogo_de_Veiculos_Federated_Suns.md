@@ -249,7 +249,7 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 
 **HE-11 · Percheron PRC-18D** [JOGADOR] · helicóptero de transporte (UH) · 16 t · Royal Ordnance (ROF Robinson) · 2992 · 2.450.000 C-bills, já em valor de 3026
 *Motor e carga:* três turbinas Mistral de 2.500 shp, uma delas desligada em cruzeiro; 250 km/h; 18 soldados, 3,5 t dentro ou 5 t no gancho; tripulação de 3; desarmado, com kit de duas ISM Gun 7,62 nas portas.
-*Aparência:* fuselagem alta e larga, com o nariz redondo e quatro janelas de cada lado; três escapes no dorso; cinco pás com a ponta larga como um remo; cauda alta, com o rotor inclinado; trem fixo de três pontos; rampa atrás.
+*Aparência:* fuselagem alta e larga, com o nariz redondo e quatro janelas de cada lado; dois motores em naceles ao lado do mastro e um terceiro no dorso; cinco pás com a ponta larga como um remo; cauda alta, com o rotor inclinado; trem fixo, com as rodas de trás em carenagens; rampa atrás; camuflagem verde e bege, com o sol creme no flanco.
 *Função e história:* o transporte de assalto das AFFS: três esquadrões saem por três portas em dez segundos. Um esquadrão de 20 por regimento.
 *Variantes:* **PRC-18D-N** *Sea Percheron*, naval, com dobra automática; kits **-C**, carga; **-M**, ambulância; **-S**, forças especiais; **-R**, resgate de tripulação.
 *Ficha completa:* `Percheron_PRC-18D.md`.

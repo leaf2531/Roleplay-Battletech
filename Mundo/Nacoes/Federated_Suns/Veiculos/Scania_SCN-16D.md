@@ -1,10 +1,12 @@
 # Scania SCN-16D — caminhão pesado da Federação dos Sóis
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[a definir]** lacuna.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[imagem]** tirado da ilustração do jogador; **[a definir]** lacuna.
 >
 > O tamanho, a mecânica, as caixas, o comboio, a organização, a venda e o nome são escolhas do jogador de 24/12/2026 (seção 19). Os números de engenharia, os efeitos de regra, as massas e os preços são do narrador, salvo marca em contrário.
 >
 > Relacionados: `../Doutrina/Doutrina_da_AFFS.md` (suprimento, seção 14; organização, seção 8), `Slim_SLM-36D.md` (mesmo motor e mesma transmissão), `Courser_CRS-6D.md`, `M-203_Last_Argument.md` (o obus que ele puxa), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.6, 4.1, 10 e 12.1).
+
+![Scania SCN-16D com a cápsula da tropa e a M-102 no anel](imagens/Scania_SCN-16D.png)
 
 ---
 
@@ -31,7 +33,7 @@
 | Blindagem | Só a cabine: compósita, 1 t, 16 pontos, e piso em V. A cápsula da tropa tem 32 | [JOGADOR] |
 | Arma | Anel no teto da cabine; a M-102 de 12,7 mm em um de cada três | [JOGADOR] |
 | Defesas | Nenhuma | [JOGADOR] |
-| Preço em 3026 | **230.000** C-bills; a cápsula da tropa, 90.000 | [ESTIMATIVA] |
+| Preço em 3026 | **230.000** C-bills; a cápsula da tropa, 95.000 | [ESTIMATIVA] |
 | Produção | 10.000 por ano; 220.000 em uso | [JOGADOR] |
 
 ---
@@ -106,7 +108,8 @@ A espinha do caminhão é um tubo de aço de 30 cm de diâmetro e 14 mm de pared
 
 | Dimensão | Valor |
 |---|---|
-| Comprimento | 10,2 m; 18,5 com o reboque |
+| Comprimento | **11,8 m;** 20,1 com o reboque |
+| Entre o segundo e o terceiro eixo | 4,3 m |
 | Largura | 2,6 m |
 | Altura da cabine | 2,7 m [JOGADOR] |
 | Altura com uma caixa | 3,6 m |
@@ -115,13 +118,13 @@ A espinha do caminhão é um tubo de aço de 30 cm de diâmetro e 14 mm de pared
 | Ângulo de entrada e de saída | 30° e 38° |
 | Degrau e vala | 0,6 e 1,8 m |
 
-### 3.4 Aparência [INVENÇÃO]
+### 3.4 Aparência [imagem]
 
 - **Frente:** cabine larga e baixa de chapa plana, com cantos chanfrados e duas folhas de vidro inclinadas; faróis pequenos em caixas de aço; para-choque grosso com duas argolas e a boca do guincho.
-- **Atrás da cabine:** um bloco vertical com a grade do radiador, o escape de um lado e a roda sobressalente do outro.
-- **Lado:** oito rodas iguais de 1,35 m, em dois pares; os tanques entre eles, protegidos por chapa.
-- **Em cima:** o braço dobrado em L contra a frente da carga; a caixa, reta, do comprimento da traseira.
-- **Pintura:** verde e bege da AFFS; sol creme na porta; no para-choque, o número da unidade em letras grandes, para quem vem atrás.
+- **Atrás da cabine:** um bloco vertical com a grade do radiador no lado, o escape curto em cima e a roda sobressalente em pé.
+- **Lado:** oito rodas iguais de 1,35 m, em dois pares; entre eles, um tanque de combustível e um cofre de ferramentas. Nenhuma roda fica embaixo da cabine.
+- **Em cima:** o braço dobrado contra a frente da carga, com um macaco de apoio de cada lado, que desce ao chão quando ele trabalha. A caixa é reta, de cantos chanfrados, mais alta que a cabine.
+- **Pintura:** verde e bege da AFFS, em manchas; sol creme na porta; no para-choque da frente, o número da unidade.
 
 ---
 
@@ -208,7 +211,7 @@ Oito pneus de 1,35 m, com 3,75 t em cada um quando cheio. Uma roda completa pesa
 
 ### 6.3 Direção e freios [JOGADOR]
 
-- **Viram os dois eixos da frente e o último.** Raio de **9,5 m,** contra 12,5 se virassem só os da frente. Acima de 40 km/h, o de trás trava reto.
+- **Viram os dois eixos da frente e o último.** Raio de **11 m,** contra 14,5 se virassem só os da frente. Acima de 40 km/h, o de trás trava reto.
 - **Discos nas oito rodas,** com antitravamento, e uma linha de ar para o reboque. De 80 km/h a zero em 48 m cheio; 65 com reboque.
 - **Reboque solto:** a linha arrebenta, e os freios dele fecham sozinhos.
 
@@ -222,7 +225,7 @@ Um L de aço, articulado na traseira, engata na frente da caixa, puxa-a para cim
 
 | Ação | Tempo | Precisa de |
 |---|---|---|
-| Largar a caixa | 1 minuto (6 turnos) | 12 m livres atrás |
+| Largar a caixa | 1 minuto (6 turnos) | 12 m livres atrás; 14 com a cápsula da tropa |
 | Pegar outra | 1 minuto | Chão com menos de 10° de inclinação |
 | **Trocar** | **2 minutos** | |
 | Pegar uma caixa do reboque | 4 minutos | Desengatar primeiro |
@@ -232,16 +235,18 @@ Um L de aço, articulado na traseira, engata na frente da caixa, puxa-a para cim
 
 O braço pesa 1,8 t e já está nas 14 do caminhão.
 
-### 7.2 O tamanho comum
+### 7.2 Os dois tamanhos
 
-Toda caixa tem **6,1 × 2,44 m,** a medida dos contêineres da Terra antiga, que os cargueiros, os trens e os porões das DropShips ainda usam. Uma caixa carregada em New Avalon pode ser aberta num outro mundo sem que ninguém tenha tocado no que há dentro.
+As caixas de carga têm **6,1 × 2,44 m,** a medida dos contêineres da Terra antiga, que os cargueiros, os trens e os porões das DropShips ainda usam. Uma caixa carregada em New Avalon pode ser aberta num outro mundo sem que ninguém tenha tocado no que há dentro.
+
+A **cápsula da tropa** é mais comprida, de **7,8 m,** porque homem não se empilha: são 50 cm de banco para cada um. O tubo tem travas para as duas medidas.
 
 ### 7.3 As caixas de série [JOGADOR quanto às da tropa, de munição e de combustível; ESTIMATIVA quanto aos números]
 
 | Caixa | Vazia | Leva | Preço |
 |---|---|---|---|
 | **Box P** (*Platform*), a plataforma | 1,6 t | 14,4 t de qualquer coisa, amarrada; laterais que se tiram | 4.100 |
-| **Box T** (*Troop*), a cápsula da tropa | 6,25 t | 30 soldados e 2 t de carga (seção 8) | 90.000 |
+| **Box T** (*Troop*), a cápsula da tropa | 6,9 t | 30 soldados e 2 t de carga (seção 8) | 95.000 |
 | **Box A** (*Ammunition*), munição | 2 t | 14 t em prateleiras | 34.000 |
 | **Box F** (*Fuel*), tanque | 2 t | 16.000 L de diesel ou querosene; 14.000 de água | 30.000 |
 
@@ -274,18 +279,19 @@ Cozinha, oficina, hospital e lançador de mísseis cabem na medida, mas não sã
 
 ### 8.1 O que é [JOGADOR quanto aos 30, aos 32 pontos, às saídas e à blindagem de 2 t; ESTIMATIVA quanto ao resto]
 
-Uma caixa blindada com um pelotão dentro: 28 do pelotão e dois lugares para um anexo. Quinze de cada lado, de costas para a parede, com as mochilas embaixo do banco e as armas longas num suporte entre os joelhos.
+Uma caixa blindada com um pelotão dentro: 28 do pelotão e dois lugares para um anexo. Quinze de cada lado, de costas para a parede, com 50 cm para cada um, com as mochilas embaixo do banco e as armas longas num suporte entre os joelhos.
 
 | Item | Dado |
 |---|---|
-| Por dentro | 5,8 × 2,2 × 1,9 m |
+| Por fora | 7,8 × 2,44 × 2,2 m |
+| Por dentro | 7,5 × 2,2 × 1,9 m |
 | Blindagem | 2 t de compósita: **32 pontos** |
 | Fundo | Chapa em V, com os bancos presos ao teto e não ao piso |
 | Ar | Frio, quente e filtrado, do gerador do caminhão |
 | Luz e aviso | Lâmpada vermelha e verde, interfone com a cabine |
-| Vidros | Quatro, pequenos, de cada lado |
+| Vidros | Seis, pequenos, de cada lado, e um em cada porta [imagem] |
 | Carga | 2 t nos cofres sob o piso: três dias de comida, água e munição |
-| Cheia | 11,8 t |
+| Cheia | 12,4 t |
 
 | Local | Pontos | Estrutura interna |
 |---|---|---|
@@ -326,7 +332,7 @@ Uma caixa blindada com um pelotão dentro: 28 do pelotão e dois lugares para um
 | | Scania com Box T | Três Slim |
 |---|---|---|
 | Pelotão | 28 e 2 | 28 e 8 |
-| Preço | **320.000** | 2.550.000 |
+| Preço | **325.000** | 2.550.000 |
 | Onde para | Na retaguarda, a 5 km ou mais do inimigo | A uma crista dele |
 | Segura foguete | Não | O primeiro, no flanco |
 | Vê de noite | Só o motorista | A estação e a tela da tropa |
@@ -523,7 +529,7 @@ São **280 horas** de trabalho por caminhão: um terço das de um Slim. Quatro m
 | Comprador | O quê | Preço |
 |---|---|---|
 | AFFS | Tudo | 230.000 |
-| Milícias, casas nobres e mercenários com contrato da Federação | O militar, com a cápsula | 264.500 e 103.500: 15% a mais |
+| Milícias, casas nobres e mercenários com contrato da Federação | O militar, com a cápsula | 264.500 e 109.250: 15% a mais |
 | Qualquer um na Federação | **Scania civil:** motor Trent de 500 cv, sem blindagem, vedação, braço nem Halter | 150.000 |
 | Fora da Federação | Nada | — |
 
@@ -557,7 +563,7 @@ São **280 horas** de trabalho por caminhão: um terço das de um Slim. Quatro m
 | Licença da Royal Ordnance (4%) | 8.850 |
 | **Preço de 3026** | **230.000** |
 
-**A Box T,** pela mesma conta: casco 14.000, placas 14.000, fundo em V 6.000, bancos 18.000, ar 8.000, rampa e portas 5.000, interfone 1.200: soma de 66.200, preço de 90.000.
+**A Box T,** pela mesma conta: casco 16.600, placas 14.000, fundo em V 7.000, bancos 18.000, ar 8.000, rampa e portas 5.000, interfone 1.200: soma de 69.800, preço de 95.000.
 
 ### 14.4 Oficina e custo mensal [ESTIMATIVA]
 
@@ -622,7 +628,7 @@ São **280 horas** de trabalho por caminhão: um terço das de um Slim. Quatro m
 - Trinta homens num alvo só.
 - Dois em cada três andam desarmados.
 - 3,6 m de altura: aparece de longe.
-- O nariz bate nas valas.
+- O nariz bate nas valas, e a volta pede 22 m de largura.
 - Sem o braço, é um caminhão que ninguém consegue descarregar depressa.
 - O Halter segue para onde o primeiro for.
 
@@ -654,7 +660,7 @@ São **280 horas** de trabalho por caminhão: um terço das de um Slim. Quatro m
 | Quatro módulos de eixo | 2.400 kg |
 | Nove rodas | 1.980 kg |
 | Braço hidráulico | 1.800 kg |
-| Tubo central e travessas | 1.600 kg |
+| Tubo central e travessas | 1.700 kg |
 | Motor, radiador e acessórios | 1.050 kg |
 | Blindagem da cabine | 1.000 kg |
 | Cabine, vidro e bancos | 700 kg |
@@ -664,7 +670,7 @@ São **280 horas** de trabalho por caminhão: um terço das de um Slim. Quatro m
 | Direção e freios | 440 kg |
 | Guincho | 320 kg |
 | Elétrica, hidráulica e vedação | 300 kg |
-| Engate, linha do reboque e ferramentas | 244 kg |
+| Engate, linha do reboque e ferramentas | 144 kg |
 | Gerador | 160 kg |
 | Tanques e bombas | 110 kg |
 | Anel | 45 kg |
@@ -725,6 +731,12 @@ A busca no Sarna, em 24/12/2026, não trouxe veículo, empresa nem mundo chamado
 
 O caminhão pesado também é o de comboio da infantaria; 16 t em cima e 20 no reboque; 30 soldados, um pelotão por caminhão; cápsula blindada de 32 pontos que se põe e tira; cabine baixa à frente do eixo, com 16 pontos; braço hidráulico que troca a caixa; caixas de munição, com guindaste, e de combustível; trator de obus e de carreta; desde 2985, 220.000 em uso, 10.000 por ano, e o Hauler fora das AFFS há dez anos. Loire de 600 cv; AT-600 com reduzida e freio hidráulico; tubo central; meio eixo independente com bolsa de ar; anel interno, pressão regulável e bloqueio total; viram os dois eixos da frente e o último; 650 L em dois tanques; braço, guincho de 15 t e gerador de 40 kW. Nome Scania; um motorista em cada e fila automática de reserva; anel no teto, armado em um de cada três; nenhuma defesa, porque foi feito para ser produzido em massa; rampa e uma porta de cada lado; vau de 1,5 m e de −40 a 50 °C; 10 por divisão e 20 no batalhão; venda a todos na Federação, com o civil na mesma linha.
 
+Depois da primeira imagem, em que o caminhão pareceu curto ao jogador, o comprimento passou de 10,2 para 11,8 m, e a cápsula, de 6,1 para 7,8. O raio de volta que ele tinha escolhido, 9,5 m, era o do caminhão curto.
+
+### [imagem]
+
+A imagem do jogador, de 24/12/2026, define os macacos de apoio do braço, o cofre de ferramentas, as seis janelas e a forma da cabine. Nela, a cápsula parece um pouco menor que os 7,8 m, e o número do para-choque sai ilegível; valem os da ficha.
+
 ### ESTIMATIVA E DEDUÇÃO
 
 Medidas, massas, preços, custos, produção por fábrica e divisão da frota. Contas feitas por script: velocidade em rampa com 85% de rendimento; 423 kW para segurar 50 t a 50 km/h numa descida de 7%; preço pela cadeia do Slim (20%, 9% e 4%). O número de batalhões, uns 400, é estimado.
@@ -738,4 +750,3 @@ O código SCN-16D, o apelido, os blocos, os nomes das caixas, o nome Halter, o h
 - A bateria antiaérea de longo alcance e a ponte flutuante: não foram pedidas como versões deste caminhão. O lançador, de 12 t, caberia numa plataforma.
 - Caixas de cozinha, oficina e hospital.
 - O avião de carga em que ele cabe.
-- A imagem.

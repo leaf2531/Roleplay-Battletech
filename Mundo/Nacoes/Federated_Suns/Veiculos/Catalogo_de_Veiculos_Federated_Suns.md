@@ -196,9 +196,9 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 
 **TR-13 · Scania SCN-16D** [JOGADOR] · caminhão pesado · 30 t cheio, 50 com reboque · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 2985 · 230.000 C-bills, já em valor de 3026
 *Motor e carga:* diesel Loire de 600 cv; 97 km/h em estrada e 50 no campo; 1.000 km de autonomia; vau de 1,5 m. Leva 16 t em caixas que um braço hidráulico troca em 2 minutos, e 20 t no reboque.
-*Tropa:* 30 soldados, um pelotão inteiro, numa cápsula de 32 pontos que se põe e tira, por 90.000 C-bills.
+*Tropa:* 30 soldados, um pelotão inteiro, numa cápsula de 32 pontos que se põe e tira, por 95.000 C-bills.
 *Armas:* anel no teto da cabine, com a M-102 de 12,7 mm em um de cada três.
-*Aparência:* cabine larga e baixa à frente das rodas, bloco do radiador logo atrás, oito rodas iguais de 1,35 m em dois pares e uma caixa reta em cima, com o braço dobrado contra ela.
+*Aparência:* cabine larga e baixa à frente das rodas, bloco do radiador e roda sobressalente logo atrás, oito rodas iguais de 1,35 m em dois pares bem separados e uma caixa comprida e reta em cima, com o braço dobrado contra ela; 11,8 m de comprimento.
 *Função:* o caminhão de suprimento e de comboio de infantaria das AFFS, feito para ser produzido em massa: 220.000 em uso. Não tem fumaça, alerta nem interferidor.
 *Variantes:* caixas de tropa, munição, combustível e plataforma; **SCN-16D-T**, trator do obus de 203 mm e da carreta de tanque; o civil, com motor Trent, por 150.000.
 *Ficha completa:* `Scania_SCN-16D.md`.

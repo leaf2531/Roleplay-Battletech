@@ -28,7 +28,7 @@
 
 ## 1. Quem é
 
-A Federação tem cinco fabricantes privadas de 'Mechs, e nenhuma aceita ordens de outra. A R.B.W. existe para que não precisem aceitar: a Coroa encomenda a ela, e ela reparte.
+A Federação tem seis fabricantes privadas de 'Mechs, e nenhuma aceita ordens de outra. A R.B.W. existe para que não precisem aceitar: a Coroa encomenda a ela, e ela reparte.
 
 - **Desenhou o Enforcer,** o 'Mech médio que segurou as Guerras de Sucessão.
 - **Faz sozinha todo 'Mech de assalto** que sai de fábrica na Federação: o Victor e o Atlas.
@@ -95,6 +95,8 @@ Até ali, cada fabricante vendia direto ao Intendente. Quando uma fábrica de gi
 | New Avalon Stock & Commodities | 15% |
 | **Total** | **100%** |
 
+A **Norse BattleMech Works** tem 10% da encomenda e nenhuma ação: trabalha por contrato, sem voto [JOGADOR quanto à cota; INVENÇÃO quanto ao resto, a confirmar].
+
 ### 3.2 Conselho [INVENÇÃO sobre a regra das Royals]
 
 Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e três dos minoritários. As cinco sócias precisam dividir três cadeiras. Fazem rodízio de um ano, e duas ficam sempre de fora, reclamando.
@@ -115,7 +117,7 @@ Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e t
 
 | Assunto | Regra das outras Royals | Na R.B.W. |
 |---|---|---|
-| Quem fabrica | Ela e licenciadas | Ela, os de assalto; as cinco sócias, o resto da encomenda |
+| Quem fabrica | Ela e licenciadas | Ela, os de assalto; as cinco sócias e a Norse, o resto da encomenda |
 | Licença | 3 a 5% por unidade | 4% de cada 'Mech entregue às AFFS, pela inspeção e pelas medidas comuns. O Enforcer paga 4% mesmo vendido a outro |
 | Preço | 10 a 20% acima do privado | O da tabela de 3026. Só o conjunto da R.B.W. custa mais (seção 5.3) |
 | Mercenários | Só com contrato ativo | Vale para o que ela faz. **Fora da cota, cada sócia vende os próprios modelos a quem quiser,** com o próprio nome e pelo preço da tabela |
@@ -130,14 +132,17 @@ Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e t
 | Fabricante | Lugar | Modelos | Fatia | Por ano | Valor, em milhões | Pessoal na linha de 'Mechs |
 |---|---|---|---|---|---|---|
 | **Achernar BattleMechs** | Ith, New Avalon | 72 Enforcers; 36 Dervishes [CÂNONE quanto aos dois modelos; NÃO VERIFICADO quanto ao Dervish em 3026] | 30% | 108 | 1.542 | 12.500 |
-| **Corean Enterprises** | New Avalon | 42 Centurions [CÂNONE quanto ao modelo]; 30 Valkyries [NÃO VERIFICADO] | 20% | 72 | 679 | 8.000 |
-| **General Motors** | Kathil | [a definir] | 20% | 72 | 1.188 | 8.500 |
+| **Corean Enterprises** | New Avalon | 32 Centurions [CÂNONE quanto ao modelo]; 22 Valkyries [NÃO VERIFICADO] | 15% | 54 | 513 | 6.500 |
+| **General Motors** | Kathil | [a definir] | 15% | 54 | 891 | 6.500 |
 | **Kallon Weapon Industries** | Talon | 22 Riflemen; 23 JagerMechs [NÃO VERIFICADO: fonte de fãs] | 12,5% | 45 | 950 | 6.500 |
+| **Norse BattleMech Works** | New Pontiac, Marduk | 18 Griffins; 18 Wolverines [CÂNONE quanto à empresa, à cidade e aos dois modelos; NÃO VERIFICADO quanto ao ano] | 10% | 36 | 655 | 5.000 |
 | **Royal BattleMech Works** | Delavan e Quentin | 30 Victors; 6 Atlas | 10% | 36 | 1.454 | — |
 | **Robinson Standard BattleWorks** | Robinson | [a definir] | 7,5% | 27 | 378 | 4.500 |
-| **Total** | | | **100%** | **360** | **6.191** | **40.000** |
+| **Total** | | | **100%** | **360** | **6.383** | **41.500** |
 
 [Valores com os preços de 3026: ESTIMATIVA. O pessoal da R.B.W. está na seção 7]
+
+**A Norse** fica na fronteira com o Combine, sobre uma jazida de metais raros, e foi uma das fábricas de 'Mechs mais autossuficientes da Esfera Interna [CÂNONE]. A cota dela saiu da Corean e da General Motors, 5% de cada uma [JOGADOR].
 
 **Para onde vão** [JOGADOR]:
 
@@ -220,7 +225,7 @@ A Talon faz 17.000 toneladas de blindagem de 'Mech por ano, a 15.000 C-bills cad
 | **Oficina de Robinson** | Robinson | Recuperação, Marca Draconis | 2.200 |
 | **Oficina de New Syrtis** | New Syrtis | Recuperação, Marca Capelana | 2.000 |
 | **Escritório de projeto** | Albion, New Avalon, no Royal Engineering Establishment | Projeto, com o NAIS | 1.800 |
-| **Inspetores** | Nas fábricas das cinco sócias | Aceitação de cada 'Mech das AFFS | 600 |
+| **Inspetores** | Nas fábricas das cinco sócias e da Norse | Aceitação de cada 'Mech das AFFS | 600 |
 | **Guarda** | Todas | Segurança | 1.200 |
 | **Total** | | | **32.000** |
 
@@ -234,9 +239,9 @@ A Talon faz 17.000 toneladas de blindagem de 'Mech por ano, a 15.000 C-bills cad
 | Peças de reposição | 1.350 |
 | Recuperação de 400 'Mechs | 960 |
 | Civil: juntas e giroscópios de WorkMech, guindaste e máquina de mina | 750 |
-| Peças para os 'Mechs novos das sócias | 488 |
-| Projetos pagos pelo Departamento de Comunicações e Pesquisa Militar | 289 |
-| Licença de 4%: 324 'Mechs das sócias e 35 Enforcers da Defiance | 209 |
+| Peças para os 'Mechs novos das outras seis | 488 |
+| Projetos pagos pelo Departamento de Comunicações e Pesquisa Militar | 281 |
+| Licença de 4%: 324 'Mechs das outras seis e 35 Enforcers da Defiance | 217 |
 | **Total** | **5.500** |
 
 ### 7.3 Custos e resultado
@@ -255,7 +260,7 @@ A Talon faz 17.000 toneladas de blindagem de 'Mech por ano, a 15.000 C-bills cad
 
 ### 7.4 O setor inteiro
 
-Com a encomenda (6,2 bilhões) e a recuperação de 2.000 máquinas (4,8 bilhões, a 2,4 milhões cada), a Federação gasta cerca de **11 bilhões por ano com BattleMechs**, em paz. A R.B.W. e as linhas de 'Mechs das cinco sócias somam 72.000 pessoas.
+Com a encomenda (6,4 bilhões) e a recuperação de 2.000 máquinas (4,8 bilhões, a 2,4 milhões cada), a Federação gasta cerca de **11 bilhões por ano com BattleMechs**, em paz. A R.B.W. e as linhas de 'Mechs das outras seis somam 73.500 pessoas.
 
 | Casa | 'Mechs novos por ano | Recuperados por ano |
 |---|---|---|
@@ -269,7 +274,7 @@ Com a encomenda (6,2 bilhões) e a recuperação de 2.000 máquinas (4,8 bilhõe
 
 - A recuperação sobe para 3,3 vezes a de paz: 1.320 máquinas só na R.B.W.
 - A linha de assalto vai de 36 para 54 por ano, com três turnos. Mais que isso, falta motor.
-- As cinco sócias param de vender a mercenários por ordem do Intendente. É a única cláusula do acordo de 3016 que todas tentaram tirar.
+- As cinco sócias e a Norse param de vender a mercenários por ordem do Intendente. É a única cláusula do acordo de 3016 que todas tentaram tirar.
 
 ---
 
@@ -308,6 +313,7 @@ Pagamento mensal = custo operacional da unidade × multiplicador (`../../../Econ
 - **Quentin** fica na Marca Draconis, e o Combine quer a fábrica de volta. Todo Atlas novo sai de lá.
 - **Delavan** já caiu uma vez. Quatro quintos dos *Plumbline*, todos os cockpits e 22 dos 30 Victors dependem dela.
 - **As sócias** votam no conselho da empresa que as fiscaliza.
+- **Marduk** é da linha de frente: um 'Mech em cada dez da encomenda sai a um salto do Combine.
 
 ---
 
@@ -326,16 +332,17 @@ Pagamento mensal = custo operacional da unidade × multiplicador (`../../../Econ
 | John Davion: Primeiro Príncipe de 2745 a 2797; expansão das AFFS | https://cfw.sarna.net/wiki/First_Prince ; https://cfw.sarna.net/wiki/John_Davion |
 | Centurion: projeto da Corean Enterprises, de 2801 | https://cfw.sarna.net/wiki/Centurion_(BattleMech) |
 | Enforcer da Defiance desde 3025 | https://www.sarna.net/wiki/Defiance_Industries |
+| Norse BattleMech Works: New Pontiac, Marduk IV; jazida de metais raros; quase autossuficiente; alvo da Primeira Guerra de Sucessão; Griffin e Wolverine; Marduk tomada pelo Combine na Quarta | https://www.sarna.net/wiki/Victory_Industries |
 
 ### JOGADOR (23/12/2026)
 
-Empresa nova, estatal, quarta Royal; capital misto, com as cinco fabricantes como sócias; desenvolveu o Enforcer, no lugar da Achernar; faz todos os 'Mechs de assalto da Federação; sede e fábrica em Delavan; giroscópio estável, cockpit de sobrevivência, atuadores de troca rápida; quem fez, conserta; 65% dos 'Mechs novos para a linha; divisão dos 360 entre as fabricantes; blindagem com a Talon Metallurgical e armas com a Kallon.
+Empresa nova, estatal, quarta Royal; capital misto, com as cinco fabricantes como sócias; desenvolveu o Enforcer, no lugar da Achernar; faz todos os 'Mechs de assalto da Federação; sede e fábrica em Delavan; giroscópio estável, cockpit de sobrevivência, atuadores de troca rápida; quem fez, conserta; 65% dos 'Mechs novos para a linha; divisão dos 360 entre as fabricantes, com 10% para a Norse, tirados da Corean e da General Motors; blindagem com a Talon Metallurgical e armas com a Kallon.
 
 ### RETCON
 
 - O Enforcer é projeto da R.B.W.; a Achernar o faz sob licença desde 2791.
 - A fábrica da Independence Weaponry em Quentin pertence à R.B.W., e só ela faz 'Mechs de assalto na Federação.
-- As cinco fabricantes atendem às AFFS sob uma encomenda só.
+- As seis fabricantes atendem às AFFS sob uma encomenda só.
 
 ### ESTIMATIVA E INVENÇÃO
 
@@ -351,9 +358,9 @@ Pessoal, faturamento, custos, valor e pesos; a data de fundação, o *Bailiff*, 
 
 ### Pendências
 
-- **A Norse BattleMech Works, de Marduk,** faz Griffins e Wolverines para a Federação [CÂNONE], e ficou sem cota. Por enquanto, faz peças e recuperação. Falta decidir se entra na divisão, e de quem sai a fatia.
+- **Se a Norse BattleMech Works** compra ações da R.B.W., como as outras cinco, ou continua só com o contrato.
 - Os modelos da General Motors e da Robinson Standard.
 
 ### Calendário do narrador
 
-No cânone, Marduk cai para o Draconis Combine na Quarta Guerra de Sucessão. O destino de Quentin não foi conferido, mas tabelas posteriores do Sarna a põem no Combine. Segredo do narrador.
+No cânone, Marduk cai para o Draconis Combine na Quarta Guerra de Sucessão, e a Federação perde a Norse com ela. O destino de Quentin não foi conferido, mas tabelas posteriores do Sarna a põem no Combine. Segredo do narrador.

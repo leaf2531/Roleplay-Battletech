@@ -22,7 +22,7 @@ A parte mecânica de cada máquina (motores, transmissões, sensores, materiais)
 
 | Empresa | Natureza | Ramo | Situação |
 |---|---|---|---|
-| **Royal BattleMech Works** | Estatal, capital misto | BattleMechs: os de assalto, o projeto do Enforcer, giroscópio, cockpit, atuadores e a encomenda inteira das AFFS, repartida com cinco fabricantes | Ficha: `Royal_BattleMech_Works.md`. Fora da conta das seis |
+| **Royal BattleMech Works** | Estatal, capital misto | BattleMechs: os de assalto, o projeto do Enforcer, giroscópio, cockpit, atuadores e a encomenda inteira das AFFS, repartida com seis fabricantes | Ficha: `Royal_BattleMech_Works.md`. Fora da conta das seis |
 | **Royal Ordnance** | Estatal, capital misto | Exército: blindados, artilharia, veículos táticos, helicópteros, defesa antiaérea móvel, logística, engenharia e munição | Ficha: `Royal_Ordnance.md` |
 | **Royal Dockyards** | Estatal, capital misto | Marinha: navios, submarinos, helicópteros navais, veículos anfíbios, defesa costeira e navios civis | Ficha: `Royal_Dockyards.md` |
 | **Royal Aircraft Works** | Estatal, capital misto | Aviação atmosférica, defesa antiaérea de área, radares, veículos de pista, blindados de vácuo e as IAs de bordo | Ficha: `Royal_Aircraft_Works.md` |
@@ -160,7 +160,7 @@ Compra de reposição pela vida útil, manutenção e munição de treino. Valor
 | Aviação e defesa antiaérea | 6,5 bilhões | 11,9 bilhões | — | **18,4 bilhões** |
 | **Total** | | | | **74,2 bilhões** |
 
-- **Os BattleMechs ficam fora da tabela:** cerca de 11 bilhões por ano, sendo 6,2 em 360 máquinas novas e 4,8 na recuperação de 2.000 (`Royal_BattleMech_Works.md`, seção 7.4).
+- **Os BattleMechs ficam fora da tabela:** cerca de 11 bilhões por ano, sendo 6,4 em 360 máquinas novas e 4,8 na recuperação de 2.000 (`Royal_BattleMech_Works.md`, seção 7.4).
 - Taxas de manutenção por ano: 2,2% do preço nos veículos (a regra dos 'Mechs, de 0,3% do valor das peças por mês, sobre peças que valem uns 60% do preço); 6% nos helicópteros; 10% nas aeronaves de asa fixa; 4% nos navios e na defesa antiaérea [ESTIMATIVA].
 - Munição de treino e renovação de estoque: 1,2% do valor da frota de combate por ano [ESTIMATIVA].
 - Para comparar: a Marinha Espacial de uma Casa típica custa cerca de 28 bilhões por ano em paz (`../../../Economia_das_Frotas_3026.md`, seção 8). Na Federação, a guerra principal continua em terra.
@@ -200,8 +200,9 @@ As fatias não contam o mercado civil nem as vendas entre as Royals.
 | **Cal-Boeing of Dorwinion** (Belladonna) | Fundada em 2899; o VTOL de reconhecimento Ferret, de 2901, rendeu um contrato de seis mil unidades às AFFS; o Marten veio em 3021 | Concorrente privada da Royal Ordnance nos helicópteros leves | [CÂNONE; INVENÇÃO quanto à rivalidade] |
 | **Federated Industries** | A maior fabricante de armas leves e pessoais da Federação | Independente; faz o FI-M12, o fuzil padrão das AFFS desde 3008 (`../../../Armas/FI-M12.md`); em guerra aberta com a Corbeau Systems pelo sucessor dele (`Corbeau_Systems.md`, seção 6) | [CÂNONE; JOGADOR quanto à rivalidade] |
 | **Robinson Standard BattleWorks** (Robinson) | Fabricante de 'Mechs em Robinson | Vizinha de sede da Royal Ordnance; disputa mão de obra qualificada em Robinson. Sócia da Royal BattleMech Works, com 6% e 27 'Mechs por ano | [CÂNONE quanto à empresa; INVENÇÃO quanto à disputa; JOGADOR quanto à sociedade] |
-| **Corean Enterprises** (New Avalon) | Projetou o Centurion, em 2801 | Sócia da Royal BattleMech Works, com 6% e 72 'Mechs por ano | [CÂNONE; JOGADOR quanto à sociedade] |
+| **Corean Enterprises** (New Avalon) | Projetou o Centurion, em 2801 | Sócia da Royal BattleMech Works, com 6% e 54 'Mechs por ano | [CÂNONE; JOGADOR quanto à sociedade] |
 | **Kallon Weapon Industries** (Talon) | O ramo federado da Kallon, com esse nome em 3025 | Sócia da Royal BattleMech Works, com 6% e 45 'Mechs por ano. Faz os autocanhões, os lasers e os PPCs dos 'Mechs federados | [CÂNONE quanto à empresa; JOGADOR quanto à sociedade e às armas] |
+| **Norse BattleMech Works** (New Pontiac, Marduk) | Griffin e Wolverine; fábrica quase autossuficiente, na fronteira com o Combine | 36 'Mechs por ano da encomenda, por contrato, sem ações | [CÂNONE quanto à empresa; JOGADOR quanto à cota] |
 
 ### 6.2 Do repositório
 
@@ -245,7 +246,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **A ficha da Federated-Boeing civil,** com a história refeita.
 - **Os produtos das três Royals a projetar:** a artilharia móvel e o veículo tático da Federação; a linha de massa do helicóptero de ataque; os helicópteros navais; os quatro blindados de vácuo; a defesa antiaérea de área.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.
-- **A Norse BattleMech Works, de Marduk** [CÂNONE], ainda sem cota na encomenda de 'Mechs (`Royal_BattleMech_Works.md`, Pendências).
+- **Se a Norse BattleMech Works** compra ações da Royal BattleMech Works ou continua só com o contrato (`Royal_BattleMech_Works.md`, Pendências).
 - **As outras Casas:** as bases industriais estão prontas, uma por pasta (`../Lyran_Commonwealth/`, `../Draconis_Combine/`, `../Capellan_Confederation/`, `../Free_Worlds_League/`), cada uma com as armamentistas e a cadeia de recursos; faltam as fichas longas das empresas.
 
 ---

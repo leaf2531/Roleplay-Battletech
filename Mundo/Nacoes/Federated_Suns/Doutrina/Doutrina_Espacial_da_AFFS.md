@@ -173,7 +173,7 @@ Três frotas: **uma ataca, uma segura, uma fica fora.** É a regra do terço da 
 
 - **Custo de operar,** em paz: 10,7 bilhões por ano, sem contar naves-mãe, estações e construção [DEDUÇÃO].
 - **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de apoio à invasão. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de apoio à invasão. A tabela da seção 3.1 usa a média da subclasse, 12 cubículos por destróier, até os três terem ficha. O de uso geral leva 8, e o porta-caças, 30: dois do primeiro e um do segundo já somam 46 dos 48 cubículos que a tabela dá aos quatro destróieres da frota.
-- **O comando da frota fica num cruzador** [JOGADOR, 24/12/2026]: 21 dos 50 são de comando, um por frota, um em cada esquadra da reserva geral e dois em doca. Os outros 29 são de linha: 15 nas frotas, 12 nos mundos-chave e 2 em doca [DEDUÇÃO].
+- **O comando da frota fica num cruzador** [JOGADOR, 24/12/2026]: 21 dos 50 são de comando, um por frota, um em cada esquadra da reserva geral e dois em doca. Os outros 29 são de linha: 15 nas frotas, 12 nos mundos-chave e 2 em doca [DEDUÇÃO]. O de comando leva 16 cubículos, e não os 30 da tabela da seção 3.1.
 - **O destróier é o gargalo.** Cada esquadra leva dois, e só sobram sete fora das frotas e da reserva. É ele, e não o cruzador, que decide quantas frotas a Federação tem.
 - **As corvetas dos governos planetários** não entram na conta.
 
@@ -456,7 +456,7 @@ O que decidiu não foi a salva. Foi tirar o defensor de perto da estação.
 | Função | O que precisa ter |
 |---|---|
 | **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar. Modelo e sistema [a definir] |
-| **Cruzador de comando** | Salto próprio, sala de conselho, estado-maior, enlace para a frota inteira, centro de inteligência e faróis falsos. Um por frota [ficha a definir] |
+| **Cruzador de comando** | Salto próprio, sala de conselho, estado-maior, enlace que a interferência não corte, centro de inteligência, faróis falsos e tropa para tomar um porto. Um por frota, longe da linha |
 | **Cruzador de linha** | Comando de ala e bateria principal; assume o comando se o outro cair [ficha a definir] |
 | **Destróier de uso geral** | Salto próprio, porões para o grupo precursor, silêncio e sensores de precursor, defesa que cubra as vizinhas, Marines para abordar sem ficar vazio |
 | **Destróier porta-caças** | Salto próprio, 30 cubículos, radar que guie a ala e resgate de pilotos. Um por frota, sempre atrás da linha e com escolta |

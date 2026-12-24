@@ -63,6 +63,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | Documento | O que é |
 |---|---|
 | [Austringer AUS-01](Naves/Austringer_AUS-01.md) | Destróier porta-caças das AFFS |
+| [Bannerman BNM-01](Naves/Bannerman_BNM-01.md) | Cruzador de comando das AFFS |
 | [Evelyn Kerensky EVK C-001](Naves/Evelyn_Kerensky_EVK_C-001.md) | Cruzador de comando da Aerospace Heavy Works |
 | [Magnatar MAG-01](Naves/Magnatar_MAG-01.md) | Corveta de uso geral da Aerospace Heavy Works |
 | [Poleaxe PLX-01](Naves/Poleaxe_PLX-01.md) | Destróier de uso geral das AFFS |

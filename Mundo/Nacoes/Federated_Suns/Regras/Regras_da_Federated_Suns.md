@@ -255,6 +255,7 @@ O número é o da seção, dentro da ficha.
 | `../Naves/Magnatar_MAG-01.md` | 7, propulsão; 8, acoplamento; 9, armamento; 10, proteção; 14, reparo; 17, variantes |
 | `../Naves/Poleaxe_PLX-01.md` | 5, motores, salto e anel; 6, armamento; 7, escudos laterais, críticos e abordagem; 8, sensores e silêncio; 9, ala; 11, passar carga; 13.2, refazer um setor |
 | `../Naves/Austringer_AUS-01.md` | 5, motores, virada, salto e anel; 6, armamento; 7, portas do túnel, ilha, críticos e abordagem; 8, radar de direção de caças; 9, lançar, recolher, rearmar e resgatar |
+| `../Naves/Bannerman_BNM-01.md` | 5, motores, virada e anéis; 6, armamento e calor; 7, cidadela, críticos e abordagem; 8, estado-maior, enlace a laser, centro de inteligência, faróis falsos e queda do comando; 10, anel de acoplamento; 11, descida da tropa |
 | `../Naves/Evelyn_Kerensky_EVK_C-001.md` | 7, propulsão; 8, gravidade; 9, acoplamento; 10, armamento; 11, proteção; 12, comando; 14, autonomia; 16, manutenção |
 
 ---

@@ -34,6 +34,7 @@
 | TR-12 | Courser CRS-6D | Veículo tático leve | Principal | `Courser_CRS-6D.md` |
 | TR-13 | Scania SCN-16D | Caminhão pesado | Principal | `Scania_SCN-16D.md` |
 | TR-14 | Armiger ARM-1D | Remuniciador blindado | Principal | `Armiger_ARM-1D.md` |
+| TR-15 | Selkie SLK-2D | Anfíbio de assalto | Principal, infantaria naval | `Selkie_SLK-2D.md` |
 | QG-06 | Mammoth MTH-1D | Comando | Principal | `Mammoth_MTH-1D.md` |
 | CA-01 | Meteor (Heavy Strike Fighter) | Caça atmosférico | Principal | — |
 | CA-07 | Tempest TMP-4D | Caça atmosférico | Principal | — |
@@ -220,6 +221,15 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função:* remunicia o Saker, os obuses, o Montgomery, tanques, helicópteros e 'Mechs, de 1 a 3 km atrás da linha. Dois por bateria.
 *Variantes:* ***Page* SCN-16D-R,** o mesmo braço num Scania, para os mundos e as milícias, por 750.000.
 *Ficha completa:* `Armiger_ARM-1D.md`.
+
+**TR-15 · Selkie SLK-2D** [JOGADOR] · blindado anfíbio de assalto · 43 t · lagartas e hidrojatos · Royal Dockyards (Megiddo, Robinson) · 3016 · 4.750.000 C-bills, já em valor de 3026
+*Motores e casco:* titânio; diesel Severn de 1.500 cv e turbina Mistral N de 2.500 shp, só para o mar. Plana a 51 km/h na água, 10 km em 12 minutos; 65 km/h em terra.
+*Tropa:* 30 soldados, um pelotão inteiro; rampa atrás, entre os dois jatos.
+*Armas:* canhão M-30S de 30 mm, feito para o mar; morteiro M-120T de 120 mm em torreta, que só atira em terra; dois mísseis Palisade. Sem metralhadora.
+*Aparência:* casco de barco comprido e baixo, com uma prancha larga dobrada contra a proa em cunha; estação do canhão na frente do teto, torreta baixa de cano curto atrás; lagarta de borracha sem elos.
+*Função:* leva os Sea Fusiliers do navio à praia e segue com eles. 130 por batalhão.
+*Variantes:* **SLK-2D-C,** comando; **SLK-2D-E,** sapador, com linha explosiva contra minas; **SLK-1D,** o antigo, de 28 t, 12 lugares e 15 km/h na água, dos planetas, por 600.000.
+*Ficha completa:* `Selkie_SLK-2D.md`.
 
 ---
 

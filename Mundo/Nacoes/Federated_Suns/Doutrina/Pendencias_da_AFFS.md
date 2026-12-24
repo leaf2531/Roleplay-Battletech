@@ -12,13 +12,12 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Anfíbio da infantaria naval | A doutrina marítima pede 300 por batalhão |
-| 2 | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
-| 3 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
-| 4 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
-| 5 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
-| 6 | Navios | A doutrina pede 700; o catálogo não bate com ela |
-| 7 | Unidades e bases | Usam tudo o que vem antes |
+| **Agora** | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
+| 2 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
+| 3 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
+| 4 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
+| 5 | Navios | A doutrina pede 700; o catálogo não bate com ela |
+| 6 | Unidades e bases | Usam tudo o que vem antes |
 
 ---
 
@@ -48,7 +47,7 @@
 | Veículo tático leve | **Feito:** Courser (`../Veiculos/Courser_CRS-6D.md`) |
 | Veículo leve de guerra eletrônica | **Feito:** kit de sinais do Courser, CRS-6D-E |
 | Bateria antiaérea de longo alcance, com radar | **Feito:** Saker (`../Veiculos/Saker_SKR-1D.md`) |
-| Anfíbio da infantaria naval | Falta |
+| Anfíbio da infantaria naval | **Feito:** Selkie (`../Veiculos/Selkie_SLK-2D.md`) |
 | Bateria costeira antinavio | Falta |
 | Os quatro blindados de vácuo, para luas e asteroides | Falta |
 | Antiaéreo de linha, para o lugar do Skyguard | Curta |

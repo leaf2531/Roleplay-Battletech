@@ -233,6 +233,7 @@ Os veículos inventados da Federação no catálogo passam para as estatais; os 
 | Hotspur HSP-2D | Federated-Boeing | **Sai do catálogo** |
 | Halberd HLB-6D e Boeing Jump Bomber | Federated-Boeing | Royal Aircraft Works, Galax. O Jump Bomber guarda o nome Boeing porque o projeto é anterior à tomada de Galax [RETCON quanto ao fabricante] |
 | Tempest TMP-4D e Vengeance VGN-2D | Jalastar Aerospace | Royal Aircraft Works, Galax |
+| Selkie SLK-1D e SLK-2D | — | Royal Dockyards, estaleiro de Megiddo |
 | Classes Saint-Louis, Vigilant e Crucis | Estaleiros Reais de Kathil | Royal Dockyards, estaleiro de Kathil |
 | Classe Normandie | sem fabricante | Royal Dockyards, estaleiro do East Sea, em New Avalon |
 
@@ -245,6 +246,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 - **A Achernar Arms & Munitions** (`../../../Armas_e_Equipamento_de_Infantaria.md`) tem a fábrica em Achernar, que não é mundo da Federação em 3026: decidir onde ela fica.
 - **O documento de preços dos veículos de 3026,** com o fator ×1,5 aplicado ao catálogo.
 - **A média de preço dos helicópteros do Exército** (seção 4.1), calculada antes da ficha do Percheron: a conta anual do Exército sobe cerca de 1%.
+- **Os anfíbios** (seção 4.1), contados como 9.000 a 600.000 antes da ficha do Selkie: são 2.000 a 4,75 milhões, das AFFS, e 5.400 a 600.000, dos planetas. A conta anual da Marinha de Superfície sobe uns 450 milhões, 4%.
 - **A ficha da Federated-Boeing civil,** com a história refeita.
 - **Os produtos das três Royals a projetar:** a artilharia móvel da Federação; a linha de massa do helicóptero de ataque; o helicóptero caçador de submarinos; os quatro blindados de vácuo; os radares fixos de vigilância.
 - **Os estaleiros menores da Royal Dockyards** em mundos oceânicos das três Marcas.

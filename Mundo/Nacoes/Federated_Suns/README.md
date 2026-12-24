@@ -36,6 +36,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [Percheron PRC-18D](Veiculos/Percheron_PRC-18D.md) | Helicóptero de transporte |
 | [Saker SKR-1D](Veiculos/Saker_SKR-1D.md) | Bateria antiaérea de longo alcance |
 | [Scania SCN-16D](Veiculos/Scania_SCN-16D.md) | Caminhão pesado |
+| [Selkie SLK-2D](Veiculos/Selkie_SLK-2D.md) | Blindado anfíbio de assalto da infantaria naval |
 | [Slim (SLM-36D)](Veiculos/Slim_SLM-36D.md) | Transporte blindado de tropas |
 | [Starscream SCR-1](Veiculos/Starscream_SCR-1.md) | Caça aeroespacial leve multifunção |
 

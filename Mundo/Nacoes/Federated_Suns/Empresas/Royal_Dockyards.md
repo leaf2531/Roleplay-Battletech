@@ -151,7 +151,7 @@ Sobrevivência da tripulação e reparo em campo valem para tudo: compartimentos
 | Submarino | — (os Neptune, do cânone, são mantidos pela Royal Dockyards) | — | East Sea | [CÂNONE quanto ao Neptune; INVENÇÃO quanto à manutenção] |
 | Helicóptero naval de assalto | — | **Sea Percheron** PRC-18D-N, célula naval do Percheron, 15 por ano (`../Veiculos/Percheron_PRC-18D.md`) | Megiddo | [JOGADOR] |
 | Helicóptero caçador de submarinos | A projetar; hoje as Marinhas usam o Pelican e o Albatros | — | Megiddo | [JOGADOR] |
-| Veículo anfíbio dos fuzileiros navais | A projetar | — | Megiddo | [JOGADOR] |
+| Veículo anfíbio dos fuzileiros navais | **Selkie SLK-1D**, para os planetas, 216 por ano | **Selkie SLK-2D** (`../Veiculos/Selkie_SLK-2D.md`), das AFFS, 80 por ano | Megiddo | [JOGADOR] |
 | Defesa costeira | Baterias de mísseis antinavio e de canhões | — | Kathil | [JOGADOR] |
 | Navios civis | Mineraleiros, petroleiros, balsas, navios-fábrica de pesca | — | Os três | [JOGADOR quanto ao mercado civil] |
 

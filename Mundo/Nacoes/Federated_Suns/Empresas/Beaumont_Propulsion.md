@@ -180,7 +180,7 @@ O jogador decidiu que a Beaumont é a fornecedora principal das Royals e que ela
 |---|---|---|---|---|
 | **Severn** | D1500-BP-150B | V12 para tanques pesados e veículos de engenharia | 1.200 a 1.500 cv | 80.000 |
 | **Medway** | D1200-BP-120C | V12 em bloco único com a transmissão CD-1500, feito para o Churchill (`../Veiculos/Churchill_CHL-1D.md`, seção 6) | 1.200 cv | 90.000 |
-| **Loire** | D800-BP-80C | V8 para tanques médios, veículos de combate de infantaria e obuses sobre rodas; a 900 cv no Bradley Mk II (`../Veiculos/Bradley_BRD-2D.md`, seção 6) e no Montgomery; a 600, com folga, no Slim (`../Veiculos/Slim_SLM-36D.md`, seção 6) e no Scania (`../Veiculos/Scania_SCN-16D.md`, seção 4) | 600 a 900 cv | 40.000 |
+| **Loire** | D800-BP-80C | V8 para tanques médios, veículos de combate de infantaria e obuses sobre rodas; a 900 cv no Bradley Mk II (`../Veiculos/Bradley_BRD-2D.md`, seção 6), no Montgomery e no Saker; a 600, com folga, no Slim (`../Veiculos/Slim_SLM-36D.md`, seção 6) e no Scania (`../Veiculos/Scania_SCN-16D.md`, seção 4) | 600 a 900 cv | 40.000 |
 | **Trent** | D400-BP-40B | Seis em linha para caminhões, carros blindados e veículos leves | 300 a 500 cv | 14.000 |
 | **Shannon** | — (civil e naval) | Diesels marítimos para lanchas, patrulheiros e mercantes | 2.000 a 12.000 cv | 200.000 a 1.200.000 |
 | **Garonne** | — (civil) | Motores de carro, caminhão leve e trator, a gasolina, diesel ou híbridos | 80 a 250 cv | 1.500 a 6.000 |

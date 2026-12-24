@@ -747,6 +747,6 @@ O código SCN-16D, o apelido, os blocos, os nomes das caixas, o nome Halter, o h
 
 ### [a definir]
 
-- A bateria antiaérea de longo alcance e a ponte flutuante: não foram pedidas como versões deste caminhão. O lançador, de 12 t, caberia numa plataforma.
+- A ponte flutuante: não foi pedida como versão deste caminhão. A bateria antiaérea de longo alcance virou blindado próprio, o Saker (`Saker_SKR-1D.md`); a dos mundos anda em carretas puxadas pelo SCN-16D-T.
 - Caixas de cozinha, oficina e hospital.
 - O avião de carga em que ele cabe.

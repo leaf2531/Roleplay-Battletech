@@ -144,7 +144,8 @@ Alcance, dano, peso e preço por nível, e as regras gerais: `../../../Regras_de
 |---|---|
 | Portátil | **Whipcord**: infravermelho de todos os aspectos, com identificação de amigo ou inimigo; sinalizadores, +2; preço ×1,3 [JOGADOR, 22/12/2026]; ficha em `../Armas/Whipcord.md` |
 | Curto alcance | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 |
-| Longo alcance | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
+| Longo alcance | **Watchtower A3** [JOGADOR, 24/12/2026]: radar da bateria e, nos 5 km finais, o do próprio míssil; manobra do alvo, **+1;** 75.000. Oito por turno naval, dois por lançador. As baterias ainda não convertidas usam o A2: radar da bateria até o impacto; manobra, +2; 60.000; quatro por turno. Ficha em `../Veiculos/Saker_SKR-1D.md` |
+| Pesado, contra naves | **Barbican** [JOGADOR, 24/12/2026]: tabela abaixo |
 
 **Médio alcance: o *Parapet*.** Só a Federação tem este nível, por enquanto [JOGADOR, 23/12/2026].
 
@@ -157,6 +158,18 @@ Alcance, dano, peso e preço por nível, e as regras gerais: `../../../Regras_de
 | Dano por míssil | 14 |
 | Peso | Lançador 5,2 t; míssil 0,35 t; radar 1 t |
 | Preço | Lançador 480.000; radar 600.000; míssil 30.000 (`../Armas/Congreve_e_Hale.md`) |
+
+**Contra naves em descida: o *Barbican*.** Também só da Federação, por enquanto.
+
+| Campo | Valor |
+|---|---|
+| Quem leva | O lançador do Saker, blindado ou rebocado: dois no lugar de seis Watchtower |
+| Alcance | Escala naval: curta 5–20 km, média 21–40, longa 41–60; mínimo de 5 km |
+| Teto | 40.000 m |
+| Alvos | DropShips, Line Ships e naves auxiliares dentro da atmosfera; contra caça, +3 |
+| Dano por míssil | **25, cheio, num só local;** +2 na rolagem de crítico |
+| Defesa do alvo | Pode ser interceptado como um míssil antinavio; manobra evasiva, +1 |
+| Peso e preço | 3 t; 220.000; 600 por ano |
 
 ---
 
@@ -204,6 +217,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Slim_SLM-36D.md` | 3.2, compartimento da tropa; 3.3, grades do teto; 5.3, mina; 7.2, pneus; 15, números de jogo |
 | `../Veiculos/Courser_CRS-6D.md` | 4.3, mina; 5.3 a 5.6, modos, silêncio, um motor só e escape frio; 7, altura e três rodas; 8, pneus e direção; 9.3, paraquedas; 11, trilho e estação; 12.1, painel de pelotão; 13, kits; 14.3, batalhão montado; 18, números de jogo |
 | `../Veiculos/Scania_SCN-16D.md` | 5.2, descida; 6.2, pneus; 7, braço e caixas; 8.2, saída da cápsula; 9.2, mina; 9.3, anel; 10.2, Halter; 12, trator e carreta; 17, números de jogo |
+| `../Veiculos/Saker_SKR-1D.md` | 4.2, turbina; 5.2, nivelar; 6, lançamento; 7, Watchtower e Barbican; 8, radar e horizonte; 9, Falconer; 10, rede; 11, rajadas, tempos e guarda; 17, números de jogo; 19, o que muda nas regras gerais |
 | `../Veiculos/Hellbringer_HBG-80.md` | 3, doutrina; 7, mobilidade; 8, armamento; 9, controle de tiro; 16, números de jogo |
 | `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |
 | `../Veiculos/Montgomery_MTG-1D.md` | 3.3, lâmina; 6.2, M-30R; 6.3, Hedgehog; 7, atirar e sair; 12, números de jogo |

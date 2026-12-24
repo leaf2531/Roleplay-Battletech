@@ -529,6 +529,8 @@ Os três níveis da seção 2.14 de `Regras_de_Combate.md` (portátil, curto e l
 
 Uma bateria de longo alcance que acerta uma DropShip em descida faz 5 por míssil, não 20. É o desenho do jogador: derrubar uma nave pede armas combinadas, com os mísseis antinave das aeronaves (6.7), os canhões anti-'Mech e as armas de nave.
 
+**A exceção** [JOGADOR, 24/12/2026]: o *Barbican* da Federação, um míssil raro de 3 t, faz o dano cheio, 25 num só local, contra naves dentro da atmosfera (`Nacoes/Federated_Suns/Veiculos/Saker_SKR-1D.md`, seção 7.2). São 600 por ano, e continua a não bastar sozinho.
+
 ### 5.4 Antidrone
 
 | Sistema | Peso | Efeito | Preço |

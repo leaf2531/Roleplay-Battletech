@@ -12,7 +12,7 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Bateria antiaérea de longo alcance, com radar | O míssil existe, o resto não; a doutrina terrestre e a de defesa contam com ela |
+| **Agora** | Remuniciador geral | Um só, para a bateria antiaérea, os obuses, os foguetes e todos os que dependem de um [JOGADOR, 24/12/2026] |
 | 2 | Anfíbio da infantaria naval | A doutrina marítima pede 300 por batalhão |
 | 3 | Equipamento básico do soldado e morteiro de infantaria | Todo esquadrão usa; o rebocador do morteiro já existe |
 | 4 | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
@@ -48,7 +48,7 @@
 |---|---|
 | Veículo tático leve | **Feito:** Courser (`../Veiculos/Courser_CRS-6D.md`) |
 | Veículo leve de guerra eletrônica | **Feito:** kit de sinais do Courser, CRS-6D-E |
-| Bateria antiaérea de longo alcance, com radar | Em andamento |
+| Bateria antiaérea de longo alcance, com radar | **Feito:** Saker (`../Veiculos/Saker_SKR-1D.md`) |
 | Anfíbio da infantaria naval | Falta |
 | Bateria costeira antinavio | Falta |
 | Os quatro blindados de vácuo, para luas e asteroides | Falta |
@@ -59,7 +59,7 @@
 | Item | Situação |
 |---|---|
 | Caminhão pesado e de comboio | **Feito:** Scania (`../Veiculos/Scania_SCN-16D.md`) |
-| Carro de munição da artilharia autopropulsada | Em parte: a caixa de munição do Scania, o HBG-80R e o MTG-1D-S |
+| Remuniciador geral | Falta: hoje, a caixa de munição do Scania, o HBG-80R e o MTG-1D-S fazem cada um uma parte |
 | Recuperador, carreta e oficina de 'Mechs | Têm números, sem modelo |
 | Recuperação de veículos sobre rodas | Falta |
 | Escavadeira blindada, ponte flutuante e lança-minas | Têm números, sem modelo |

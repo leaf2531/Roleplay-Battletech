@@ -381,6 +381,7 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 | **Médio alcance** (só a Federação, por enquanto) | Lançador modular *Hale* | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 4 | idem | idem | idem | idem | idem |
 | **Longo alcance** | Bateria fixa, rebocada ou em caminhões | Lançador séxtuplo de 12 t, com 6 mísseis de 1 t; recarga dos 6 em 30 minutos com o veículo de recarga | Escala naval: curta 2–10 km, média 11–25 km, longa 26–40 km; mínimo de 2 km | 25.000 m | 20 | Lançador 12 t; radar de busca e tiro 6 t; posto de controle 2 t | Lançador 400.000; radar 1.500.000; posto 300.000; míssil 60.000 |
 
+- **O nível pesado** [JOGADOR, 24/12/2026]: só a Federação tem, por enquanto, um míssil de 3 t contra naves em descida, o *Barbican:* 60 km, 25 de dano cheio, dois por lançador (`Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 4).
 - **Bateria de longo alcance típica:** um radar, um posto de controle e quatro lançadores: 24 mísseis prontos. Sem o radar, os lançadores não disparam, salvo os modelos de guiagem infravermelha.
 - **Contra DropShips em descida:** é para isso que as Casas pagam as baterias de longo alcance. Uma bateria completa dispara até 4 mísseis por turno naval, um por lançador.
 

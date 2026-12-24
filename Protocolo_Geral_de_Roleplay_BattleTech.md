@@ -530,6 +530,7 @@ Consulte os documentos pertinentes antes de escrever:
 - **Mundo/Regras_de_Combate_Naval.md:** escalas naval e de solo, canhões navais, torpedos, mísseis antinavio, minas, submarinos e sonar, alagamento, dano e navio contra terra.
 - **Mundo/Economia_3026.md:** moedas, câmbio, salários, preços e contratos.
 - **Mundo/Precos_de_BattleMechs_3026.md:** o preço de cada peça de 'Mech em 3026, o fator de fábrica por tonelagem, a lostech a ×18 e a tabela de 50 modelos, de 3 milhões (Locust) a 54 milhões (Banshee).
+- **Mundo/Lista_de_BattleMechs_3026.md:** os 161 modelos militares de 'Mech da Esfera Interna até 3026, a raridade de cada um por Casa, a Casa de referência e a variante preferida; serve para montar qualquer força. A coluna da ComStar é segredo do narrador.
 - **Mundo/Nacoes/Charterhouse/Charterhouse.md:** o sistema independente das megacorporações, entre as Casas Marik, Liao e Davion: a Carta, as leis, a defesa e o custo de vida.
 - **Mundo/Planetas_e_Qualidade_de_Vida_3026.md:** classes de mundo, custo de vida e fichas de planetas.
 - **Mundo/Politica_Leis_e_Nobreza_3026.md:** governos planetários, leis, títulos e justiça.

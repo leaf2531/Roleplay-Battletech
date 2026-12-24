@@ -12,7 +12,7 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Destróier, fragata e cruzador espaciais | 305 das 500 naves não têm modelo |
+| **Agora** | Destróier porta-caças e destróier de comando; depois, fragata e cruzador espaciais; nave de abordagem | 265 das 500 naves não têm modelo |
 | 2 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
 | 3 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
 | 4 | Navios | A doutrina pede 700; o catálogo não bate com ela |
@@ -82,9 +82,12 @@
 | Item | Na frota | Situação |
 |---|---|---|
 | Fragata | 180 | Falta |
-| Destróier | 75 | Falta |
+| Destróier de uso geral | 40 | **Feito:** Poleaxe PLX-01 (`../Naves/Poleaxe_PLX-01.md`) |
+| Destróier porta-caças | 20 | Falta |
+| Destróier de comando | 15 | Falta |
 | Cruzador da AFFS | 50 | Falta: o que existe é vendido só à ComStar |
-| Nave-mãe, NT-Ship e nave de abordagem | — | Falta |
+| Nave-mãe e NT-Ship | — | Falta |
+| Nave de abordagem | — | Falta. A Poleaxe tem dois berços à espera dela: até 200 t e 48 lugares |
 | DropShips de tropa e de tanques, e JumpShips | — | Sem ficha |
 | Satélites de vigia e de comunicação | — | Falta |
 

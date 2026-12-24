@@ -867,7 +867,8 @@ Toneladas por dia, para uma unidade típica das seções 7.4 e 7.5:
 | De fortaleza | 4 | 14 | Munição |
 | Companhia | 14 | 50 | Combustível dos blindados; os 'Mechs não gastam |
 
-- **Batalhão comum em combate:** cerca de 230 t por dia, 23 caminhões de 10 t, sem contar a volta.
+- **Batalhão comum em combate:** cerca de 230 t por dia, 17 viagens de caminhão pesado, com 14 t úteis cada, sem contar a volta.
+- **Os caminhões** [JOGADOR, 24/12/2026]: 10 em cada divisão e 20 no batalhão, 90 ao todo. Fazem as viagens do dia e ainda movem uma divisão inteira por vez, com 17: um pelotão por caminhão. Em fila automática, 700 km por dia; sem ela, 400. O caminhão para a 5 km da linha.
 - **Suprimento pela metade** quer dizer metade da coluna de combate por três dias seguidos.
 - **Dez dias de estoque** antes de qualquer avanço; cinco para uma investida de emergência.
 
@@ -905,6 +906,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Transporte de tropa** | **12 lugares,** ou múltiplo de 6; barato; três levam um pelotão de 28 com sobra para carga |
 | **Reconhecimento** | 6 lugares ou menos; silencioso; rádio de longo alcance; 600 km de autonomia |
 | **Veículo tático leve** | **6 lugares, exatos,** com o motorista. Dois tamanhos sobre o mesmo chassi: um sem blindagem, que entra no helicóptero de transporte; outro que segura fuzil e mina. 500 km numa noite, os últimos em silêncio; puxa um morteiro; leva o interferidor da peça SG |
+| **Caminhão pesado** | 16 t, em caixas que um homem troca em 2 minutos; 30 lugares, um pelotão, atrás de blindagem que segure fuzil e estilhaço; puxa a artilharia pesada; anda 700 km por dia. Barato e em massa acima de tudo |
 | **Artilharia autopropulsada** | Bateria de 6; atira e sai |
 | **Lançador de foguetes e mísseis** | Sai de posição em 2 turnos; recarrega em 10 minutos com carro próprio; aguenta estilhaço |
 | **Antiaéreo** | Trabalha em dupla, com 3 tripulantes por máquina; acompanha os tanques; radar que avise a infantaria |
@@ -944,7 +946,7 @@ Esta organização é da AFFS. As outras Casas ficam com os números de `../../.
 - Oficial de ligação junto a unidades mercenárias: https://www.sarna.net/wiki/Liaison_officer
 
 ### JOGADOR (22 e 23/12/2026)
-Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo; um batalhão montado por regimento de infantaria.
+Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo; um batalhão montado por regimento de infantaria; 10 caminhões pesados por divisão e 20 no batalhão.
 
 ### RETCON
 Companhia, divisão, batalhão e regimento com tamanhos próprios; esquadrão de 6 na AFFS.

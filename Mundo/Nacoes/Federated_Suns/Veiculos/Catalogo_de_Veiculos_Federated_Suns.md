@@ -28,9 +28,10 @@
 | ART-12 | M-203 "Last Argument" | Artilharia | Principal | `M-203_Last_Argument.md` |
 | ART-13 | Montgomery MTG-1D | Artilharia | Principal | `Montgomery_MTG-1D.md` |
 | TR-04 | Drover DRV-8D | Transporte | Principal | — |
-| TR-05 | Hauler HLR-10D | Transporte | Segunda linha | — |
+| TR-05 | Hauler HLR-10D | Transporte | Milícias | — |
 | TR-11 | Slim SLM-36D | Transporte | Principal | `Slim_SLM-36D.md` |
 | TR-12 | Courser CRS-6D | Veículo tático leve | Principal | `Courser_CRS-6D.md` |
+| TR-13 | Scania SCN-16D | Caminhão pesado | Principal | `Scania_SCN-16D.md` |
 | QG-06 | Mammoth MTH-1D | Comando | Principal | `Mammoth_MTH-1D.md` |
 | CA-01 | Meteor (Heavy Strike Fighter) | Caça atmosférico | Principal | — |
 | CA-07 | Tempest TMP-4D | Caça atmosférico | Principal | — |
@@ -174,8 +175,9 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 **TR-05 · Hauler HLR-10D** [INVENÇÃO] · caminhão de tropas blindado · 12 t · rodas (6×6) · Royal Ordnance (ROF Ith) · 2950 · 85.000 C-bills
 *Armas e carga:* metralhadora opcional na cabine; leva vinte soldados ou dez toneladas de carga.
 *Aparência:* caminhão militar de cabine blindada e carroceria com laterais de chapa e lona por cima.
-*Função:* logística e transporte de tropas em áreas seguras. É o veículo mais numeroso de qualquer exército.
+*Função:* logística e transporte de tropas em áreas seguras, hoje nas milícias pobres e no mercado de usados.
 *Variantes:* **HLR-10D-T**, tanque de combustível; **HLR-10D-W**, tanque de água, essencial nos mundos de deserto.
+*Situação em 3026:* fora de produção desde 3001 e fora das AFFS desde 3016; deu lugar ao Scania (TR-13) [JOGADOR, 24/12/2026; INVENÇÃO quanto a 3001].
 
 **TR-11 · Slim SLM-36D** [JOGADOR] · transporte blindado de tropas · 24 t · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 3016 · 850.000 C-bills, já em valor de 3026
 *Armas e carga:* metralhadora M-102 de 12,7 mm em estação remota, trocável por um lança-granadas de 40 mm; leva doze soldados e 1 t.
@@ -191,6 +193,15 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função:* leva a infantaria 500 km numa noite e a deixa a 2 km do inimigo. Entra no Percheron e cai de paraquedas. A leve não tem proteção nenhuma; a blindada tem 20 pontos e fundo em V contra minas.
 *Variantes:* **CRS-6D-B** *Barded*, a blindada; kits **-R**, reconhecimento; **-C**, comando; **-M**, rebocador de morteiro; **-E**, sinais; e **-L**, dos Rangers, com 1.200 km.
 *Ficha completa:* `Courser_CRS-6D.md`.
+
+**TR-13 · Scania SCN-16D** [JOGADOR] · caminhão pesado · 30 t cheio, 50 com reboque · rodas (8×8) · Royal Ordnance (ROF Ith) e General Motors, sob licença · 2985 · 230.000 C-bills, já em valor de 3026
+*Motor e carga:* diesel Loire de 600 cv; 97 km/h em estrada e 50 no campo; 1.000 km de autonomia; vau de 1,5 m. Leva 16 t em caixas que um braço hidráulico troca em 2 minutos, e 20 t no reboque.
+*Tropa:* 30 soldados, um pelotão inteiro, numa cápsula de 32 pontos que se põe e tira, por 90.000 C-bills.
+*Armas:* anel no teto da cabine, com a M-102 de 12,7 mm em um de cada três.
+*Aparência:* cabine larga e baixa à frente das rodas, bloco do radiador logo atrás, oito rodas iguais de 1,35 m em dois pares e uma caixa reta em cima, com o braço dobrado contra ela.
+*Função:* o caminhão de suprimento e de comboio de infantaria das AFFS, feito para ser produzido em massa: 220.000 em uso. Não tem fumaça, alerta nem interferidor.
+*Variantes:* caixas de tropa, munição, combustível e plataforma; **SCN-16D-T**, trator do obus de 203 mm e da carreta de tanque; o civil, com motor Trent, por 150.000.
+*Ficha completa:* `Scania_SCN-16D.md`.
 
 ---
 

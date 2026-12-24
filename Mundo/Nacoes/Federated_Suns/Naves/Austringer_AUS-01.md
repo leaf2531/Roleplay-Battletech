@@ -77,9 +77,9 @@ A proibição de venda é a mesma da Poleaxe, estendida à classe nova em 3006.
 
 Um casco comprido, pesado e em camadas, de 200 m. A proa é uma boca só: a entrada de um túnel de 24 m de largura que atravessa a nave inteira. Dois lábios blindados avançam dos lados, e por cima dela o convés central termina num bico curto. Em cada flanco, cinco blocos inclinados, encaixados em nichos fundos como livros numa estante torta. Atrás deles, o casco se fecha em placas e termina numa popa reta. No dorso, a três quartos do comprimento, a torre.
 
-![Vista de lado, de bombordo](imagens/Austringer_AUS-01_lateral.png)
+![Vista de frente, com o túnel aberto](imagens/Austringer_AUS-01_frente.png)
 
-O emblema saiu borrado na imagem: é o sol e a espada dos Davion.
+O emblema saiu borrado nas imagens: é o sol e a espada dos Davion.
 
 ### 3.2 Os dez blocos [imagem quanto à forma; INVENÇÃO quanto à função e ao nome]
 
@@ -334,7 +334,27 @@ Com as portas abertas, uma nave de abordagem pode entrar voando. Por isso 32 dos
 
 *Fauconnier* é o falcoeiro, em francês, na língua dos nomes da Corbeau.
 
-**De onde se comanda.** Em viagem, da ponte, no andar do meio da ilha. No toque de postos de combate, o comando desce para o centro de combate, no casco. O controle de voo fica: é o único posto que não pode trabalhar sem janela [JOGADOR quanto à divisão].
+### 8.1 De onde se comanda
+
+Em viagem, da ponte, no andar do meio da ilha. No toque de postos de combate, o comando desce para o centro de combate, no casco. O controle de voo fica: é o único posto que não pode trabalhar sem janela [JOGADOR quanto à divisão]. A descida leva 1 turno. Na ponte ficam os dois pilotos, um navegador e o oficial de quarto [ESTIMATIVA, como na Poleaxe].
+
+### 8.2 A ponte [JOGADOR quanto ao tamanho, igual ao da Poleaxe; ESTIMATIVA quanto ao resto]
+
+Uma sala de 20 m de largura por 14 de fundo e 5 de altura, no andar do meio da ilha, em dois níveis. As janelas dão a volta pela frente e pelos dois lados, inclinadas para fora como as de uma torre de aeroporto: dali se vê o dorso inteiro, a pista de emergência e o bico da proa.
+
+| Onde | Quem | Quantos |
+|---|---|---|
+| Nível de baixo, no centro, sob as janelas da frente | Pilotos | 2 |
+| Nível de baixo, a bombordo | Sensores, escuta e comunicações | 4 |
+| Nível de baixo, a estibordo | Engenharia, controle de avarias e portas do túnel | 4 |
+| Plataforma, na cadeira | O comandante | 1 |
+| Plataforma, na grade | Oficial de quarto | 1 |
+| Plataforma, na mesa da ala | Um navegador e o oficial da ala, em traje de voo | 2 |
+| **Por turno** | | **14** |
+
+- **A mesa da ala** mostra os 54 caças no espaço. Os dois quadros da parede de trás, um de cada lado da porta, mostram os dez blocos: quais estão abertos, quais rearmam e quanto falta.
+- **A porta magnética** é a única da sala, no centro da parede de trás, e segue as regras da `Poleaxe_PLX-01.md`, seção 8.4: fecha num instante e vale +15; sem energia da nave, segura por 2 horas e depois vale +5.
+- **Atrás dela** ficam o elevador e a escada: um andar abaixo, o controle de voo; no casco, o centro de combate.
 
 ---
 
@@ -562,7 +582,7 @@ A lista tem 30 nomes possíveis. Quais já estão em uso fica [a definir].
 
 ## 17. Notas para as imagens [INVENÇÃO sobre o JOGADOR]
 
-1. **A imagem de lado manda.** Para uma vista nova por fora, use-a como referência.
+1. **As imagens de lado e de frente mandam.** Para uma vista nova por fora, use-as como referência.
 2. **Proa:** uma boca só, larga e aberta, entre dois lábios blindados, com um bico curto por cima. Por dentro, o túnel iluminado até a saída da popa.
 3. **Flancos:** cinco blocos inclinados iguais em cada lado, em nichos fundos. São a marca da nave.
 4. **Popa:** o casco se fecha em placas e termina reto, com quatro motores embutidos nas quinas e a boca de recolhimento no centro. Nada pendurado dos lados nem embaixo.
@@ -607,7 +627,7 @@ A referência que o jogador enviou é de um jogo comercial. Serviu só para o po
 
 ### JOGADOR (24/12/2026)
 
-Casco totalmente diferente do da Poleaxe. 30 cubículos, 25.000 t, 200 m; um túnel único da proa à popa, no lugar das duas galerias escolhidas antes, com portas blindadas de duas folhas; o hangar aberto e iluminado na proa; o casco da imagem de lado, no lugar do bloco chato; quatro motores nas quinas da popa; ilha alta no centro da popa, com três andares; baterias leves em cima e embaixo, quatro, de 140 mm; quatro lançadores de defesa de área; oito canhões rotativos e um AMS; flancos espaçados, 3.000 pontos; ala de superioridade; 3/5. Rearmar 18 por vez; três surtidas; radar de direção de caças; dois botes de resgate; 48 Marines; anel com 200 camas; 250 tripulantes. Pista de emergência de 90 m; Austringer; 3006; A.H.W. em Galax; nomes de mundos da Federação; lenta para virar; só para as AFFS.
+Casco totalmente diferente do da Poleaxe. 30 cubículos, 25.000 t, 200 m; um túnel único da proa à popa, no lugar das duas galerias escolhidas antes, com portas blindadas de duas folhas; o hangar aberto e iluminado na proa; o casco da imagem de lado, no lugar do bloco chato; quatro motores nas quinas da popa; ilha alta no centro da popa, com três andares; baterias leves em cima e embaixo, quatro, de 140 mm; quatro lançadores de defesa de área; oito canhões rotativos e um AMS; flancos espaçados, 3.000 pontos; ala de superioridade; 3/5. Rearmar 18 por vez; três surtidas; radar de direção de caças; dois botes de resgate; 48 Marines; anel com 200 camas; 250 tripulantes. Pista de emergência de 90 m; Austringer; 3006; A.H.W. em Galax; nomes de mundos da Federação; lenta para virar; só para as AFFS. Ponte grande, do tamanho da ponte da Poleaxe.
 
 ### ESTIMATIVA
 

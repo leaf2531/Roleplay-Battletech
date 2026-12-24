@@ -8,7 +8,7 @@
 >
 > **Este documento não cita modelos de veículo.** Fala de funções: tanque principal, blindado de infantaria, helicóptero de ataque. Cada modelo, feito ou por fazer, entra na função dele (seção 16) [JOGADOR].
 >
-> **Fora daqui:** a batalha espacial e a marítima terão fichas próprias [JOGADOR]. Aqui só aparece o que elas fazem pela tropa em terra.
+> **Fora daqui:** a batalha espacial, em `Doutrina_Espacial_da_AFFS.md`, e a marítima, que terá ficha própria [JOGADOR]. Aqui só aparece o que elas fazem pela tropa em terra.
 >
 > Relacionados: `../../../Estrutura_Militar_das_Grandes_Casas.md` (patentes), `../../../Armas_e_Equipamento_de_Infantaria.md` (seção 16.1, armas da AFFS), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 4.4, pedido de fogo; 12, minas e obras; 13.2, manobras), `../../../Armas_Atmosfericas_de_Nave.md`, `../../../Frota_Espacial_3026.md` (seção 4), `../../../Economia_3026.md` (seção 8, contratos).
 
@@ -595,7 +595,7 @@ A doutrina manda cegar o inimigo. Contra quem interfere melhor, o risco é o con
 
 | Fase | O ideal [JOGADOR] | O que costuma acontecer | O que o manual manda |
 |---|---|---|---|
-| **0. Órbita** | O espaço está ganho | Ficha própria | Sem superioridade orbital, não se pousa |
+| **0. Órbita** | O espaço está ganho | `Doutrina_Espacial_da_AFFS.md`, seções 6 a 9 | Sem superioridade orbital, não se pousa |
 | **1. Pouso** | A cabeça de praia se firma | Metade da primeira leva cai no lugar errado | Quem desceu se junta ao mais próximo e toma o objetivo mais próximo |
 | **2. Céu do setor** | A aviação ganha o primeiro setor | O céu fica disputado | Antiaérea antes de tanque, na segunda leva |
 | **3. Primeiro contra-ataque** | É rechaçado | Ele vem em 48 horas, com 'Mechs | Tudo para a defesa; ninguém avança antes dele |
@@ -946,4 +946,4 @@ Composição e efetivos das unidades, todas as rolagens, perdas, distâncias, pr
 ### [a definir]
 - A defesa eletrônica e a doutrina de cada uma das outras Casas.
 - O morteiro de infantaria do pelotão de artilharia.
-- As doutrinas espacial e marítima.
+- A doutrina marítima.

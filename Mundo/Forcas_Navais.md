@@ -12,8 +12,9 @@
 
 Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espaço: DropShips, JumpShips e WarShips [CÂNONE]. Os navios que flutuam em mares de verdade são chamados, entre os fãs, de *wet navy*. No roleplay [INVENÇÃO]:
 - **Marinha Espacial** é a frota de naves de cada Casa.
-- **Armada de Superfície** é a frota de navios e submarinos de um planeta ou de uma Casa.
-- Um "almirante" sem qualificativo é da Marinha Espacial. O da Armada de Superfície é "almirante da Armada".
+- **Marinha de Superfície** é a frota de navios e submarinos de um planeta ou de uma Casa.
+- Um "almirante" sem qualificativo é da Marinha Espacial. O do mar é "almirante de superfície".
+- **Armada** é uma força de invasão espacial, de três frotas. Desde 23/12/2026, o nome não vale mais para o mar [JOGADOR].
 
 ---
 
@@ -25,9 +26,9 @@ Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espa�
 - **O mar bombardeia.** Um navio com artilharia pesada destrói fortificações costeiras e apoia desembarques muito além do alcance dos tanques [INVENÇÃO].
 - **O mar é presa do céu.** Navios e submarinos morrem para caças aeroespaciais e, pior, para o bombardeio orbital. O cânone registra dois porta-aviões submersíveis Argo destruídos debaixo d'água por aeronaves com armas antissubmarino, porque não podiam emergir sob ameaça de bombardeio orbital [CÂNONE]. A regra da era [INVENÇÃO]: **quem perde o espaço e o céu perde o mar.**
 
-**Quem tem Armada** [INVENÇÃO]: só os mundos com mares grandes e algo a defender neles. A maioria das Armadas pertence aos governos planetários e às milícias; as Casas mantêm Armadas próprias apenas em mundos estratégicos (capitais, estaleiros, mundos-fábrica oceânicos).
+**Quem tem Marinha** [INVENÇÃO]: só os mundos com mares grandes e algo a defender neles. A maioria das Marinhas pertence aos governos planetários e às milícias; as Casas mantêm Marinhas próprias apenas em mundos estratégicos (capitais, estaleiros, mundos-fábrica oceânicos).
 
-**Schedar** [INVENÇÃO sobre CÂNONE]: Schedar II é um deserto frio com lagos salgados [ver `Mapa_Regiao_Schedar.md`]. Não tem Armada. A milícia mantém meia dúzia de lanchas nos lagos maiores, para patrulha e resgate.
+**Schedar** [INVENÇÃO sobre CÂNONE]: Schedar II é um deserto frio com lagos salgados [ver `Mapa_Regiao_Schedar.md`]. Não tem Marinha. A milícia mantém meia dúzia de lanchas nos lagos maiores, para patrulha e resgate.
 
 ---
 
@@ -47,10 +48,10 @@ Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espa�
 | Casa | Doutrina |
 |---|---|
 | **Federação dos Sóis** | A mais naval das Casas. Bases e postos de comando submarinos [CÂNONE], submarinos Neptune para defendê-los [CÂNONE], destróieres Rapier para patrulha e caça a piratas [CÂNONE], e porta-aviões nos mundos oceânicos das Marcas. |
-| **Comunidade de Lyran** | Armada de proteção industrial e de mundos gelados. Cruzadores pesados Meabh em serviço, como o *Sarah Steiner*, em Czarvowo [CÂNONE]; navios quebra-gelo e transportes submersíveis Baleena em Tharkad [CÂNONE]. A Academia Naval de Alarion forma oficiais navais [CÂNONE; a data de fundação fica NÃO VERIFICADO]. |
+| **Comunidade de Lyran** | Marinha de proteção industrial e de mundos gelados. Cruzadores pesados Meabh em serviço, como o *Sarah Steiner*, em Czarvowo [CÂNONE]; navios quebra-gelo e transportes submersíveis Baleena em Tharkad [CÂNONE]. A Academia Naval de Alarion forma oficiais navais [CÂNONE; a data de fundação fica NÃO VERIFICADO]. |
 | **Combine Draconis** | Pequena, disciplinada e agressiva. Submarinos de ataque, navios rápidos e aviação naval torpedeira. O cânone registra uma experiência da DCMS de pôr um Neptune sobre hidrofólios [CÂNONE]. |
 | **Confederação Capelana** | Muitos navios pequenos e baratos: corvetas, lanchas e minas. Defesa costeira em profundidade, com milícias navais numerosas. |
-| **Liga dos Mundos Livres** | Armadas provinciais, cada uma com seu estilo. Herança de tecnologia avançada da Liga Estelar, como o porta-aviões submersível Argo [CÂNONE quanto ao projeto; o número em serviço em 3026 fica NÃO VERIFICADO]. |
+| **Liga dos Mundos Livres** | Marinhas provinciais, cada uma com seu estilo. Herança de tecnologia avançada da Liga Estelar, como o porta-aviões submersível Argo [CÂNONE quanto ao projeto; o número em serviço em 3026 fica NÃO VERIFICADO]. |
 
 ---
 
@@ -69,7 +70,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Dados:* 32.000 t; 255 m; 50 km/h; tripulação de 1.600.
 *Armas:* seis canhões de 406 mm em três torres duplas; dezesseis AC/5; trinta e dois AC/2 antiaéreos; seis LRM-15.
 *Aparência:* linhas puras e agressivas, pintura cinza-chumbo, o dragão de Kurita pintado em vermelho nos dois lados da proa.
-*Função e história:* único da classe, nau capitânia da Armada de um mundo central do Combine. O nome é uma homenagem a uma era antiga da Terra, que os oficiais citam com orgulho e os historiadores com cautela.
+*Função e história:* único da classe, nau capitânia da Marinha de um mundo central do Combine. O nome é uma homenagem a uma era antiga da Terra, que os oficiais citam com orgulho e os historiadores com cautela.
 *Variantes:* nenhuma.
 
 ---
@@ -86,7 +87,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 **CR-02 · Sovereign** [CÂNONE quanto ao nome e à classe] · cruzador
 *O que diz o cânone:* cruzador de superfície; ajustado à escala, teria cerca de 222 metros, o que o põe na faixa de 12.000 a 30.000 toneladas. Fabricante e armamento não constam.
 *Dados e aparência* [INVENÇÃO]: 18.000 t; 222 m; 56 km/h; tripulação de 1.000; nove canhões de 203 mm, dezesseis AC/5, vinte AC/2, dois heliportos.
-*Função:* nau capitânia de Armadas planetárias ricas.
+*Função:* nau capitânia de Marinhas planetárias ricas.
 
 **CR-03 · Classe Zheng He** [INVENÇÃO] · Confederação Capelana · Estaleiro Estatal de Capella · 2958 · 4 navios em serviço
 *Dados:* 14.000 t; 190 m; 54 km/h; tripulação de 900.
@@ -99,7 +100,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Dados:* 12.000 t; 180 m; 60 km/h; tripulação de 750.
 *Armas:* quatro canhões de 155 mm; oito PPC; doze AC/2; quatro LRM-20.
 *Aparência:* elegante, com a proa alta e afilada e a heráldica da província pintada na superestrutura.
-*Função:* o nome é o da galé cerimonial de Veneza. Cruzador rápido das Armadas provinciais da Liga, tão usado em cerimônias quanto em combate.
+*Função:* o nome é o da galé cerimonial de Veneza. Cruzador rápido das Marinhas provinciais da Liga, tão usado em cerimônias quanto em combate.
 *Variantes:* **Bucintoro-A**, antiaéreo.
 
 ---
@@ -110,7 +111,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *O que diz o cânone:* 8.500 t; 86,4 km/h; propulsão elétrica por célula de combustível; apoio de fogo naval, patrulha marítima e caça a piratas.
 *Aparência* [INVENÇÃO]: casco esguio e rápido, duas torres de canhão, um mastro alto de radar e um heliponto na popa.
 *Armas* [INVENÇÃO]: dois canhões de 127 mm; quatro AC/5; oito AC/2; dois LRM-15; tubos de torpedo.
-*Função:* o navio de guerra mais comum das Armadas da Federação.
+*Função:* o navio de guerra mais comum das Marinhas da Federação.
 *Variantes* [INVENÇÃO]: **Rapier-ASW**, caçador de submarinos.
 
 **DE-02 · Klasse Seewolf** [INVENÇÃO] · Comunidade de Lyran · Werften von Alarion · 2984 · 9 navios em serviço
@@ -148,7 +149,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 *Dados:* 3.500 t; 112 m; 62 km/h; tripulação de 180.
 *Armas:* um canhão de 127 mm; dois PPC; quatro AC/2; tubos de torpedo.
 *Aparência:* casco alto, três mastros curtos na superestrutura, em homenagem ao deus eslavo de três cabeças que lhe dá nome.
-*Função:* patrulha e escolta das Armadas provinciais de cultura eslava da Liga.
+*Função:* patrulha e escolta das Marinhas provinciais de cultura eslava da Liga.
 *Variantes:* nenhuma.
 
 ---
@@ -259,7 +260,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 **NC-01 · Mauna Kea** [CÂNONE quanto ao nome e à função de navio de comando; o resto é INVENÇÃO]
 *Dados:* 15.000 t; 190 m; 45 km/h; tripulação de 900, mais 300 de estado-maior.
 *Aparência:* casco de cruzador com uma floresta de antenas e quase nenhuma arma.
-*Função:* centro de comando flutuante de uma Armada inteira, ou de uma operação de desembarque.
+*Função:* centro de comando flutuante de uma Marinha inteira, ou de uma operação de desembarque.
 
 **DS-01 · Classe Normandie** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, East Sea (New Avalon) · 2990 · navio de desembarque de tanques
 *Dados:* 8.000 t; 140 m; 35 km/h; leva 20 tanques médios ou 4 'Mechs deitados em berços, mais 400 soldados.
@@ -279,7 +280,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 **AP-02 · Classe Abastecedor** [INVENÇÃO] · todas as Casas · navio de reabastecimento
 *Dados:* 20.000 t; 180 m; 40 km/h; combustível, munição, comida e peças para uma frota por um mês.
-*Função:* sem ele, nenhuma Armada fica no mar mais de uma semana.
+*Função:* sem ele, nenhuma Marinha fica no mar mais de uma semana.
 
 **AP-03 · Caça-minas Classe Varredor** [INVENÇÃO] · todas as Casas
 *Dados:* 600 t; 50 m; 30 km/h; casco de compósito, que não atrai minas magnéticas.
@@ -306,8 +307,8 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 ## 14. Infantaria naval e bases submarinas [INVENÇÃO sobre CÂNONE]
 
-**Infantaria naval.** Cada Armada tem tropas de desembarque e de abordagem:
-- **Federação:** os Fuzileiros da Armada, com o fuzil FI-M12, a escopeta Bulkhead e o transporte Delfino de exportação.
+**Infantaria naval.** Cada Marinha tem tropas de desembarque e de abordagem:
+- **Federação:** os Fuzileiros da Marinha, com o fuzil FI-M12, a escopeta Bulkhead e o transporte Delfino de exportação.
 - **Comunidade:** os *Seebataillone*, especialistas em portos e em mundos gelados.
 - **Combine:** a Infantaria Especial de Desembarque, que treina ataques noturnos a partir de submarinos Ryūjin-T.
 - **Confederação:** milícias navais numerosas e mal equipadas, e uma brigada de elite em Capella.
@@ -347,4 +348,4 @@ Uma base dessas é quase impossível de achar do espaço. É também uma armadil
 - Data de fundação da Academia Naval de Alarion; existência da Jeanette Naval Yards antes de 3061.
 
 ### INVENÇÃO
-Todas as classes marcadas como tal; aparência, armamento e dados das classes canônicas que o cânone não detalha; as doutrinas por Casa; a infantaria naval; as bases submarinas; a aviação naval; os nomes "Marinha Espacial" e "Armada de Superfície".
+Todas as classes marcadas como tal; aparência, armamento e dados das classes canônicas que o cânone não detalha; as doutrinas por Casa; a infantaria naval; as bases submarinas; a aviação naval; os nomes "Marinha Espacial" e "Marinha de Superfície".

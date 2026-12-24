@@ -18,12 +18,12 @@
 | Sede | Kathil, no continente de Muran, perto de District City (Marca Capelana) | [CÂNONE quanto ao lugar; JOGADOR quanto a Kathil] |
 | Natureza | Estatal de capital misto, listada na New Avalon Stock & Commodities | [JOGADOR] |
 | Fatia da Coroa | 60% | [INVENÇÃO sobre JOGADOR] |
-| Ramo | Armada de Superfície: navios, submarinos, helicópteros navais, veículos anfíbios dos fuzileiros navais, defesa costeira; navios civis | [JOGADOR] |
-| Presidente em 3026 | Dame Héloïse Marchand, almirante da Armada reformada | [INVENÇÃO] |
+| Ramo | Marinha de Superfície: navios, submarinos, helicópteros navais, veículos anfíbios dos fuzileiros navais, defesa costeira; navios civis | [JOGADOR] |
+| Presidente em 3026 | Dame Héloïse Marchand, almirante de superfície reformada | [INVENÇÃO] |
 | Pessoal | cerca de 102.000 | [ESTIMATIVA] |
 | Faturamento em 3025 | 13,0 bilhões de C-bills | [ESTIMATIVA] |
 | Estaleiros | Kathil, East Sea (New Avalon), Robinson e uma rede de estaleiros de reparo em mundos oceânicos | [JOGADOR quanto aos mundos oceânicos das três Marcas] |
-| Clientes | Armadas das AFFS e dos planetas, mercenários a serviço da Federação e armadores civis; não exporta | [JOGADOR] |
+| Clientes | Marinhas das AFFS e dos planetas, mercenários a serviço da Federação e armadores civis; não exporta | [JOGADOR] |
 | Cultura | Tradicional e aristocrática | [JOGADOR] |
 
 Não confundir com a Kathil Shipworks do cânone, que reforma os estaleiros espaciais de Kathil depois da Quarta Guerra de Sucessão [CÂNONE]: a Royal Dockyards constrói navios de mar.
@@ -32,7 +32,7 @@ Não confundir com a Kathil Shipworks do cânone, que reforma os estaleiros espa
 
 ## 1. Quem é
 
-A Royal Dockyards é a mais velha das três Royals. Começou como o estaleiro onde a Coroa construía os navios que defendiam os mares de Kathil e virou o maior construtor naval da Federação, a Casa mais naval da Esfera Interna. Constrói e moderniza os navios das Armadas, dos encouraçados às lanchas, e mantém a frota em mar.
+A Royal Dockyards é a mais velha das três Royals. Começou como o estaleiro onde a Coroa construía os navios que defendiam os mares de Kathil e virou o maior construtor naval da Federação, a Casa mais naval da Esfera Interna. Constrói e moderniza os navios das Marinhas, dos encouraçados às lanchas, e mantém a frota em mar.
 
 Quase 40% do faturamento vem de navios civis: mineraleiros, petroleiros, balsas e navios-fábrica de pesca para os mundos oceânicos. Foi o que a manteve viva quando as encomendas militares sumiram.
 
@@ -44,7 +44,7 @@ Quase 40% do faturamento vem de navios civis: mineraleiros, petroleiros, balsas 
 
 Kathil tem três continentes, Hurste, Muran e Thespia, separados por oceanos [CÂNONE]. Na Era da Guerra, quem controlasse esses mares controlava o comércio entre o celeiro de Hurste e a indústria de Muran [INVENÇÃO sobre CÂNONE]. Em 2423, nos primeiros anos do título de Primeiro Príncipe, criado em 2418, a Coroa abriu em Muran o **Kathil Royal Dockyard**, para construir a frota que guardaria esses mares [CÂNONE quanto ao título; INVENÇÃO quanto ao estaleiro].
 
-O estaleiro é mais velho que as AFFS, nascidas em 2541 [CÂNONE]. Quando o exército unificado apareceu, a Armada de Kathil já tinha cem anos de navios e de famílias de construtores navais.
+O estaleiro é mais velho que as AFFS, nascidas em 2541 [CÂNONE]. Quando o exército unificado apareceu, a Marinha de Kathil já tinha cem anos de navios e de famílias de construtores navais.
 
 | Ano | Acontecimento | Marca |
 |---|---|---|
@@ -91,7 +91,7 @@ O Édito do Conselho de 2650 limitou as forças de cada Grande Casa [CÂNONE]. A
 
 Treze assentos, como nas outras Royals.
 
-- **Presidente:** Dame Héloïse Marchand, almirante da Armada reformada, de uma família de oficiais navais de New Avalon. Trata o conselho como uma ponte de comando.
+- **Presidente:** Dame Héloïse Marchand, almirante de superfície reformada, de uma família de oficiais navais de New Avalon. Trata o conselho como uma ponte de comando.
 - **Assento da Marca Capelana:** indicado pela Casa Hasek-Davion. Com a holding de 3% e o voto dos acionistas de Kathil, que quase sempre acompanha New Syrtis, os Hasek-Davion controlam dois votos.
 - **Assento dos minoritários de Kathil:** tradicionalmente de um chefe das famílias de construtores navais. Já houve pai, filho e neto no mesmo assento.
 
@@ -124,7 +124,7 @@ Kathil fica na Marca Capelana, e o duque de New Syrtis, Michael Hasek-Davion em 
 | **Sede e estaleiro de Kathil** | Muran, Kathil (Marca Capelana) | Sede; Dock One (encouraçados, porta-aviões, navios-capitais), Docks Two e Three, carreiras de construção; fragatas, destróieres e navios civis grandes; fábrica de baterias de defesa costeira | 47.400 |
 | **Estaleiro do East Sea** | Costa do East Sea, New Avalon (Marca Crucis) | Submarinos, navios de desembarque (Normandie), navios de comando; navios civis médios | 23.200 |
 | **Estaleiro de Megiddo** | Costa de Megiddo, Robinson (Marca Draconis) | Lanchas, corvetas, helicópteros navais, veículos anfíbios dos fuzileiros navais; navios civis pequenos | 21.200 |
-| **Estaleiros de reparo** | Mundos oceânicos das três Marcas, cerca de uma dúzia | Reparo e modernização perto das Armadas planetárias | 10.000 |
+| **Estaleiros de reparo** | Mundos oceânicos das três Marcas, cerca de uma dúzia | Reparo e modernização perto das Marinhas planetárias | 10.000 |
 | Royal Engineering Establishment e Gaveston Proving Ground | New Avalon | Engenharia e provas comuns; as provas de mar no Viviane Ocean | contados nas linhas acima |
 
 **Total:** cerca de 101.800 pessoas [ESTIMATIVA]. Os mundos dos estaleiros de reparo ficam para uma etapa seguinte.
@@ -137,7 +137,7 @@ O estaleiro de Megiddo fica a um voo da fábrica de helicópteros da Royal Ordna
 
 ### 5.1 Filosofia [JOGADOR]
 
-Sobrevivência da tripulação e reparo em campo valem para tudo: compartimentos estanques redundantes, controle de avarias automatizado, módulos de armas e sensores trocáveis em qualquer estaleiro de reparo. Cada família tem uma linha de massa, para as Armadas planetárias, e uma de elite, para a Armada das AFFS. A tradição de nomes é de cidades, províncias e virtudes.
+Sobrevivência da tripulação e reparo em campo valem para tudo: compartimentos estanques redundantes, controle de avarias automatizado, módulos de armas e sensores trocáveis em qualquer estaleiro de reparo. Cada família tem uma linha de massa, para as Marinhas planetárias, e uma de elite, para a Marinha das AFFS. A tradição de nomes é de cidades, províncias e virtudes.
 
 ### 5.2 Famílias e modelos
 
@@ -149,18 +149,18 @@ Sobrevivência da tripulação e reparo em campo valem para tudo: compartimentos
 | Desembarque | Classe Normandie | — | East Sea | [INVENÇÃO sobre o catálogo] |
 | Destróier | — (os Rapier, do cânone, são mantidos pela Royal Dockyards) | — | Kathil | [CÂNONE quanto ao Rapier; INVENÇÃO quanto à manutenção] |
 | Submarino | — (os Neptune, do cânone, são mantidos pela Royal Dockyards) | — | East Sea | [CÂNONE quanto ao Neptune; INVENÇÃO quanto à manutenção] |
-| Helicóptero naval | A projetar; hoje as Armadas usam o Pelican e o Albatros | — | Megiddo | [JOGADOR] |
+| Helicóptero naval | A projetar; hoje as Marinhas usam o Pelican e o Albatros | — | Megiddo | [JOGADOR] |
 | Veículo anfíbio dos fuzileiros navais | A projetar | — | Megiddo | [JOGADOR] |
 | Defesa costeira | Baterias de mísseis antinavio e de canhões | — | Kathil | [JOGADOR] |
 | Navios civis | Mineraleiros, petroleiros, balsas, navios-fábrica de pesca | — | Os três | [JOGADOR quanto ao mercado civil] |
 
 - **Os aviões dos porta-aviões** são versões navalizadas dos aviões da Royal Aircraft Works [JOGADOR]. O grupo aéreo típico de um Crucis tem Meteor navais, Vengeance navais, Tempest de reconhecimento, aviões de alerta antecipado, Pelican e Albatros (`../../../Forcas_Navais.md`).
-- **Os fuzileiros navais da Armada** desembarcam em praias e não se confundem com os Marines, que tomam naves no espaço (`../../../Marines_3026.md`).
+- **Os fuzileiros navais** desembarcam em praias e não se confundem com os Marines, que tomam naves no espaço (`../../../Marines_3026.md`).
 - **A IA dos navios grandes** é a Chatelaine, da Royal Aircraft Works (`Royal_Aircraft_Works.md`, seção 5.2) [INVENÇÃO].
 
 ### 5.3 A frota que a Royal Dockyards mantém [ESTIMATIVA]
 
-As Armadas da Federação, das AFFS e dos planetas, somam cerca de 2.400 navios de guerra e auxiliares:
+As Marinhas da Federação, das AFFS e dos planetas, somam cerca de 2.400 navios de guerra e auxiliares:
 
 | Tipo | Quantidade | Valor unitário em 3026 | Valor total |
 |---|---|---|---|
@@ -174,7 +174,7 @@ As Armadas da Federação, das AFFS e dos planetas, somam cerca de 2.400 navios 
 | Auxiliares (petroleiros de esquadra, navios de apoio, de comando, de pesquisa) | 300 | 100 milhões | 30,0 bilhões |
 | **Total** | **2.400** | | **cerca de 149 bilhões** |
 
-Os navios das Armadas planetárias são, em média, mais velhos e mais leves que os da Armada das AFFS.
+Os navios das Marinhas planetárias são, em média, mais velhos e mais leves que os da Marinha das AFFS.
 
 ---
 
@@ -220,7 +220,7 @@ Por função: 65.100 operários, 22.400 técnicos, 5.100 engenheiros e 9.200 na 
 | Construção naval civil | 5,00 bilhões |
 | **Total** | **12,96 bilhões** |
 
-A parte militar, de 7,96 bilhões, é 69% do que a Federação gasta por ano com a Armada de Superfície (11,5 bilhões; base industrial, seção 4.2).
+A parte militar, de 7,96 bilhões, é 69% do que a Federação gasta por ano com a Marinha de Superfície (11,5 bilhões; base industrial, seção 4.2).
 
 ### 7.3 Custos e resultado
 
@@ -280,7 +280,7 @@ Pagamento mensal = custo operacional da unidade × multiplicador (`../../../Econ
 - **Tradicional e aristocrática.** Os oficiais navais que viram executivos trazem a hierarquia, os uniformes de gala e as cerimônias. Todo lançamento de navio de guerra tem a bandeira do sol Davion, uma garrafa quebrada no casco e um nobre de padrinho.
 - **Famílias de construtores navais.** Em Muran há famílias com dez gerações nos Yards. Elas se chamam, entre si, de "Old Muran", e desconfiam de engenheiros que vêm de New Avalon sem nunca ter dormido num navio em construção.
 - **A Dock One.** A explosão de 2828 é a ferida da empresa. A Dock One reconstruída tem, na parede do fundo, os nomes dos operários mortos naquele dia.
-- **Na Armada,** um navio da Royal Dockyards é "dos Yards". Um navio mandado para modernização "foi para Muran", mesmo quando vai para outro estaleiro.
+- **Na Marinha,** um navio da Royal Dockyards é "dos Yards". Um navio mandado para modernização "foi para Muran", mesmo quando vai para outro estaleiro.
 
 ---
 
@@ -314,7 +314,7 @@ Pagamento mensal = custo operacional da unidade × multiplicador (`../../../Econ
 
 ### JOGADOR (22/12/2026)
 
-Estatal da Marinha, a partir do antigo estaleiro da Coroa em Kathil; Armada de Superfície; estaleiro da Coroa desde o início, nascido na Era da Guerra, antes das AFFS; estaleiros em mundos oceânicos das três Marcas; helicópteros navais na Marinha e asas fixas na Aeroespacial; capital misto com abertura numa crise; nome Royal Dockyards; demais regras comuns da base industrial.
+Estatal da Marinha, a partir do antigo estaleiro da Coroa em Kathil; Marinha de Superfície; estaleiro da Coroa desde o início, nascido na Era da Guerra, antes das AFFS; estaleiros em mundos oceânicos das três Marcas; helicópteros navais na Marinha e asas fixas na Aeroespacial; capital misto com abertura numa crise; nome Royal Dockyards; demais regras comuns da base industrial.
 
 ### RETCON
 

@@ -220,6 +220,7 @@ Rola-se crítico quando um acerto faz, sozinho, 10% ou mais da blindagem origina
 - Para atacar o solo, a nave desce à atmosfera e usa as armas atmosféricas de nave montadas no ventre (`Armas_Atmosfericas_de_Nave.md`), pagando a massa fora dos limites de armamento da subclasse.
 - Na atmosfera, a nave fica exposta à defesa antiaérea, aos caças, aos /AIR e à artilharia antiaérea.
 - As Convenções de Ares proíbem atacar alvos civis.
+- **Batalha na órbita é proibida:** a zona legal começa a 200.000 km do planeta. O prazo de 12 horas e a proteção de quem recua estão em `Frota_Espacial_3026.md`, seções 8.1 e 8.2 [JOGADOR, 23/12/2026].
 
 ---
 

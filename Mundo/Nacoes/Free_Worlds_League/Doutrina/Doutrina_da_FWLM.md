@@ -38,8 +38,8 @@
 | Treino | Depende da província: excelentes unidades isoladas e cooperação difícil entre elas | [INVENÇÃO sobre CÂNONE] | `../../../Estrutura_Militar_das_Grandes_Casas.md`, seção 8.3 |
 | Forças provinciais | Obedecem ao Capitão-General quando querem. As brigadas federais são a Milícia Marik e as Guardas dos Mundos Livres, entre outras | [CÂNONE quanto às brigadas; INVENÇÃO sobre CÂNONE quanto à obediência] | `../../../Estrutura_Militar_das_Grandes_Casas.md`, seção 6.1 |
 | Infantaria embarcada | Grupo de veículo de nove: um oficial, um esquadrão de 7 e um especialista. A companhia tem doze veículos em três pelotões, mais o de comando | [JOGADOR quanto aos nove; INVENÇÃO quanto ao resto] | `../Veiculos/Aegis_AEG-3M.md`, seção 3.3 |
-| Mar | Armadas provinciais, cada uma com o seu estilo | [INVENÇÃO sobre CÂNONE] | `../../../Forcas_Navais.md`, seção 3 |
-| Abordagem | Os Epibatai: um corpo por armada provincial, com trajes e táticas diferentes | [INVENÇÃO] | `../../../Marines_3026.md`, seção 11 |
+| Mar | Marinhas provinciais, cada uma com o seu estilo | [INVENÇÃO sobre CÂNONE] | `../../../Forcas_Navais.md`, seção 3 |
+| Abordagem | Os Epibatai: um corpo por marinha provincial, com trajes e táticas diferentes | [INVENÇÃO] | `../../../Marines_3026.md`, seção 11 |
 | Máquinas | Inventivas e modulares; peça de outra província dobra o tempo do conserto | [JOGADOR; INVENÇÃO] | `../Empresas/Base_Industrial_Free_Worlds_League.md`, seção 2 |
 
 ---

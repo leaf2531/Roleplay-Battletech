@@ -196,7 +196,7 @@ Dois pinos presos ao corpo, que não se perdem, separam as metades. A mais compr
 |---|---|
 | **Destacamento de Ação Especial do DMI** | Em duas partes, com silenciador |
 | **Rangers das Marcas** | Batedores e operadores de rádio; os outros levam o FI-M12 |
-| **Fuzileiros da Armada** | Abordagem, com munição frangível |
+| **Fuzileiros da Marinha** | Abordagem, com munição frangível |
 | **Tripulações de blindados** | Num grampo ao lado de cada posto, encolhida, com dois carregadores |
 | **MechWarriors e pilotos** | Em duas partes, na bolsa de sobrevivência do assento: a Lancet cabia inteira. Depois de uma queda, gasta-se 1 turno para montá-la; até lá, a pistola DV-10 (`DV-10.md`) |
 | **Guardas de base e polícia militar** | Aberta, a tiracolo |

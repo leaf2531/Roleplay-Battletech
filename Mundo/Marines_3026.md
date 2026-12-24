@@ -177,7 +177,7 @@ A nave tomada pertence a quem o contrato disser; para tropas das Casas, à Casa.
 - **Raumgrenadiere:** metódicos, com os trajes mais pesados e as melhores ferramentas. Preferem romper o casco por fora a correr pelo hangar.
 - **Uchū Kaiheitai:** agressivos, rápidos, treinados para tomar a ponte antes da autodestruição de naves do próprio padrão do Combine.
 - **Tianbing e os Comandos da Morte:** os Tianbing são numerosos e baratos; a divisão de Marines dos Comandos da Morte é pequena, cara e especializada em invasão eletrônica.
-- **Epibatai:** cada armada provincial da Liga tem os seus, com trajes e táticas diferentes.
+- **Epibatai:** cada marinha provincial da Liga tem os seus, com trajes e táticas diferentes.
 
 ---
 

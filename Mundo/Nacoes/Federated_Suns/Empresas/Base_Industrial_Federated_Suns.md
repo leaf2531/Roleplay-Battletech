@@ -42,7 +42,7 @@ As estatais são chamadas, juntas, de **"the Royals"** [INVENÇÃO]. São quatro
 
 | Papel | Órgão | Marca |
 |---|---|---|
-| Define o que cada força precisa | O comando de cada força (Exército, Armada de Superfície, aviação) | [INVENÇÃO] |
+| Define o que cada força precisa | O comando de cada força (Exército, Marinha de Superfície, aviação) | [INVENÇÃO] |
 | Encomenda e paga os projetos de pesquisa; coordena as parcerias com a indústria e as universidades | **Departamento de Comunicações e Pesquisa Militar** (*Department of Military Communications and Research*) | [CÂNONE quanto ao órgão] |
 | Define as quantidades, assina os contratos com os fabricantes, fiscaliza a produção e distribui o material pelos depósitos regionais e pelas bases avançadas | **Departamento do Intendente** (*Department of the Quartermaster*) | [CÂNONE quanto ao órgão] |
 | Guarda as ações da Coroa nas três estatais | **Ministério de Meios e Recursos** (*Ministry of Ways and Means*), chefiado em 3025 por Joan Davion | [CÂNONE quanto ao ministério e à ministra; INVENÇÃO quanto às ações] |
@@ -141,7 +141,7 @@ Contam a AFFS, as Milícias das Marcas e as milícias planetárias. Os mercenár
 | Veículos de apoio (caminhões, táticos, engenharia, logística) | 1.200.000 | 105.000 | 20 anos | [ESTIMATIVA] |
 | Helicópteros do Exército | 18.000 | 1,05 milhão | 25 anos | [ESTIMATIVA] |
 | Aeronaves de asa fixa (caças, ataque, bombardeiros, transporte, radar, patrulha, treino) | 60.000 | 1,5 milhão | 25 anos | [ESTIMATIVA] |
-| Navios de guerra e auxiliares das Armadas, de lanchas a encouraçados | 2.400 | 62 milhões | 35 anos | [ESTIMATIVA] |
+| Navios de guerra e auxiliares das Marinhas, de lanchas a encouraçados | 2.400 | 62 milhões | 35 anos | [ESTIMATIVA] |
 | Helicópteros navais | 1.500 | 1,2 milhão | 25 anos | [ESTIMATIVA] |
 | Veículos anfíbios dos fuzileiros navais | 9.000 | 600.000 | 25 anos | [ESTIMATIVA] |
 | Defesa antiaérea de área e radares fixos e móveis | 60 bilhões em valor | — | 25 anos | [ESTIMATIVA] |
@@ -156,7 +156,7 @@ Compra de reposição pela vida útil, manutenção e munição de treino. Valor
 | Ramo | Compra | Manutenção e peças | Munição | Total |
 |---|---|---|---|---|
 | Exército (veículos e helicópteros) | 23,6 bilhões | 14,8 bilhões | 5,9 bilhões | **44,3 bilhões** |
-| Armada de Superfície (navios, helicópteros navais, anfíbios, defesa costeira) | 4,9 bilhões | 6,5 bilhões | — | **11,5 bilhões** |
+| Marinha de Superfície (navios, helicópteros navais, anfíbios, defesa costeira) | 4,9 bilhões | 6,5 bilhões | — | **11,5 bilhões** |
 | Aviação e defesa antiaérea | 6,5 bilhões | 11,9 bilhões | — | **18,4 bilhões** |
 | **Total** | | | | **74,2 bilhões** |
 
@@ -171,7 +171,7 @@ Compra de reposição pela vida útil, manutenção e munição de treino. Valor
 | Ramo | Fatia das três Royals | Licenciadas (GM e outras) | Outros (modelos canônicos de outros fabricantes, oficinas das próprias forças) |
 |---|---|---|---|
 | Exército | 37% (Royal Ordnance) | cerca de 27% | cerca de 36% |
-| Armada de Superfície | 69% (Royal Dockyards) | pouca | o resto |
+| Marinha de Superfície | 69% (Royal Dockyards) | pouca | o resto |
 | Aviação e defesa antiaérea | 71% (Royal Aircraft Works) | pouca | o resto |
 
 As fatias não contam o mercado civil nem as vendas entre as Royals.
@@ -272,7 +272,7 @@ Os nomes **Kathil Heavy Vehicles** e **Achernar Heavy Vehicles** continuam vivos
 
 ### JOGADOR (22/12/2026)
 
-Seis empresas principais, três estatais (Exército, Marinha, Aeroespacial) e três privadas; Marinha = Armada de Superfície; Aeroespacial = aviação atmosférica com a parte terrestre das bases, defesa antiaérea de área, radares e blindados de vácuo; helicópteros do Exército na Royal Ordnance; helicópteros navais na Royal Dockyards e aviões embarcados na Royal Aircraft Works; Federated-Boeing só civil; as DropShips militares com a A.H.W., no Megaplex arrendado pela Coroa; capital misto; papéis divididos; padrão estatal com privadas nos nichos; GM como licenciada; clientes sem exportação; cultura de cada ramo; cooperação estreita; centro comum de engenharia em New Avalon; campo de provas comum; poucas fábricas grandes e muita licença; oficinas nos depósitos do Intendente e equipes móveis; filosofia em duas linhas por família; fazem a estrutura e compram os sistemas; designação do catálogo; nomes por tradição de cada estatal; margem regulada; licenças de 3 a 5%; pesquisa de 8 a 12%; prazo de 8 a 12 anos; produtos 10 a 20% mais caros; dividendos modestos; fator ×1,5 no material; frota de 300 mil veículos de combate; as três privadas, Beaumont Propulsion, Corbeau Systems e Du Val's Division, e de 12 a 15 fornecedores com efeito de regra (fichas próprias); preços do catálogo refeitos em documento próprio; inventados do catálogo para as estatais; Hotspur fora do catálogo; nomes Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
+Seis empresas principais, três estatais (Exército, Marinha, Aeroespacial) e três privadas; a Marinha é a de Superfície, do mar; Aeroespacial = aviação atmosférica com a parte terrestre das bases, defesa antiaérea de área, radares e blindados de vácuo; helicópteros do Exército na Royal Ordnance; helicópteros navais na Royal Dockyards e aviões embarcados na Royal Aircraft Works; Federated-Boeing só civil; as DropShips militares com a A.H.W., no Megaplex arrendado pela Coroa; capital misto; papéis divididos; padrão estatal com privadas nos nichos; GM como licenciada; clientes sem exportação; cultura de cada ramo; cooperação estreita; centro comum de engenharia em New Avalon; campo de provas comum; poucas fábricas grandes e muita licença; oficinas nos depósitos do Intendente e equipes móveis; filosofia em duas linhas por família; fazem a estrutura e compram os sistemas; designação do catálogo; nomes por tradição de cada estatal; margem regulada; licenças de 3 a 5%; pesquisa de 8 a 12%; prazo de 8 a 12 anos; produtos 10 a 20% mais caros; dividendos modestos; fator ×1,5 no material; frota de 300 mil veículos de combate; as três privadas, Beaumont Propulsion, Corbeau Systems e Du Val's Division, e de 12 a 15 fornecedores com efeito de regra (fichas próprias); preços do catálogo refeitos em documento próprio; inventados do catálogo para as estatais; Hotspur fora do catálogo; nomes Royal Ordnance, Royal Dockyards e Royal Aircraft Works.
 
 ### JOGADOR (23/12/2026)
 

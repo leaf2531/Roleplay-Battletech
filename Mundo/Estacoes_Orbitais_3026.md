@@ -87,11 +87,13 @@ Nos sistemas sem estação de recarga, os preços sobem 10% (`Planetas_e_Qualida
 
 ### 3.1 O que faz
 
-A estação de defesa é a âncora da frota de defesa de um planeta rico [JOGADOR]. Não persegue ninguém: espera em órbita e dá às Combat Ships do defensor o que elas não têm sozinhas.
+A estação de defesa é a âncora da frota de defesa de um planeta rico [JOGADOR]. Não persegue ninguém: espera e dá às Combat Ships do defensor o que elas não têm sozinhas.
 
-1. **Base de caças:** hangares para 30 a 60 caças, que decolam já na órbita, sem gastar meio dia de viagem.
+**Onde fica:** geralmente na zona legal de combate, a 200.000 km do planeta ou mais, porque na órbita é proibido lutar (`Frota_Espacial_3026.md`, seção 8.1) [JOGADOR, 23/12/2026]. É alvo militar a qualquer momento.
+
+1. **Base de caças:** hangares para 30 a 60 caças, que decolam já na zona de combate, sem gastar horas de viagem.
 2. **Rearmamento e reparo:** docas onde uma fragata recarrega munição em horas e repara blindagem em dias, sem ir a um estaleiro.
-3. **Sensores e comando:** o maior radar da órbita e a sala de comando da defesa do sistema.
+3. **Sensores e comando:** o maior radar do sistema e a sala de comando da defesa do sistema.
 4. **Fogo:** baterias pesadas e principais que nenhuma Combat Ship carrega.
 
 ### 3.2 Especificações
@@ -212,7 +214,7 @@ Valem as regras de `Regras_de_Combate_Espacial.md`, com estas diferenças:
 ## 6. Leis [JOGADOR quanto às Convenções; INVENÇÃO quanto à aplicação]
 
 - **Estações de comércio e controle e estações de recarga** são infraestrutura civil pelas Convenções de Ares (`Politica_Leis_e_Nobreza_3026.md`): atacá-las é crime de guerra, salvo se dispararem primeiro ou abrigarem forças militares. Uma estação que lança caças contra o invasor perde a proteção.
-- **Estações de defesa e estaleiros** são alvos militares legítimos. Tomados, são presa da Casa que os tomou; destruir um estaleiro com operários a bordo, sem dar tempo de evacuar, é crime de guerra.
+- **Estações de defesa e estaleiros** são alvos militares legítimos. O estaleiro em órbita, porém, só pode ser tomado depois de vencida ou retirada a frota do defensor: ali não se trava batalha [DEDUÇÃO]. Tomados, são presa da Casa que os tomou; destruir um estaleiro com operários a bordo, sem dar tempo de evacuar, é crime de guerra.
 - **Direito de presa** sobre estações tomadas por mercenários e piratas: o de `Frota_Espacial_3026.md`, seção 8.
 
 ---

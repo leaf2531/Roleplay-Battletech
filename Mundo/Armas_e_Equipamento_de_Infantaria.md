@@ -744,7 +744,7 @@ Du Val's Division, Sirdar · 3006 · canhão sem recuo de 84 mm · reutilizável
 
 ### 13.1 Antiaérea portátil
 
-Os cinco modelos das Casas e as regras deles estão em `Regras_de_Combate.md`, seção 2.14.
+As regras gerais e a lista dos cinco modelos das Casas estão em `Regras_de_Combate.md`, seção 2.14; a guiagem de cada um, nas regras da Casa, seção 4.
 
 **AA-01 · Delacroix FIM-68 "Whipcord"** [JOGADOR]
 Delacroix Armaments · 3009 · míssil de 72 mm guiado por calor, de todos os lados · unidade de disparo reutilizável, tubo descartável · 5 kg a unidade, 11 kg cada tubo · 3.900 C-bills a unidade, 3.250 cada míssil
@@ -865,7 +865,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 
 ### 16.1 Forças Armadas da Federação dos Sóis (AFFS)
 
-O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Os esquadrões especializados, que se encaixam nos pelotões conforme a missão, estão em `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md`, seção 5 [JOGADOR].
+O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Os esquadrões especializados, que se encaixam nos pelotões conforme a missão, estão em `Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md`, seção 5 [JOGADOR].
 
 **Armas por função**
 | Função | Principal | Secundária |

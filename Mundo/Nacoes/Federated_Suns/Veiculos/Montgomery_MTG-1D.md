@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 23/12/2026.
 >
-> Relacionados: `../Armas/Congreve_e_Hale.md` (os lançadores e toda a munição deles), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.3, 2.12, 4.4, 4.5, 8 e 10), `../Regras/Doutrina_da_AFFS.md` (peças RK e ML), `../Empresas/Royal_Ordnance.md` (fabricante), `Bradley_BRD-2D.md` e `Churchill_CHL-1D.md`.
+> Relacionados: `../Armas/Congreve_e_Hale.md` (os lançadores e toda a munição deles), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.3, 2.12, 4.4, 4.5, 8 e 10), `../Doutrina/Doutrina_da_AFFS.md` (peças RK e ML), `../Empresas/Royal_Ordnance.md` (fabricante), `Bradley_BRD-2D.md` e `Churchill_CHL-1D.md`.
 
 | Com o Congreve | Com o Hale |
 |---|---|
@@ -219,7 +219,7 @@ O **MTG-1D-S** tem o mesmo casco, sem lançador: um guindaste de 5 t, dois jogos
 
 Arma tática: trabalha dentro de um **destacamento grande** ou na **defesa de uma base.** Pode acompanhar o combate de perto, porque atira longe, mas **depende dos outros para continuar vivo.**
 
-### 9.1 Como peça [`../Regras/Doutrina_da_AFFS.md`, seção 5]
+### 9.1 Como peça [`../Doutrina/Doutrina_da_AFFS.md`, seção 5]
 
 | Sigla | Peça | O que tem | Regra |
 |---|---|---|---|
@@ -413,7 +413,7 @@ Ano, designações, M-30R e Hedgehog como nomes, disposição interna, cronologi
 
 ### Pendências
 - A ficha de sustentação da Royal Ordnance não foi refeita com a produção deste carro.
-- Vagas da bateria nas divisões típicas: ver `../Regras/Doutrina_da_AFFS.md`, seção 7.4.
+- Vagas da bateria nas divisões típicas: ver `../Doutrina/Doutrina_da_AFFS.md`, seção 7.4.
 
 ### Nomes
 A busca no Sarna, em 23/12/2026, não trouxe veículo chamado Montgomery.

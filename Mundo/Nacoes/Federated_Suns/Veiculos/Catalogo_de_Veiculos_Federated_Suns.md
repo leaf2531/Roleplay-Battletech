@@ -4,7 +4,7 @@
 >
 > Marcas: **[CÂNONE]**, **[RETCON]**, **[JOGADOR]**, **[INVENÇÃO]** e **[NÃO VERIFICADO]**, como no catálogo geral.
 >
-> Relacionados: `../Regras/Regras_da_Federated_Suns.md` (modelos de armas, mísseis e peças), `../Regras/Doutrina_da_AFFS.md`, `../Empresas/Base_Industrial_Federated_Suns.md` (quem fabrica o quê, seção 7).
+> Relacionados: `../Regras/Regras_da_Federated_Suns.md` (modelos de armas, mísseis e peças), `../Doutrina/Doutrina_da_AFFS.md`, `../Empresas/Base_Industrial_Federated_Suns.md` (quem fabrica o quê, seção 7).
 
 ---
 

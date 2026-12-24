@@ -218,7 +218,7 @@ Quem falha nos exames de cidadania vira **Servitor** e pode trabalhar até conqu
 | Quem recebe | A CCAF. Mercenário, só com contrato da CCAF em vigor |
 | 'Mech novo de fábrica | Sai com o comum. O *Dongmian* é montado na oficina |
 
-Não engana radar, olho nem ouvido. A regra está em `../../../Regras_de_Combate.md`, seção 2.18.
+Não engana radar, olho nem ouvido. A regra está em `../Regras/Regras_da_Capellan_Confederation.md`, seção 5.
 
 ### 6.6 Lingyun Dianzi
 

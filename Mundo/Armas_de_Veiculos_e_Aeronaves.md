@@ -539,7 +539,7 @@ Uma bateria de longo alcance que acerta uma DropShip em descida faz 5 por míssi
 
 ### 5.5 O nível médio [JOGADOR, 23/12/2026]
 
-Entre o curto alcance, de 10 km, e o longo, de 40, a Federação tem o ***Parapet***, disparado do lançador modular *Hale*: 14 de dano, 25 km, teto de 18.000 m, 0,35 t, 30.000 C-bills. O mesmo lançador aceita mísseis antinavio, de ataque ao solo e anti-'Mech: `Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`, seção 5. Os das outras Casas ficam [a definir].
+Entre o curto alcance, de 10 km, e o longo, de 40, a Federação tem o ***Parapet***, disparado do lançador modular *Hale*: 14 de dano, 25 km, teto de 18.000 m, 0,35 t, 30.000 C-bills. O mesmo lançador aceita mísseis antinavio, de ataque ao solo e anti-'Mech: `Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`, seção 5. Os das outras Casas ficam [a definir], nas regras de cada uma, seção 4.
 
 ---
 
@@ -977,7 +977,7 @@ Estas regras ampliam as minas terrestres de `Regras_de_Combate_Naval.md`, seçã
 
 ### 13.1 Armas combinadas [JOGADOR]
 
-> Na AFFS, a mistura é permanente a partir da companhia (com 'Mechs) e da divisão (sem 'Mechs): `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md` [JOGADOR, 23/12/2026]. O texto abaixo é o padrão geral das outras Casas.
+> Na AFFS, a mistura é permanente a partir da companhia (com 'Mechs) e da divisão (sem 'Mechs): `Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md` [JOGADOR, 23/12/2026]. O texto abaixo é o padrão geral das outras Casas, até a doutrina de cada uma dizer outra coisa.
 
 **O grupo de combate**
 - Cada batalhão de 'Mechs recebe companhias anexas:
@@ -1019,16 +1019,16 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 | **Disparar e sair** | Obus ou morteiro com computador balístico (2.15) | A peça dispara e se move até metade dos PM no mesmo turno; a contrabateria contra ela leva +2 |
 | **Supressão** | Arma de cadência: ISM Gun, Light, Rapid ou Storm Gun, Grenade Gun, Flak Gun, artilharia ou morteiro | A arma dispara no hexágono, sem rolar e sem dano. No turno seguinte, quem está nele leva +1 em todos os ataques; a infantaria, +2, e não avança |
 
-**As doutrinas de cada Casa** [INVENÇÃO sobre o caráter CÂNONE de cada exército]:
+**As doutrinas de cada Casa** dizem quais manobras a tripulação faz sem rolar. Estão nas regras da Casa, seção 2 [JOGADOR, 23/12/2026]:
 
-| Casa | Doutrina | Manobras de doutrina | Traço |
-|---|---|---|---|
-| **Federação dos Sóis** | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 2 | idem | idem |
-| **Comunidade de Lyran** | Massa de fogo e blindagem pesada | Casco abaixo, supressão | Blindados pesados e artilharia em quantidade |
-| **Combine Draconis** | Ataque, infiltração e emboscada | Vigilância | Ataques noturnos; tripulações relutam em recuar |
-| **Confederação Capelana** | Defesa em profundidade e engano | Casco abaixo, disparar e sair | Iscas, emissores falsos e posições preparadas |
-| **Liga dos Mundos Livres** | Doutrina de cada província | Duas, escolhidas por província; por padrão, casco abaixo e disparar e sair | Equipamento variado |
-| **Mercenários e Periferia** | A da unidade | As da ficha da unidade | — |
+| Casa | Manobras de doutrina | Doutrina |
+|---|---|---|
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md` | `Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md` |
+| Comunidade de Lyran | `Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md` | `Nacoes/Lyran_Commonwealth/Doutrina/Doutrina_da_LCAF.md` |
+| Combine Draconis | `Nacoes/Draconis_Combine/Regras/Regras_do_Draconis_Combine.md` | `Nacoes/Draconis_Combine/Doutrina/Doutrina_da_DCMS.md` |
+| Confederação Capelana | `Nacoes/Capellan_Confederation/Regras/Regras_da_Capellan_Confederation.md` | `Nacoes/Capellan_Confederation/Doutrina/Doutrina_da_CCAF.md` |
+| Liga dos Mundos Livres | `Nacoes/Free_Worlds_League/Regras/Regras_da_Free_Worlds_League.md` | `Nacoes/Free_Worlds_League/Doutrina/Doutrina_da_FWLM.md` |
+| Mercenários e Periferia | As da ficha da unidade | A da unidade |
 
 ### 13.3 Transportes da infantaria mecanizada [JOGADOR]
 
@@ -1051,99 +1051,33 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 
 ## 14. Modelos por Casa [JOGADOR quanto ao critério; INVENÇÃO quanto aos nomes e aos traços]
 
-Cada traço altera pouco os números da família. As classes que a tabela não mostra seguem a mesma designação com o calibre delas. Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem. Os da Federação dos Sóis estão nas regras dela, `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3 [JOGADOR, 23/12/2026].
+Cada traço altera pouco os números da família. As classes que a tabela não mostra seguem a mesma designação com o calibre delas. Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem.
 
-### 14.1 Tank Gun
+**Os fabricantes, os traços e os preços estão nas regras de cada Casa, seção 3** [JOGADOR, 23/12/2026]. A subseção tem o mesmo número: a 14.1 daqui é a 3.1 de lá.
 
-| Casa | Designação (média) | Fabricante | Nome | Traço |
-|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.1 | idem | idem | idem |
-| Comunidade de Lyran | KwK 120/55 | Brandt Waffenwerke | — | O padrão de referência da Esfera; munição 10% mais barata |
-| Combine Draconis | Type 14, 120 mm | Kanemitsu Kōgyō | Hayate | Carregador automático de fábrica: tripulação de 3 |
-| Confederação Capelana | ZPT-125 | Fang Heavy Industries | — | Carrossel no casco (8.5) e carregador automático; 11 t |
-| Liga dos Mundos Livres | Mod. 120/52 | Ferrante Armi | Lancia | Mira térmica estabilizada embutida, sem custo |
+| Casa | Documento |
+|---|---|
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md` |
+| Comunidade de Lyran | `Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md` |
+| Combine Draconis | `Nacoes/Draconis_Combine/Regras/Regras_do_Draconis_Combine.md` |
+| Confederação Capelana | `Nacoes/Capellan_Confederation/Regras/Regras_da_Capellan_Confederation.md` |
+| Liga dos Mundos Livres | `Nacoes/Free_Worlds_League/Regras/Regras_da_Free_Worlds_League.md` |
 
-### 14.2 Giantslayer Gun
+**Índice dos modelos:**
 
-| Casa | Designação (média) | Fabricante | Nome | Traço |
-|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.2 | idem | idem | idem |
-| Comunidade de Lyran | PaK 125 | Kessler Rüstung | Riesentöter | Perfil pesado de fábrica (2.5) |
-| Combine Draconis | Type 20, 120 mm | Tōdō Heiki | Onikiri | Cabeça esmagável como munição de dotação, ao preço do penetrador |
-| Confederação Capelana | ZPT-125A | Fang Heavy Industries | Tulong | 17 t; carrossel no casco |
-| Liga dos Mundos Livres | Mod. 120/58 | Ferrante Armi | Gigantomachos | Carga oca em tandem como munição de dotação, com +1 disparo por tonelada |
-
-### 14.3 Light Gun
-
-| Casa | Designação (leve) | Fabricante | Traço |
-|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.3 | idem | idem |
-| Comunidade de Lyran | MK 30-2 | Brandt Waffenwerke | Explosivo programável de dotação |
-| Combine Draconis | Type 09, 30 mm | Kanemitsu Kōgyō | Rajada de 6 projéteis de 1 |
-| Confederação Capelana | ZPT-30, de 2 canos | Fang Heavy Industries | Rajada de 6 projéteis de 1; −1 disparo por tonelada |
-| Liga dos Mundos Livres | Mod. 35/90 | Ferrante Armi | 35 mm como Light Gun: alcance da Rapid Gun, peso da Light Gun, 40 disparos por tonelada |
-
-### 14.4 Lineguide Missile
-
-| Casa | Designação (média) | Fabricante | Nome | Guiagem e traço |
-|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.4 | idem | idem | idem |
-| Comunidade de Lyran | LFK 3 | Kessler Rüstung | Spieß | Fio; ogiva de 13 |
-| Combine Draconis | Type 16 FGM | Kanemitsu Kōgyō | Hachi | Feixe laser; voo mais rápido: até 3 km no mesmo turno |
-| Confederação Capelana | HJ-9 | Wei Arsenal | Hongjian | Feixe laser; metade do preço do míssil; +1 para acertar |
-| Liga dos Mundos Livres | — | Argyros Systems | Akontio | Fio com câmera térmica; ignora a fumaça comum |
-
-### 14.5 Field Howitzer
-
-| Casa | Designação (média) | Fabricante | Traço |
-|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.5 | idem | idem |
-| Comunidade de Lyran | PzH 155/52 | Kessler Rüstung | Alcance de 32 km; 40 com propulsão adicional |
-| Combine Draconis | Type 05, 155 mm | Kanemitsu Kōgyō | Peça leve de 11 t |
-| Confederação Capelana | PLZ-155 | Fang Heavy Industries | Metade do preço da munição guiada inercial |
-| Liga dos Mundos Livres | Mod. 155/39 | Ferrante Armi | Cano curto: 26 km; 10 t |
-
-### 14.6 Flak Gun e Flak-Missile System
-
-| Casa | Flak Gun (média) | Flak-Missile System (média) | Traço |
-|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.6 | idem | idem |
-| Comunidade de Lyran | FlaK 35 Zwilling, Brandt | LFK Schirm, Kessler | Munição programável de dotação |
-| Combine Draconis | Type 11, 35 mm, Kanemitsu | Type 22 Tsurugi, Kanemitsu | Mira térmica de busca: sem radar ligado até o disparo |
-| Confederação Capelana | PGZ-30, Fang | PGZ-30M Tianzhao, Wei | Mais 4 mísseis prontos no sistema |
-| Liga dos Mundos Livres | Mod. 40/70, Ferrante | Aspis, Argyros | Flak Gun pesada no lugar da média, com 10 t |
-
-### 14.7 Mísseis de aeronave
-
-| Casa | Air-to-Air leve | Air-to-Air médio | Air-to-Air pesado | Ground Attack | Heavy Attack (anti-'Mech) | Antirradiação | Antinave |
-|---|---|---|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.7 | idem | idem | idem | idem | idem | idem |
-| Comunidade de Lyran | Rundblick: infravermelho de todos os aspectos | Fernblick: radar ativo | Fernspeer: estatorreator, +20 km | Nachtjäger (médio): infravermelho, ignora escuro e fumaça | — | — | — |
-| Combine Draconis | Kitsunebi: infravermelho de imagem; sinalizadores só +1 | Mimizuku: infravermelho de imagem passivo | — | Tobi (leve): laser semiativo | Kabutowari (médio): tandem; infravermelho de imagem | — | Kiri (médio): dispara e esquece |
-| Confederação Capelana | Shiliu: fragmentação; +2 de dano contra aeronaves | Lianhuan: haste contínua; +1 de dano | — | Shenjian (leve): radar milimétrico, dispara e esquece | — | Tingfeng (leve) | — |
-| Liga dos Mundos Livres | Smeriglio: radar ativo curto; imune a sinalizadores | Astore: comando por rádio, imune a sinalizadores | — | Martello (pesado): contra estruturas, ×1,5 | — | Segugio (médio): memória de posição | — |
+| Seção | Família | Federação | Lyran | Combine | Capelana | Liga |
+|---|---|---|---|---|---|---|
+| 14.1 | Tank Gun | M-118 *Longarm* | KwK 120/55 | Type 14 *Hayate* | ZPT-125 | Mod. 120/52 *Lancia* |
+| 14.2 | Giantslayer Gun | M-122 *Dragonbane* | PaK 125 *Riesentöter* | Type 20 *Onikiri* | ZPT-125A *Tulong* | Mod. 120/58 *Gigantomachos* |
+| 14.3 | Light Gun | M-230; M-30R; M-30RT | MK 30-2 | Type 09 | ZPT-30 | Mod. 35/90 |
+| 14.4 | Lineguide Missile | FGM-71 *Lancer*; FGM-93 *Affût*; FGM-102 *Hallali*; DV-M3 *Arbalétrier* | LFK 3 *Spieß* | Type 16 FGM *Hachi* | HJ-9 *Hongjian* | *Akontio* |
+| 14.5 | Field Howitzer | M-155 L/52; M-203 | PzH 155/52 | Type 05 | PLZ-155 | Mod. 155/39 |
+| 14.6 | Flak Gun e Flak-Missile System | M-35 duplo; M-9 Bulwark | FlaK 35 Zwilling; LFK Schirm | Type 11; Type 22 Tsurugi | PGZ-30; PGZ-30M Tianzhao | Mod. 40/70; Aspis |
+| 14.7 | Mísseis de aeronave | Gadfly, Highreach, Farcaster, Lookdown, AGM-163 Bodkin, Gimlet | Rundblick, Fernblick, Fernspeer, Nachtjäger | Kitsunebi, Mimizuku, Tobi, Kabutowari, Kiri | Shiliu, Lianhuan, Shenjian, Tingfeng | Smeriglio, Astore, Martello, Segugio |
+| 14.8 | Tankbuster Cannon | M-61A *Thunderhand* | MK 30-7 *Hammerschlag* | Type 18 *Kanabō* | — | Mod. 30/7 *Martellone* |
+| 14.9 | Arc Cannon | M-10E *Stormcall* | Blitzkanone 10 *Blitzschlag* | Type 19E *Raijin* | *Leigong* | *Keraunos* |
 
 Os nomes antigos sem uso ficam livres para modelos futuros: Funkenflug, Scintilla e Xunlei.
-
-### 14.8 Tankbuster Cannon
-
-| Casa | Designação (média) | Fabricante | Nome | Traço |
-|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.8 | idem | idem | idem |
-| Comunidade de Lyran | MK 30-7 | Kessler Rüstung | Hammerschlag | 17 t |
-| Combine Draconis | Type 18, 30 mm | Tōdō Heiki | Kanabō | Cabeça esmagável de dotação |
-| Confederação Capelana | — | — | — | Compra dos outros |
-| Liga dos Mundos Livres | Mod. 30/7 | Ferrante Armi | Martellone | Pode ser montado em casulo externo de 4 pontos |
-
-### 14.9 Arc Cannon
-
-| Casa | Designação (média) | Fabricante | Nome | Traço |
-|---|---|---|---|---|
-| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.9 | idem | idem | idem |
-| Comunidade de Lyran | Blitzkanone 10 | Kessler Rüstung | Blitzschlag | 10 t |
-| Combine Draconis | Type 19E | Tōdō Heiki | Raijin | O arco atordoa a eletrônica: −1 para o alvo atacar no turno seguinte |
-| Confederação Capelana | — | Fang Heavy Industries | Leigong | 175.000 |
-| Liga dos Mundos Livres | — | Argyros Systems | Keraunos | Alcance longo de 20 hexágonos |
 
 ---
 

@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 23/12/2026.
 >
-> Relacionados: `../Regras/Doutrina_da_AFFS.md` (peça TC e divisão de linha motorizada), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.6, 2.7, 8.7, 12.1 e 13.3), `../../../Regras_de_Combate.md` (seção 2.15), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `Bradley_BRD-2D.md`.
+> Relacionados: `../Doutrina/Doutrina_da_AFFS.md` (peça TC e divisão de linha motorizada), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.6, 2.7, 8.7, 12.1 e 13.3), `../../../Regras_de_Combate.md` (seção 2.15), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `Bradley_BRD-2D.md`.
 
 | De frente | Com a rampa aberta |
 |---|---|
@@ -56,7 +56,7 @@ William Slim, general britânico do século XX, assumiu na Birmânia um exércit
 
 ### 2.2 O problema [INVENÇÃO]
 
-Até 3012, o transporte da Federação era o Drover DRV-8D, com um esquadrão por carro, ou o caminhão Hauler, com vinte homens atrás de uma chapa. A reforma do esquadrão para seis (`../Regras/Doutrina_da_AFFS.md`, seção 2) deixou o Drover com lugar vazio e o pelotão espalhado por quatro carros. O Intendente pediu cinco coisas:
+Até 3012, o transporte da Federação era o Drover DRV-8D, com um esquadrão por carro, ou o caminhão Hauler, com vinte homens atrás de uma chapa. A reforma do esquadrão para seis (`../Doutrina/Doutrina_da_AFFS.md`, seção 2) deixou o Drover com lugar vazio e o pelotão espalhado por quatro carros. O Intendente pediu cinco coisas:
 
 1. dois esquadrões por carro;
 2. a tropa inteira no chão em um turno, por trás;
@@ -291,7 +291,7 @@ O comandante conduz o carro e fala com os sargentos enquanto o atirador atira. N
 
 ## 10. Emprego
 
-### 10.1 A peça TC [`../Regras/Doutrina_da_AFFS.md`, seção 5.3]
+### 10.1 A peça TC [`../Doutrina/Doutrina_da_AFFS.md`, seção 5.3]
 
 | | |
 |---|---|

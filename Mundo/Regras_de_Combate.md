@@ -103,26 +103,7 @@ Decisão do jogador, 18/12/2026.
 - **Precisão.** Os foguetes não têm guiagem e são imprecisos [CÂNONE]. O modificador exato de acerto e o uso da tabela de acertos de salva ficam [NÃO VERIFICADO].
 - **Na narrativa** [INVENÇÃO]: ogivas de fragmentação, contra infantaria, ou altamente explosivas, contra estruturas e fortificações. Nas regras, o dano é o mesmo.
 
-**RETCON: o sistema de defesa de ponto Igel.** No cânone, o AMS deixa de ser fabricado na Esfera Interna em 2835 e só volta em 3040, com a Federated Commonwealth [CÂNONE]. No roleplay, a Comunidade de Lyran fabrica desde 2966 uma cópia primitiva, o Igel, derivada do sistema de rastreamento Garret D2j do Rifleman: menos eficiente que o AMS contra mísseis, melhor contra helicópteros e VTOLs e capaz de atirar como metralhadora contra infantaria. O AMS de 3040 continua sendo a redescoberta do sistema verdadeiro (decisão do jogador, 18/12/2026). Em 3026, o Igel equipa o tanque Dreadnought (`Nacoes/Lyran_Commonwealth/Veiculos/Dreadnought_DRN-1S.md`).
-
-| Modo | Efeito [INVENÇÃO] |
-|---|---|
-| Antiaéreo | Contra helicópteros e VTOLs: dano 2; alcances 3 / 6 / 9 (90 / 180 / 270 m); −1 no número para acertar, pelo radar |
-| Antipessoal | Como uma metralhadora: dano 2; alcances 1 / 2 / 3 (30 / 60 / 90 m); regra das metralhadoras contra infantaria |
-| Antimíssil | Automático, contra uma salva por turno que atinja a unidade: com 4 a 6 num dado, derruba metade dos mísseis que acertariam (arredondado para baixo); gasta um disparo |
-
-Peso 1,5 t; calor 1; munição a 100 disparos por tonelada, 1.000 C-bills por tonelada; 60.000 C-bills [INVENÇÃO]. Um modo por turno; sem escolha, fica no antimíssil.
-
-**RETCON: o canhão Shuanglian e a postura de escudo.** No cânone, o Ultra AC/5 está extinto na Esfera Interna desde 2915 e só volta em 3035, e o AMS só volta em 3040 [CÂNONE]. No roleplay, a Confederação Capelana fabrica desde 3014 o Shuanglian, uma cópia primitiva do UAC/5 que consegue a cadência dupla com quatro canos rotativos, e o usa num tiro antimíssil manual que protege a formação (decisão do jogador, 18/12/2026). Em 3026, os dois equipam o blindado antiaéreo Tiedun (`Nacoes/Capellan_Confederation/Veiculos/Tiedun_TD-2L.md`).
-
-**RETCON de 19/12/2026:** como arma de veículo, a cópia do Ultra passa à família Storm Gun (`Armas_de_Veiculos_e_Aeronaves.md`, seção 2.3), no modelo SG 57-RA *Houyi*. A cadência dupla vira a rajada longa: 4 projéteis de 3, gastando 4 disparos, com o mesmo emperramento em 2 ou 3. A postura de escudo continua, com os números abaixo, e passa a engajar também um míssil guiado único (Lineguide, míssil ar-terra), que é destruído com o mesmo resultado que tira metade de uma salva. As duas primeiras linhas da tabela abaixo ficam substituídas.
-
-| Regra | Efeito [INVENÇÃO] |
-|---|---|
-| Shuanglian, tiro normal (substituída em 19/12/2026) | Como um AC/5 do calibre e do perfil da arma (no Tiedun, 57 mm, perfil rápido); 8 t; munição de AC/5. Hoje: o tiro a tiro e a rajada da Storm Gun |
-| Shuanglian, cadência dupla (substituída em 19/12/2026 pela rajada longa) | Gasta dois disparos; uma jogada para acertar; se acertar, um dado: de 1 a 3, um projétil atinge; de 4 a 6, dois. Com 2 ou 3 nos dados da jogada para acertar, o canhão emperra até o fim do combate |
-| Postura de escudo | Declarada no início do turno; os canhões não atacam outros alvos. Cada canhão engaja uma salva de LRM, de SRM ou de foguetes contra o próprio veículo ou contra uma unidade amiga a até 3 hexágonos (90 m) |
-| Postura de escudo, efeito | Tiro normal: gasta um disparo; com 4 a 6 num dado, a salva perde metade dos mísseis que acertariam (arredondado para baixo), ou o míssil guiado é destruído. Rajada longa (antes, cadência dupla): gasta quatro disparos (antes, dois); com 3 a 6, o mesmo efeito; com 1, o canhão emperra. +1 no dado com um operador de radar no posto |
+**RETCON: equipamento próprio de uma Casa.** Duas cópias primitivas de lostech têm regra na pasta de quem as fabrica: o sistema de defesa de ponto ***Igel***, da Comunidade de Lyran (`Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md`, seção 6), e o canhão ***Shuanglian*** com a postura de escudo, da Confederação Capelana (`Nacoes/Capellan_Confederation/Regras/Regras_da_Capellan_Confederation.md`, seção 6).
 
 ### 2.5 Calibres e perfis dos autocanhões [RETCON]
 
@@ -405,13 +386,13 @@ Decisão do jogador, 19/12/2026: uma família própria, em três níveis, para t
 
 **Os modelos de cada Casa** [JOGADOR quanto aos nomes por Casa; INVENÇÃO quanto aos nomes e às guiagens]:
 
-| Casa | Portátil | Curto alcance | Longo alcance |
-|---|---|---|---|
-| **Federação dos Sóis** | **Whipcord**; `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 4 | **Palisade**; a mesma seção | **Watchtower**; a mesma seção |
-| **Comunidade de Lyran** | **Stachel**: infravermelho de todos os aspectos; sinalizadores, +2; preço ×1,3 | **Wachhund**: radar ativo, dispara e esquece; manobra do alvo, +1; preço ×1,5 | **Himmelswacht**: radar ativo terminal; o radar da bateria pode desligar depois do disparo; manobra do alvo, +1; preço ×1,5 |
-| **Combine Draconis** | **Tsubute**: infravermelho de imagem; sinalizadores, só +1; preço ×1,5 | **Yumitori**: infravermelho de imagem; dispensa radar, e o veículo não emite nada; sinalizadores, +1 | **Tenshu**: duas ogivas de 10 em sequência; se a primeira errar, a segunda rola de novo com +2 |
-| **Confederação Capelense** | **Fengwei**: infravermelho simples; +1 para acertar; sinalizadores, +2; metade do preço | **Tiebi**: radar semiativo com ogiva de fragmentação; +2 de dano no lugar do +1 da espoleta | **Tianmen**: de saturação; cada lançamento dispara 2 mísseis de 12, com rolagens próprias; faixa longa só até 30 km; metade do preço por míssil |
-| **Liga dos Mundos Livres** | **Strale**: comando por rádio; o atirador guia até o impacto, parado; imune a sinalizadores; manobra do alvo, +2 | **Phylax**: comando por rádio com câmera térmica; imune a sinalizadores; não emite radar; manobra do alvo, +2 | **Pharos**: radar semiativo de alcance maior: faixa longa até 60 km, teto de 30.000 m; preço ×1,3 |
+| Casa | Portátil | Curto alcance | Longo alcance | Guiagem e efeito |
+|---|---|---|---|---|
+| Federação dos Sóis | Whipcord | Palisade | Watchtower | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 4 |
+| Comunidade de Lyran | Stachel | Wachhund | Himmelswacht | `Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md`, seção 4 |
+| Combine Draconis | Tsubute | Yumitori | Tenshu | `Nacoes/Draconis_Combine/Regras/Regras_do_Draconis_Combine.md`, seção 4 |
+| Confederação Capelana | Fengwei | Tiebi | Tianmen | `Nacoes/Capellan_Confederation/Regras/Regras_da_Capellan_Confederation.md`, seção 4 |
+| Liga dos Mundos Livres | Strale | Phylax | Pharos | `Nacoes/Free_Worlds_League/Regras/Regras_da_Free_Worlds_League.md`, seção 4 |
 
 Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem.
 
@@ -494,7 +475,7 @@ Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 
 
 ### 2.18 Ataque físico e variantes de miômero [CÂNONE quanto aos modificadores de acerto; RETCON quanto às variantes]
 
-Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. As da Federação estão em `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 5 (os fabricantes, em `Nacoes/Federated_Suns/Empresas/Cadeia_de_Recursos_Federated_Suns.md`, seção 5); a do Combine, em `Nacoes/Draconis_Combine/Empresas/Cadeia_de_Recursos_Draconis_Combine.md`, seção 6.5; a da Confederação Capelana, em `Nacoes/Capellan_Confederation/Empresas/Cadeia_de_Recursos_Capellan_Confederation.md`, seção 6.5; a da Liga dos Mundos Livres, em `Nacoes/Free_Worlds_League/Empresas/Cadeia_de_Recursos_Free_Worlds_League.md`, seção 6.5; a da Comunidade de Lyran, em `Nacoes/Lyran_Commonwealth/Empresas/Cadeia_de_Recursos_Lyran_Commonwealth.md`, seção 6.5.
+Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabricante, com efeito de regra. O efeito e o preço de cada uma estão nas regras da Casa, seção 5.
 
 **O ataque físico de base.**
 
@@ -506,17 +487,22 @@ Decisão do jogador, 23/12/2026: o miômero comum de 3026 tem variantes de fabri
 | Empurrão | Nenhum | −1 |
 | Investida | Conforme o peso e a distância corrida [NÃO VERIFICADO] | +0 |
 
-**As variantes.**
+**O comum e o civil.**
 
 | Miômero | Efeito | Preço da peça |
 |---|---|---|
 | Comum, da montadora | Nenhum | 6.000 × t |
-| De força (Atherton *Stevedore*), de calor (Vauquelin *Fleuve*) e barato (Brackley *Hessian*), da Federação | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 5 | idem |
-| De velocidade (Metals of the Earth Type 24 *Hayase*), só da DCMS | +1 de movimento ao correr; +1 de calor no turno em que correr | 4.800 × t |
-| Frio (Jinsi Xianwei JX-26 *Dongmian*), da CCAF | Com o 'Mech parado, mira e sensor térmico inimigos só o acham na metade do alcance. Andando, nenhum ganho; depois de atirar, o efeito some até o fim do turno seguinte | 6.000 × t |
-| Regulável (Vlákna Sedláček VS-2 *Výhybka*) | Em 1 hora de oficina, com o 'Mech desligado, o técnico escolhe um dos dois: +10% de dano físico, arredondado para cima, ou 1 ponto de calor a mais dissipado por turno. Vale até a próxima regulagem | 7.500 × t |
-| Resistente (Falkenried FM-5 *Hornhaut*) | O primeiro acerto crítico num atuador, em cada batalha, é ignorado: um por 'Mech, não um por membro. Depois, a proteção só volta com a troca do feixe: 1 dia de oficina e 5% do preço da peça | 7.500 × t |
 | Civil, em remendo | Perna: −1 de movimento. Braço: −20% de dano físico daquele braço, arredondado para baixo. Em qualquer um, +1 de calor por turno | 3.000 × t |
+
+**Quem faz qual:**
+
+| Casa | Variantes | Regra |
+|---|---|---|
+| Federação dos Sóis | De força, *Stevedore*; de calor, *Fleuve*; barato, *Hessian* | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 5 |
+| Comunidade de Lyran | Resistente, *Hornhaut* | `Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md`, seção 5 |
+| Combine Draconis | De velocidade, *Hayase*, só da DCMS | `Nacoes/Draconis_Combine/Regras/Regras_do_Draconis_Combine.md`, seção 5 |
+| Confederação Capelana | Frio, *Dongmian*, da CCAF | `Nacoes/Capellan_Confederation/Regras/Regras_da_Capellan_Confederation.md`, seção 5 |
+| Liga dos Mundos Livres | Regulável, *Výhybka* | `Nacoes/Free_Worlds_League/Regras/Regras_da_Free_Worlds_League.md`, seção 5 |
 
 - As sete variantes militares só valem com o 'Mech inteiro no mesmo miômero; misturadas, valem como o comum.
 - Num 'Mech de 50 t: soco de 5, chute de 10; com um braço remendado, soco de 4.

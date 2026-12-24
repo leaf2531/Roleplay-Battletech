@@ -217,7 +217,7 @@ Desde 19/12/2026, as armas do Mörder são da família de aeronave de `../../../
 | Arma | Designação | O que a designação diz | Nome |
 |---|---|---|---|
 | Canhão do nariz | **ACN 27-MR** | Aircraft Cannon, 27 mm, classe Média, Revólver | *Schachmatt*, xeque-mate |
-| Mísseis das baias | Rundblick e Fernblick | Os modelos liranos da família de mísseis ar-ar (seção 14.7) | — |
+| Mísseis das baias | Rundblick e Fernblick | Os modelos liranos da família de mísseis ar-ar (`../Regras/Regras_da_Lyran_Commonwealth.md`, seção 3.7) | — |
 
 ### 8.1 O canhão: ACN 27-MR *Schachmatt*
 

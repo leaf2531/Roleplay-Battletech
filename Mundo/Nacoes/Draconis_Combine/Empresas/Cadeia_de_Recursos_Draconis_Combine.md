@@ -246,7 +246,7 @@ Cinco mundos com letra A ou B para cerca de 350 sistemas [CÂNONE quanto aos 350
 | Quem recebe | Só a DCMS. Fora do Combine, só de 'Mech capturado |
 | 'Mech novo de fábrica | Sai com o comum. O *Hayase* é montado nas oficinas da Luthien Armor Works, na recuperação |
 
-A regra está em `../../../Regras_de_Combate.md`, seção 2.18.
+A regra está em `../Regras/Regras_do_Draconis_Combine.md`, seção 5.
 
 ### 6.6 Matabushi Computing Equipment [CÂNONE quanto à empresa e à divisão; INVENÇÃO quanto ao papel militar e aos números]
 

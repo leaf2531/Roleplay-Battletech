@@ -527,7 +527,7 @@ O exército tirou da ação três regras que estão no manual até hoje: escutar
 | Divisão mecanizada | 22: cinco pelotões e dois de comando, com 8 tanques; mais 4 ambulâncias; recuperação e pontes vêm do casco do Churchill |
 | Divisão blindada | 12: três pelotões, com 18 tanques |
 
-Organização de `../Regras/Doutrina_da_AFFS.md`, seção 7 [JOGADOR, 23/12/2026]. O esquadrão padrão das AFFS tem 6 e cabe inteiro num Bradley.
+Organização de `../Doutrina/Doutrina_da_AFFS.md`, seção 7 [JOGADOR, 23/12/2026]. O esquadrão padrão das AFFS tem 6 e cabe inteiro num Bradley.
 
 No pelotão misto, cada dupla de tanques tem a sua dupla de Bradley, 100 a 200 metros atrás e para o lado.
 

@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 23/12/2026.
 >
-> Relacionados: `../Regras/Doutrina_da_AFFS.md` (seções 1.3, 8.7, 10.4 e 11.1), `../../../Regras_de_Combate.md` (seções 2.15 a 2.17), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seção 10), `../Armas/Congreve_e_Hale.md`, `Montgomery_MTG-1D.md` (o canhão M-30R), `Slim_SLM-36D.md`, `../Empresas/Royal_Ordnance.md`, `../Empresas/Corbeau_Systems.md` e `../Empresas/Beaumont_Propulsion.md`.
+> Relacionados: `../Doutrina/Doutrina_da_AFFS.md` (seções 1.3, 8.7, 10.4 e 11.1), `../../../Regras_de_Combate.md` (seções 2.15 a 2.17), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seção 10), `../Armas/Congreve_e_Hale.md`, `Montgomery_MTG-1D.md` (o canhão M-30R), `Slim_SLM-36D.md`, `../Empresas/Royal_Ordnance.md`, `../Empresas/Corbeau_Systems.md` e `../Empresas/Beaumont_Propulsion.md`.
 
 | Configuração de comando | Configuração de combate |
 |---|---|
@@ -270,7 +270,7 @@ O fio de 10 km sai em 30 minutos. É o que se faz primeiro em toda parada de mai
 - **Pedido de fogo:** 1 turno a menos, com mínimo de 1.
 - **Ordem direta:** uma vez a cada 3 turnos, o comandante escolhe uma unidade ligada; ela age fora da ordem de iniciativa ou refaz um teste de firmeza.
 
-**Na campanha** (`../Regras/Doutrina_da_AFFS.md`, seções 1.3 e 10.4):
+**Na campanha** (`../Doutrina/Doutrina_da_AFFS.md`, seções 1.3 e 10.4):
 
 | Situação | Efeito |
 |---|---|
@@ -417,7 +417,7 @@ Cada Mammoth tem a sua **Headquarters Guard,** que nasce com ele em Kathil e nã
 
 - É uma divisão pequena, sem 'Mechs. O major do Mammoth a comanda.
 - **Firmeza de elite:** 5 ou mais. Com o Mammoth atacado à vista deles, não rolam.
-- **'Mechs:** a guarda não tem. Pede a lança de prontidão do exército (`../Regras/Doutrina_da_AFFS.md`, seção 11.5), e o pedido passa na frente de todos.
+- **'Mechs:** a guarda não tem. Pede a lança de prontidão do exército (`../Doutrina/Doutrina_da_AFFS.md`, seção 11.5), e o pedido passa na frente de todos.
 
 ### 10.2 Os três anéis
 
@@ -431,7 +431,7 @@ Cada Mammoth tem a sua **Headquarters Guard,** que nasce com ele em Kathil e nã
 
 ### 10.3 Quando os 'Mechs vêm [JOGADOR quanto a ser alvo de 'Mechs; ESTIMATIVA quanto às regras]
 
-É a operação que todo inimigo planeja (`../Regras/Doutrina_da_AFFS.md`, seção 11.4). Contra um Mammoth:
+É a operação que todo inimigo planeja (`../Doutrina/Doutrina_da_AFFS.md`, seção 11.4). Contra um Mammoth:
 
 | Modificador na rolagem de entrada do atacante | Valor |
 |---|---|

@@ -4,7 +4,7 @@
 >
 > Marcas: **[CÂNONE]**, **[RETCON]**, **[JOGADOR]**, **[INVENÇÃO]** e **[NÃO VERIFICADO]**, como no catálogo geral.
 >
-> Relacionados: `../Empresas/Armamentistas_Draconis_Combine.md` (quem fabrica) e `../../../Armas_de_Veiculos_e_Aeronaves.md` (armas e modelos da Casa, seção 14).
+> Relacionados: `../Empresas/Armamentistas_Draconis_Combine.md` (quem fabrica) e `../Regras/Regras_do_Draconis_Combine.md` (manobras, modelos de armas e mísseis).
 
 ---
 

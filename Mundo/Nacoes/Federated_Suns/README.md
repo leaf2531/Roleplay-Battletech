@@ -10,6 +10,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 |---|---|
 | [Doutrina de guerra terrestre da AFFS](Doutrina/Doutrina_da_AFFS.md) | Do esquadrão de seis ao alto comando de invasão |
 | [Doutrina de guerra espacial da AFFS](Doutrina/Doutrina_Espacial_da_AFFS.md) | Do grupo-tarefa à armada, e do salto ao desembarque |
+| [Doutrina de guerra marítima da AFFS](Doutrina/Doutrina_Maritima_da_AFFS.md) | Da flotilha ao grupo de batalha, e do fundo do oceano à praia |
 
 ## Regras
 

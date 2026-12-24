@@ -8,7 +8,7 @@
 >
 > **Este documento não cita modelos de nave nem de caça.** Fala de funções, como a doutrina terrestre [JOGADOR].
 >
-> Relacionados: `Doutrina_da_AFFS.md` (a guerra em terra), `../../../Frota_Espacial_3026.md` (as Line Ships e as leis, seção 8), `../../../Regras_de_Combate_Espacial.md`, `../../../Estacoes_Orbitais_3026.md`, `../../../Marines_3026.md`, `../../../Economia_das_Frotas_3026.md` e `../../../Combustivel_e_Propulsao_3026.md` (recarga, seção 8).
+> Relacionados: `Doutrina_da_AFFS.md` (a guerra em terra), `Doutrina_Maritima_da_AFFS.md` (a guerra no mar), `../../../Frota_Espacial_3026.md` (as Line Ships e as leis, seção 8), `../../../Regras_de_Combate_Espacial.md`, `../../../Estacoes_Orbitais_3026.md`, `../../../Marines_3026.md`, `../../../Economia_das_Frotas_3026.md` e `../../../Combustivel_e_Propulsao_3026.md` (recarga, seção 8).
 
 ---
 
@@ -188,9 +188,26 @@ Três frotas: **uma ataca, uma segura, uma fica fora.** É a regra do terço da 
 | Uma batalha espacial | O almirante mais graduado presente | [DEDUÇÃO] |
 | Uma nave | O capitão, com a função que recebeu no conselho | [JOGADOR] |
 
-- **A patente:** o Rear Admiral equivale ao Leftenant General e comanda várias esquadrilhas de DropShips ou pequenas flotilhas de JumpShips [CÂNONE]. O resto da escada, acima dele, fica [NÃO VERIFICADO].
+- **A patente** está na escada abaixo.
 - **A ordem é de missão,** como em terra: o que, para quê e até quando. O capitão sem comunicação segue a função dele, sem penalidade.
 - **Caças embarcados** obedecem ao almirante no espaço. Quando descem para apoiar a tropa, valem as regras da doutrina terrestre, seção 8.6.
+
+### 5.1 Os postos [CÂNONE quanto aos quatro marcados; JOGADOR, 23/12/2026, quanto a quem comanda cada nave]
+
+| Posto | Equivale no Exército | Comanda | Soldo mensal | Marca |
+|---|---|---|---|---|
+| **Admiral** | General | Armada | £55.000 | [NÃO VERIFICADO nas AFFS] |
+| **Vice Admiral** | Major General | Frota | £42.000 | [CÂNONE] |
+| **Rear Admiral** | Leftenant General | Esquadra | £34.000 | [CÂNONE] |
+| **Commodore** | Colonel | Força-tarefa, ou um cruzador | £22.000 | [CÂNONE] |
+| **Light Commodore** | Leftenant Colonel | Destróier | £16.000 | [CÂNONE] |
+| **Commander** | Major | Fragata | £12.000 | [INVENÇÃO] |
+| **Leftenant Commander** | Captain | Corveta ou corveta de escolta | £8.200 | [INVENÇÃO] |
+
+- **O soldo** é o do posto equivalente no Exército (`../../../Economia_3026.md`, seção 4.2) [DEDUÇÃO].
+- **A bordo, quem comanda a nave é "capitão",** qualquer que seja o posto.
+- **Sucessão:** se o Rear Admiral cai, o Commodore do cruzador assume a esquadra no mesmo turno, sem penalidade. Se os dois caem juntos, assume o capitão mais antigo, com −1 na iniciativa até o fim da batalha [ESTIMATIVA].
+- **No cânone,** o Commodore comanda uma JumpShip, um grupo de DropShips ou uma ala de caças; o Rear Admiral, várias esquadrilhas de DropShips ou pequenas flotilhas de JumpShips. Aqui as Line Ships são muito mais numerosas, e os comandos mudam com elas.
 
 ---
 
@@ -455,6 +472,9 @@ O que decidiu não foi a salva. Foi tirar o defensor de perto da estação.
 | Armistício de Van Diemen IV, de 2905, entre a Federação e a Confederação: proibição de atacar JumpShips, aceita informalmente por todos os Estados Sucessores; intacta até a Quarta Guerra de Sucessão | https://cfw.sarna.net/wiki/Armistice_of_Van_Diemen_IV |
 | Convenções de Ares: artigo IV, passagem segura sob sinal de trégua e as condições para perdê-la; apêndice R, espionagem permitida, assassinato proibido; artigo I, armas nucleares proibidas contra alvos militares a menos de 75.000 km de um planeta | https://cfw.sarna.net/wiki/Ares_Convention |
 | *Director of the Navy*, no Departamento do Exército e da Marinha: ramos aeroespacial e naval das AFFS | https://cfw.sarna.net/wiki/AFFS |
+| Vice Admiral nas AFFS: equivale ao Major General | https://www.sarna.net/wiki/Major_General |
+| Commodore nas AFFS: comanda uma JumpShip, um grupo de DropShips ou uma ala de caças; usa a dragona do Colonel | https://www.sarna.net/wiki/Cho-sho ; https://cfw.sarna.net/wiki/Colonel |
+| Light Commodore: o equivalente do Leftenant Colonel na Marinha das AFFS | https://www.sarna.net/wiki/Kong-zhong-shao |
 | Rear Admiral nas AFFS: equivale ao Leftenant General; no serviço naval, comanda várias esquadrilhas de DropShips ou pequenas flotilhas de JumpShips | https://cfw.sarna.net/wiki/Rear_Admiral |
 
 ### JOGADOR (23/12/2026)
@@ -471,15 +491,15 @@ A distribuição das 500 naves, todas as rolagens, os modificadores, os custos, 
 
 ### INVENÇÃO
 
-O nome e o ano do manual, os nomes das funções e dos estilos de almirante e a escolha de cada Marca em 3026.
+O nome e o ano do manual, os postos de Commander e Leftenant Commander, os nomes das funções e dos estilos de almirante e a escolha de cada Marca em 3026.
 
 ### NÃO VERIFICADO
 
 - Se a chegada de uma nave por salto pode ser detectada, e de que distância.
-- As patentes navais das AFFS acima de Rear Admiral.
+- O posto de Admiral nas AFFS, e os nomes navais dos postos equivalentes a Major e a Captain.
 
 ### [a definir]
 
 - O caça batedor e o sistema furtivo dele: o jogador vai criá-los.
-- A doutrina marítima da AFFS e as doutrinas espaciais das outras Casas.
+- As doutrinas espaciais das outras Casas.
 - A escolha de cada comandante de Marca (10.2), se for diferente.

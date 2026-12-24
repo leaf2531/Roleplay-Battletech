@@ -211,6 +211,8 @@ Uma nave de logística da frota, sem armas, que leva caças, suprimentos e trans
 | Tempo por navio | Cerca de 20 minutos pairando sobre o mar | [ESTIMATIVA] |
 | Preço | De 400 milhões a 1 bilhão de C-bills | [ESTIMATIVA] |
 
+**A Federação tem 16:** 4 grandes, de 100.000 t, e 12 médias, de 70.000 t [JOGADOR, 23/12/2026]. O que elas levam: `Nacoes/Federated_Suns/Doutrina/Doutrina_Maritima_da_AFFS.md`, seção 5.3.
+
 **Por que o berço:** um navio de milhares de toneladas que cai de qualquer altura quebra a quilha ao bater na água. A NT-Ship desce até poucos metros da superfície, no meio do vapor que os motores arrancam do mar, e baixa o navio [INVENÇÃO]. São os minutos mais perigosos da operação: a nave fica parada, baixa e visível.
 
 **O que ela leva** [JOGADOR quanto à divisão; ESTIMATIVA quanto às massas]:

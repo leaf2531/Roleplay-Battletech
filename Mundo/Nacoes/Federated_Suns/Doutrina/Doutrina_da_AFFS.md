@@ -8,7 +8,7 @@
 >
 > **Este documento não cita modelos de veículo.** Fala de funções: tanque principal, blindado de infantaria, helicóptero de ataque. Cada modelo, feito ou por fazer, entra na função dele (seção 16) [JOGADOR].
 >
-> **Fora daqui:** a batalha espacial, em `Doutrina_Espacial_da_AFFS.md`, e a marítima, que terá ficha própria [JOGADOR]. Aqui só aparece o que elas fazem pela tropa em terra.
+> **Fora daqui:** a batalha espacial, em `Doutrina_Espacial_da_AFFS.md`, e a marítima, em `Doutrina_Maritima_da_AFFS.md` [JOGADOR]. Aqui só aparece o que elas fazem pela tropa em terra.
 >
 > Relacionados: `../../../Estrutura_Militar_das_Grandes_Casas.md` (patentes), `../../../Armas_e_Equipamento_de_Infantaria.md` (seção 16.1, armas da AFFS), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 4.4, pedido de fogo; 12, minas e obras; 13.2, manobras), `../../../Armas_Atmosfericas_de_Nave.md`, `../../../Frota_Espacial_3026.md` (seção 4), `../../../Economia_3026.md` (seção 8, contratos).
 
@@ -842,7 +842,7 @@ Se o mundo tem oceano entre o porto e a frente, ele precisa ter dono [JOGADOR].
 - **Mar disputado:** a cada semana, 6 ou menos em 2D6 custa um sexto do suprimento.
 - **Mar do inimigo:** a costa inteira vira frente.
 
-A batalha naval terá ficha própria.
+De quem é o mar decide-se por semana, em `Doutrina_Maritima_da_AFFS.md`, seção 8, com os modificadores do comboio. O desembarque numa praia está na seção 9 dela.
 
 ---
 
@@ -946,4 +946,3 @@ Composição e efetivos das unidades, todas as rolagens, perdas, distâncias, pr
 ### [a definir]
 - A defesa eletrônica e a doutrina de cada uma das outras Casas.
 - O morteiro de infantaria do pelotão de artilharia.
-- A doutrina marítima.

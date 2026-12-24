@@ -76,7 +76,7 @@ O motor que sobreviveu à Queda recebe, dentro do mundo, o nome que a Liga Estel
 | Destróier | 1 pesada (250 a 390 mm) | 2 | 4 lançadores e 2 tubos de torpedo | 8 | Até 12 |
 | Cruzador | 1 principal (400 a 500 mm) | 2 | 4 lançadores e 2 tubos de torpedo | 10 | Até 30 |
 
-- **Exceção, a corveta de escolta** [JOGADOR, 23/12/2026]: abre mão das baterias, dos lançadores e dos caças e leva até dez canhões de defesa de ponto, em torretas tripuladas, com alcance maior que o próprio hexágono. A única é a ESC-22 (`Naves/ESC-22.md`).
+- **Exceção, a corveta de escolta** [JOGADOR, 23/12/2026]: abre mão das baterias, dos lançadores e dos caças e leva até dez canhões de defesa de ponto, em torretas tripuladas, com alcance maior que o próprio hexágono. A única é a ESC-22 (`Nacoes/Independentes/Naves/ESC-22.md`).
 - **Exceção, o destróier Poleaxe** [JOGADOR, 24/12/2026]: quatro dos oito canhões de defesa de ponto dele são torretas *Picket*, as da ESC-22, e cobrem também as naves vizinhas; leva ainda um AMS de nave (`Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`).
 - **Exceção, o destróier porta-caças Austringer** [JOGADOR, 24/12/2026]: leva 30 cubículos, e não 12, e quatro baterias leves; em troca, abre mão da bateria pesada, das duas de energia e dos tubos de torpedo. Leva também um AMS de nave (`Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md`).
 - **Exceção, o cruzador de comando Bannerman** [JOGADOR, 24/12/2026]: leva duas baterias principais, e não uma; quatro das dez defesas de ponto são *Picket*, e há um AMS de nave a mais. Em troca, leva 16 cubículos, e não 30 (`Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md`).
@@ -128,7 +128,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 | Modelo | Subclasse | Fabricante | Ficha |
 |---|---|---|---|
 | **Magnatar MAG-01** e variantes (*Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim*) | Corveta | Aerospace Heavy Works (A.H.W.), Federação dos Sóis | `Nacoes/Federated_Suns/Naves/Magnatar_MAG-01.md` |
-| **ESC-22** (*Buckler*, *Schildwache*, *Izuna*, *Longgui*, *Scudiero*) | Corveta de escolta: defesa de ponto da frota | Projeto da Hegemonia; uma linha por Casa: A.H.W., Tessmann-Nordgren Schwerwerften, Chatham Kaigun Kōshō, Rashpur-Owens, Andurien AeroTech e Ionus | `Naves/ESC-22.md` |
+| **ESC-22** (*Buckler*, *Schildwache*, *Izuna*, *Longgui*, *Scudiero*) | Corveta de escolta: defesa de ponto da frota | Projeto da Hegemonia; uma linha por Casa: A.H.W., Tessmann-Nordgren Schwerwerften, Chatham Kaigun Kōshō, Rashpur-Owens, Andurien AeroTech e Ionus | `Nacoes/Independentes/Naves/ESC-22.md` |
 | **Poleaxe PLX-01** | Destróier de uso geral | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md` |
 | **Austringer AUS-01** | Destróier porta-caças | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md` |
 | **Bannerman BNM-01** | Cruzador de comando | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md` |

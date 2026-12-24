@@ -6,7 +6,7 @@
 >
 > Decisões do jogador de 23/12/2026. **Os dois documentos com os números:** `Armamentistas_Free_Worlds_League.md` (a Irian, as seis complexas e as licenciadas) e `Cadeia_de_Recursos_Free_Worlds_League.md` (extração e refino).
 >
-> Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Lyran_Commonwealth/Empresas/Base_Industrial_Lyran_Commonwealth.md`, `../../Draconis_Combine/Empresas/Base_Industrial_Draconis_Combine.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../../Politica_Leis_e_Nobreza_3026.md` e `../../../Naves/ESC-22.md`.
+> Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Lyran_Commonwealth/Empresas/Base_Industrial_Lyran_Commonwealth.md`, `../../Draconis_Combine/Empresas/Base_Industrial_Draconis_Combine.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../../Politica_Leis_e_Nobreza_3026.md` e `../../Independentes/Naves/ESC-22.md`.
 
 ---
 
@@ -88,7 +88,7 @@ Vinte e um assentos: três deputados de cada uma das cinco maiores províncias, 
 
 ## 3. A ESC-22 da Liga: um exemplo da cota [JOGADOR quanto ao modelo; INVENÇÃO quanto ao caso]
 
-O programa da ***Scudiero*** (`../../../Naves/ESC-22.md`, seção 14) foi votado em 2797. Andurien queria a nave inteira, porque a Andurien AeroTech já fazia escoltas antes da Liga Estelar [CÂNONE quanto às duas escoltas, antes de 2562]. Oriente queria as torretas. Regulus queria o AMS. A Marik Commonwealth queria o estaleiro de Ionus aberto.
+O programa da ***Scudiero*** (`../../Independentes/Naves/ESC-22.md`, seção 14) foi votado em 2797. Andurien queria a nave inteira, porque a Andurien AeroTech já fazia escoltas antes da Liga Estelar [CÂNONE quanto às duas escoltas, antes de 2562]. Oriente queria as torretas. Regulus queria o AMS. A Marik Commonwealth queria o estaleiro de Ionus aberto.
 
 Todos ganharam. A nave sai de duas linhas, Westover e Ionus, que usam tubulação, conectores e parafusos diferentes. O AMS é o melhor da subclasse. E o chefe de máquinas de uma *Scudiero* abre a caixa da peça de reposição sem saber de que linha ela veio.
 

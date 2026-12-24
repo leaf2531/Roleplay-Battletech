@@ -19,6 +19,12 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 |---|---|
 | [Regras da Federação dos Sóis](Regras/Regras_da_Federated_Suns.md) | O que vale só para as forças, as armas e as peças desta Casa |
 
+## BattleMechs
+
+| Documento | O que é |
+|---|---|
+| [Stinger STG-3D](BattleMechs/Stinger_STG-3D.md) | BattleMech leve de reconhecimento, milícia e escola |
+
 ## Veículos e aeronaves
 
 | Documento | O que é |
@@ -93,7 +99,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | Armas por função e cargas do soldado | [Infantaria](../../Armas_e_Equipamento_de_Infantaria.md), 16.1 |
 | Soldo das AFFS | [Economia](../../Economia_3026.md), 4.2 |
 | Doutrina naval | [Forças Navais](../../Forcas_Navais.md), 3 |
-| Corveta ESC-22 e caça Courier, com a versão da Casa | [ESC-22](../../Naves/ESC-22.md) e [Courier](../../Veiculos/Courier_COU-001.md) |
+| Corveta ESC-22 e caça Courier, com a versão da Casa | [ESC-22](../Independentes/Naves/ESC-22.md) e [Courier](../Independentes/Veiculos/Courier_COU-001.md) |
 
 ### Armas de infantaria da Casa
 

@@ -2,7 +2,7 @@
 
 > A empresa de BattleMechs, as seis complexas e as de meia cadeira: direção, fábricas, pessoal, produção, faturamento, fornecedores e pontos fracos. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para o jogador.
 >
-> Decisões do jogador de 23/12/2026. Relacionados: `Base_Industrial_Lyran_Commonwealth.md` (o consórcio e as regras comuns), `Cadeia_de_Recursos_Lyran_Commonwealth.md` (quem fornece), `../Veiculos/Catalogo_de_Veiculos_Lyran_Commonwealth.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Naves/ESC-22.md` e `../../../Precos_de_BattleMechs_3026.md`.
+> Decisões do jogador de 23/12/2026. Relacionados: `Base_Industrial_Lyran_Commonwealth.md` (o consórcio e as regras comuns), `Cadeia_de_Recursos_Lyran_Commonwealth.md` (quem fornece), `../Veiculos/Catalogo_de_Veiculos_Lyran_Commonwealth.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../Independentes/Naves/ESC-22.md` e `../../../Precos_de_BattleMechs_3026.md`.
 
 ---
 

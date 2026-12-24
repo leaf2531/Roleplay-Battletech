@@ -164,7 +164,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Dreadnought_DRN-1S.md` | 3.3, manobras; 6, proteção; 7, mobilidade; 8, armamento; 8.4, Igel; 9, controle de tiro e sensores; 10, comunicações; 20, números de jogo |
 | `../Veiculos/Morder_MRD-16.md` | 3, doutrina; 6.1, blindagem furtiva; 8, armamento; 9, sensores e contramedidas; 16, números de jogo |
 
-A corveta ESC-22 (`../../../Naves/ESC-22.md`), o Courier (`../../../Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
+A corveta ESC-22 (`../../Independentes/Naves/ESC-22.md`), o Courier (`../../Independentes/Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
 
 ---
 

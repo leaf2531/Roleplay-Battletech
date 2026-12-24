@@ -156,7 +156,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Aegis_AEG-3M.md` | 3.4, manobras; 6.2, minas; 6.6, placas reativas; 7, mobilidade; 8, armamento; 9, sensores; 10, guerra eletrônica; 20, números de jogo |
 | `../Veiculos/Lilith_LTH-2.md` | 3.1, manobras; 6.3, placas reativas; 7, mobilidade; 8, armamento; 9, sensores e equipamento urbano; 16, números de jogo |
 
-A corveta ESC-22 (`../../../Naves/ESC-22.md`), o Courier (`../../../Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
+A corveta ESC-22 (`../../Independentes/Naves/ESC-22.md`), o Courier (`../../Independentes/Veiculos/Courier_COU-001.md`) e o Starscream (`../../Federated_Suns/Veiculos/Starscream_SCR-1.md`) trazem a versão desta Casa.
 
 ---
 

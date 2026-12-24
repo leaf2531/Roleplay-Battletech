@@ -20,6 +20,17 @@
 
 ---
 
+## 1.1 BattleMechs
+
+| Item | Situação |
+|---|---|
+| Fichas aprofundadas: 15 modelos da Federação (`../../../Lista_de_BattleMechs_3026.md`, seção 5) | **Feito:** Stinger (`../BattleMechs/Stinger_STG-3D.md`). Faltam 14 |
+| MechWarriors: níveis, academias, formação, patentes e posse do 'Mech | Falta |
+| Total de 'Mechs da Federação | Falta |
+| 30 'Mechs por ano da General Motors e 27 da Robinson Standard | Sem modelo |
+
+---
+
 ## 2. Equipamento do soldado
 
 | Item | Situação |

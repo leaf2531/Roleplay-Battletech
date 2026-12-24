@@ -253,6 +253,8 @@ O equipamento é o que sobra do preço canônico depois de tirado o chassi [DEDU
 | 49 | Banshee BNC-3E | Assalto | 95 | 380 | 9.522.078 (Sarna) | 52.968.000 | 747.000 | **53.716.000** | ×5,6 |
 | 50 | Atlas AS7-D | Assalto | 100 | 300 | 9.626.000 (Sarna) | 47.527.000 | 1.660.000 | **49.188.000** | ×5,1 |
 
+Stinger: a linha é a do STG-3R antigo. As versões das AFFS custam de 3.335.000 a 3.531.000 (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`, seção 13).
+
 ¹ Hatchetman: prêmio de modelo novo, ×1,75 no chassi (seção 1.3). De 3028 a 3032, custa 16.494.000; a partir de 3033, 12.742.000.
 
 Ostsol: o MUL dá 5.032.960, e o Sarna, 5.017.600. Vale o MUL.

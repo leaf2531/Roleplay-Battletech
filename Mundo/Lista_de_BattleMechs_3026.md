@@ -246,6 +246,8 @@ Setenta e cinco modelos: quatro leves, quatro médios, quatro pesados e três de
 | **Liga** | Hermes, Spider, Flea*, Ostscout* | Hermes II, Trebuchet, Wyvern, Assassin | Orion, Quickdraw, Guillotine, Exterminator | Awesome, Banshee, Goliath |
 | **Confederação** | Raven*, Wasp, UrbanMech, Firebee* | Vindicator, Hunchback, Scorpion, Clint* | Catapult, Cataphract, Grasshopper, Ostsol | Longbow, Striker, Highlander* |
 
+**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788. A Federação tem 1.200 dos 5.000 [JOGADOR], e a coluna dela sobe quando o total de 'Mechs das AFFS estiver definido.
+
 **Em uso e só com ficha resumida:** Black Knight, Bombardier, Chameleon, Champion, Cicada, Crab, Hammerhands, King Crab, Kintaro, Koschei, Phoenix Hawk LAM, Stinger LAM, SuburbanMech, Viper, Wasp LAM.
 
 ---

@@ -4,7 +4,7 @@
 >
 > Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** mudança do cânone decidida pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[NÃO VERIFICADO]** dado do cânone não confirmado; **[a definir]** fica para a ficha própria.
 >
-> Decisões do jogador de 23/12/2026. Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Lyran_Commonwealth/Empresas/Base_Industrial_Lyran_Commonwealth.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../Free_Worlds_League/Empresas/Base_Industrial_Free_Worlds_League.md`, `../../../Estrutura_Militar_das_Grandes_Casas.md` e `../../../Naves/ESC-22.md`.
+> Decisões do jogador de 23/12/2026. Relacionados: `../../Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, `../../Lyran_Commonwealth/Empresas/Base_Industrial_Lyran_Commonwealth.md`, `../../Capellan_Confederation/Empresas/Base_Industrial_Capellan_Confederation.md`, `../../Free_Worlds_League/Empresas/Base_Industrial_Free_Worlds_League.md`, `../../../Estrutura_Militar_das_Grandes_Casas.md` e `../../Independentes/Naves/ESC-22.md`.
 
 ---
 

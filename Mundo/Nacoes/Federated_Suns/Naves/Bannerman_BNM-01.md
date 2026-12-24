@@ -4,7 +4,7 @@
 >
 > O Bannerman não existe no cânone. É uma Line Ship da subclasse cruzador, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). O jogador definiu a função, o porte, as armas, a proteção, o hangar, a tropa, a gente, o nome e a frota em quatro rodadas de perguntas, e a forma pelas imagens, em 24/12/2026. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Marines_3026.md`, `../Doutrina/Doutrina_Espacial_da_AFFS.md`, `Poleaxe_PLX-01.md`, `Austringer_AUS-01.md`, `Magnatar_MAG-01.md` (a retração das armas) e `../../../Naves/ESC-22.md` (as *Picket*).
+> Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Marines_3026.md`, `../Doutrina/Doutrina_Espacial_da_AFFS.md`, `Poleaxe_PLX-01.md`, `Austringer_AUS-01.md`, `Magnatar_MAG-01.md` (a retração das armas) e `../../Independentes/Naves/ESC-22.md` (as *Picket*).
 
 ![Bannerman BNM-01, com uma Union no anel](imagens/Bannerman_BNM-01_voo.png)
 
@@ -274,7 +274,7 @@ Os lançadores saem para cima e atiram em qualquer direção. Contra alvo fora d
 | **PDC 30-R *Van Allen*** | 6 | Dois na proa, um em cada flanco, dois na popa | 1 cada | 2 t cada, 20 turnos |
 | **AMS de nave** | 1 | No teto da ponte | 2, só mísseis e torpedos | 3 t, 36 usos |
 
-As *Picket* seguem `../../../Naves/ESC-22.md`, seções 6.2, 6.4, 6.5 e 7. Um Bannerman conta como uma escolta no limite de duas por nave protegida.
+As *Picket* seguem `../../Independentes/Naves/ESC-22.md`, seções 6.2, 6.4, 6.5 e 7. Um Bannerman conta como uma escolta no limite de duas por nave protegida.
 
 **Interceptações possíveis, por direção** [ESTIMATIVA]:
 

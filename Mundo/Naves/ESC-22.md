@@ -170,6 +170,8 @@ A ESC-22 foi montada no vácuo e vive nele. Não tem escudo térmico, trem de po
 
 ### 6.1 O conjunto Mk 22 *Picket* [JOGADOR quanto aos quatro canhões e à cabine; INVENÇÃO e ESTIMATIVA quanto ao resto]
 
+Fora da ESC-22, só o destróier Poleaxe das AFFS leva torretas destas, quatro (`../Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`) [JOGADOR, 24/12/2026].
+
 *Picket* é o posto avançado que vigia o acampamento e, na marinha, a nave que fica à frente da frota para dar o alarme.
 
 | Característica | Valor |

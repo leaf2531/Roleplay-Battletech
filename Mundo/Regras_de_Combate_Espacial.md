@@ -134,13 +134,13 @@ Voam vários turnos até o alvo. A cada turno, avançam a velocidade deles em di
 
 ## 6. Defesa de ponto [JOGADOR quanto aos sistemas]
 
-Age contra o que entra no hexágono da nave defendida. A exceção é a ESC-22, que alcança os hexágonos vizinhos e cobre outras naves [JOGADOR, 23/12/2026]. A escolta atira antes da defesa de ponto e do AMS da nave protegida, e no máximo duas escoltas cobrem a mesma nave no mesmo turno.
+Age contra o que entra no hexágono da nave defendida. A exceção é a torreta *Picket*, da ESC-22 e do destróier Poleaxe, que alcança os hexágonos vizinhos e cobre outras naves [JOGADOR, 23 e 24/12/2026]. A escolta atira antes da defesa de ponto e do AMS da nave protegida, e no máximo duas escoltas cobrem a mesma nave no mesmo turno.
 
 | Sistema | Peso | Efeito | Munição | Preço |
 |---|---|---|---|---|
 | **Canhão rotativo de defesa** | 10 t | Uma interceptação por turno: derruba um torpedo com 8 ou mais em 2D6, um míssil antinave com 7, um míssil de defesa de área com 6; contra uma salva de saturação, derruba 1D6 mísseis; contra um caça no mesmo hexágono, faz 8 de dano com 8 ou mais | 1 t: 10 turnos | 500.000 |
 | **AMS de nave** | 20 t | Automático, só contra mísseis e torpedos: duas interceptações por turno; torpedo com 7, míssil antinave com 6; contra saturação, 2D6 mísseis | 1 t: 12 usos | 1,5 milhão |
-| **Torreta tripulada *Picket*** | 28 t | Só na ESC-22 (`Naves/ESC-22.md`, seção 6). Duas interceptações por turno, com os números do canhão rotativo; mísseis e torpedos também a 1 hexágono; caças a 1 hexágono com 8 ou mais e a 2 com 9; defende naves aliadas. Os arcos dependem do plano de tiro da nave | 4 t: 20 turnos | 1,4 milhão, sem o radar de tiro |
+| **Torreta tripulada *Picket*** | 28 t | Só na ESC-22 (`Naves/ESC-22.md`, seção 6) e, quatro delas, no destróier Poleaxe PLX-01 (`Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`, seção 6.6). Duas interceptações por turno, com os números do canhão rotativo; mísseis e torpedos também a 1 hexágono; caças a 1 hexágono com 8 ou mais e a 2 com 9; defende naves aliadas. Os arcos dependem do plano de tiro da nave | 4 t: 20 turnos | 1,4 milhão, sem o radar de tiro |
 | **Flak** | Munição das Line Guns | Ver 3.1 | | |
 
 [ESTIMATIVA quanto aos números]

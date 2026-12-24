@@ -103,9 +103,9 @@ Os atuadores, por unidade:
 | Perna inferior | 80 × t | 240 × t |
 | Pé | 120 × t | 360 × t |
 
-O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18.
+O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18; os da Federação, em `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 5.
 
-O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Regras_de_Combate.md`, seção 2.19. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
+O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 6. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
 
 O motor é a peça mais cara de quase todo chassi. O de um Centurion, sozinho, custa 1,33 milhão; o giroscópio, 1,2 milhão.
 
@@ -425,7 +425,7 @@ O perk da construção integrada poupa 6,5 t e fecha o Centurion em 50 t sem mud
 **Pendentes:**
 - `../Fichas/Filho_da_Puta_Junior.md`, seções 4.13 e 8: o patrimônio do Júnior foi feito com os preços canônicos. Com os novos, os 'Mechs dele valem de 4 a 5 vezes mais, e o Centurion da Liga vale cerca de 71 milhões, não de 25 a 35.
 - `../Fichas/Thara.md`, seção 12: a conta de Arthur (cerca de 208 mil por mês de operação) precisa da nova base de manutenção.
-- Veículos: decidido em 22/12/2026 que o material das empresas de defesa (veículos, helicópteros, aeronaves e navios) vale ×1,5 sobre os preços de `Veiculos_de_Combate.md`; o catálogo será refeito num documento próprio de preços de veículos (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5). Falta decidir se o motor de fusão dos veículos (Manticore, Behemoth e outros) sobe mais que isso, junto com o dos 'Mechs.
+- Veículos: decidido em 22/12/2026 que o material das empresas de defesa (veículos, helicópteros, aeronaves e navios) vale ×1,5 sobre os preços de `Veiculos_de_Combate.md`; o catálogo será refeito num documento próprio de preços de veículos (`Nacoes/Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, seção 5). Falta decidir se o motor de fusão dos veículos (Manticore, Behemoth e outros) sobe mais que isso, junto com o dos 'Mechs.
 - O Centurion de André ainda não tem ficha. O peso está fechado em 50 t (seção 5.5). Falta o escudo: a ficha dá os pontos de blindagem dele, e o preço sai a 360.000 por 17,92 pontos, o que uma tonelada de ferro-fibrosa protege [DEDUÇÃO].
 
 ---

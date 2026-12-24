@@ -4,7 +4,7 @@
 >
 > Relacionados: `Veiculos_de_Combate.md` (caças e bombardeiros), `Armas_e_Equipamento_de_Infantaria.md` (armas de bordo e de abordagem) e `Estrutura_Militar_das_Grandes_Casas.md` (patentes navais).
 >
-> Os navios inventados da Federação dos Sóis são da Royal Dockyards, a estatal da Marinha (`Empresas/Nacoes/Federated_Suns/Royal_Dockyards.md`); o estaleiro que este catálogo chamava de "Estaleiros Reais de Kathil" é a origem dela [JOGADOR, 22/12/2026].
+> Os navios inventados da Federação dos Sóis são da Royal Dockyards, a estatal da Marinha (`Nacoes/Federated_Suns/Empresas/Royal_Dockyards.md`); o estaleiro que este catálogo chamava de "Estaleiros Reais de Kathil" é a origem dela [JOGADOR, 22/12/2026].
 
 ---
 
@@ -60,7 +60,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 **EN-01 · Classe Saint-Louis** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2912 · 2 navios em serviço
 *Dados:* 28.000 t; 240 m; 52 km/h; propulsão por turbinas a combustível; tripulação de 1.400.
-*Armas:* nove canhões navais de 356 mm em três torres triplas; doze autocanhões AC/10; vinte e quatro AC/2 antiaéreos; quatro LRM-20; desde 3012, dois lançadores de foguetes Congreve Mk 240 e dois de mísseis Hale, no lugar dos outros quatro LRM-20 (`Armas/Congreve_e_Hale.md`).
+*Armas:* nove canhões navais de 356 mm em três torres triplas; doze autocanhões AC/10; vinte e quatro AC/2 antiaéreos; quatro LRM-20; desde 3012, dois lançadores de foguetes Congreve Mk 240 e dois de mísseis Hale, no lugar dos outros quatro LRM-20 (`Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`).
 *Aparência:* casco longo e escuro, três torres enormes, uma superestrutura em torre com o sol Davion pintado em ouro.
 *Função e história:* construídos para a defesa de mundos oceânicos da Marca Crucis depois de um desembarque capelano de surpresa. Hoje servem mais como prestígio e como artilharia costeira móvel. Um encouraçado desses arrasa uma cidade costeira em uma hora.
 *Variantes:* nenhuma.
@@ -132,7 +132,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 
 **FR-01 · Classe Vigilant** [INVENÇÃO] · Federação dos Sóis · Royal Dockyards, Kathil · 2975 · 14 navios em serviço
 *Dados:* 3.800 t; 115 m; 60 km/h; tripulação de 190.
-*Armas:* um canhão de 127 mm; quatro AC/2; um Congreve Mk 240 ou um Hale na proa, no lugar dos antigos LRM-10 (`Armas/Congreve_e_Hale.md`); tubos de torpedo; um helicóptero Albatros ou Pelican.
+*Armas:* um canhão de 127 mm; quatro AC/2; um Congreve Mk 240 ou um Hale na proa, no lugar dos antigos LRM-10 (`Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`); tubos de torpedo; um helicóptero Albatros ou Pelican.
 *Aparência:* casco cinza de linhas simples, hangar grande na popa.
 *Função:* escolta e patrulha de longa duração. É o navio que mais vezes encontra piratas.
 *Variantes:* **Vigilant-ASW**, com sonar rebocado.

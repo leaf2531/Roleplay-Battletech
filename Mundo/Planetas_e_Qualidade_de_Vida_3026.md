@@ -237,7 +237,7 @@ Cada ficha registra:
 | Canopus IV | Magistratura de Canopus | CAP | C | 0,71 | ×1,10 | ? | ? | S2 | M3 | D3 |
 | Taurus | Concordata Taurina | CAP | C | 0,72 | ×0,95 | ? | ? | S2 | M3 | D3 |
 
-\* Valor provisório, explicado na ficha. "?" indica dado canônico ainda não conferido. Charterhouse é criação do roleplay e tem documento próprio: `Charterhouse.md`.
+\* Valor provisório, explicado na ficha. "?" indica dado canônico ainda não conferido. Charterhouse é criação do roleplay e tem documento próprio: `Nacoes/Charterhouse/Charterhouse.md`.
 
 ---
 

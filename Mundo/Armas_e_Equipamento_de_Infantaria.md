@@ -151,7 +151,7 @@ Federated Industries, New Avalon · 3008 · 6,5×43 mm SL · carregador de 30 ·
 *Aparência:* corpo de liga cinza-escuro, guarda-mão, punho e coronha verde-oliva, trilho contínuo em cima, miras de ferro dobráveis, cano curto; a coronha dobra para o lado.
 *Uso:* o fuzil padrão das AFFS, feito para a tropa mecanizada e de salto. Dispara dobrado, com 61 cm; o soldado troca o cano em 1 minuto e regula a coronha para perto ou para longe. Miras, boca, trilho de baixo e lados aceitam uma gama larga de acessórios.
 *Variante:* **FI-M12M**, a versão simples das milícias, 240 C-bills.
-*Ficha completa:* `Armas/FI-M12.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/FI-M12.md`.
 
 **AR-02 · Robinson Royal Armoury L-21 "Highlander"**
 Robinson Royal Armoury, Robinson · 2989 · 6,5×43 mm SL · carregador de 30 · 3,6 kg · 340 C-bills
@@ -176,7 +176,7 @@ Arsenal da Hegemonia Terrana, Terra · 2702 · 5 mm sem estojo SL · carregador 
 **AR-21 · Corbeau FC-27 "Mousquet"**
 Corbeau Systems, Marlette · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,4 kg com a mira · 1.450 C-bills nas provas; 950 prometidos em série
 *Aparência:* corpo de polímero preto com guarda-mão de fibra de carbono, coronha regulável e uma mira de 1 a 6× fundida ao receptor, com telêmetro laser e retículo balístico; um corvo pequeno gravado no lado direito.
-*Uso:* o candidato da Corbeau a novo fuzil das AFFS (`Empresas/Nacoes/Federated_Suns/Corbeau_Systems.md`, seção 6). **Regra:** com a mira integrada, −1 no modificador de alcance longo; com a mira térmica Prunelle na frente da óptica, ignora o +2 de escuridão e o +1 de névoa. A bateria do telêmetro dura uns três dias de campanha.
+*Uso:* o candidato da Corbeau a novo fuzil das AFFS (`Nacoes/Federated_Suns/Empresas/Corbeau_Systems.md`, seção 6). **Regra:** com a mira integrada, −1 no modificador de alcance longo; com a mira térmica Prunelle na frente da óptica, ignora o +2 de escuridão e o +1 de névoa. A bateria do telêmetro dura uns três dias de campanha.
 
 **AR-22 · FI-M12E**
 Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×43 mm SL · carregador de 30 · 3,4 kg com a mira · 560 C-bills
@@ -189,7 +189,7 @@ Federated Industries, New Avalon · 3026, nas provas do programa IW-30 · 6,5×4
 Whitlock & Reyes Ordnance, Charterhouse · 3020 · 7×45 mm W&R · carregador de 28 ou 40 · 3,9 kg · 9.000 C-bills, com o estojo completo
 *Aparência:* corpo cinza-claro vazado, com placas azuis nos comandos, carregador inclinado para a frente, contador laranja atrás e coronha corrediça.
 *Uso:* fuzil de combate das equipes de elite mercenárias. A munição comum atravessa a placa N3, e a rajada de 2, a N4. Quase não tem coice e quase não trava. Liga até doze armas em rede. Munição e conserto só do fabricante.
-*Ficha completa:* `Armas/WR-7.md`.
+*Ficha completa:* `Nacoes/Charterhouse/Armas/WR-7.md`.
 
 **AR-06 · Tharkad Waffenwerke G-14 "Wolfshund"**
 Tharkad Waffenwerke, Tharkad · 2994 · 7×46 mm Steiner · carregador de 30 · 4,1 kg · 420 C-bills
@@ -346,7 +346,7 @@ Arma de calibre de pistola, automática e compacta. Serve a tripulações, MechW
 Federated Industries, New Avalon · 3015 nas forças especiais, 3020 no exército · 4,7×30 mm Davion PDW · carregador de 40 · 2,4 kg com os acessórios · 260 C-bills
 *Aparência:* irmã curta do FI-M12: corpo cinza-escuro, punho e carregador verde-oliva, ponto vermelho, punho vertical, abafador grosso na ponta e coronha de encolher com cinta.
 *Uso:* a submetralhadora de tripulações, pilotos, guardas e forças especiais das AFFS. Mede 47 cm encolhida e se desmonta em duas partes, para infiltração.
-*Ficha completa:* `Armas/FI-M9.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/FI-M9.md`.
 
 **SM-01 · FI M-33 "Squire"**
 Federated Industries, New Avalon · 2933 · 9×22 mm Padrão · carregador de 32 · 2,9 kg · 140 C-bills
@@ -421,7 +421,7 @@ Federated Industries, New Avalon · 2980 · 10×25 mm Davion · carregador de 12
 Du Val's Division, Sirdar · 3020 · 10×25 mm Davion · carregador de 15 · 1,15 kg com os acessórios · 680 C-bills
 *Aparência:* ferrolho cinza e verde-oliva com um visor de números e uma barra laranja acesos no lado, compensador em bloco na boca, janela de mira reflex, lanterna sob o cano e duas luzes azuis no gatilho.
 *Uso:* a pistola de MechWarriors e pilotos das AFFS. Só dispara na mão de quem está registrado, mostra os tiros que restam e se usa bem com uma mão. O nome é o do cavaleiro que perdeu o cavalo.
-*Ficha completa:* `Armas/DV-10.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/DV-10.md`.
 
 **PI-02 · Robinson Royal Armoury RA-16 "Marquis"**
 Robinson Royal Armoury, Robinson · 3016 · 9×22 mm Padrão · carregador de 8 · 0,7 kg · 220 C-bills
@@ -492,7 +492,7 @@ Galatea Arms, Galatea · 3001 · 12,7×33 mm Magnum de Fronteira · carregador d
 Whitlock & Reyes Ordnance, Charterhouse · 3015 · 12×30 mm W&R · carregador de 10 · 1,75 kg · 1.800 C-bills
 *Aparência:* bloco cinza e quadrado em volta do cano, com um cilindro de anel laranja por baixo; corpo verde-oliva, gatilho laranja, cão externo, mira reflex e visor de números.
 *Uso:* pistola de elite para mercenários com registro no MRB. O cartucho comum atravessa o colete N2 e derruba quem está de placa N3. Só dispara na mão do dono e mostra a mira no visor do capacete. A munição é só dela.
-*Ficha completa:* `Armas/WR-12.md`.
+*Ficha completa:* `Nacoes/Charterhouse/Armas/WR-12.md`.
 
 **PI-15 · Taurian Arsenal TA-7 "Touro"**
 Arsenal Tauriano, Taurus (Concordata Tauriana) · 3007 · 10×25 mm Davion · carregador de 11 · 1,1 kg · 80 C-bills
@@ -536,7 +536,7 @@ Arsenal Tauriano, Taurus · 2950 · 11,5×24 mm no tambor de 6, e um cano centra
 Du Val's Division, Sirdar · 2941; nas AFFS desde 2996; versão C de 3009 · calibre 12 · tubo de 5 e 1 na câmara · bombeamento manual · 2,9 kg · 210 C-bills
 *Aparência:* cano curto sob uma ponte vazada com trilho, bocal serrilhado com fendas, mira reflex, guarda-mão verde-oliva com cinta e um punho curvo no lugar da coronha.
 *Uso:* a escopeta das AFFS para arrombar portas, limpar cômodos e trincheiras e controlar multidões. O nome é o dos voluntários que entravam primeiro na brecha.
-*Ficha completa:* `Armas/DV-12.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/DV-12.md`.
 
 **ES-01 · FI M-90 "Breacher"**
 Federated Industries, New Avalon · 2990 · calibre 12 · tubo de 7 · bombeamento manual · 3,6 kg · 130 C-bills
@@ -600,7 +600,7 @@ Federated Industries, New Avalon · 2961 · 8,6×70 mm Longo · carregador de 5 
 Corbeau Systems, Marlette · 3014 · 8,6×70 mm Longo · carregador de 7 · ferrolho manual · 7,8 kg com mira, bipé e silenciador · 7.400 C-bills
 *Aparência:* chassi de placas verde-oliva, silenciador octogonal comprido, luneta com capuz e uma janela de ponto vermelho em cima, bipé dobrado para a frente e coronha vazada.
 *Uso:* o rifle de elite das AFFS: forças especiais e os melhores de cada regimento. Além de 300 m, quase ninguém descobre de onde veio o tiro. É uma das razões de o cockpit de um 'Mech ser autossuficiente.
-*Ficha completa:* `Armas/FC-14.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/FC-14.md`.
 
 **RP-02 · Robinson Royal Armoury RA-50 "Reaper"**
 Robinson Royal Armoury, Robinson · 3005 · 12,7×99 mm Pesado · carregador de 10 · semiautomático · 13,5 kg · 2.400 C-bills
@@ -662,13 +662,13 @@ Federated Industries, New Avalon · 2902 · 12,7×99 mm Pesado · fita · cerca 
 Federated Industries, New Avalon · 2874; versão A4 de 3010 · 12,7×99 mm Pesado · fita em caixa de 100 · 500 disparos por minuto · 40 kg (arma) + 22 kg (tripé) · 2.450 C-bills; 6.250 com a mira térmica
 *Aparência:* corpo anguloso de aço marcado, cano comprido numa capa octogonal ventilada, freio de boca em bloco, mira grande sobre uma ponte, dois punhos atrás e um tripé de pés dentados.
 *Uso:* a metralhadora pesada de posição das AFFS: casamata, trincheira e sacos de areia. Equipe de três. Não se monta em veículos: esse trabalho é da Hammerhand.
-*Ficha completa:* `Armas/M-84.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/M-84.md`.
 
 **MP-06 · Kathil Ordnance Works KOW-76 "Drumfire"** [JOGADOR]
 Kathil Ordnance Works, Kathil · 3012 · 7,62×51 mm Terrano · fita em caixa de 100 · 600 ou 900 disparos por minuto · 7,4 kg · 980 C-bills
 *Aparência:* corpo verde-oliva com uma alça de transporte em cima, a fita à mostra subindo de uma caixa rígida, cano grosso com sulcos e freio de boca, bipé dobrado sob o guarda-mão e coronha regulável.
 *Uso:* a metralhadora leve do esquadrão das AFFS, levada por um homem só. Cobre a tropa que desce do Bradley, que não tem metralhadora. O cano é fixo: a disciplina de fogo é parte da arma.
-*Ficha completa:* `Armas/KOW-76.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/KOW-76.md`.
 
 **MP-02 · Tharkad Waffenwerke MG-80 "Säge"**
 Tharkad Waffenwerke, Tharkad · 2980 · 7,62×51 mm Terrano · fita · cerca de 1.200 disparos por minuto · 12 kg + tripé de 9 kg · 900 C-bills
@@ -703,7 +703,7 @@ Federated Industries, New Avalon · 2970 · foguete de 66 mm, carga oca · desca
 Federated Industries, New Avalon · 3010 · foguetes de até 110 mm, carregados pela frente · reutilizável · 6,8 kg com a mira; 3,6 a 4,5 kg cada foguete · 3.700 C-bills a arma, 400 a 1.000 cada foguete
 *Aparência:* tubo verde-oliva com anéis octogonais nas pontas, três punhos, uma mira grande com telêmetro e a ogiva bojuda para fora, com uma ponta comprida no foguete anticarro.
 *Uso:* o cavalo de guerra da infantaria das AFFS, levado por um homem do esquadrão, ao lado dos Spikes. Cinco ogivas: anticarro, demolição, fragmentação, termobárica e Inferno. O contrapeso deixa disparar de dentro de um cômodo.
-*Ficha completa:* `Armas/FI-M20.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/FI-M20.md`.
 
 **AC-02 · Tharkad Waffenwerke PzF-60 "Eisenfaust"**
 Tharkad Waffenwerke, Tharkad · 2960 · foguete de 110 mm, carga oca · lançador reutilizável com mira óptica, munição descartável em tubo · 12 kg com um tiro · 900 C-bills o lançador, 220 cada tiro
@@ -750,7 +750,7 @@ Os cinco modelos das Casas e as regras deles estão em `Regras_de_Combate.md`, s
 Delacroix Armaments · 3009 · míssil de 72 mm guiado por calor, de todos os lados · unidade de disparo reutilizável, tubo descartável · 5 kg a unidade, 11 kg cada tubo · 3.900 C-bills a unidade, 3.250 cada míssil
 *Aparência:* tubo comprido verde-oliva com a ponta alargada em volta da lente, uma garrafa esférica de resfriamento embaixo, antena curta, mira com placa de vidro e uma caixa atrás do punho.
 *Uso:* equipe de dois, na companhia, com três mísseis. Contra helicópteros, VTOLs, aviões de ataque baixos e drones, até 5 km. O interrogador evita derrubar aeronaves amigas.
-*Ficha completa:* `Armas/Whipcord.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/Whipcord.md`.
 
 ---
 
@@ -767,7 +767,7 @@ Federated Industries, New Avalon · 3002 · lançador de SRM portátil de dois t
 Du Val's Division, Sirdar · 3019 · míssil pesado de carga dupla, guiado por feixe laser · posto de tiro em tripé · 34 kg o posto, 46 kg cada míssil · 350.000 C-bills o posto, 60.000 cada míssil
 *Aparência:* tubo octogonal grosso, verde-oliva, sobre um pedestal com tripé; ao lado, uma caixa com duas lentes de tampa erguida, uma térmica e uma de dia, e um punho com gatilho.
 *Uso:* equipe de três. O único míssil de infantaria que fere um 'Mech com dano cheio, a até 4 km. Um só incomoda; vários ao mesmo tempo derrubam e matam. O preço quase nunca deixa juntar mais de dez.
-*Ficha completa:* `Armas/DV-M5.md`.
+*Ficha completa:* `Nacoes/Federated_Suns/Armas/DV-M5.md`.
 
 **AM-02 · Tharkad Waffenwerke RG-120 "Drachentöter"** [INVENÇÃO]
 Tharkad Waffenwerke, Tharkad · 3003 · canhão sem recuo de 120 mm · reparo de duas rodas · 140 kg · 6.500 C-bills, 300 a 500 cada tiro
@@ -865,7 +865,7 @@ Du Val's Division, Sirdar · 3018 · N4 na frente, nas costas e nos lados; N2 no
 
 ### 16.1 Forças Armadas da Federação dos Sóis (AFFS)
 
-O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Os esquadrões especializados, que se encaixam nos pelotões conforme a missão, estão em `Doutrina_da_AFFS.md`, seção 5 [JOGADOR].
+O esquadrão tem 6 soldados: sargento, metralhador, fuzileiro-socorrista, cabo granadeiro, homem do foguete e fuzileiro. Os esquadrões especializados, que se encaixam nos pelotões conforme a missão, estão em `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md`, seção 5 [JOGADOR].
 
 **Armas por função**
 | Função | Principal | Secundária |

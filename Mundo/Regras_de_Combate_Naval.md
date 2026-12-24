@@ -247,7 +247,7 @@ Rola-se crítico quando um acerto faz, sozinho, 10% ou mais da blindagem origina
 ## 9. Navio contra terra [JOGADOR quanto a entrar]
 
 - **Bombardeio costeiro:** canhões médios e pesados em fogo indireto (seção 3), com observador; os mísseis antinavio não atacam alvos em terra.
-- **Foguetes:** o Congreve Mk 240 da Marinha da Federação, com 24 foguetes de 240 mm, bombardeia a costa a até 80 km: 40 no hexágono e 20 nos vizinhos por par (`Armas/Congreve_e_Hale.md`, seção 4.3) [JOGADOR, 23/12/2026].
+- **Foguetes:** o Congreve Mk 240 da Marinha da Federação, com 24 foguetes de 240 mm, bombardeia a costa a até 80 km: 40 no hexágono e 20 nos vizinhos por par (`Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`, seção 4.3) [JOGADOR, 23/12/2026].
 - **Fogo direto contra a costa:** na escala de solo, com os alcances da tabela da seção 3.
 - **Unidades em terra contra navios:** 'Mechs, tanques e infantaria atiram com os alcances de solo; o navio leva −2 por ser alvo enorme. Artilharia de solo contra navio em movimento: +2. Acertos de armas de solo caem acima da linha d'água, salvo torpedos e munição perfurante de canhão de 150 mm ou mais.
 - **'Mechs na água:** um 'Mech em água rasa atira normalmente contra o navio; em água funda, só com armas que estejam fora d'água [regra canônica de profundidade NÃO VERIFICADO].

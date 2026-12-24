@@ -4,7 +4,7 @@
 >
 > A ESC-22 é uma Line Ship da subclasse corveta, uma Combat Ship com colar (`../Frota_Espacial_3026.md`, seção 3). Não existe no cânone. O jogador definiu o porte, a função, as cinco torretas, os arcos, a guarnição, os casulos, a origem e o modelo das versões em 23/12/2026; o narrador completou a engenharia. Todo equipamento tem efeito de regra.
 >
-> Relacionados: `../Regras_de_Combate_Espacial.md`, `../Economia_das_Frotas_3026.md`, `../Combustivel_e_Propulsao_3026.md`, `../Estacoes_Orbitais_3026.md`, `Magnatar_MAG-01.md` e as bases industriais das cinco Casas em `../Empresas/Nacoes/`.
+> Relacionados: `../Regras_de_Combate_Espacial.md`, `../Economia_das_Frotas_3026.md`, `../Combustivel_e_Propulsao_3026.md`, `../Estacoes_Orbitais_3026.md`, `../Nacoes/Federated_Suns/Naves/Magnatar_MAG-01.md` e as bases industriais das cinco Casas em `../Nacoes/`.
 
 ![ESC-22 da AFFS, a Iron Shield, em órbita](imagens/ESC-22_voo.png)
 

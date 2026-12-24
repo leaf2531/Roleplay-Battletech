@@ -486,7 +486,7 @@ Inspirado no LAR-160 e no M270.
 - Sem guiagem: +1 para acertar; se errar, desvia 1D6 hexágonos, mais 2 acima de 30 km.
 - A média atira 4 grupos por turno, ou 8 com +1. Esvazia, e recarrega em 10 minutos com carro próprio.
 - Contra grau de 'Mech: um quarto, salvo o foguete anti-'Mech, raro.
-- Os modelos são os da Federação: M-160 e Mk 240 *Congreve*, da Ashcombe. Foguetes, escudos e regras completas em `Armas/Congreve_e_Hale.md`. A classe leve e os modelos das outras Casas ficam [a definir]; o Nebelwerfer, o Huoshen e o Grad do catálogo serão convertidos para esta família.
+- Os modelos são os da Federação: M-160 e Mk 240 *Congreve*, da Ashcombe. Foguetes, escudos e regras completas em `Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`. A classe leve e os modelos das outras Casas ficam [a definir]; o Nebelwerfer, o Huoshen e o Grad do catálogo serão convertidos para esta família.
 
 ---
 
@@ -539,7 +539,7 @@ Uma bateria de longo alcance que acerta uma DropShip em descida faz 5 por míssi
 
 ### 5.5 O nível médio [JOGADOR, 23/12/2026]
 
-Entre o curto alcance, de 10 km, e o longo, de 40, a Federação tem o ***Parapet***, disparado do lançador modular *Hale*: 14 de dano, 25 km, teto de 18.000 m, 0,35 t, 30.000 C-bills. O mesmo lançador aceita mísseis antinavio, de ataque ao solo e anti-'Mech: `Armas/Congreve_e_Hale.md`, seção 5. Os das outras Casas ficam [a definir].
+Entre o curto alcance, de 10 km, e o longo, de 40, a Federação tem o ***Parapet***, disparado do lançador modular *Hale*: 14 de dano, 25 km, teto de 18.000 m, 0,35 t, 30.000 C-bills. O mesmo lançador aceita mísseis antinavio, de ataque ao solo e anti-'Mech: `Nacoes/Federated_Suns/Armas/Congreve_e_Hale.md`, seção 5. Os das outras Casas ficam [a definir].
 
 ---
 
@@ -574,7 +574,7 @@ Inspirado no M61 e no M197 de 20 mm, no BK-27 de 27 mm e no GSh-30 e no M230 de 
 | Pesada | 30 mm | 4 | 4 projéteis de 3 | 500 / 1.200 / 2.000 | 17 / 40 / 67 | 30 | 5 t | 50.000 |
 
 - Dois modos, como a Light Gun.
-- **Classe de helicóptero** [JOGADOR, 22/12/2026]: torre sob o nariz de helicópteros e VTOLs, com a munição num carregador interno. O cartucho curto tem pouco recuo, e por isso a arma é leve. Modelo da Federação: M-680E1, da Delacroix (`Veiculos/Hunter_HNT-1D.md`, seção 11.1).
+- **Classe de helicóptero** [JOGADOR, 22/12/2026]: torre sob o nariz de helicópteros e VTOLs, com a munição num carregador interno. O cartucho curto tem pouco recuo, e por isso a arma é leve. Modelo da Federação: M-680E1, da Delacroix (`Nacoes/Federated_Suns/Veiculos/Hunter_HNT-1D.md`, seção 11.1).
 - **Gun Pod:** qualquer canhão leve ou médio num casulo externo; +0,25 t e 2 pontos de carga.
 - Munição: 900 por tonelada.
 
@@ -673,7 +673,7 @@ Inspirado no Hydra de 70 mm, no S-8 de 80 mm e no S-13 de 122 mm.
 | Classe | Foguetes | Dano | Alcance (m) | Alcance (hex) | Peso carregado | Pontos de carga | Preço |
 |---|---|---|---|---|---|---|---|
 | Leve | 7 de 70 mm | Salva de 7 de 1 | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,25 t | 1 | 6.000 |
-| Leve, Quiver | 16 de 80 mm | Salva de 16 de 1, pela coluna de 15; três zonas de 8, 4 e 4 tubos, com foguetes diferentes (`Veiculos/Hunter_HNT-1D.md`, seção 11.3) | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,35 t | 1 | 12.000 |
+| Leve, Quiver | 16 de 80 mm | Salva de 16 de 1, pela coluna de 15; três zonas de 8, 4 e 4 tubos, com foguetes diferentes (`Nacoes/Federated_Suns/Veiculos/Hunter_HNT-1D.md`, seção 11.3) | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,35 t | 1 | 12.000 |
 | Média | 19 de 70 mm | Salva de 19 de 1, pela coluna de 20 | 500 / 2.500 / 5.000 | 17 / 83 / 167 | 0,6 t | 1 | 14.000 |
 | Pesada | 5 de 122 mm | Salva de 5 de 3 | 600 / 3.000 / 6.000 | 20 / 100 / 200 | 0,5 t | 1 | 10.000 |
 
@@ -841,7 +841,7 @@ Inspirada nas placas de camadas que não explodem, como as do Puma e do Merkava.
 | **Interferidor de radar e guiagem** | 1,5 t | Raio de 3 km. Armas guiadas por radar contra unidades no raio levam +2: mísseis antiaéreos, ar-ar de radar, radar de tiro da antiaérea. Não afeta fio, feixe laser, infravermelho nem inercial | 120.000 |
 | **Goniometria** | 0,5 t | Localiza emissores (rádio, radar, interferidor) a até 30 km. Dois veículos que cruzam as marcações dão a posição com 100 m de erro: a artilharia dispara contra ela, com +1, sem observador | 50.000 |
 | **Interferidor de alta potência** (*Hourvari*, no Mammoth) [JOGADOR quanto a existir, 23/12/2026] | 5 t; exige reator de fusão | Num arco de 120°: comunicações a 15 km, com 7 ou mais; radar e guiagem a 8 km, +2. Goniometria a 60 km | 1.900.000 |
-| **Comunicação sob interferência** (*Relais*, no Mammoth) [JOGADOR quanto à função, 23/12/2026] | 4 t; exige reator de fusão | Rádio com grito: a até 15 km, o rádio amigo só cai com 10 ou mais, ou 11 com salto de frequência. Laser, micro-ondas, fibra e drone preso por cabo, imunes ao interferidor. Regras em `Veiculos/Mammoth_MTH-1D.md`, seção 7 | 1.600.000 |
+| **Comunicação sob interferência** (*Relais*, no Mammoth) [JOGADOR quanto à função, 23/12/2026] | 4 t; exige reator de fusão | Rádio com grito: a até 15 km, o rádio amigo só cai com 10 ou mais, ou 11 com salto de frequência. Laser, micro-ondas, fibra e drone preso por cabo, imunes ao interferidor. Regras em `Nacoes/Federated_Suns/Veiculos/Mammoth_MTH-1D.md`, seção 7 | 1.600.000 |
 | **Iscas e emissores falsos** | 0,5 t por conjunto de 3 | Infláveis com assinatura térmica e emissor de rádio e radar. Para sensores, drones, radar e goniometria, são veículos. Um observador a menos de 1 km as distingue com 8 ou mais em 2D6 por turno de observação | 15.000 o conjunto |
 
 **O Guardian.** A contramedida Guardian do cânone foi reforçada para ficar muito acima de tudo isso (`Regras_de_Combate.md`, seção 2.16) [JOGADOR]:
@@ -977,7 +977,7 @@ Estas regras ampliam as minas terrestres de `Regras_de_Combate_Naval.md`, seçã
 
 ### 13.1 Armas combinadas [JOGADOR]
 
-> Na AFFS, a mistura é permanente a partir da companhia (com 'Mechs) e da divisão (sem 'Mechs): `Doutrina_da_AFFS.md` [JOGADOR, 23/12/2026]. O texto abaixo é o padrão geral das outras Casas.
+> Na AFFS, a mistura é permanente a partir da companhia (com 'Mechs) e da divisão (sem 'Mechs): `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md` [JOGADOR, 23/12/2026]. O texto abaixo é o padrão geral das outras Casas.
 
 **O grupo de combate**
 - Cada batalhão de 'Mechs recebe companhias anexas:
@@ -1023,7 +1023,7 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 
 | Casa | Doutrina | Manobras de doutrina | Traço |
 |---|---|---|---|
-| **Federação dos Sóis** | Armas combinadas e manobra | Vigilância, disparar e sair, supressão | Rede de batalha comum nos regimentos de linha |
+| **Federação dos Sóis** | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 2 | idem | idem |
 | **Comunidade de Lyran** | Massa de fogo e blindagem pesada | Casco abaixo, supressão | Blindados pesados e artilharia em quantidade |
 | **Combine Draconis** | Ataque, infiltração e emboscada | Vigilância | Ataques noturnos; tripulações relutam em recuar |
 | **Confederação Capelana** | Defesa em profundidade e engano | Casco abaixo, disparar e sair | Iscas, emissores falsos e posições preparadas |
@@ -1035,7 +1035,7 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 | Tipo | Leva | Armas típicas | Papel |
 |---|---|---|---|
 | **Blindado de combate de infantaria** (inspirado no Bradley, no BMP e no Puma) | Um esquadrão de 7 [CÂNONE quanto ao esquadrão]; na AFFS, de 6 [JOGADOR] | Light, Rapid ou Storm Gun e Lineguide Missile | Leva a tropa, a desembarca e luta ao lado dela |
-| **Blindado de transporte de pessoal** (inspirado no M113, no Stryker e no BTR) | 10 a 12: um esquadrão e uma equipe de armas | ISM Gun, às vezes numa estação remota | Leva a tropa até a linha e recua. O da AFFS é o Slim, de 12 lugares (`Veiculos/Slim_SLM-36D.md`) [JOGADOR] |
+| **Blindado de transporte de pessoal** (inspirado no M113, no Stryker e no BTR) | 10 a 12: um esquadrão e uma equipe de armas | ISM Gun, às vezes numa estação remota | Leva a tropa até a linha e recua. O da AFFS é o Slim, de 12 lugares (`Nacoes/Federated_Suns/Veiculos/Slim_SLM-36D.md`) [JOGADOR] |
 
 **Embarque e desembarque**
 - Leva 1 turno.
@@ -1051,13 +1051,13 @@ São quatro manobras com efeito de regra. Para usar uma delas, valem duas condi�
 
 ## 14. Modelos por Casa [JOGADOR quanto ao critério; INVENÇÃO quanto aos nomes e aos traços]
 
-Cada traço altera pouco os números da família. As classes que a tabela não mostra seguem a mesma designação com o calibre delas. Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem.
+Cada traço altera pouco os números da família. As classes que a tabela não mostra seguem a mesma designação com o calibre delas. Todos se vendem em toda a Esfera Interna, mais caros fora da Casa de origem. Os da Federação dos Sóis estão nas regras dela, `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3 [JOGADOR, 23/12/2026].
 
 ### 14.1 Tank Gun
 
 | Casa | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|---|
-| Federação dos Sóis | M-118, 115 mm L/55 | Ashcombe Ordnance | Longarm | Cano longo: +10% de alcance; 9 disparos por tonelada. O M-118A1, do Churchill, tem freio de boca e pesa 11 t |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.1 | idem | idem | idem |
 | Comunidade de Lyran | KwK 120/55 | Brandt Waffenwerke | — | O padrão de referência da Esfera; munição 10% mais barata |
 | Combine Draconis | Type 14, 120 mm | Kanemitsu Kōgyō | Hayate | Carregador automático de fábrica: tripulação de 3 |
 | Confederação Capelana | ZPT-125 | Fang Heavy Industries | — | Carrossel no casco (8.5) e carregador automático; 11 t |
@@ -1067,7 +1067,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|---|
-| Federação dos Sóis | M-122, 120 mm | Ashcombe Ordnance | Dragonbane | Perfil rápido de fábrica (2.5) |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.2 | idem | idem | idem |
 | Comunidade de Lyran | PaK 125 | Kessler Rüstung | Riesentöter | Perfil pesado de fábrica (2.5) |
 | Combine Draconis | Type 20, 120 mm | Tōdō Heiki | Onikiri | Cabeça esmagável como munição de dotação, ao preço do penetrador |
 | Confederação Capelana | ZPT-125A | Fang Heavy Industries | Tulong | 17 t; carrossel no casco |
@@ -1077,9 +1077,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Designação (leve) | Fabricante | Traço |
 |---|---|---|---|
-| Federação dos Sóis | M-230, 30 mm | Ashcombe Ordnance | Alimentação dupla: troca de munição sem perder turno |
-| Federação dos Sóis (rotativo) | M-30R, 30 mm | Ashcombe Ordnance | 1.200 tiros por minuto: rajada longa de 10 projéteis de 1; não faz tiro a tiro; 6,5 t, 45.000 (`Veiculos/Montgomery_MTG-1D.md`, seção 6.2) |
-| Federação dos Sóis (reparo duplo) | M-30RT, dois M-30R | Ashcombe Ordnance | 20 projéteis de 1, em duas rolagens de 10, ou um alvo para cada cano; 11,5 t, 140.000 (`Veiculos/Mammoth_MTH-1D.md`, seção 9.4) |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.3 | idem | idem |
 | Comunidade de Lyran | MK 30-2 | Brandt Waffenwerke | Explosivo programável de dotação |
 | Combine Draconis | Type 09, 30 mm | Kanemitsu Kōgyō | Rajada de 6 projéteis de 1 |
 | Confederação Capelana | ZPT-30, de 2 canos | Fang Heavy Industries | Rajada de 6 projéteis de 1; −1 disparo por tonelada |
@@ -1089,10 +1087,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Designação (média) | Fabricante | Nome | Guiagem e traço |
 |---|---|---|---|---|
-| Federação dos Sóis | FGM-71 | Delacroix Armaments | Lancer | Fio; lançador duplo de 1,5 t |
-| Federação dos Sóis (leve) | FGM-93 | Corbeau Systems | Affût | Feixe laser; lançamento suave, dispara de dentro de prédios; míssil a 3.600 |
-| Federação dos Sóis (pesada) | FGM-102 | Corbeau Systems | Hallali | Feixe laser; dano 20 |
-| Federação dos Sóis (leve) | DV-M3 | Du Val's Division | Arbalétrier | Fio; 20% mais barato; com 2 nos dados da jogada para acertar, o fio parte e o míssil erra |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.4 | idem | idem | idem |
 | Comunidade de Lyran | LFK 3 | Kessler Rüstung | Spieß | Fio; ogiva de 13 |
 | Combine Draconis | Type 16 FGM | Kanemitsu Kōgyō | Hachi | Feixe laser; voo mais rápido: até 3 km no mesmo turno |
 | Confederação Capelana | HJ-9 | Wei Arsenal | Hongjian | Feixe laser; metade do preço do míssil; +1 para acertar |
@@ -1102,8 +1097,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Designação (média) | Fabricante | Traço |
 |---|---|---|---|
-| Federação dos Sóis | M-155 L/52 | Ashcombe Ordnance | Carregador semiautomático (2.15) de série |
-| Federação dos Sóis (pesada, rebocada) | M-203, 203 mm | Ashcombe Ordnance | Só rebocada; calha automática; ×1,5 contra estruturas; ficha em `Veiculos/M-203_Last_Argument.md` |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.5 | idem | idem |
 | Comunidade de Lyran | PzH 155/52 | Kessler Rüstung | Alcance de 32 km; 40 com propulsão adicional |
 | Combine Draconis | Type 05, 155 mm | Kanemitsu Kōgyō | Peça leve de 11 t |
 | Confederação Capelana | PLZ-155 | Fang Heavy Industries | Metade do preço da munição guiada inercial |
@@ -1113,7 +1107,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Flak Gun (média) | Flak-Missile System (média) | Traço |
 |---|---|---|---|
-| Federação dos Sóis | M-35 duplo, Ashcombe | M-9 Bulwark, Delacroix | Radar com alcance de 5 km para o canhão |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.6 | idem | idem |
 | Comunidade de Lyran | FlaK 35 Zwilling, Brandt | LFK Schirm, Kessler | Munição programável de dotação |
 | Combine Draconis | Type 11, 35 mm, Kanemitsu | Type 22 Tsurugi, Kanemitsu | Mira térmica de busca: sem radar ligado até o disparo |
 | Confederação Capelana | PGZ-30, Fang | PGZ-30M Tianzhao, Wei | Mais 4 mísseis prontos no sistema |
@@ -1123,7 +1117,7 @@ Cada traço altera pouco os números da família. As classes que a tabela não m
 
 | Casa | Air-to-Air leve | Air-to-Air médio | Air-to-Air pesado | Ground Attack | Heavy Attack (anti-'Mech) | Antirradiação | Antinave |
 |---|---|---|---|---|---|---|---|
-| Federação dos Sóis | Gadfly: infravermelho de cauda; +1 para acertar se no arco frontal do alvo | Highreach: radar semiativo | Farcaster: radar ativo | Lookdown (médio): TV; AGM-163 Bodkin (leve): laser ou radar milimétrico, carga dupla | — | — | Gimlet (leve): perfurante, +1 no crítico |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.7 | idem | idem | idem | idem | idem | idem |
 | Comunidade de Lyran | Rundblick: infravermelho de todos os aspectos | Fernblick: radar ativo | Fernspeer: estatorreator, +20 km | Nachtjäger (médio): infravermelho, ignora escuro e fumaça | — | — | — |
 | Combine Draconis | Kitsunebi: infravermelho de imagem; sinalizadores só +1 | Mimizuku: infravermelho de imagem passivo | — | Tobi (leve): laser semiativo | Kabutowari (médio): tandem; infravermelho de imagem | — | Kiri (médio): dispara e esquece |
 | Confederação Capelana | Shiliu: fragmentação; +2 de dano contra aeronaves | Lianhuan: haste contínua; +1 de dano | — | Shenjian (leve): radar milimétrico, dispara e esquece | — | Tingfeng (leve) | — |
@@ -1135,7 +1129,7 @@ Os nomes antigos sem uso ficam livres para modelos futuros: Funkenflug, Scintill
 
 | Casa | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|---|
-| Federação dos Sóis | M-61A, 30 mm | Delacroix Armaments | Thunderhand | Rajada de 6 projéteis de 4 com 15 disparos por tonelada |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.8 | idem | idem | idem |
 | Comunidade de Lyran | MK 30-7 | Kessler Rüstung | Hammerschlag | 17 t |
 | Combine Draconis | Type 18, 30 mm | Tōdō Heiki | Kanabō | Cabeça esmagável de dotação |
 | Confederação Capelana | — | — | — | Compra dos outros |
@@ -1145,7 +1139,7 @@ Os nomes antigos sem uso ficam livres para modelos futuros: Funkenflug, Scintill
 
 | Casa | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|---|
-| Federação dos Sóis | M-10E | Delacroix Armaments | Stormcall | Mínimo de 2 hexágonos |
+| Federação dos Sóis | `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 3.9 | idem | idem | idem |
 | Comunidade de Lyran | Blitzkanone 10 | Kessler Rüstung | Blitzschlag | 10 t |
 | Combine Draconis | Type 19E | Tōdō Heiki | Raijin | O arco atordoa a eletrônica: −1 para o alvo atacar no turno seguinte |
 | Confederação Capelana | — | Fang Heavy Industries | Leigong | 175.000 |

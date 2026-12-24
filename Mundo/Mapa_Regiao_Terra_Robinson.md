@@ -534,7 +534,7 @@ Na Quarta Guerra de Sucessão, Tikonov foi atacado entre 23 de setembro e 18 de 
 | Sistema | X : Y | Situação |
 |---|---|---|
 | Terra | 0,000 : 0,000 | Terra, sede da ComStar |
-| Charterhouse | 6,000 : −4,000 | independente, sob proteção da ComStar [JOGADOR; não existe no SUCKit]; ver `Charterhouse.md` |
+| Charterhouse | 6,000 : −4,000 | independente, sob proteção da ComStar [JOGADOR; não existe no SUCKit]; ver `Nacoes/Charterhouse/Charterhouse.md` |
 | Denebola | −37,843 : −1,621 | disputado: FWL / LA |
 
 Terra fica no ponto em que se encontram os cinco Estados. Os mundos com dono mais próximos são Rigil Kentarus (3,8 anos-luz, Lyran Commonwealth), Sirius (8,3, Capellan Confederation), Procyon (12,2, Free Worlds League), Caph (12,9, Federated Suns) e Altair (16,3, Draconis Combine). [DEDUÇÃO sobre coordenadas CÂNONE]

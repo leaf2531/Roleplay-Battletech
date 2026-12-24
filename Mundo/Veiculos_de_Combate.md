@@ -9,17 +9,17 @@
 ## 0. Como ler as fichas
 
 - **Cada nação tem o seu catálogo** [JOGADOR, 23/12/2026]. O que uma Casa fabrica ou tem como padrão só dela está na pasta da nação:
-  - Federação dos Sóis: `Catalogo_de_Veiculos_Federated_Suns.md`
-  - Comunidade de Lyran: `Catalogo_de_Veiculos_Lyran_Commonwealth.md`
-  - Combine Draconis: `Catalogo_de_Veiculos_Draconis_Combine.md`
-  - Confederação Capelana: `Catalogo_de_Veiculos_Capellan_Confederation.md`
-  - Liga dos Mundos Livres: `Catalogo_de_Veiculos_Free_Worlds_League.md`
+  - Federação dos Sóis: `Nacoes/Federated_Suns/Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`
+  - Comunidade de Lyran: `Nacoes/Lyran_Commonwealth/Veiculos/Catalogo_de_Veiculos_Lyran_Commonwealth.md`
+  - Combine Draconis: `Nacoes/Draconis_Combine/Veiculos/Catalogo_de_Veiculos_Draconis_Combine.md`
+  - Confederação Capelana: `Nacoes/Capellan_Confederation/Veiculos/Catalogo_de_Veiculos_Capellan_Confederation.md`
+  - Liga dos Mundos Livres: `Nacoes/Free_Worlds_League/Veiculos/Catalogo_de_Veiculos_Free_Worlds_League.md`
 
 - **Aqui ficam** as regras de leitura, o panorama, os modelos que servem a mais de uma Casa, a tabela por Casa (seção 14) e as fontes. Cada seção termina com a lista do que foi para as nações, para que todo código continue achável. Os códigos não mudaram.
 
 - **RETCON de 19/12/2026:** as armas do cânone ficaram só para os BattleMechs. As famílias próprias dos veículos e das aeronaves estão em `Armas_de_Veiculos_e_Aeronaves.md`. A conversão deste catálogo, inclusive dos canônicos, vem numa etapa seguinte, peso por peso (seção 15 daquele documento); até lá, as armas listadas aqui valem como estão.
 
-- **Preços de 3026** [JOGADOR, 22/12/2026]: os preços deste catálogo e dos catálogos das nações ainda são os antigos, salvo onde a ficha diz "já em valor de 3026". Em 3026, o material das empresas de defesa vale ×1,5 sobre eles, até o documento próprio de preços de veículos (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5).
+- **Preços de 3026** [JOGADOR, 22/12/2026]: os preços deste catálogo e dos catálogos das nações ainda são os antigos, salvo onde a ficha diz "já em valor de 3026". Em 3026, o material das empresas de defesa vale ×1,5 sobre eles, até o documento próprio de preços de veículos (`Nacoes/Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, seção 5).
 
 - **Cada ficha** traz código, nome e designação, peso, locomoção, fabricante, ano de entrada em produção e, quando o cânone dá, o custo. Depois vêm aparência, função, história e variantes.
 - **Nos veículos canônicos**, os números de peso, motor, velocidade, armas, ano, fabricante e custo são do cânone; aparência e variantes marcadas [INVENÇÃO] são do roleplay e não contradizem o cânone.
@@ -139,7 +139,7 @@
 *Motor e armas:* combustão a diesel de 150, na frente do casco; 86 km/h; tripulação de 2, no casco; Storm Gun SG-57P de 57 mm, ISM 7,62-C coaxial e ISM 12,7-R em estação remota, numa torre remota [armas novas desde 19/12/2026]; proteção de interferência, paiol isolado, rede de batalha.
 *Aparência:* casco baixo e chanfrado, de 2,1 m de altura, cinco rodas grandes de cada lado, torre pequena sem tripulantes com estação remota de metralhadora e mastro de radar atrás.
 *Função e história:* flanqueamento e corte de rotas de fuga. Um dos poucos tanques padronizados da Periferia, em serviço há cem anos no Magistrado e há trinta na Esfera Interna, barato e comum em milícias e mercenários; blindagem compósita fina (36 pontos), radar de vigilância, drone e mira térmica estabilizada. O nome é o da casa reinante do Magistrado.
-*Ficha completa:* `Veiculos/Centrella_CTL-6A.md`.
+*Ficha completa:* `Nacoes/Magistracy_of_Canopus/Veiculos/Centrella_CTL-6A.md`.
 
 **Nos catálogos das nações:**
 

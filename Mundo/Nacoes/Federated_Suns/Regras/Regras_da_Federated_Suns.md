@@ -1,0 +1,250 @@
+# Regras da Federação dos Sóis — março de 3026
+
+*O que vale só para as forças, as armas e as peças da Federação.*
+
+> Marcas: **[CÂNONE]** conferido no Sarna ou já registrado; **[JOGADOR]** decisão do jogador; **[RETCON]** decisão do jogador que muda o cânone; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos.
+>
+> Separado dos documentos gerais em 23/12/2026, por decisão do jogador: cada nação é tratada em separado. Nenhum número mudou na separação.
+>
+> Relacionados: `Doutrina_da_AFFS.md`, `../Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`, `../../../Regras_de_Combate.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Armas_e_Equipamento_de_Infantaria.md` e `../../../Regras_de_Combate_Naval.md`.
+
+---
+
+## 0. Como usar
+
+1. **A regra geral vale sempre.** Calor, dano, alcance, graus de blindagem, manobras e guerra eletrônica estão em `../../../Regras_de_Combate.md` e `../../../Armas_de_Veiculos_e_Aeronaves.md`.
+2. **Este documento só diz o que muda** quando a arma, a peça ou a unidade é da Federação.
+3. **A ficha vence este documento.** O que é próprio de uma máquina ou de uma arma está na ficha dela; a seção 7 diz em que parte.
+4. **Peça da Federação em mão alheia** funciona igual: uma peça capturada ou comprada usa a regra daqui. A doutrina, não: é de quem treinou.
+
+---
+
+## 1. Onde está cada regra
+
+| Assunto | Documento | Seção |
+|---|---|---|
+| Esquadrão de 6, pelotões, companhia, divisão, campanha, defesa, suprimento | `Doutrina_da_AFFS.md` | Todas |
+| Manobras de doutrina | Este | 2 |
+| Modelos de canhões, mísseis e obuses | Este | 3 |
+| Mísseis superfície-ar | Este | 4 |
+| Miômero de fabricante | Este | 5 |
+| Giroscópio, cockpit e atuadores da R.B.W. | Este | 6 |
+| Regras próprias de cada veículo, arma e nave | As fichas | Índice na seção 7 |
+| Foguetes *Congreve* e lançador *Hale* | `../Armas/Congreve_e_Hale.md` | Todas |
+| IAs de bordo: Huntress, Chatelaine e Falconer | `../Empresas/Royal_Aircraft_Works.md` | 5.2 |
+| Motores e transmissões Beaumont, por geração | `../Empresas/Beaumont_Propulsion.md` | 6 |
+| Sensores, miras, guerra eletrônica e drones da Corbeau | `../Empresas/Corbeau_Systems.md` | 5.2 a 5.5 |
+| Armas próprias da Du Val's | `../Empresas/Du_Vals_Division.md` | 8 |
+| Perda de um fornecedor | `../Empresas/Ecossistema_Industrial_Federated_Suns.md` | 3 |
+| Perda de um mundo rico em minério | `../Empresas/Cadeia_de_Recursos_Federated_Suns.md` | 8 |
+| Armas por função e cargas do soldado das AFFS | `../../../Armas_e_Equipamento_de_Infantaria.md` | 16.1 |
+| Comando, patentes, academias e forças especiais | `../../../Estrutura_Militar_das_Grandes_Casas.md` | 2 |
+
+---
+
+## 2. Doutrina e manobras
+
+As condições e os efeitos das quatro manobras estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 13.2.
+
+| Doutrina | Manobras de doutrina, sem rolar | Traço |
+|---|---|---|
+| Armas combinadas e manobra | Vigilância, disparar e sair, supressão | Rede de batalha comum nos regimentos de linha |
+
+- **Casco abaixo** fica fora da lista: a tripulação das AFFS rola 2D6 para fazer, salvo se a ficha do veículo disser outra coisa [DEDUÇÃO].
+- **A companhia e o pelotão** têm regras próprias em `Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
+
+---
+
+## 3. Modelos de armas de veículos e aeronaves [JOGADOR quanto ao critério; INVENÇÃO quanto aos nomes e aos traços]
+
+Os números da família estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`; aqui está só o traço do modelo. As subseções têm a numeração da seção 14 daquele documento. Todos se vendem em toda a Esfera Interna, mais caros fora da Federação. Números entre parênteses, como (2.5) e (2.15), são seções de `../../../Regras_de_Combate.md`.
+
+### 3.1 Tank Gun
+
+| Designação (média) | Fabricante | Nome | Traço |
+|---|---|---|---|
+| M-118, 115 mm L/55 | Ashcombe Ordnance | Longarm | Cano longo: +10% de alcance; 9 disparos por tonelada. O M-118A1, do Churchill, tem freio de boca e pesa 11 t |
+
+### 3.2 Giantslayer Gun
+
+| Designação (média) | Fabricante | Nome | Traço |
+|---|---|---|---|
+| M-122, 120 mm | Ashcombe Ordnance | Dragonbane | Perfil rápido de fábrica (2.5) |
+
+### 3.3 Light Gun
+
+| Versão | Designação | Fabricante | Traço |
+|---|---|---|---|
+| De referência | M-230, 30 mm | Ashcombe Ordnance | Alimentação dupla: troca de munição sem perder turno |
+| Rotativo | M-30R, 30 mm | Ashcombe Ordnance | 1.200 tiros por minuto: rajada longa de 10 projéteis de 1; não faz tiro a tiro; 6,5 t, 45.000 (`../Veiculos/Montgomery_MTG-1D.md`, seção 6.2) |
+| Reparo duplo | M-30RT, dois M-30R | Ashcombe Ordnance | 20 projéteis de 1, em duas rolagens de 10, ou um alvo para cada cano; 11,5 t, 140.000 (`../Veiculos/Mammoth_MTH-1D.md`, seção 9.4) |
+
+### 3.4 Lineguide Missile
+
+| Versão | Designação | Fabricante | Nome | Guiagem e traço |
+|---|---|---|---|---|
+| De referência | FGM-71 | Delacroix Armaments | Lancer | Fio; lançador duplo de 1,5 t |
+| Leve | FGM-93 | Corbeau Systems | Affût | Feixe laser; lançamento suave, dispara de dentro de prédios; míssil a 3.600 |
+| Pesada | FGM-102 | Corbeau Systems | Hallali | Feixe laser; dano 20 |
+| Leve | DV-M3 | Du Val's Division | Arbalétrier | Fio; 20% mais barato; com 2 nos dados da jogada para acertar, o fio parte e o míssil erra |
+
+### 3.5 Field Howitzer
+
+| Versão | Designação | Fabricante | Traço |
+|---|---|---|---|
+| De referência | M-155 L/52 | Ashcombe Ordnance | Carregador semiautomático (2.15) de série |
+| Pesada, rebocada | M-203, 203 mm | Ashcombe Ordnance | Só rebocada; calha automática; ×1,5 contra estruturas; ficha em `../Veiculos/M-203_Last_Argument.md` |
+
+### 3.6 Flak Gun e Flak-Missile System
+
+| Flak Gun (média) | Flak-Missile System (média) | Traço |
+|---|---|---|
+| M-35 duplo, Ashcombe | M-9 Bulwark, Delacroix | Radar com alcance de 5 km para o canhão |
+
+### 3.7 Mísseis de aeronave
+
+| Air-to-Air leve | Air-to-Air médio | Air-to-Air pesado | Ground Attack | Heavy Attack (anti-'Mech) | Antirradiação | Antinave |
+|---|---|---|---|---|---|---|
+| Gadfly: infravermelho de cauda; +1 para acertar se no arco frontal do alvo | Highreach: radar semiativo | Farcaster: radar ativo | Lookdown (médio): TV; AGM-163 Bodkin (leve): laser ou radar milimétrico, carga dupla | — | — | Gimlet (leve): perfurante, +1 no crítico |
+
+### 3.8 Tankbuster Cannon
+
+| Designação (média) | Fabricante | Nome | Traço |
+|---|---|---|---|
+| M-61A, 30 mm | Delacroix Armaments | Thunderhand | Rajada de 6 projéteis de 4 com 15 disparos por tonelada |
+
+### 3.9 Arc Cannon
+
+| Designação (média) | Fabricante | Nome | Traço |
+|---|---|---|---|
+| M-10E | Delacroix Armaments | Stormcall | Mínimo de 2 hexágonos |
+
+### 3.10 O que está dentro das famílias
+
+Estes modelos da Federação aparecem no meio do texto das famílias, em `../../../Armas_de_Veiculos_e_Aeronaves.md`, porque servem de exemplo da classe:
+
+| Modelo | O que é | Ficha com a regra completa |
+|---|---|---|
+| M-160 e Mk 240 *Congreve* | Lançadores de foguetes de artilharia | `../Armas/Congreve_e_Hale.md`, seção 4 |
+| M-40 e M-102 *Hammerhand* | Metralhadoras média e de 12,7 mm | `../../../Armas_e_Equipamento_de_Infantaria.md`, MP-01, quanto ao Hammerhand |
+| *Hedgehog* | Tubos curtos contra infantaria | `../Veiculos/Montgomery_MTG-1D.md`, seção 6.3 |
+| M-680E1 | Canhão de torreta de helicóptero | `../Veiculos/Hunter_HNT-1D.md`, seção 11.1 |
+| AGM-163 *Bodkin* | Míssil de carga dupla: ignora a blindagem reativa e continua em um quarto contra grau de 'Mech | `../Veiculos/Hunter_HNT-1D.md`, seção 11 |
+| *Parapet* | Míssil antiaéreo de médio alcance | `../Armas/Congreve_e_Hale.md`, seção 5 |
+
+---
+
+## 4. Mísseis superfície-ar [JOGADOR; INVENÇÃO quanto aos nomes e às guiagens]
+
+Alcance, dano, peso e preço por nível, e as regras gerais: `../../../Regras_de_Combate.md`, seção 2.14.
+
+| Nível | Modelo e guiagem |
+|---|---|
+| Portátil | **Whipcord**: infravermelho de todos os aspectos, com identificação de amigo ou inimigo; sinalizadores, +2; preço ×1,3 [JOGADOR, 22/12/2026]; ficha em `../Armas/Whipcord.md` |
+| Curto alcance | **Palisade**: radar semiativo, com o radar do veículo travado até o impacto; manobra do alvo, +2 |
+| Longo alcance | **Watchtower**: radar semiativo, com o radar da bateria até o impacto; manobra do alvo, +2 |
+
+**Médio alcance: o *Parapet*.** Só a Federação tem este nível, por enquanto [JOGADOR, 23/12/2026].
+
+| Campo | Valor |
+|---|---|
+| Quem leva | Montgomery, torre fixa, navio ou nave, com o lançador modular *Hale* |
+| Lançador e mísseis | 12 canistros; dispara 1 ou 2 por turno |
+| Alcance | Escala naval: curta 1–6 km, média 7–15, longa 16–25; mínimo de 1 km |
+| Teto | 18.000 m |
+| Dano por míssil | 14 |
+| Peso | Lançador 5,2 t; míssil 0,35 t; radar 1 t |
+| Preço | Lançador 480.000; radar 600.000; míssil 30.000 (`../Armas/Congreve_e_Hale.md`) |
+
+---
+
+## 5. Miômero de fabricante [RETCON]
+
+Decisão do jogador, 23/12/2026. As regras do ataque físico e o miômero civil em remendo estão em `../../../Regras_de_Combate.md`, seção 2.18; os fabricantes, em `../Empresas/Cadeia_de_Recursos_Federated_Suns.md`, seção 5.
+
+| Miômero | Efeito | Preço da peça |
+|---|---|---|
+| De força (Atherton *Stevedore*) | +10% de dano físico, arredondado para cima | 6.000 × t |
+| De calor (Vauquelin *Fleuve*) | O 'Mech dissipa 1 ponto de calor a mais por turno | 6.000 × t |
+| Barato (Brackley *Hessian*) | −10% de dano físico, arredondado para baixo | 5.100 × t |
+
+- **Só vale com o 'Mech inteiro no mesmo miômero.** Misturado, funciona como o comum.
+- **Num 'Mech de 50 t,** que soca com 5 e chuta com 10: com o de força, 6 e 11; com o barato, 4 e 9.
+
+---
+
+## 6. Peças de chassi da Royal BattleMech Works [RETCON]
+
+Decisão do jogador, 23/12/2026. A estatal de 'Mechs da Federação faz um giroscópio, um cockpit e um jogo de atuadores melhores que os comuns (`../Empresas/Royal_BattleMech_Works.md`, seção 5.3). Valem separados, pesam o mesmo que os comuns e servem em qualquer 'Mech da tonelagem certa.
+
+| Peça | Efeito | Preço da peça | Comum |
+|---|---|---|---|
+| **Giroscópio BW-G4 *Plumbline*** | −1 na dificuldade do teste para não cair depois de levar dano. Não vale para queda por terreno, por salto ou por perna perdida | 720.000 × (motor ÷ 100, arredondado para cima) | 600.000 × o mesmo |
+| **Cockpit BW-C7 *Keep*** | O primeiro ferimento do piloto, em cada batalha, é ignorado. Depois, a proteção só volta com a troca da coluna do assento: 4 horas e 40.000 C-bills | 500.000 | 400.000 |
+| **Atuadores BW-A3 *Bayonet*** | Trocar um atuador leva 1 dia, em vez de 2 a 7 (`../../../Regras_de_Combate.md`, seção 7). Não vale para o membro inteiro | 4.002 × t | 3.480 × t |
+
+- **Montagem num 'Mech usado:** 10 dias o giroscópio, 4 o cockpit, 1 cada atuador.
+- **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS.
+- **O *Keep* não salva de cockpit esmagado:** acerto que destrói a cabeça mata como sempre.
+
+---
+
+## 7. Regras próprias nas fichas
+
+O número é o da seção, dentro da ficha.
+
+### 7.1 Veículos
+
+| Ficha | Regras próprias |
+|---|---|
+| `../Veiculos/Churchill_CHL-1D.md` | 5.1, paiol úmido; 5.2, fogo, gás e estilhaço; 6.3, ar e poeira; 11.2, computador de tiro; 17.2, manobras; 17.3, avanço cego; 18.2, variante antiaérea com o Falconer; 19, kits de campo; 23, números de jogo |
+| `../Veiculos/Bradley_BRD-2D.md` | 3.2, motor como escudo; 5.1, combustível no piso; 7.2, vigia silenciosa; 10.3, compartimento da tropa; 12.2, a falta de metralhadora; 13.2 e 13.3, guerra eletrônica; 17.2, manobras; 17.3, cortina eletrônica; 19, kits de campo; 23, números de jogo |
+| `../Veiculos/Slim_SLM-36D.md` | 3.2, compartimento da tropa; 3.3, grades do teto; 5.3, mina; 7.2, pneus; 15, números de jogo |
+| `../Veiculos/Hellbringer_HBG-80.md` | 3, doutrina; 7, mobilidade; 8, armamento; 9, controle de tiro; 16, números de jogo |
+| `../Veiculos/M-203_Last_Argument.md` | 4, regras de tiro; 6, vulnerabilidade |
+| `../Veiculos/Montgomery_MTG-1D.md` | 3.3, lâmina; 6.2, M-30R; 6.3, Hedgehog; 7, atirar e sair; 12, números de jogo |
+| `../Veiculos/Mammoth_MTH-1D.md` | 3, classe superpesada; 4.3, varandas e galerias; 5.2, reator em combate; 6.3, chão; 7, Relais; 8.2, reboques; 10.3, ataque de 'Mechs; 11, quem recebe; 16, números de jogo |
+| `../Veiculos/Hunter_HNT-1D.md` | 3.4, queda; 4.2 e 4.3, temperatura e um motor só; 8.5, Huntress; 9.1, radar do mastro; 10.1, defesas; 11.3 e 11.4, Quiver e suportes articulados; 17, números de jogo |
+| `../Veiculos/Starscream_SCR-1.md` | 7, mobilidade; 8, armamento. A célula compacta está em `../../../Regras_de_Combate.md`, seção 2.13, porque serve a todas as Casas |
+
+### 7.2 Armas de infantaria e lançadores
+
+| Ficha | Regras próprias |
+|---|---|
+| `../Armas/FI-M12.md` | 6, tiro; 7, condições extremas; 8, acessórios; 13, números de jogo |
+| `../Armas/FI-M9.md` | 4, tiro; 5.1, abafador; 7, infiltração |
+| `../Armas/KOW-76.md` | 4, tiro; 4.4, cano fixo; 5, acessórios |
+| `../Armas/M-84.md` | 4, tiro; 4.5, troca de cano; 5.2, posição preparada; 6, mira térmica |
+| `../Armas/DV-10.md` | 4, tiro; 5, o MechWarrior no chão; 9, números de jogo |
+| `../Armas/DV-12.md` | 4, tiro; 5, arrombar; 6, controle de multidão |
+| `../Armas/DV-M5.md` | 4, tiro; 5, um só e muitos; 6, emprego; 11, números de jogo |
+| `../Armas/FC-14.md` | 4, tiro; 5, oficiais, MechWarrior a pé, observação e duelo |
+| `../Armas/FI-M20.md` | 4, tiro; 9, números de jogo |
+| `../Armas/Whipcord.md` | 4, tiro e identificação de amigo ou inimigo |
+| `../Armas/Congreve_e_Hale.md` | 4, Congreve; 5, Hale; 6, munição anti-'Mech |
+
+### 7.3 Naves
+
+| Ficha | Regras próprias |
+|---|---|
+| `../Naves/Magnatar_MAG-01.md` | 7, propulsão; 8, acoplamento; 9, armamento; 10, proteção; 14, reparo; 17, variantes |
+| `../Naves/Evelyn_Kerensky_EVK_C-001.md` | 7, propulsão; 8, gravidade; 9, acoplamento; 10, armamento; 11, proteção; 12, comando; 14, autonomia; 16, manutenção |
+
+---
+
+## 8. Registro
+
+### JOGADOR (23/12/2026)
+
+Cada nação é tratada em separado, com as fichas de veículos e as regras na própria pasta.
+
+### De onde veio cada seção
+
+| Seção | Saiu de |
+|---|---|
+| 2 e 3 | `../../../Armas_de_Veiculos_e_Aeronaves.md`, seções 13.2 e 14 |
+| 4 | `../../../Regras_de_Combate.md`, seção 2.14 |
+| 5 | `../../../Regras_de_Combate.md`, seção 2.18 |
+| 6 | `../../../Regras_de_Combate.md`, seção 2.19 |
+
+Nesses documentos ficou só a indicação do novo lugar. As fontes do cânone continuam no registro deles.

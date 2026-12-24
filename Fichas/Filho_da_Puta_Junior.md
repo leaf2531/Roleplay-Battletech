@@ -472,7 +472,7 @@ A sede. Um forte de guarnição da Federação de antes da Segunda Guerra de Suc
 ### 7.2 Veículos [CAP. 2]
 | Veículo | Quantos | Nota |
 |---|---|---|
-| Striker | 2 | Seis rodas, mísseis na torre. Custo canônico: 563.315 C-bills cada [`Catalogo_de_Veiculos_Federated_Suns.md`] |
+| Striker | 2 | Seis rodas, mísseis na torre. Custo canônico: 563.315 C-bills cada [`Nacoes/Federated_Suns/Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`] |
 | Scorpion | 3 | Pequenos e feios, de lagartas, canhão desproporcional. Custo [NÃO VERIFICADO] |
 | Saladin | 2 | Aerodeslizadores de casco achatado e canhão curto e grosso; AC/20 [`Veiculos_de_Combate.md`]. "Para a areia não tem nada melhor." Custo [NÃO VERIFICADO] |
 | Transporte blindado de doze rodas | 2 | Motor a diesel, metralhadora pesada na torre, vinte soldados. Modelo que a Sentinela não reconhece |
@@ -514,7 +514,7 @@ A sede. Um forte de guarnição da Federação de antes da Segunda Guerra de Suc
 | Estoque de drogas | 2.800.000 | Valor de atacado |
 | Seis 'Mechs | 43.500.000 | Soma dos custos canônicos, com o Wolverine estimado (29.028.489), vezes 1,5 de mercado negro |
 | O Centurion "da Liga" | 13.400.000 a custo | Onze milhões ao vendedor, mais os fretes. No leilão, de 25 a 35 milhões. O CN9-A comum custa 3.491.500; o fator de lostech dá de 10,5 a 35 milhões. |
-| Veículos | 4.500.000 | Os dois Strikers somam 1.126.630 [`Catalogo_de_Veiculos_Federated_Suns.md`]; o resto é estimativa |
+| Veículos | 4.500.000 | Os dois Strikers somam 1.126.630 [`Nacoes/Federated_Suns/Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`]; o resto é estimativa |
 | A *Mako* | 30.000.000 | Valor do livro dele. O custo canônico da classe Leopard não foi encontrado [NÃO VERIFICADO]. |
 | A nave do vigia | 1.200.000 | |
 | Os dois motores de fusão | 14.000.000 | Sete milhões cada, no livro. O Júnior acha que são da Liga; ninguém abriu para confirmar. "Mais que a sua nave" é exagero dele [CAP. 2]. |
@@ -958,7 +958,7 @@ Harold "Harry" Penhallow, sobrinho de Arthur, de Elbar [CAP. 2]. A explicação 
 | Wolverine: introduzido em 2575; WVR-6R de 55 t | Ficha de Gareth Moss, registro; career200.github.io (texto do Sarna) |
 | Centurion CN9-A: 3.491.500 C-bills; 50 t; projeto de 2801 | `Economia_3026.md`; registro do Capítulo 1 |
 | Leopard: produção desde 2537; Bowie Industries, Federated-Boeing Interstellar e Majesty Metals; transporte de 'Mechs; 1.900 t; baias para 4 'Mechs, 2 caças e 34 t de carga; tripulação de 9 mais 12 nas baias | cfw.sarna.net/wiki/Leopard (consultado nesta sessão) |
-| Striker: 35 t, rodas, Valiant Vehicles, 3006, 563.315 C-bills | `Catalogo_de_Veiculos_Federated_Suns.md` |
+| Striker: 35 t, rodas, Valiant Vehicles, 3006, 563.315 C-bills | `Nacoes/Federated_Suns/Veiculos/Catalogo_de_Veiculos_Federated_Suns.md` |
 | Saladin: aerodeslizador de 35 t, AC/20; Scorpion: 25 t, lagartas | `Veiculos_de_Combate.md` |
 | Waycross: sem dono nem registro; sumiu dos mapas na Segunda Guerra de Sucessão; a um salto de Schedar, Cartago, Edwards, Logandale e Kentares | `Mapa_Regiao_Schedar.md` |
 | Kentares IV: Federação dos Sóis; o massacre de 2796; o Memorial de 52 milhões de mortos; cidades meio vazias | `Planetas_e_Qualidade_de_Vida_3026.md` |

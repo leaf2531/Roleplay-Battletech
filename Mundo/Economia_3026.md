@@ -306,7 +306,7 @@ Os tempos de viagem, a recarga das JumpShips, a espera por conexão e os custos 
 | Outros contratos | 1,1 a 8,5 |
 
 - **Cláusulas negociáveis** [INVENÇÃO, inspiradas nas regras de campanha]:
-  - **Comando:** independente, com oficial de ligação, integrado ou sob comando da Casa. O que cada um permite na AFFS, e quanto muda o pagamento, está em `Doutrina_da_AFFS.md`, seção 8.5.
+  - **Comando:** independente, com oficial de ligação, integrado ou sob comando da Casa. O que cada um permite na AFFS, e quanto muda o pagamento, está em `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md`, seção 8.5.
   - **Salvage:** nenhum, parcial (25% a 50%), integral ou troca.
   - **Suporte:** transporte (de 0% a 100% pago), munição, reparos e compensação por perdas em combate.
   - **Duração:** de 3 a 24 meses, ou missão unica/multiplas missões.
@@ -370,7 +370,7 @@ Os verbetes sem endereço foram consultados antes nesta sessão; o endereço exa
 - **Preço de mensagens por HPG:** não verificado; fica fora deste documento até ser conferido.
 
 ### Pendências
-- Documento de preços dos veículos de 3026, com o fator ×1,5 decidido em 22/12/2026 (`Empresas/Nacoes/Federated_Suns/Base_Industrial_Federated_Suns.md`, seção 5). As empresas de defesa da Federação, com pessoal, salários e faturamento, estão na mesma pasta.
+- Documento de preços dos veículos de 3026, com o fator ×1,5 decidido em 22/12/2026 (`Nacoes/Federated_Suns/Empresas/Base_Industrial_Federated_Suns.md`, seção 5). As empresas de defesa da Federação, com pessoal, salários e faturamento, estão na mesma pasta.
 - Recalcular com `Precos_de_BattleMechs_3026.md` o patrimônio do Júnior e a conta de operação da *Thara* (ver a seção 7 daquele documento).
 - Valor da reserva de André.
 - Tempos de salto e de recarga das JumpShips, a conferir no cânone.

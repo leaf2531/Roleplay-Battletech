@@ -23,6 +23,7 @@
 | BV-10 | Skyguard SKG-3D | Antiaéreo | Segunda linha | — |
 | BV-15 | Sapper SAP-1D | Engenharia de combate | Segunda linha | — |
 | BV-23 | Bradley Mk II BRD-2D | Veículo de combate de infantaria | Principal | `Bradley_BRD-2D.md` |
+| BV-24 | Saker SKR-1D | Antiaéreo de longo alcance | Principal | `Saker_SKR-1D.md` |
 | ART-03 | Thunderclap TCL-155D | Artilharia | Principal | — |
 | ART-11 | Hellbringer HBG-80 | Artilharia | Principal | `Hellbringer_HBG-80.md` |
 | ART-12 | M-203 "Last Argument" | Artilharia | Principal | `M-203_Last_Argument.md` |
@@ -133,6 +134,13 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função e história:* o par do Churchill, apelidado de *Brad*. Interferidores, goniometria e rede de batalha em todos os carros, com blindagem de só 64 pontos. Substituiu o Bastion nas unidades de linha.
 *Variante:* **BRD-2D-A**, ambulância blindada, sem torre.
 *Ficha completa:* `Bradley_BRD-2D.md`.
+
+**BV-24 · Saker SKR-1D** [JOGADOR] · bateria antiaérea de longo alcance · 46 t · lagartas · Royal Aircraft Works (Albion), com casco da Royal Ordnance (ROF Kathil) · 3011 · lançador, 1.570.000 C-bills; radar, 2.770.000; posto, 1.740.000; já em valor de 3026
+*Motor e armas:* diesel Loire de 900 cv; 62 km/h; turbina auxiliar para ficar parado em silêncio. Seis mísseis Watchtower, de 40 km, lançados em pé, ou dois Barbican, de 60 km, contra naves; M-102 em estação remota.
+*Aparência:* cabine larga e baixa na frente, bloco do motor atrás dela e, na plataforma, seis tubos quadrados que se erguem na vertical; o carro do radar leva uma placa lisa num braço de 12 m.
+*Função:* a cobertura do céu dos exércitos. Quatro lançadores, um radar e um posto com a IA Falconer. Liga o radar em rajadas de 30 segundos e muda de lugar a cada hora.
+*Variantes:* **SKR-1D-L,** lançador; **-R,** radar; **-C,** posto; e a bateria rebocada dos mundos, puxada pelo Scania.
+*Ficha completa:* `Saker_SKR-1D.md`.
 
 ---
 

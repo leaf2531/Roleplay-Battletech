@@ -256,6 +256,10 @@ Sobrevivência da tripulação e reparo em campo valem para tudo. Cada família 
 - **O civil,** com motor Trent, sai da mesma linha por 150.000 C-bills, 9.000 por ano, e entra no mercado civil.
 - **Ficha própria:** `../Veiculos/Scania_SCN-16D.md`.
 
+### 5.3.6 O casco do Saker
+
+A ROF Kathil faz o casco, a suspensão e as lagartas do Saker SKR-1D, o blindado antiaéreo da Royal Aircraft Works: uns 300 por ano (`../Veiculos/Saker_SKR-1D.md`, seção 14.1) [INVENÇÃO quanto à divisão do trabalho].
+
 ### 5.4 Preços em 3026 [JOGADOR quanto ao fator; DEDUÇÃO quanto aos valores]
 
 Fator ×1,5 sobre o catálogo, até o documento de preços dos veículos. Exemplos:

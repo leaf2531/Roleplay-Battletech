@@ -376,6 +376,7 @@ Não dá para todos. O capitão que põe os dois AD-I com o pelotão da frente d
 | **Pelotão de tanques** | 4 tanques, em duas duplas (duas peças TK); aceita dois anexos | Leftenant |
 | **Bateria** | 6 obuses autopropulsados, ou 4 rebocados | Captain |
 | **Bateria de barragem** | 4 lançadores (duas RK, ou uma RK e uma ML), 2 carros de remuniciamento e 1 de comando; 36 pessoas | Captain |
+| **Bateria antiaérea de longo alcance** [JOGADOR, 24/12/2026] | 4 lançadores, 1 radar, 1 posto; uma peça AD-V e uma equipe de engano como guarda; 24 mísseis prontos; 60 pessoas | Captain |
 | **Lança de 'Mechs** | 4 'Mechs [CÂNONE] | Leftenant, MechWarrior |
 | **Seção de helicópteros de ataque** | 4 | Leftenant |
 | **Flight, esquadrão e ala de caças** | 2, 6 e 20 [CÂNONE] | Leftenant, Captain, Major |
@@ -495,7 +496,7 @@ Com doze 'Mechs, a companhia costuma passar de 700 pessoas.
 | **Divisão ou companhia** | 200 a 1.000 | Captain, até 500; Major, acima | A seção 7 |
 | **Batalhão** (*Battalion*) | 2.000 a 5.000 | Leftenant Colonel | Uma seção de helicópteros de ataque [JOGADOR], a reserva de peças da seção 5.7, oficina |
 | **Regimento** (*Regiment*) | 5.000 a 15.000 | Colonel | Uma ala de caças [JOGADOR], um esquadrão de 20 helicópteros de transporte [JOGADOR, 23/12/2026], artilharia pesada, hospital, depósito |
-| **Exército** (*Army*) | 2 a 10 regimentos | Leftenant General, até 4; General, acima | Antiaérea de longo alcance, Rangers, uma Line Ship em apoio |
+| **Exército** (*Army*) | 2 a 10 regimentos | Leftenant General, até 4; General, acima | Antiaérea de longo alcance, duas baterias por regimento [JOGADOR, 24/12/2026]; Rangers; uma Line Ship em apoio |
 | **Teatro** (*Theater*) | 1 a 5 exércitos | Marshal [CÂNONE quanto à patente] | A campanha de um planeta, ou de vários |
 | **Alto Comando de Invasão** (*Invasion High Command*) | Tudo | Field Marshal, nomeado pelo Primeiro Príncipe | Junta o Exército, a aviação, a Marinha e a Marinha Espacial [JOGADOR] |
 
@@ -910,6 +911,7 @@ Para os modelos existentes e os que virão [JOGADOR quanto a haver vários por f
 | **Artilharia autopropulsada** | Bateria de 6; atira e sai |
 | **Lançador de foguetes e mísseis** | Sai de posição em 2 turnos; recarrega em 10 minutos com carro próprio; aguenta estilhaço |
 | **Antiaéreo** | Trabalha em dupla, com 3 tripulantes por máquina; acompanha os tanques; radar que avise a infantaria |
+| **Antiaérea de longo alcance** | Anda onde o tanque principal anda; atira 1 minuto depois de parar e sai em 90 segundos; radar em rajadas; atira com o radar dos outros; tem com que ferir uma nave em descida |
 | **Engenharia, ponte, recuperação** | A classe de peso do tanque mais pesado da unidade |
 | **Ambulância** | Mesma velocidade do blindado de infantaria |
 | **Posto de comando** | Monta e desmonta em 30 minutos |
@@ -946,7 +948,7 @@ Esta organização é da AFFS. As outras Casas ficam com os números de `../../.
 - Oficial de ligação junto a unidades mercenárias: https://www.sarna.net/wiki/Liaison_officer
 
 ### JOGADOR (22 e 23/12/2026)
-Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo; um batalhão montado por regimento de infantaria; 10 caminhões pesados por divisão e 20 no batalhão.
+Esquadrão de 6 e os quatro motivos; a composição dos seis; pelotão de 28 com comando de 4; nove pelotões, com ataque dentro do assalto e granadeiros dentro do suporte; o esquadrão como peça de montar, com um modelo base e anexos conforme a necessidade; engenharia e antiaérea como esquadrões especializados dentro dos pelotões, a antiaérea a pé ou com blindados; cegar, prender e cercar, com inimigos que sabem se defender; o cenário ideal e a exigência de não depender dele; armas combinadas, Blitzkrieg moderna, desgaste e defesa elástica; mares garantidos; impasse e operações; 'Mechs e companhias mercenárias como instrumento de operação; doutrina de defesa; companhia de 1 a 12 'Mechs, orgânica ou de operação; companhia e divisão de 200 a 1.000 soldados, até 30 blindados e 20 aeronaves; batalhão, regimento, exército, teatro e alto comando de invasão, com os tamanhos; divisões de blindados, mecanizada, de artilharia, de linha, aerotransportada e de fortaleza; o MechWarrior no comando e os limites; recusa malvista, salvo com mercenários; ordem direta sobre mercenários e cláusula de contrato; hierarquia Exército, aviação, Marinha e Marinha Espacial; Line Ship no desembarque e como artilharia; helicópteros do batalhão, caças do regimento; ordem de missão; não amarrar a doutrina a modelos de veículo; um batalhão montado por regimento de infantaria; 10 caminhões pesados por divisão e 20 no batalhão; duas baterias antiaéreas de longo alcance por regimento, no exército.
 
 ### RETCON
 Companhia, divisão, batalhão e regimento com tamanhos próprios; esquadrão de 6 na AFFS.

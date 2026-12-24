@@ -165,7 +165,7 @@
 
 | Nação | Fichas |
 |---|---|
-| Federação dos Sóis | BV-02 Bastion BST-4D; BV-07 Outrider OTR-1D; BV-10 Skyguard SKG-3D; BV-15 Sapper SAP-1D; BV-23 Bradley Mk II BRD-2D |
+| Federação dos Sóis | BV-02 Bastion BST-4D; BV-07 Outrider OTR-1D; BV-10 Skyguard SKG-3D; BV-15 Sapper SAP-1D; BV-23 Bradley Mk II BRD-2D; BV-24 Saker SKR-1D |
 | Comunidade de Lyran | BV-03 Marder MRD-3S; BV-08 Späher SPH-2S; BV-11 Wirbelwind WBW-2S; BV-16 Bergepanzer BGP-6S |
 | Combine Draconis | BV-04 Kabuto KBT-2K; BV-09 Mimizuku MZK-1K; BV-13 Yari-Sha YRS-3K; BV-19 Hashi HSH-1K |
 | Confederação Capelana | BV-05 Tianma TM-6L; BV-12 Fangkong FK-4L; BV-18 Huolong HL-2L; BV-20 Qianli Yan QLY-3L; BV-22 Tiedun TD-2L |
@@ -363,7 +363,7 @@ Aqui ficam os que servem a mais de uma Casa. Os dados técnicos dos canônicos s
 
 | Casa | Principais | Secundários e de segunda linha |
 |---|---|---|
-| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Slim (TR-11), Courser (TR-12), Scania (TR-13), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01), Mammoth (QG-06); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter, Percheron e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07) nas milícias e na polícia militar, Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05) nas milícias, Pelican (HE-03) nas milícias, Heron (VT-01), Halberd e Vengeance |
+| **Federação dos Sóis (AFFS)** | Churchill (TM-13), Striker (TL-05), Manticore (TP-04), Bradley (BV-23), Saker (BV-24), Slim (TR-11), Courser (TR-12), Scania (TR-13), Drover (TR-04), Thunderclap (ART-03), Hellbringer (ART-11), Last Argument (ART-12), Montgomery (ART-13), Mobile HQ (QG-01), Mammoth (QG-06); caças Sparrowhawk e Corsair; Meteor e Tempest na aviação; Hunter, Percheron e Warrior nos helicópteros | Rochambeau (TM-04), Agincourt (TP-06) e Fusilier (TL-06) e Bastion (BV-02) nas milícias, Musketeer (TM-05), Condor na variante Davion (TM-02), Outrider (BV-07) nas milícias e na polícia militar, Skyguard (BV-10), Sapper (BV-15), Hauler (TR-05) nas milícias, Pelican (HE-03) nas milícias, Heron (VT-01), Halberd e Vengeance |
 | **Comunidade de Lyran (LCAF)** | Hagen (TP-07), Dreadnought (TP-11), Landsturm (TM-06), Marder (BV-03), Wagenburg (TR-06), Nebelwerfer (ART-04), Gefechtsstand (QG-02); caças Thunderbird e Stuka; Colt e Habicht na aviação; Warrior e Sperber | Bulldog (TP-05), Wiesel (TL-07), Späher (BV-08), Wirbelwind (BV-11), Bergepanzer (BV-16), Kübel (TR-07), Feldhaubitze (ART-09), Lastesel, Libelle, Seydlitz, Donar, Sturmvogel e Mörder (CA-11) |
 | **Combine Draconis (DCMS)** | Kongō (TP-08), Kiba (TM-07), Kabuto (BV-04), Kago (TR-08), Ōzutsu (ART-05), Honjin (QG-03); caças Shilone e Slayer; Hayate na aviação; Kamakiri | Kitsune (TL-08), Mimizuku (BV-09), Yari-Sha (BV-13), Hashi (BV-19), Pegasus na versão do Combine (TL-03), Sabre, Tombo, Tengu, Ginga e Fugaku |
 | **Confederação Capelana (CCAF)** | Tiejia (TP-09), Huben (TM-08), Sixiang (TM-11), Tianma (BV-05), Luoma (TR-09), Huoshen (ART-06), Shuai (QG-04); caça Lightning; Jianji e Mosquito na aviação; Pili | Aegis AEG-3L (BV-21, licenciado desde 3024), Tiedun (BV-22), Lieren (TL-09), Fangkong (BV-12), Huolong (BV-18), Qianli Yan (BV-20), Transgressor, Saroyan Jump Bomber e Fenghuo |

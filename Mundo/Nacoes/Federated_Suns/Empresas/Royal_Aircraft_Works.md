@@ -83,9 +83,11 @@ Muitos engenheiros navais da Works foram trabalhar na A.H.W. [INVENÇÃO].
 |---|---|---|
 | 2852 | *Galax Decree* | [INVENÇÃO] |
 | 2860 | As três Royals criam o Joint Board e a lista de peças comuns; a Huntress entra na lista | [INVENÇÃO] |
+| 2972 | A bateria antiaérea de longo alcance, com o Watchtower | [JOGADOR] |
 | 2975 | Halberd HLB-6D, bombardeiro pesado | [INVENÇÃO, já no catálogo] |
 | 2993 | Tempest TMP-4D, caça médio | [INVENÇÃO sobre o catálogo] |
 | 3001 | Vengeance VGN-2D, bombardeiro de mergulho, com versão naval | [INVENÇÃO sobre o catálogo] |
+| 3011 | **Saker SKR-1D**, a bateria sobre lagartas, com o Watchtower A3 e o Barbican | [JOGADOR] |
 
 O Tempest e o Vengeance eram atribuídos à Jalastar Aerospace no catálogo; no roleplay, são projetos da Works, e a Jalastar fica com os caças aeroespaciais [JOGADOR].
 
@@ -198,8 +200,8 @@ A exceção à regra dos blindados: equipa só a variante antiaérea do Churchil
 | Bombardeiro tático | Boeing Jump Bomber | — | Galax | [CÂNONE quanto ao avião; RETCON quanto ao fabricante] |
 | Bombardeiro pesado | — | Halberd HLB-6D | Galax | [INVENÇÃO, já no catálogo] |
 | Aviões dos porta-aviões | Versões navais dos modelos acima | — | Galax | [JOGADOR] |
-| Defesa antiaérea de área | A projetar | — | Albion | [JOGADOR] |
-| Radares de vigilância e controle aéreo | Fixos e móveis, a projetar | — | Albion | [JOGADOR] |
+| Defesa antiaérea de área | A bateria rebocada, dos mundos | **Saker SKR-1D** (`../Veiculos/Saker_SKR-1D.md`), das AFFS | Albion; casco da Royal Ordnance, em Kathil | [JOGADOR] |
+| Radares de vigilância e controle aéreo | Fixos, a projetar; o móvel é o do Saker | — | Albion | [JOGADOR] |
 | Veículos de pista | Reabastecimento, rebocadores, carregadores de armas, combate a incêndio | — | Galax | [JOGADOR] |
 | Blindados de vácuo | Defesa de bases em luas e asteroides; transporte pressurizado de tropas; reparo e recuperação; antiaéreo e antinave. Todos a projetar | — | Malabar | [JOGADOR] |
 | IAs de bordo | Huntress | Chatelaine | Galax | [JOGADOR; INVENÇÃO] |

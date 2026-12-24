@@ -6,6 +6,10 @@
 >
 > Relacionados: `../Doutrina/Doutrina_Maritima_da_AFFS.md` (seção 9, o desembarque), `../../../Regras_de_Combate_Naval.md` (minas, ondas), `../Regras/Regras_da_Federated_Suns.md` (seções 3.3 e 3.5, as duas armas novas), `../Empresas/Royal_Dockyards.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motores), `Bradley_BRD-2D.md` (a munição de 30 mm), `Percheron_PRC-18D.md` (a outra metade do desembarque).
 
+| Em terra | No mar | Na praia |
+|---|---|---|
+| ![Selkie SLK-2D em terra, com a prancha dobrada](imagens/Selkie_SLK-2D_terra.png) | ![Selkie SLK-2D subindo na água](imagens/Selkie_SLK-2D_mar.png) | ![Selkie SLK-2D na praia, com a rampa aberta](imagens/Selkie_SLK-2D_praia.png) |
+
 ---
 
 ## 0. Cartão de identificação
@@ -102,13 +106,13 @@ São 7,1 t de chapa e cavernas soldadas em câmara de argônio. O sal não o toc
 - **Os módulos** pesam 1,5 t e vêm na segunda leva. Um esquadrão prende as nove placas com ganchos e uma chave em **1 hora.** Custam 30.000.
 - **Com eles, não plana.** Para voltar ao mar, tira-os em meia hora ou navega a 13 km/h.
 
-### 3.4 Aparência [INVENÇÃO]
+### 3.4 Aparência [imagem]
 
 - **Casco:** de barco, comprido e baixo, com a proa em cunha e o fundo liso; lados retos, chapas grandes, poucas soldas à vista.
-- **Proa:** a prancha, uma placa larga em duas folhas, dobrada contra a frente; dois vidros pequenos e grossos no alto, um para o motorista e outro para o chefe.
-- **Teto:** na frente, a estação do canhão, com o cano longo e dois tubos quadrados de míssil do lado direito; no meio, grades de ar e um escape largo; atrás, uma torreta baixa e facetada, de cano curto e grosso; na popa, um mastro com uma barra de radar e duas varetas.
-- **Lados:** sete rodas de apoio e uma lagarta preta de borracha, sem elos; acima dela, a tampa do fundo, dobrada como uma saia.
-- **Popa:** a rampa no meio e um bocal redondo de hidrojato de cada lado.
+- **Proa:** a prancha, uma placa larga em duas folhas, dobrada contra a frente; dois vidros pequenos e grossos no alto, um para o motorista e outro para o chefe, com uma escotilha redonda no teto atrás de cada um; faróis embutidos, dois ganchos e duas argolas de içamento.
+- **Teto:** na frente, a estação do canhão, com o cano longo, a câmera de um lado e dois tubos quadrados de míssil do outro; no meio, grades de ar e um escape largo; atrás, uma torreta baixa e facetada, de cano curto e grosso; na popa, um mastro com uma barra de radar e duas varetas; corrimãos nas bordas.
+- **Lados:** sete rodas de apoio e uma lagarta preta de borracha, com dentes; acima dela, a tampa do fundo, dobrada como uma saia, com a dobradiça comprida à mostra.
+- **Popa:** a rampa no meio, com dois pistões, e um bocal redondo de hidrojato de cada lado, num nicho; dentro, assentos escuros suspensos e a tela.
 - **Pintura:** cinza-mar e verde-oliva, em manchas grandes; sol creme na lateral da proa; "AFFS" em preto na popa.
 
 ---
@@ -243,7 +247,7 @@ Uma KOW-76 ao lado do canhão chegou a ser prevista e saiu do projeto. **Regra:*
 | Gira | 360°, de −3° a +85° |
 | Peso e preço | 3,2 t com os 12 tiros; 210.000 |
 
-- **Só atira em terra,** com as lagartas no chão. No mar, a torreta trava virada para a popa.
+- **Só atira em terra,** com as lagartas no chão. No mar, a torreta trava virada para a frente [imagem], com a tampa da boca fechada.
 - **Pronto** 1 turno depois de parar; atira e sai no mesmo turno em que dá o segundo tiro.
 - **Quem opera** é o chefe. O atirador fica com o canhão: dois alvos no mesmo turno.
 - **Cem deles na praia** são cem morteiros. Um batalhão põe 200 granadas em 10 segundos onde o observador pedir, e foi esse o requisito de 3010.
@@ -563,4 +567,7 @@ O código, o requisito, o histórico, a tabela de críticos, a pintura e as regr
 ### [a definir]
 
 - Os anfíbios das outras Casas.
-- A imagem.
+
+### [imagem]
+
+As três imagens do jogador, de 24/12/2026, definem as escotilhas, os corrimãos, o nicho dos jatos, os pistões da rampa, o interior e a posição do morteiro no mar. A do mar o mostra **subindo na água:** a primeira folha da prancha já aberta, a segunda ainda dobrada e as pontas das lagartas à vista, antes de as tampas fecharem. A da praia mostra quatro tubos de míssil; valem os dois da ficha.

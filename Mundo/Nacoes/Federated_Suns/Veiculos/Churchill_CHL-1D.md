@@ -571,7 +571,7 @@ O que devia ser um reconhecimento virou capítulo dos manuais. Ashworth foi prom
 | Divisão blindada, com o Churchill como tanque | 18: quatro pelotões e dois de comando, com 12 blindados de infantaria; mais 2 de recuperação e 2 lança-pontes, que não contam no limite de 30 |
 | Divisão mecanizada ou de linha | 8: dois pelotões |
 
-Organização de `../Regras/Doutrina_da_AFFS.md`, seção 7 [JOGADOR, 23/12/2026]. Onde esta ficha fala em companhia ou batalhão de blindados, vale a tabela de nomes antigos da seção 17 daquele documento: o batalhão de 44 equivale a duas divisões e meia de tanques.
+Organização de `../Doutrina/Doutrina_da_AFFS.md`, seção 7 [JOGADOR, 23/12/2026]. Onde esta ficha fala em companhia ou batalhão de blindados, vale a tabela de nomes antigos da seção 17 daquele documento: o batalhão de 44 equivale a duas divisões e meia de tanques.
 
 **O pelotão misto** [JOGADOR]: quatro Churchill e quatro Bradley Mk II, com 24 soldados a pé. O Bradley soma ao avanço cego a cortina eletrônica (`Bradley_BRD-2D.md`, seção 17.3).
 

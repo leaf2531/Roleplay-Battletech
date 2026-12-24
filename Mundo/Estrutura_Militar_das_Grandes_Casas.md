@@ -16,7 +16,7 @@
 
 ## 1. O que é comum a todas as Casas
 
-> **As AFFS são a exceção** [JOGADOR, 23/12/2026]: têm esquadrão de 6 e dão outro sentido a companhia, divisão, batalhão e regimento. Vale `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md`. As outras Casas seguem esta seção até terem doutrina própria.
+> **As AFFS são a exceção** [JOGADOR, 23/12/2026]: têm esquadrão de 6 e dão outro sentido a companhia, divisão, batalhão e regimento. Vale `Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md`. As outras Casas seguem esta seção até a doutrina delas dizer outra coisa: `Nacoes/Lyran_Commonwealth/Doutrina/Doutrina_da_LCAF.md`, `Nacoes/Draconis_Combine/Doutrina/Doutrina_da_DCMS.md`, `Nacoes/Capellan_Confederation/Doutrina/Doutrina_da_CCAF.md` e `Nacoes/Free_Worlds_League/Doutrina/Doutrina_da_FWLM.md`.
 
 ### 1.1 A unidade de 'Mechs [CÂNONE]
 | Unidade | Composição | Observação |
@@ -65,8 +65,8 @@ Acima delas, e fora da conta, estão os **mercenários** sob contrato.
 ### 2.2 Estrutura regional [CÂNONE e INVENÇÃO]
 - **Três Marcas** [CÂNONE]: **Crucis** (o centro, com New Avalon), **Capelana** (a fronteira com a Confederação) e **Draconis** (a fronteira com o Combine, onde fica Schedar, a um salto do território capelano de Tikonov). Cada Marca tem seu comando militar, sob um Marechal de Campo, e sua **Milícia da Marca**.
 - **Milícias das Marcas** [CÂNONE]: unidades espalhadas por muitos mundos. O imediato de uma delas costuma ser um Major General, que precisa de tato político, porque a unidade serve a vários governos planetários ao mesmo tempo.
-- **Equipe de Combate Regimental** [CÂNONE quanto à composição]: um regimento de 'Mechs, dois de blindados, cinco de infantaria, uma companhia de artilharia e apoio de caças; é a forma das Milícias da Marca Capelana. No roleplay, equivale a um regimento da AFFS no tamanho máximo, 15.000 pessoas (`Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md`, seção 8.2) [INVENÇÃO quanto à conversão].
-- **Do esquadrão ao alto comando de invasão,** com a doutrina de ataque, de defesa e de operações: `Nacoes/Federated_Suns/Regras/Doutrina_da_AFFS.md` [JOGADOR].
+- **Equipe de Combate Regimental** [CÂNONE quanto à composição]: um regimento de 'Mechs, dois de blindados, cinco de infantaria, uma companhia de artilharia e apoio de caças; é a forma das Milícias da Marca Capelana. No roleplay, equivale a um regimento da AFFS no tamanho máximo, 15.000 pessoas (`Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md`, seção 8.2) [INVENÇÃO quanto à conversão].
+- **Do esquadrão ao alto comando de invasão,** com a doutrina de ataque, de defesa e de operações: `Nacoes/Federated_Suns/Doutrina/Doutrina_da_AFFS.md` [JOGADOR].
 
 ### 2.3 Inteligência [CÂNONE]
 - **Departamento de Inteligência Militar (DMI):** o principal serviço de inteligência das AFFS. Reúne informações sobre inimigos e possíveis inimigos e, em segundo plano, confunde e sabota a inteligência inimiga. Organiza-se em ramos numerados.

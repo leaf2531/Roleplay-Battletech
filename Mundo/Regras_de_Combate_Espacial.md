@@ -145,7 +145,7 @@ Age contra o que entra no hexágono da nave defendida. A exceção é a ESC-22, 
 
 [ESTIMATIVA quanto aos números]
 
-O AMS de nave sobreviveu à Queda e nunca foi reproduzido em versão de solo [JOGADOR]. O Igel lirano, de solo, é uma cópia primitiva de outra origem (`Regras_de_Combate.md`, seção 2.4).
+O AMS de nave sobreviveu à Queda e nunca foi reproduzido em versão de solo [JOGADOR]. O Igel lirano, de solo, é uma cópia primitiva de outra origem (`Nacoes/Lyran_Commonwealth/Regras/Regras_da_Lyran_Commonwealth.md`, seção 6).
 
 ---
 

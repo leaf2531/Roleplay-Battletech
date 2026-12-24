@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Dreadnought é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../../../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O reator de fusão é do catálogo canônico de 3026. O sistema de defesa de ponto Igel segue a regra da casa de `../../../Regras_de_Combate.md`, seção 2.4. O Mark I não leva lostech.
+> O Dreadnought é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../../../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]. O reator de fusão é do catálogo canônico de 3026. O sistema de defesa de ponto Igel segue `../Regras/Regras_da_Lyran_Commonwealth.md`, seção 6. O Mark I não leva lostech.
 >
 > Relacionados: `Catalogo_de_Veiculos_Lyran_Commonwealth.md` (entrada TP-11), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../Free_Worlds_League/Veiculos/Aegis_AEG-3M.md`, `../../Capellan_Confederation/Veiculos/Sixiang_SXG-5L.md`, `../../../Regras_de_Combate.md`, `../../../Economia_3026.md` e `../../../Estrutura_Militar_das_Grandes_Casas.md`.
 
@@ -723,7 +723,7 @@ Nas designações, o número é o calibre, quando a arma tem calibre. As letras 
 - **G 155-H:** dano 18, alcances 4/7/10; munição anti-'Mech para o dano cheio contra 'Mechs; alto explosivo vale como arma padrão [RETCON].
 - **RG-40S:** tiro a tiro com −1 ou rajada de 4 de 2.
 - **LMM-HMK2:** guiado até o impacto (faixas +0, +1, +2); hipervelocidade: até 4 km no mesmo turno.
-- **Igel:** três modos, um por turno; regras na seção 8.4 e em `../../../Regras_de_Combate.md`, seção 2.4 [RETCON].
+- **Igel:** três modos, um por turno; regras na seção 8.4 e em `../Regras/Regras_da_Lyran_Commonwealth.md`, seção 6 [RETCON].
 - **Interferência:** +2 contra mísseis por fio; fumaça automática contra laser.
 - **Paiol isolado:** crítico de munição perde o paiol; ninguém morre.
 - **Duas torres:** a regra de veículos com duas torres não foi conferida [NÃO VERIFICADO].
@@ -752,7 +752,7 @@ Nas designações, o número é o calibre, quando a arma tem calibre. As letras 
 
 ### RETCON
 
-- Sistema de defesa de ponto Igel: cópia lyrana primitiva do AMS, em serviço desde 2966, derivada do Garret D2j do Rifleman; o AMS verdadeiro continua sendo redescoberto em 3040 (decisão do jogador, 18/12/2026). Registrado também em `../../../Regras_de_Combate.md`, seção 2.4.
+- Sistema de defesa de ponto Igel: cópia lyrana primitiva do AMS, em serviço desde 2966, derivada do Garret D2j do Rifleman; o AMS verdadeiro continua sendo redescoberto em 3040 (decisão do jogador, 18/12/2026). Registrado também em `../Regras/Regras_da_Lyran_Commonwealth.md`, seção 6.
 - Perfis de calibre e tecnologia do século XXI: `../../../Regras_de_Combate.md`, seções 2.4 e 2.5.
 - Armas, munições, proteção, sensores e comando da família de veículos: `../../../Armas_de_Veiculos_e_Aeronaves.md` (decisão do jogador, 19/12/2026).
 

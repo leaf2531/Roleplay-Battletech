@@ -4,7 +4,7 @@
 >
 > Decisões do jogador de 23/12/2026.
 >
-> Relacionados: `../Veiculos/Montgomery_MTG-1D.md` (o carro feito para eles), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 4.3, 4.5 e 5.5), `../../../Regras_de_Combate.md` (2.14, mísseis superfície-ar), `../../../Regras_de_Combate_Naval.md`, `../../../Armas_Atmosfericas_de_Nave.md`, `../Regras/Doutrina_da_AFFS.md`.
+> Relacionados: `../Veiculos/Montgomery_MTG-1D.md` (o carro feito para eles), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 4.3, 4.5 e 5.5), `../../../Regras_de_Combate.md` (2.14, mísseis superfície-ar), `../../../Regras_de_Combate_Naval.md`, `../../../Armas_Atmosfericas_de_Nave.md`, `../Doutrina/Doutrina_da_AFFS.md`.
 
 | Foguetes | Mísseis |
 |---|---|

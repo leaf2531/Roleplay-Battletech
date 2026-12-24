@@ -13,7 +13,7 @@
 >
 > Relacionados:
 > - `Economia_3026.md`: moedas, ágio de mercado (seção 5) e manutenção (seção 6).
-> - `Regras_de_Combate.md`: as armas de 'Mech com os preços canônicos (seção 2.1), os lançadores de foguetes e o Igel (seção 2.4) e o Guardian reforçado (seção 2.16).
+> - `Regras_de_Combate.md`: as armas de 'Mech com os preços canônicos (seção 2.1), os lançadores de foguetes (seção 2.4) e o Guardian reforçado (seção 2.16).
 > - `Veiculos_de_Combate.md` e `Armas_de_Veiculos_e_Aeronaves.md`: os veículos, que ficam fora desta tabela.
 
 ---
@@ -103,7 +103,7 @@ Os atuadores, por unidade:
 | Perna inferior | 80 × t | 240 × t |
 | Pé | 120 × t | 360 × t |
 
-O miômero da tabela é o comum. As variantes de fabricante e o civil, com o preço e o efeito de cada um, estão em `Regras_de_Combate.md`, seção 2.18; os da Federação, em `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 5.
+O miômero da tabela é o comum. O civil e a lista das variantes de fabricante estão em `Regras_de_Combate.md`, seção 2.18; o preço e o efeito de cada variante, nas regras da Casa que a fabrica, seção 5.
 
 O giroscópio, o cockpit e os atuadores da tabela também são os comuns. Os da Royal BattleMech Works custam 20%, 25% e 15% a mais; preço e efeito em `Nacoes/Federated_Suns/Regras/Regras_da_Federated_Suns.md`, seção 6. Num 'Mech novo, soma-se só a diferença, sem o fator de fábrica.
 
@@ -131,7 +131,7 @@ O motor é a peça mais cara de quase todo chassi. O de um Centurion, sozinho, c
 | SRM-4 | 60.000 | 90.000 | 27.000 | 40.500 |
 | SRM-6 | 80.000 | 120.000 | 27.000 | 40.500 |
 | Lançador de foguetes 10 / 15 / 20 [RETCON, Regras 2.4] | 15.000 / 30.000 / 45.000 | 22.500 / 45.000 / 67.500 | — | — |
-| Igel, defesa de ponto lirana [RETCON, Regras 2.4] | 60.000 [INVENÇÃO] | 90.000 | 1.000 [INVENÇÃO] | 1.500 |
+| Igel, defesa de ponto lirana [RETCON; regras da Comunidade de Lyran, seção 6] | 60.000 [INVENÇÃO] | 90.000 | 1.000 [INVENÇÃO] | 1.500 |
 | Blindagem padrão, por tonelada [DEDUÇÃO] | 10.000 | 15.000 | — | — |
 | Dissipador simples, além dos dez do motor [DEDUÇÃO] | 2.000 | 3.000 | — | — |
 | Jatos de salto, o conjunto [DEDUÇÃO] | 200 × t × salto² | 300 × t × salto² | — | — |

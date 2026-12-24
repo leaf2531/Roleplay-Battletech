@@ -84,7 +84,7 @@ Três coisas ficaram fora do modelo, porque o Chanceler não as entrega a ningu�
 | **Forte: segredo** | Na primeira batalha contra uma máquina capelana nova, o inimigo não conhece os números dela |
 | **Fraco: tempo** | Os 3 meses a mais por contrato |
 
-- Vale para projetos feitos **a partir de agora**. As fichas que já existem não mudam. A munição guiada barata já aparece no *Hongjian* e no obus PLZ-155 (`../../../Armas_de_Veiculos_e_Aeronaves.md`).
+- Vale para projetos feitos **a partir de agora**. As fichas que já existem não mudam. A munição guiada barata já aparece no *Hongjian* e no obus PLZ-155 (`../Regras/Regras_da_Capellan_Confederation.md`, seções 3.4 e 3.5).
 - **Onde estão na frente:** mísseis, artilharia, emboscada, guerra eletrônica defensiva.
 - **Onde estão atrás:** radares, miras, naves grandes.
 - **Nomes:** em chinês: animais, trovões, muralhas e figuras de lenda. A designação termina em **L**.

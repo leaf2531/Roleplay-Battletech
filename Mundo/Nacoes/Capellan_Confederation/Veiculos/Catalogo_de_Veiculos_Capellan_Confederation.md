@@ -4,7 +4,7 @@
 >
 > Marcas: **[CÂNONE]**, **[RETCON]**, **[JOGADOR]**, **[INVENÇÃO]** e **[NÃO VERIFICADO]**, como no catálogo geral.
 >
-> Relacionados: `../Empresas/Armamentistas_Capellan_Confederation.md` (quem fabrica) e `../../../Armas_de_Veiculos_e_Aeronaves.md` (armas e modelos da Casa, seção 14).
+> Relacionados: `../Empresas/Armamentistas_Capellan_Confederation.md` (quem fabrica) e `../Regras/Regras_da_Capellan_Confederation.md` (manobras, modelos de armas e mísseis).
 
 ---
 

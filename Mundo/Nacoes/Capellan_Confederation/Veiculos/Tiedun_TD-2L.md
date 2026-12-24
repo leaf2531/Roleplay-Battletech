@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[NÃO VERIFICADO]** regra canônica usada sem conferência na sessão; **[imagem]** tirado da ilustração do jogador.
 >
-> O Tiedun é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../../../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]: os canhões passam a Storm Gun e os LRM-5, que ficam com os 'Mechs, dão lugar ao míssil superfície-ar capelão Tiebi. A cópia primitiva do Ultra AC/5 e o tiro antimíssil manual continuam como regra da casa (`../../../Regras_de_Combate.md`, seção 2.4), com os números novos. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
+> O Tiedun é uma invenção do roleplay. Desde 19/12/2026, as armas e a proteção dele são da família de veículos de `../../../Armas_de_Veiculos_e_Aeronaves.md` [RETCON]: os canhões passam a Storm Gun e os LRM-5, que ficam com os 'Mechs, dão lugar ao míssil superfície-ar capelão Tiebi. A cópia primitiva do Ultra AC/5 e o tiro antimíssil manual continuam como regra da casa (`../Regras/Regras_da_Capellan_Confederation.md`, seção 6), com os números novos. O jogador pediu a reforma sem perguntas e deixou ao narrador as escolhas e os nomes; o que mudou nela leva a marca [INVENÇÃO: escolha do narrador]. O motor de combustão é do catálogo canônico de 3026. Nada nele é lostech.
 >
 > Relacionados: `Catalogo_de_Veiculos_Capellan_Confederation.md` (entradas BV-12 e BV-22), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Combustivel_e_Propulsao_3026.md`, `Sixiang_SXG-5L.md`, `../../Lyran_Commonwealth/Veiculos/Dreadnought_DRN-1S.md`, `../../../Regras_de_Combate.md` e `../../../Economia_3026.md`.
 
@@ -171,7 +171,7 @@ Desde 19/12/2026, as armas do Tiedun são da família de veículos de `../../../
 | Arma | Designação | O que a designação diz | Nome |
 |---|---|---|---|
 | Dois canhões rotativos | **SG 57-RA** | Storm Gun, 57 mm, Rotativa, Antiaérea | *Houyi*, o arqueiro que derrubou nove sóis |
-| Míssil superfície-ar | **Tiebi**, curto alcance | O modelo capelão da família de mísseis superfície-ar (`../../../Regras_de_Combate.md`, seção 2.14) | *Tiebi*, o braço de ferro |
+| Míssil superfície-ar | **Tiebi**, curto alcance | O modelo capelão da família de mísseis superfície-ar (`../Regras/Regras_da_Capellan_Confederation.md`, seção 4) | *Tiebi*, o braço de ferro |
 | Sistema antimíssil | *Lanjie* | Interceptar | — |
 
 ### 8.1 Os canhões: SG 57-RA *Houyi*
@@ -224,7 +224,7 @@ Dois canhões, dois mísseis ou duas salvas por turno: um pelotão de quatro tan
 | Item | Dado | Marca |
 |---|---|---|
 | Arma | Lançador quádruplo do míssil superfície-ar de curto alcance Wei Arsenal **Tiebi**, na caixa do teto da torre | [JOGADOR quanto aos mísseis contra caças; INVENÇÃO quanto à escolha, do narrador a pedido do jogador] |
-| O nome | "Braço de ferro": o modelo capelão da família de mísseis superfície-ar | [INVENÇÃO, da seção 2.14 de `../../../Regras_de_Combate.md`] |
+| O nome | "Braço de ferro": o modelo capelão da família de mísseis superfície-ar | [INVENÇÃO, da seção 4 de `../Regras/Regras_da_Capellan_Confederation.md`] |
 | Guiagem | Radar semiativo: o radar de busca do Tiedun fica travado no alvo até o impacto; contra a manobra evasiva do alvo, +2 | [RETCON] |
 | Ogiva | Fragmentação: 8 de dano, +2 no lugar do +1 da espoleta de proximidade | [RETCON] |
 | Alcance | 83, 167 e 333 hexágonos (2.500, 5.000 e 10.000 m) na escala de solo, com mínimo de 300 m, contra alvos em voo; teto de 6.000 m | [JOGADOR, 22/12/2026; antes, até 720 m] |

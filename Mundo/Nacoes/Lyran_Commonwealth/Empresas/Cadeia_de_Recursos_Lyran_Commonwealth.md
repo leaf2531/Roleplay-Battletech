@@ -263,7 +263,7 @@ Metais, 55%; petróleo, 32%; gases, 13% [JOGADOR].
 | Quem recebe | Quem paga à vista, inclusive mercenário |
 | 'Mech novo de fábrica | Sai com o comum. O *Hornhaut* é montado na oficina |
 
-A regra está em `../../../Regras_de_Combate.md`, seção 2.18.
+A regra está em `../Regras/Regras_da_Lyran_Commonwealth.md`, seção 5.
 
 ### 6.6 Lindqvist Halbleiter
 

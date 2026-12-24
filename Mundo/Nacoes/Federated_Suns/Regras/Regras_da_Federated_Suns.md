@@ -6,7 +6,7 @@
 >
 > Separado dos documentos gerais em 23/12/2026, por decisão do jogador: cada nação é tratada em separado. Nenhum número mudou na separação.
 >
-> Relacionados: `Doutrina_da_AFFS.md`, `../Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`, `../../../Regras_de_Combate.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Armas_e_Equipamento_de_Infantaria.md` e `../../../Regras_de_Combate_Naval.md`.
+> Relacionados: `../Doutrina/Doutrina_da_AFFS.md`, `../Veiculos/Catalogo_de_Veiculos_Federated_Suns.md`, `../../../Regras_de_Combate.md`, `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Armas_e_Equipamento_de_Infantaria.md` e `../../../Regras_de_Combate_Naval.md`.
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Assunto | Documento | Seção |
 |---|---|---|
-| Esquadrão de 6, pelotões, companhia, divisão, campanha, defesa, suprimento | `Doutrina_da_AFFS.md` | Todas |
+| Esquadrão de 6, pelotões, companhia, divisão, campanha, defesa, suprimento | `../Doutrina/Doutrina_da_AFFS.md` | Todas |
 | Manobras de doutrina | Este | 2 |
 | Modelos de canhões, mísseis e obuses | Este | 3 |
 | Mísseis superfície-ar | Este | 4 |
@@ -51,7 +51,7 @@ As condições e os efeitos das quatro manobras estão em `../../../Armas_de_Vei
 | Armas combinadas e manobra | Vigilância, disparar e sair, supressão | Rede de batalha comum nos regimentos de linha |
 
 - **Casco abaixo** fica fora da lista: a tripulação das AFFS rola 2D6 para fazer, salvo se a ficha do veículo disser outra coisa [DEDUÇÃO].
-- **A companhia e o pelotão** têm regras próprias em `Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
+- **A companhia e o pelotão** têm regras próprias em `../Doutrina/Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
 
 ---
 

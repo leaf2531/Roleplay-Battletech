@@ -4,12 +4,17 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 
 ---
 
+## Doutrina
+
+| Documento | O que é |
+|---|---|
+| [Doutrina de guerra terrestre da AFFS](Doutrina/Doutrina_da_AFFS.md) | Do esquadrão de seis ao alto comando de invasão |
+
 ## Regras
 
 | Documento | O que é |
 |---|---|
-| [Regras da Federação dos Sóis](Regras/Regras_da_Federated_Suns.md) | O que vale só para as forças, as armas e as peças da Federação |
-| [Doutrina de guerra terrestre da AFFS](Regras/Doutrina_da_AFFS.md) | Do esquadrão de seis ao alto comando de invasão |
+| [Regras da Federação dos Sóis](Regras/Regras_da_Federated_Suns.md) | O que vale só para as forças, as armas e as peças desta Casa |
 
 ## Veículos e aeronaves
 

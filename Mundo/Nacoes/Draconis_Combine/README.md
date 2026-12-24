@@ -4,6 +4,18 @@ Tudo o que é só do Combine Draconis fica aqui. O que serve a mais de uma Casa 
 
 ---
 
+## Doutrina
+
+| Documento | O que é |
+|---|---|
+| [Doutrina de guerra terrestre da DCMS](Doutrina/Doutrina_da_DCMS.md) | O que já está decidido e o que falta decidir |
+
+## Regras
+
+| Documento | O que é |
+|---|---|
+| [Regras do Combine Draconis](Regras/Regras_do_Draconis_Combine.md) | O que vale só para as forças, as armas e as peças desta Casa |
+
 ## Veículos e aeronaves
 
 | Documento | O que é |
@@ -26,10 +38,6 @@ Tudo o que é só do Combine Draconis fica aqui. O que serve a mais de uma Casa 
 | Governo, leis, nobreza e sucessão | [Política, Leis e Nobreza](../../Politica_Leis_e_Nobreza_3026.md), 4.3 e 7.3 |
 | Comando, patentes, academias e forças especiais da DCMS | [Estrutura Militar](../../Estrutura_Militar_das_Grandes_Casas.md), 4 |
 | Armas por função e cargas do soldado | [Infantaria](../../Armas_e_Equipamento_de_Infantaria.md), 16.3 |
-| Modelos de armas de veículos e aeronaves da Casa | [Armas de Veículos e Aeronaves](../../Armas_de_Veiculos_e_Aeronaves.md), 14 |
-| Doutrina e manobras | [Armas de Veículos e Aeronaves](../../Armas_de_Veiculos_e_Aeronaves.md), 13.2 |
-| Miômero da Casa | [Regras de Combate](../../Regras_de_Combate.md), 2.18 |
-| Mísseis superfície-ar | [Regras de Combate](../../Regras_de_Combate.md), 2.14 |
 | Doutrina naval | [Forças Navais](../../Forcas_Navais.md), 3 |
 | Corveta ESC-22 e caça Courier, com a versão da Casa | [ESC-22](../../Naves/ESC-22.md) e [Courier](../../Veiculos/Courier_COU-001.md) |
 | Caça Starscream, com a versão da Casa | [Starscream](../Federated_Suns/Veiculos/Starscream_SCR-1.md) |

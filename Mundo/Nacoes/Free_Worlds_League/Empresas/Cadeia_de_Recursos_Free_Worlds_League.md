@@ -290,7 +290,7 @@ A província suspende a licença de exportação. Não precisa de voto, nem de m
 | Quem recebe | Quem paga, inclusive mercenário |
 | 'Mech novo de fábrica | Sai com o comum. O *Výhybka* é montado na oficina |
 
-A regra está em `../../../Regras_de_Combate.md`, seção 2.18.
+A regra está em `../Regras/Regras_da_Free_Worlds_League.md`, seção 5.
 
 ### 6.6 Ottica Arcangeli
 

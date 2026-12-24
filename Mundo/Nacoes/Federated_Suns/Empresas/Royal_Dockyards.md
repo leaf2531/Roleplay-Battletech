@@ -174,7 +174,7 @@ As Marinhas da Federação, das AFFS e dos planetas, somam cerca de 2.400 navios
 | Auxiliares (petroleiros de esquadra, navios de apoio, de comando, de pesquisa) | 300 | 100 milhões | 30,0 bilhões |
 | **Total** | **2.400** | | **cerca de 149 bilhões** |
 
-Os navios das Marinhas planetárias são, em média, mais velhos e mais leves que os da Marinha das AFFS.
+Destes, 700 são das AFFS e 1.700 dos planetas [JOGADOR, 23/12/2026; tabela em `../Doutrina/Doutrina_Maritima_da_AFFS.md`, seção 3.3]. Os navios das Marinhas planetárias são, em média, mais velhos e mais leves que os da Marinha das AFFS.
 
 ---
 

@@ -8,7 +8,7 @@
 >
 > **Este documento não cita modelos de nave nem de caça.** Fala de funções, como a doutrina terrestre [JOGADOR].
 >
-> Relacionados: `Doutrina_da_AFFS.md` (a guerra em terra), `../../../Frota_Espacial_3026.md` (as Line Ships e as leis, seção 8), `../../../Regras_de_Combate_Espacial.md`, `../../../Estacoes_Orbitais_3026.md`, `../../../Marines_3026.md`, `../../../Economia_das_Frotas_3026.md` e `../../../Combustivel_e_Propulsao_3026.md` (recarga, seção 8).
+> Relacionados: `Doutrina_da_AFFS.md` (a guerra em terra), `Doutrina_Maritima_da_AFFS.md` (a guerra no mar), `../../../Frota_Espacial_3026.md` (as Line Ships e as leis, seção 8), `../../../Regras_de_Combate_Espacial.md`, `../../../Estacoes_Orbitais_3026.md`, `../../../Marines_3026.md`, `../../../Economia_das_Frotas_3026.md` e `../../../Combustivel_e_Propulsao_3026.md` (recarga, seção 8).
 
 ---
 
@@ -501,5 +501,5 @@ O nome e o ano do manual, os postos de Commander e Leftenant Commander, os nomes
 ### [a definir]
 
 - O caça batedor e o sistema furtivo dele: o jogador vai criá-los.
-- A doutrina marítima da AFFS e as doutrinas espaciais das outras Casas.
+- As doutrinas espaciais das outras Casas.
 - A escolha de cada comandante de Marca (10.2), se for diferente.

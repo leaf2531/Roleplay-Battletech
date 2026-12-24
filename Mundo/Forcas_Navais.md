@@ -26,7 +26,7 @@ Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espa�
 - **O mar bombardeia.** Um navio com artilharia pesada destrói fortificações costeiras e apoia desembarques muito além do alcance dos tanques [INVENÇÃO].
 - **O mar é presa do céu.** Navios e submarinos morrem para caças aeroespaciais e, pior, para o bombardeio orbital. O cânone registra dois porta-aviões submersíveis Argo destruídos debaixo d'água por aeronaves com armas antissubmarino, porque não podiam emergir sob ameaça de bombardeio orbital [CÂNONE]. A regra da era [INVENÇÃO]: **quem perde o espaço e o céu perde o mar.**
 
-**Quem tem Marinha** [INVENÇÃO]: só os mundos com mares grandes e algo a defender neles. A maioria das Marinhas pertence aos governos planetários e às milícias; as Casas mantêm Marinhas próprias apenas em mundos estratégicos (capitais, estaleiros, mundos-fábrica oceânicos).
+**Quem tem Marinha** [INVENÇÃO]: só os mundos com mares grandes e algo a defender neles. A maioria das Marinhas pertence aos governos planetários e às milícias; as Casas mantêm Marinhas próprias apenas em mundos estratégicos (capitais, estaleiros, mundos-fábrica oceânicos). Na Federação, são 700 navios das AFFS e 1.700 dos planetas (`Nacoes/Federated_Suns/Doutrina/Doutrina_Maritima_da_AFFS.md`, seção 3.3) [JOGADOR].
 
 **Schedar** [INVENÇÃO sobre CÂNONE]: Schedar II é um deserto frio com lagos salgados [ver `Mapa_Regiao_Schedar.md`]. Não tem Marinha. A milícia mantém meia dúzia de lanchas nos lagos maiores, para patrulha e resgate.
 
@@ -47,7 +47,7 @@ Em BattleTech, "navio", "marinha" e "almirante" quase sempre se referem ao espa�
 
 | Casa | Doutrina |
 |---|---|
-| **Federação dos Sóis** | A mais naval das Casas. Bases e postos de comando submarinos [CÂNONE], submarinos Neptune para defendê-los [CÂNONE], destróieres Rapier para patrulha e caça a piratas [CÂNONE], e porta-aviões nos mundos oceânicos das Marcas. |
+| **Federação dos Sóis** | A mais naval das Casas. Bases e postos de comando submarinos [CÂNONE], submarinos Neptune para defendê-los [CÂNONE], destróieres Rapier para patrulha e caça a piratas [CÂNONE], e porta-aviões nos mundos oceânicos das Marcas. Generalista, em flotilhas de 8 e grupos de batalha de 10 a 12: `Nacoes/Federated_Suns/Doutrina/Doutrina_Maritima_da_AFFS.md` [JOGADOR]. |
 | **Comunidade de Lyran** | Marinha de proteção industrial e de mundos gelados. Cruzadores pesados Meabh em serviço, como o *Sarah Steiner*, em Czarvowo [CÂNONE]; navios quebra-gelo e transportes submersíveis Baleena em Tharkad [CÂNONE]. A Academia Naval de Alarion forma oficiais navais [CÂNONE; a data de fundação fica NÃO VERIFICADO]. |
 | **Combine Draconis** | Pequena, disciplinada e agressiva. Submarinos de ataque, navios rápidos e aviação naval torpedeira. O cânone registra uma experiência da DCMS de pôr um Neptune sobre hidrofólios [CÂNONE]. |
 | **Confederação Capelana** | Muitos navios pequenos e baratos: corvetas, lanchas e minas. Defesa costeira em profundidade, com milícias navais numerosas. |
@@ -308,7 +308,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 ## 14. Infantaria naval e bases submarinas [INVENÇÃO sobre CÂNONE]
 
 **Infantaria naval.** Cada Marinha tem tropas de desembarque e de abordagem:
-- **Federação:** os Fuzileiros da Marinha, com o fuzil FI-M12, a escopeta Bulkhead e o transporte Delfino de exportação.
+- **Federação:** os Fuzileiros da Marinha (*Sea Fusiliers*), 12 batalhões de 3.600 [JOGADOR quanto ao tamanho], com o fuzil FI-M12, a escopeta Bulkhead e o transporte Delfino de exportação.
 - **Comunidade:** os *Seebataillone*, especialistas em portos e em mundos gelados.
 - **Combine:** a Infantaria Especial de Desembarque, que treina ataques noturnos a partir de submarinos Ryūjin-T.
 - **Confederação:** milícias navais numerosas e mal equipadas, e uma brigada de elite em Capella.
@@ -321,7 +321,7 @@ Raros, caros e simbólicos. Existem para bombardear costas e para mostrar que um
 - guarnição de 200 a 600 pessoas, com estoques para seis meses;
 - defesa por submarinos Neptune, minas e campos de hidrofones.
 
-Uma base dessas é quase impossível de achar do espaço. É também uma armadilha para quem está dentro, se o inimigo a encontrar.
+A Federação tem 24, duas por mundo-chave [JOGADOR]. Uma base dessas é quase impossível de achar do espaço. É também uma armadilha para quem está dentro, se o inimigo a encontrar.
 
 ---
 

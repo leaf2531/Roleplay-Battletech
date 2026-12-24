@@ -25,6 +25,7 @@
 |---|---|---|
 | Esquadrão de 6, pelotões, companhia, divisão, campanha, defesa, suprimento | `../Doutrina/Doutrina_da_AFFS.md` | Todas |
 | Formações, estimativa, conselho, farol, caças, presa e recuo no espaço | `../Doutrina/Doutrina_Espacial_da_AFFS.md` | 3 e 6 a 8 |
+| Formações, radar aéreo, ataque coordenado, submarinos, minas, dispersão, semana do mar, comboio e desembarque | `../Doutrina/Doutrina_Maritima_da_AFFS.md` | 3 e 5 a 10 |
 | Manobras de doutrina | Este | 2 |
 | Modelos de canhões, mísseis e obuses | Este | 3 |
 | Mísseis superfície-ar | Este | 4 |

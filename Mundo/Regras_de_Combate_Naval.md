@@ -161,7 +161,9 @@ Desde 19/12/2026, o antinavio de aeronave é a classe média do Antiship Missile
 | **Sonar passivo** | Navio de superfície acima de 30 km/h a 20 hexágonos; abaixo disso, a 8; submarino acima de 20 km/h a 6; submarino silencioso, abaixo de 10 km/h, a 2. Não denuncia quem escuta |
 | **Sonar ativo** | Qualquer coisa a até 10 hexágonos; denuncia o navio que pinga a até 20 |
 | **Bóias sonoras** | Lançadas de aeronave ou helicóptero; sonar passivo de 4 hexágonos em volta de cada bóia, por 2 horas; 0,1 t por bóia; 2.000 C-bills |
-| **Radar de navio** | Navio de superfície a 40 km; periscópio a 5 km |
+| **Radar de navio** | Navio de superfície a 40 km; periscópio a 5 km; míssil rasante a 15 km. É percebido a 80 km |
+| **Radar de helicóptero,** a 1.500 m | Navio a 100 km; míssil rasante a 40 km. É percebido a 200 km |
+| **Avião de alerta antecipado,** a 8.000 m | Navio a 200 km; míssil rasante a 60 km. É percebido a 400 km |
 | **Sensor orbital** | Tudo na superfície do mar; nada abaixo de 50 m |
 
 ### 6.3 Armas contra submarinos
@@ -227,7 +229,13 @@ Um submarino atingido abaixo da profundidade de periscópio sofre também os rom
 
 [ESTIMATIVA. Cada ficha de navio dá os números do modelo.]
 
-### 8.3 Acertos críticos
+### 8.3 Rendição e presa [JOGADOR, 23/12/2026; ESTIMATIVA quanto às válvulas]
+
+- **No mar, quem recua pode ser atacado até se render.** Rende-se quem arria a bandeira, para as máquinas e aponta os canhões para longe. Náufragos, botes e navios-hospital marcados estão protegidos.
+- **Presa:** só o navio parado, sem incêndio e com menos de um terço dos compartimentos alagados.
+- **Válvulas de fundo:** se a tripulação não for detida em 5 minutos, afunda o próprio navio com 8 ou mais em 2D6: 2 rombos.
+
+### 8.4 Acertos críticos
 
 Rola-se crítico quando um acerto faz, sozinho, 10% ou mais da blindagem original da seção; quando a seção já perdeu toda a blindagem; e em todo acerto perfurante, com +2.
 

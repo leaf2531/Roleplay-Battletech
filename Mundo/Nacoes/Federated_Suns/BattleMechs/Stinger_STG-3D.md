@@ -308,6 +308,8 @@ Na Primeira Guerra de Sucessão, o Combine tomou Robinson e obrigou os cadetes a
 | Famílias e reserva | 120 | De tudo; quase metade, STG-3R |
 | **Total** | **1.200** | |
 
+Dos 9.000 'Mechs da Federação, 2.700 são leves: na linha e nas milícias, **um em cada três leves é Stinger** [JOGADOR quanto ao total; DEDUÇÃO].
+
 ### 10.3 Os 5.000 da Esfera [CÂNONE quanto ao total; JOGADOR quanto à divisão]
 
 | Força | Quantos |
@@ -441,7 +443,6 @@ Motor 140 e armas do STG-3Gb: MegaMek Data (C) 2025-2026 The MegaMek Team, CC BY
 
 ### A definir
 
-- **Quantos 'Mechs a Federação tem ao todo.** Com 9.000, um em cada três leves das AFFS é Stinger, e a coluna da Federação em `../../../Lista_de_BattleMechs_3026.md` precisa subir de 17% para uns 33%.
 - **Os MechWarriors:** níveis, academias, o lugar do Stinger na formação e o nível de Ainsworth.
 - A unidade do Combine em Robinson.
 - Os outros 30 'Mechs por ano da General Motors.

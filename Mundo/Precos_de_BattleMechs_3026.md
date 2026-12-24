@@ -255,6 +255,8 @@ O equipamento é o que sobra do preço canônico depois de tirado o chassi [DEDU
 
 Stinger: a linha é a do STG-3R antigo. As versões das AFFS custam de 3.335.000 a 3.531.000 (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`, seção 13).
 
+Enforcer: a linha é a do ENF-4R de um carregador. O ENF-4D das AFFS, com o conjunto da R.B.W., custa de 12.625.000 a 12.815.000 (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`, seção 13).
+
 ¹ Hatchetman: prêmio de modelo novo, ×1,75 no chassi (seção 1.3). De 3028 a 3032, custa 16.494.000; a partir de 3033, 12.742.000.
 
 Ostsol: o MUL dá 5.032.960, e o Sarna, 5.017.600. Vale o MUL.
@@ -486,5 +488,4 @@ A linha dos atuadores da seção 2.1 dizia 2.320 × t e 6.960 × t, o dobro do c
 ### NÃO VERIFICADO
 
 - As datas de extinção e de volta da estrutura endo-steel.
-- A tonelagem de munição do Enforcer ENF-4R.
 - O preço canônico do dissipador duplo (6.000 cada).

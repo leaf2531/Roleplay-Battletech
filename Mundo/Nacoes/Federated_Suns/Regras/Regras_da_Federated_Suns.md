@@ -55,6 +55,7 @@ As condições e os efeitos das quatro manobras estão em `../../../Armas_de_Vei
 - **Casco abaixo** fica fora da lista: a tripulação das AFFS rola 2D6 para fazer, salvo se a ficha do veículo disser outra coisa [DEDUÇÃO].
 - **A companhia e o pelotão** têm regras próprias em `../Doutrina/Doutrina_da_AFFS.md`, seções 5.6 e 7.2.
 - **Salto alternado,** manobra de 'Mech [JOGADOR, 24/12/2026]: dois Stingers a até 5 hexágonos, um salta enquanto o outro atira, e quem atira neles leva +1. Exige piloto das AFFS com 40 horas de curso (`../BattleMechs/Stinger_STG-3D.md`, seção 8.3).
+- **As quatro manobras do Enforcer** [JOGADOR, 24/12/2026]: Barragem, +2 no teste do alvo para não cair; Beco, emboscada com o 'Mech desligado; Perímetro, sem flanco nem costas; Retirada em degraus, +1 para quem persegue atirar. Condições e efeitos em `../BattleMechs/Enforcer_ENF-4D.md`, seção 8. São 40 horas de curso cada, só para pilotos das AFFS.
 
 ---
 
@@ -202,7 +203,7 @@ Decisão do jogador, 23/12/2026. A estatal de 'Mechs da Federação faz um giros
 | **Atuadores BW-A3 *Bayonet*** | Trocar um atuador leva 1 dia, em vez de 2 a 7 (`../../../Regras_de_Combate.md`, seção 7). Não vale para o membro inteiro | 4.002 × t | 3.480 × t |
 
 - **Montagem num 'Mech usado:** 10 dias o giroscópio, 4 o cockpit, 1 cada atuador.
-- **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS.
+- **Quem leva de fábrica:** os 'Mechs de assalto da Royal BattleMech Works e cerca de 180 'Mechs novos por ano das unidades de linha das AFFS, entre eles os 72 Enforcers.
 - **O *Keep* não salva de cockpit esmagado:** acerto que destrói a cabeça mata como sempre.
 
 ### 6.1 O cockpit compacto *Thimble*, da General Motors [JOGADOR, 24/12/2026; INVENÇÃO quanto ao nome]
@@ -226,6 +227,7 @@ O número é o da seção, dentro da ficha.
 | Ficha | Regras próprias |
 |---|---|
 | `../BattleMechs/Stinger_STG-3D.md` | 2, tamanho e cobertura; 3, *Thimble* e painel da testa; 4.2, costas; 6, rifle laser, drone e assento do instrutor; 8.3, salto alternado; 12, defeitos do usado; 14, números de jogo |
+| `../BattleMechs/Enforcer_ENF-4D.md` | 2, punho de cano; 5, calor; 6, carregadores e engasgo; 7, rádio de comando; 8, as quatro manobras; 10, pilotos; 12, defeitos do usado; 15, números de jogo |
 
 ### 7.1 Veículos
 

@@ -131,7 +131,7 @@ Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e t
 
 | Fabricante | Lugar | Modelos | Fatia | Por ano | Valor, em milhões | Pessoal na linha de 'Mechs |
 |---|---|---|---|---|---|---|
-| **Achernar BattleMechs** | Ith, New Avalon | 72 Enforcers; 36 Dervishes [CÂNONE quanto aos dois modelos; NÃO VERIFICADO quanto ao Dervish em 3026] | 30% | 108 | 1.542 | 12.500 |
+| **Achernar BattleMechs** | Ith, New Avalon | 72 Enforcers (`../BattleMechs/Enforcer_ENF-4D.md`); 36 Dervishes [CÂNONE quanto aos dois modelos; NÃO VERIFICADO quanto ao Dervish em 3026] | 30% | 108 | 1.542 | 12.500 |
 | **Corean Enterprises** | New Avalon | 32 Centurions [CÂNONE quanto ao modelo]; 22 Valkyries [NÃO VERIFICADO] | 15% | 54 | 513 | 6.500 |
 | **General Motors** | Kathil | 24 Stingers [JOGADOR, 24/12/2026; `../BattleMechs/Stinger_STG-3D.md`]; 30 [a definir] | 15% | 54 | 891, provisório até definir os 30 | 6.500 |
 | **Kallon Weapon Industries** | Talon | 22 Riflemen; 23 JagerMechs [NÃO VERIFICADO: fonte de fãs] | 12,5% | 45 | 950 | 6.500 |
@@ -180,7 +180,7 @@ Todo 'Mech de assalto dela sai com o conjunto completo.
 - **Num 'Mech usado,** paga-se a peça inteira. A montagem leva 10 dias para o giroscópio, 4 para o cockpit e 1 por atuador.
 - **Quem compra:** as AFFS e as milícias, pelo Intendente; mercenários, só com contrato ativo com a Federação. Peça retirada de um 'Mech capturado ou comprado usado funciona igual.
 
-**Quem recebe:** 216 conjuntos por ano, 60% dos 'Mechs novos [JOGADOR quanto aos 60%]. São os 36 dela e mais 180 das unidades de linha. Faltam 18 por ano para cobrir a linha inteira, e todo coronel sabe quem ficou sem. Os outros 144 levam giroscópio e atuadores comuns, que a Achernar e a General Motors ainda fazem, e o cockpit comum, também da R.B.W.
+**Quem recebe:** 216 conjuntos por ano, 60% dos 'Mechs novos [JOGADOR quanto aos 60%]. São os 36 dela e mais 180 das unidades de linha, dos quais 72 vão para os Enforcers, que os levam de série [JOGADOR, 24/12/2026]. Faltam 18 por ano para cobrir a linha inteira, e todo coronel sabe quem ficou sem. Os outros 144 levam giroscópio e atuadores comuns, que a Achernar e a General Motors ainda fazem, e o cockpit comum, também da R.B.W.
 
 ### 5.4 Recuperação [JOGADOR]
 

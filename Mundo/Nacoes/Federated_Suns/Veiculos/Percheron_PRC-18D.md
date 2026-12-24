@@ -6,6 +6,8 @@
 >
 > Relacionados: `Hunter_HNT-1D.md` (a escolta, e a origem de várias peças), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Royal_Dockyards.md` (célula naval), `../Empresas/Beaumont_Propulsion.md` (turbina), `../Empresas/Corbeau_Systems.md` (sensores), `../Doutrina/Doutrina_da_AFFS.md` e `../Doutrina/Doutrina_Maritima_da_AFFS.md`.
 
+![Percheron PRC-18D numa base avançada, com a porta aberta e a rampa abaixada](imagens/Percheron_PRC-18D.png)
+
 ---
 
 ## 0. Cartão de identificação
@@ -114,7 +116,7 @@ Uma tonelada de compósita, placas cerâmicas sobre fibra, a 16 pontos por tonel
 
 ### 3.3 O trem e a queda [JOGADOR quanto ao trem fixo e aos 10 m/s; ESTIMATIVA quanto à regra]
 
-Três pontos fixos: roda dupla no nariz, que vira 75° para cada lado, e uma roda grande de baixa pressão em cada lado da cabine, na ponta de um braço arrastado. O amortecedor de nitrogênio e óleo tem 60 cm de curso e aguenta descer a **10 m/s:** o dobro do que quebra um trem comum. Custa 10 km/h de velocidade máxima, e o manual acha barato.
+Três pontos fixos: roda dupla no nariz, que vira 75° para cada lado, e uma roda grande de baixa pressão em cada lado da cabine, na ponta de um braço arrastado que se esconde numa carenagem em forma de gota [imagem]. O amortecedor de nitrogênio e óleo tem 60 cm de curso e aguenta descer a **10 m/s:** o dobro do que quebra um trem comum. Custa 10 km/h de velocidade máxima, e o manual acha barato.
 
 Os assentos da tropa ficam pendurados do teto por cabos que cedem, e não presos ao piso.
 
@@ -137,8 +139,8 @@ A turbina é a do Hunter, peça por peça (`Hunter_HNT-1D.md`, seção 4.1): tur
 
 | Motor | Onde | Escape |
 |---|---|---|
-| **1 e 2** | Um de cada lado da transmissão, à frente do mastro | Para cima e para fora |
-| **3** | Atrás do mastro, no eixo do aparelho, com a tomada de ar no alto | Para cima, no vento do rotor |
+| **1 e 2** | Um de cada lado da transmissão, em naceles [imagem] | Para trás e para fora, acima da altura da rampa |
+| **3** | Atrás do mastro, no eixo do aparelho. A tomada de ar fica à frente do mastro, e um duto passa em volta dele [imagem] | Dois canos curtos para cima, no vento do rotor |
 
 As três ficam em compartimentos separados por paredes de titânio, com extintor próprio. Um motor que se despedaça não leva o vizinho.
 
@@ -694,6 +696,8 @@ Um esquadrão de 20 custa 1,2 milhão por mês em paz e 2,8 em campanha.
 ### JOGADOR (23/12/2026)
 
 18 soldados; rotor único e rampa atrás; Pelican nas milícias; mais de 30 anos em uso; duas células, uma do Exército e uma da Marinha, com kits; variantes de carga, ambulância, assalto naval, forças especiais e resgate de tripulação; caçador de submarinos dedicado, à parte; nenhuma arma no padrão e duas 7,62 opcionais nas portas; 1 t de blindagem; três Mistral, com uma desligada em cruzeiro; transmissão de torque dividido, 30 minutos sem óleo; cinco pás com ponta em remo; cauda alta e inclinada; 3.500 L em cinco células sob o piso; cavernas de metal e pele de compósito; cabine de 6,0 × 2,4 × 1,85 m; trem fixo de amortecedor longo; dois pilotos e um chefe de carga; térmica no nariz e radar de tempo; defesas do Hunter sem o interferidor; assentos costas com costas e saída por três lados; dobra automática em 4 minutos; um esquadrão de 20 por regimento; nome Percheron.
+
+A imagem do jogador, de 23/12/2026, define a carenagem do trem, as naceles, a tomada de ar do motor 3 e os escapes. Nela não aparecem a câmera do nariz nem os lançadores de iscas; valem os das seções 10 e 11.
 
 ### ESTIMATIVA E DEDUÇÃO
 

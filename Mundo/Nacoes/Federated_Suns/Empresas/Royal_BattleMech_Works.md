@@ -31,7 +31,7 @@
 A Federação tem seis fabricantes privadas de 'Mechs, e nenhuma aceita ordens de outra. A R.B.W. existe para que não precisem aceitar: a Coroa encomenda a ela, e ela reparte.
 
 - **Desenhou o Enforcer,** o 'Mech médio que segurou as Guerras de Sucessão.
-- **Faz sozinha todo 'Mech de assalto** que sai de fábrica na Federação: o Victor e o Atlas.
+- **Faz sozinha todo 'Mech de assalto** que sai de fábrica na Federação: o Victor, o Atlas e o Cyclops.
 - **Faz as peças que ninguém vendia avulsas:** giroscópio, cockpit, atuadores e estrutura interna. São 51% do custo das peças de um chassi de 50 toneladas [DEDUÇÃO].
 - **Não faz** motor, miômero, sensor, blindagem nem arma. Compra tudo isso (seção 6).
 
@@ -58,6 +58,10 @@ O primeiro projeto não foi dela por inteiro. Chegaram às suas mãos os planos 
 | 2806 | A fábrica reabre. A licença da Achernar continua, porque ela já fazia melhor | [INVENÇÃO] |
 
 É por isso que a produção do Enforcer atravessou as Guerras de Sucessão quase sem parar [CÂNONE quanto à produção; RETCON quanto ao motivo].
+
+### 2.2.1 Kestrel (2781–2830) [JOGADOR, 25/12/2026]
+
+Em 2781, John Davion trouxe para Kestrel os projetistas da Stormvanger, que fugiram de Caph quando a fábrica do Cyclops foi destruída, em 2774 [CÂNONE quanto à destruição]. A oficina chegou a 20 máquinas por ano. Em 2830, o Combine bombardeou a oficina de motores e matou 300 dos 340 mestres. Desde então, sai um Cyclops por ano (`../BattleMechs/Cyclops_CP-10-D.md`).
 
 ### 2.3 O Victor (Segunda Guerra de Sucessão)
 
@@ -136,9 +140,9 @@ Os treze assentos de sempre: cinco da Coroa, dois das AFFS, três das Marcas e t
 | **General Motors** | Kathil | 24 Stingers [JOGADOR, 24/12/2026; `../BattleMechs/Stinger_STG-3D.md`]; 30 [a definir] | 15% | 54 | 891, provisório até definir os 30 | 6.500 |
 | **Kallon Weapon Industries** | Talon | 22 Riflemen; 23 JagerMechs (`../BattleMechs/JagerMech_JM6-S.md`) [CÂNONE quanto aos dois modelos em Talon; ESTIMATIVA quanto aos números] | 12,5% | 45 | 950 | 6.500 |
 | **Norse BattleMech Works** | New Pontiac, Marduk | 18 Griffins; 18 Wolverines [CÂNONE quanto à empresa, à cidade e aos dois modelos; NÃO VERIFICADO quanto ao ano] | 10% | 36 | 655 | 5.000 |
-| **Royal BattleMech Works** | Delavan e Quentin | 30 Victors; 6 Atlas | 10% | 36 | 1.454 | — |
+| **Royal BattleMech Works** | Delavan, Quentin e Kestrel | 30 Victors; 5 Atlas; 1 Cyclops (`../BattleMechs/Cyclops_CP-10-D.md`) [JOGADOR, 25/12/2026] | 10% | 36 | 1.456 | — |
 | **Robinson Standard BattleWorks** | Robinson | [a definir] | 7,5% | 27 | 378 | 4.500 |
-| **Total** | | | **100%** | **360** | **6.383** | **41.500** |
+| **Total** | | | **100%** | **360** | **6.385** | **41.500** |
 
 [Valores com os preços de 3026: ESTIMATIVA. O pessoal da R.B.W. está na seção 7]
 
@@ -160,7 +164,8 @@ Os 36 de assalto vão todos para a linha. Um comandante de milícia que pede um 
 | Modelo | Por ano | Linha | Preço de tabela | Preço com o conjunto da R.B.W. | Marca |
 |---|---|---|---|---|---|
 | **Victor VTR-9B** | 30 | Delavan, 22; Quentin, 8 | 37.909.000 | 38.531.000 | [CÂNONE quanto ao modelo; RETCON quanto ao fabricante] |
-| **Atlas AS7-D** | 6 | Quentin | 49.188.000 | 49.700.000 | [CÂNONE quanto à Independence Weaponry fazer o Atlas em Quentin; NÃO VERIFICADO quanto a fazê-lo em 3026; RETCON quanto ao fabricante] |
+| **Atlas AS7-D** | 5 | Quentin | 49.188.000 | 49.700.000 | [CÂNONE quanto à Independence Weaponry fazer o Atlas em Quentin; NÃO VERIFICADO quanto a fazê-lo em 3026; RETCON quanto ao fabricante] |
+| **Cyclops CP-10-D *Marshal*** | 1 | Kestrel | 48.013.000 | 51.640.000, já com o computador *Writ* | [CÂNONE quanto ao Cyclops; RETCON quanto à fábrica; JOGADOR] |
 | **Total** | **36** | | | | |
 
 Todo 'Mech de assalto dela sai com o conjunto completo.
@@ -188,7 +193,7 @@ Cerca de 2.000 'Mechs avariados voltam à luta por ano, e **quem fez, conserta**
 
 ### 5.5 Nomes
 
-As outras Royals têm cada uma a sua tradição. A da R.B.W. são os **ofícios da lei**, desde o Enforcer: *Bailiff*, o meirinho; *Constable* e *Warden*, na gaveta, à espera de projeto. A designação segue o catálogo: três letras, número e **D**.
+As outras Royals têm cada uma a sua tradição. A da R.B.W. são os **ofícios da lei**, desde o Enforcer: *Bailiff*, o meirinho; *Marshal*, o Cyclops de Kestrel; *Constable* e *Warden*, na gaveta, à espera de projeto. O computador de comando dele é o *Writ*, a ordem escrita de um tribunal: +1 na iniciativa de um batalhão, 3 milhões de C-bills, só nos Cyclops das AFFS [JOGADOR, 25/12/2026]. A designação segue o catálogo: três letras, número e **D**.
 
 ---
 
@@ -219,8 +224,9 @@ A Talon faz 17.000 toneladas de blindagem de 'Mech por ano, a 15.000 C-bills cad
 
 | Instalação | Lugar | O que faz | Pessoal |
 |---|---|---|---|
-| **Sede e Delavan Works** | Williams Bay, Delavan | Victor; giroscópios, cockpits, atuadores e estruturas | 17.500 |
+| **Sede e Delavan Works** | Williams Bay, Delavan | Victor; giroscópios, cockpits, atuadores e estruturas | 17.100 |
 | **Quentin Works**, a antiga Independence Weaponry | Quentin (Marca Draconis) | Victor, Atlas | 4.200 |
+| **Kestrel Works**, a antiga Stormvanger | Kestrel (Marca Crucis) | Cyclops: um novo e quatro remontados por ano; o motor Hermes 360, à mão | 400 |
 | **Linha de reserva** | Marlette (Marca Crucis) | Giroscópios: um quinto do total, para o dia em que Delavan parar | 2.500 |
 | **Oficina de Robinson** | Robinson | Recuperação, Marca Draconis | 2.200 |
 | **Oficina de New Syrtis** | New Syrtis | Recuperação, Marca Capelana | 2.000 |
@@ -235,12 +241,12 @@ A Talon faz 17.000 toneladas de blindagem de 'Mech por ano, a 15.000 C-bills cad
 
 | Segmento | Milhões de C-bills |
 |---|---|
-| 36 'Mechs de assalto | 1.454 |
+| 36 'Mechs de assalto | 1.456 |
 | Peças de reposição | 1.350 |
 | Recuperação de 400 'Mechs | 960 |
 | Civil: juntas e giroscópios de WorkMech, guindaste e máquina de mina | 750 |
 | Peças para os 'Mechs novos das outras seis | 488 |
-| Projetos pagos pelo Departamento de Comunicações e Pesquisa Militar | 281 |
+| Projetos pagos pelo Departamento de Comunicações e Pesquisa Militar | 279 |
 | Licença de 4%: 324 'Mechs das outras seis e 35 Enforcers da Defiance | 217 |
 | **Total** | **5.500** |
 
@@ -312,6 +318,7 @@ Pagamento mensal = custo operacional da unidade × multiplicador (`../../../Econ
 **Pontos fracos:**
 - **Quentin** fica na Marca Draconis, e o Combine quer a fábrica de volta. Todo Atlas novo sai de lá.
 - **Delavan** já caiu uma vez. Quatro quintos dos *Plumbline*, todos os cockpits e 22 dos 30 Victors dependem dela.
+- **Kestrel** tem 40 mestres de motores, e mais ninguém sabe fazer um Hermes 360.
 - **As sócias** votam no conselho da empresa que as fiscaliza.
 - **Marduk** é da linha de frente: um 'Mech em cada dez da encomenda sai a um salto do Combine.
 

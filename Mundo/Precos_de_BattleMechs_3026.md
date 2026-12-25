@@ -259,6 +259,8 @@ Enforcer: a linha é a do ENF-4R de um carregador. O ENF-4D das AFFS, com o conj
 
 JagerMech: a linha é a do JM6-S. O JM6-A, de mísseis, custa 22.873.000 (`Nacoes/Federated_Suns/BattleMechs/JagerMech_JM6-S.md`, seção 13).
 
+Cyclops: a linha é a do CP-10-Z. O CP-10-D *Marshal* das AFFS custa 48.013.000, ou 51.640.000 com o conjunto da R.B.W. e o computador *Writ*; o CP-10-Q, 48.091.000; o CP-10-HQ, 48.391.000 (`Nacoes/Federated_Suns/BattleMechs/Cyclops_CP-10-D.md`, seção 14).
+
 ¹ Hatchetman: prêmio de modelo novo, ×1,75 no chassi (seção 1.3). De 3028 a 3032, custa 16.494.000; a partir de 3033, 12.742.000.
 
 Ostsol: o MUL dá 5.032.960, e o Sarna, 5.017.600. Vale o MUL.

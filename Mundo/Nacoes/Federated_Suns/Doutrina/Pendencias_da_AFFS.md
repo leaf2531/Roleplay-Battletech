@@ -88,6 +88,16 @@
 | Batedor furtivo espacial | Falta: o jogador vai criar |
 | Bombardeiro aeroespacial | Falta |
 
+## 6.1 Imagens dos veículos em foto
+
+O padrão de aparência passou a ser a foto [JOGADOR, 25/12/2026]. O desenho antigo fica na ficha, embaixo da foto. As pranchas técnicas, com cortes, canhões, mísseis e motores, continuam em desenho.
+
+| Situação | Veículos |
+|---|---|
+| **Feito** | Churchill, Bradley, Slim (de frente), Montgomery com o Hale, Hellbringer, M-203, Hunter; já nasceram em foto: Courser, Percheron, Scania, Page, Armiger, Saker, Selkie |
+| Falta, na Federação | Montgomery com o Congreve, Mammoth, Starscream |
+| Falta, nas outras nações | Sixiang, Tiedun, Aegis, Lilith, Dreadnought, Mörder, Centrella, Courier |
+
 ## 7. Naves
 
 | Item | Na frota | Situação |

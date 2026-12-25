@@ -6,6 +6,16 @@
 >
 > Relacionados: `../Doutrina/Doutrina_da_AFFS.md` (peça TC e divisão de linha motorizada), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.6, 2.7, 8.7, 12.1 e 13.3), `../../../Regras_de_Combate.md` (seção 2.15), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor), `Bradley_BRD-2D.md`.
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Slim numa estrada de floresta, com a tropa a pé dos dois lados](imagens/Slim_SLM-36D_foto.png)
+
+**A cena.** Uma estrada de terra no meio da mata, onde a emboscada é fácil. A tropa desceu e segue a pé, uma fila de cada lado, com os fuzis na mão e os olhos no mato; o Slim vai no meio, no passo dela, com os faróis acesos e a *Hammerhand* apontada para a frente. Os módulos de blindagem estão montados nos flancos. A poeira que as oito rodas levantam cobre os últimos da fila.
+
+**Pintura:** verde e bege, em manchas, no lugar do verde liso do desenho; sol creme na proa e no flanco; galões brancos; "AFFS" em branco na traseira.
+
+**Versão desenhada,** a anterior:
+
 | De frente | Com a rampa aberta |
 |---|---|
 | ![Slim visto de frente](imagens/Slim_SLM-36D_frente.png) | ![Slim com a rampa aberta](imagens/Slim_SLM-36D_rampa.png) |
@@ -577,7 +587,7 @@ Dimensões, divisão da blindagem, preços, produção, regras de mina, de rodag
 Fabricante, ano, sentido do 36, cronologia, manobras, a designação M-40 do lança-granadas e a cabeça óptica Surnie.
 
 ### [imagem]
-Oito rodas, visor do motorista à esquerda, grades do motor à direita, duas cúpulas, estação remota, módulos laterais, escada, câmeras, rampa e doze assentos. A marcação branca do flanco, na primeira imagem, sai ilegível: é *AFFS-04*, como na segunda.
+Oito rodas, visor do motorista à esquerda, grades do motor à direita, duas cúpulas, estação remota, módulos laterais, escada, câmeras, rampa e doze assentos. A marcação branca do flanco, no primeiro desenho, sai ilegível: é *AFFS-04*, como no segundo. Na foto, só *AFFS*.
 
 ### Nomes
 A busca no Sarna, em 23/12/2026, não trouxe veículo, empresa nem mundo chamado Slim.

@@ -6,6 +6,16 @@
 >
 > Relacionados: `Churchill_CHL-1D.md` (o tanque que ele acompanha), `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Corbeau_Systems.md` (miras e guerra eletrônica), `../Empresas/Beaumont_Propulsion.md` (motor e transmissão), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Regras_de_Combate.md`, `../../../Combustivel_e_Propulsao_3026.md` e `Catalogo_de_Veiculos_Federated_Suns.md`.
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Bradley parado num acampamento, com o esquadrão de seis soldados ao lado](imagens/Bradley_BRD-2D_foto.png)
+
+**A cena.** O esquadrão espera a ordem de embarcar. São os seis soldados que o carro leva, com colete, capacete e fuzil, reunidos junto à lagarta enquanto um deles, de costas, passa as instruções. O Bradley está parado na grama, na borda de um acampamento, com tudo fechado; a rampa, do outro lado, desce em 4 segundos. O lançador duplo está erguido, com os dois *Lancer* prontos, e o canhão de 30 mm aponta para fora do acampamento. Atrás, barracas, redes e caminhões, sob um céu fechado.
+
+**Pintura:** verde e bege, em manchas grandes; o sol com a espada, em creme, na proa e na torre; "AFFS" em preto na proa e no flanco.
+
+**Versão desenhada,** a anterior:
+
 ![Bradley Mk II BRD-2D](imagens/Bradley_BRD-2D.png)
 
 ---

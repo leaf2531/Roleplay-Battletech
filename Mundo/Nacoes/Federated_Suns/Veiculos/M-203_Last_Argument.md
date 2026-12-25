@@ -6,6 +6,16 @@
 >
 > Relacionados: `../../../Armas_de_Veiculos_e_Aeronaves.md` (Field Howitzer, seção 4.1; munições, 4.3; pedido de fogo, 4.4; obras de campo, 12.4), `../../../Regras_de_Combate.md` (seções 2.6 e 2.15), `Hellbringer_HBG-80.md`, `Churchill_CHL-1D.md` e `Catalogo_de_Veiculos_Federated_Suns.md` (ART-12).
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um M-203 em posição de tiro, com a guarnição de cinco](imagens/M-203_foto.png)
+
+**A cena.** A peça está no meio de uma missão de tiro, dentro de uma cova com berma de terra e sacos de areia. Já atirou: há estojos vazios no chão. A culatra está aberta, e o próximo projétil sobe pela calha (seção 3.2). Os cinco da guarnição estão nos seus lugares (seção 8). No balcão da esquerda, o chefe, com a prancheta, aponta a direção; no da direita, o operador mexe nos comandos de elevação. No chão, o primeiro municiador traz outro projétil, o segundo tira da caixa um estojo com a pólvora, e o guarda vigia com o FI-M12.
+
+**Pintura:** verde e bege, em manchas; o sol creme na plataforma giratória; tubo de aço escuro onde ele recua.
+
+**Versão desenhada,** a anterior:
+
 ![M-203 "Last Argument", em posição](imagens/M-203.png)
 
 ---

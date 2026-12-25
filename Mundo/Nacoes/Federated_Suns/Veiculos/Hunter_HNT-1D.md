@@ -6,6 +6,16 @@
 >
 > Relacionados: `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (turbina), `../Empresas/Corbeau_Systems.md` (sensores), `../Empresas/Royal_Aircraft_Works.md` (IA Huntress), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Regras_de_Combate.md` e `Catalogo_de_Veiculos_Federated_Suns.md` (HE-02).
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Hunter no pátio molhado, com os dois pilotos e dois armeiros](imagens/Hunter_HNT-1D_foto.png)
+
+**A cena.** O pátio de uma base, com o sol baixo, depois da chuva. O Hunter está na porta do hangar, de rotor parado e calços nas rodas, com o carrinho de energia ao lado. Os dois tripulantes, o piloto e o copiloto-artilheiro, passam conversando, de colete e com o capacete na mão. Embaixo da asa, dois armeiros de colete refletivo e abafador conferem os *Bodkin* no trilho: um mexe no míssil, o outro anota. Com o casulo *Quiver* por dentro e o trilho de *Bodkin* por fora, é a carga de **apoio à infantaria** (seção 11.5): 8 *Bodkin* e 2 *Quiver*, contando a outra asa [DEDUÇÃO].
+
+**Pintura:** verde e bege, em manchas; o sol com a espada, em creme, no nariz e na deriva; "AFFS" em preto na cauda.
+
+**Versão desenhada,** a anterior:
+
 ![Hunter HNT-1D](imagens/Hunter_HNT-1D.png)
 
 ---

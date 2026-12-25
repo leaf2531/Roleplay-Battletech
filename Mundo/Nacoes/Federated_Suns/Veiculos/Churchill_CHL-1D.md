@@ -6,6 +6,16 @@
 >
 > Relacionados: `../Empresas/Royal_Ordnance.md` (fabricante), `../Empresas/Beaumont_Propulsion.md` (motor e transmissão), `../Empresas/Corbeau_Systems.md` (miras), `../Empresas/Ecossistema_Industrial_Federated_Suns.md` (fornecedores), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Regras_de_Combate.md`, `../../../Combustivel_e_Propulsao_3026.md`, `Hunter_HNT-1D.md`, `Bradley_BRD-2D.md` e `Catalogo_de_Veiculos_Federated_Suns.md`.
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Churchill parado na beira da floresta, com os quatro tripulantes ao lado](imagens/Churchill_CHL-1D_foto.png)
+
+**A cena.** É a parada de 15 minutos que a coluna faz a cada 3 horas de marcha (seção 15.2). O tanque saiu da estrada de terra e parou na beira de uma mata de pinheiros e bétulas. Os quatro tripulantes desceram e conversam junto às rodas: dois trazem na mão a folha de inspeção, e um segura as luvas com que apalpou os cubos. A escotilha do teto ficou aberta, e a estação de 12,7 mm aponta para a frente. No fundo, mais dois Churchill do pelotão chegam pela mesma estrada e levantam poeira.
+
+**Pintura:** verde, bege e cinza-escuro, em manchas; o sol com a espada, em creme, na torre e na saia; "AFFS" em letras claras nos dois cantos da proa.
+
+**Versão desenhada,** a anterior:
+
 ![Churchill CHL-1D](imagens/Churchill_CHL-1D.png)
 
 ---

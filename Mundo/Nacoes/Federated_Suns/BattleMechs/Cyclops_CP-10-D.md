@@ -1,10 +1,14 @@
 # Cyclops CP-10-D *Marshal* — BattleMech de assalto de comando
 
-> Ficha técnica avançada. Marcas: **[JOGADOR]** decisão do jogador, 25/12/2026; **[CÂNONE]** conferido no Sarna ou no MUL; **[RETCON]** mudança do cânone decidida pelo jogador; **[BASE]** dado da base aberta do MegaMek; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[ESTIMATIVA]** número do narrador; **[INVENÇÃO]** criação do roleplay; **[a definir]** falta decidir.
+> Ficha técnica avançada. Marcas: **[JOGADOR]** decisão do jogador, 25/12/2026; **[CÂNONE]** conferido no Sarna ou no MUL; **[RETCON]** mudança do cânone decidida pelo jogador; **[BASE]** dado da base aberta do MegaMek; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[ESTIMATIVA]** número do narrador; **[INVENÇÃO]** criação do roleplay; **[imagem]** tirado das imagens do jogador; **[a definir]** falta decidir.
 >
 > **O que muda do cânone** [RETCON]: lá, a fábrica de Caph cai em 2774 e ninguém mais faz o Cyclops até a época dos Clãs. Aqui, os projetistas foram para Kestrel, e a Federação continuou a produção.
 >
 > Relacionados: `../Empresas/Royal_BattleMech_Works.md` (fábrica e conjunto), `../Regras/Regras_da_Federated_Suns.md`, `../../../Regras_de_Combate.md`, `../../../Precos_de_BattleMechs_3026.md`, `../Veiculos/Mammoth_MTH-1D.md` (o outro posto de comando), `Enforcer_ENF-4D.md` e `JagerMech_JM6-S.md`.
+
+![CP-10-D *Marshal* no hangar, com a equipe da fábrica](imagens/Cyclops_hangar.png)
+
+**A cena.** O hangar de entrega da Kestrel Works. O *Marshal* acaba de sair da pintura e está desligado, com tudo fechado. Um coronel de farda verde veio recebê-lo; dois engenheiros mostram a ele, no tablet, o que foi conferido; o MechWarrior espera com o capacete embaixo do braço; e o mestre mecânico, o mais velho de todos, está com a mão no tornozelo da máquina. Sai um destes por ano.
 
 ---
 
@@ -39,18 +43,22 @@ A Federação fez as duas coisas, nessa ordem. O *Marshal* é o que ela aprendeu
 
 ## 2. O corpo
 
-A aparência é do jogador [a definir: vem da imagem]. O que já está decidido:
+A aparência é do jogador [JOGADOR, 25/12/2026; imagem].
 
 | | |
 |---|---|
-| Altura | 13,5 m [ESTIMATIVA]. Um homem em pé não chega ao joelho |
+| Altura | 13,5 m [ESTIMATIVA]. Um homem em pé bate no tornozelo; um Churchill inteiro tem o comprimento de uma perna [imagem] |
+| Porte | Largo e pesado: ombros maiores que o quadril, tronco em três blocos, pernas de coluna [imagem] |
+| Cabeça | Embutida no alto do tronco, sob uma **carapaça** que se estende para trás como a aba de um capuz, aberta só na frente [imagem] |
 | Mãos | Duas, inteiras [BASE]. Soca com 9 de dano por braço; chuta com 18 |
 | Visor | Um só, grande: é o olho que dá nome a ele [CÂNONE] |
-| Canhão | No torso direito; cano de 4 m, 105 mm |
-| Mísseis | O LRM-10 no torso esquerdo; o SRM-4 no meio do peito |
-| Lasers | Um em cada antebraço, com boca de 30 cm; feixe **verde** (`../../../Regras_de_Combate.md`, seção 2.20) |
+| Canhão | No torso direito, ao lado do letreiro; cano de 4 m, 105 mm |
+| Mísseis | O LRM-10 no torso esquerdo, dez tubos em duas colunas de cinco; o SRM-4 no meio do peito, quatro tubos numa placa clara [imagem] |
+| Lasers | Um em cada antebraço, por cima do punho, com boca de 30 cm; feixe **verde** (`../../../Regras_de_Combate.md`, seção 2.20) |
 | Cockpit | *Keep*, 3 t, um lugar: 3 dias a bordo |
-| Pintura das AFFS | Verde e bege em manchas grandes; sol creme nos ombros; "AFFS" em preto no peito |
+| Pintura das AFFS | Verde e bege em manchas grandes; canelas em cinza-escuro; sol creme de raios nos ombros e nas coxas; "AFFS" em preto no peito [imagem] |
+
+**A carapaça** [CÂNONE quanto ao efeito; imagem]: a cabeça tem **3 pontos a mais** contra tiro que vem de lado ou de trás. De frente, nada: ali vale o visor.
 
 ### 2.1 O visor [CÂNONE quanto à fraqueza; JOGADOR quanto a não ter sido corrigida; ESTIMATIVA quanto à vantagem]
 
@@ -289,7 +297,7 @@ Na manhã do dia 22, ele mandou a escolta tapar um buraco a 3 km dali. Eram dez 
 | **2 e 3** | O AC/20 tira a perna de um. Os outros três correm |
 | **4** | O PPC de um Panther acerta o visor: 10 de dano, em 7 |
 
-A brigada ficou sem voz no meio de uma travessia. Recuou três semanas, e a Federação perdeu **dois mundos,** retomados dois anos depois.
+A brigada ficou sem voz no meio de uma travessia. Recuou três semanas, e a Federação perdeu **Mara e Elbar,** retomados dois anos depois [INVENÇÃO quanto aos dois; CÂNONE quanto a Mara ser da Federação em 3007 e em 3014].
 
 O inquérito ocupou 900 páginas. A ordem que saiu dele tem uma linha: *no eye without a wall*. Nenhum olho sem muralha. É dela que vêm a lança de guarda fixa, a manobra e os 64 pontos a mais do *Marshal*.
 
@@ -317,6 +325,11 @@ O Núcleo de Memória de Helm traz de volta o interesse pelo B-2000, e nenhuma t
 | **Contra o céu** | JagerMech, Rifleman e Stinger | A manobra Teto (`JagerMech_JM6-S.md`, seção 8) sobre o posto de comando; o Stinger dá o alarme a 5 km |
 | **Muro** | Crusader, Ostroc e Enforcer | Três para a Muralha, e o Enforcer divide o 105 mm com o *Marshal* |
 | **De longe** | Dois JagerMechs e um Javelin | Vinte turnos de fogo sem ninguém chegar perto. Fraca, se alguém chegar |
+| **De casa** | JagerMech, Enforcer e Stinger | Um pesado a menos que a regra: 225 t ao todo. O JagerMech cobre o céu, o Enforcer divide o 105 mm e salta para tapar buraco, o Stinger dá o alarme. Só o Enforcer serve de verdade à Muralha |
+
+![A lança "de casa": Cyclops, JagerMech, Enforcer e Stinger](imagens/Cyclops_lanca.png)
+
+**A cena.** A lança espera a ordem num campo aberto, no fim da tarde. Da esquerda para a direita, do maior para o menor: Cyclops, 13,5 m; JagerMech, 12; Enforcer, 11; Stinger, 8,5. As armas estão baixas. Aos pés do Cyclops, os quatro pilotos ouvem o coronel; junto ao caminhão, três técnicos abrem um armário de ferramentas; dois soldados fazem a guarda perto do Stinger.
 
 ---
 
@@ -426,6 +439,50 @@ Todas as Casas têm alguns, da época da Liga Estelar [CÂNONE]. São Z e Q, sem
 
 **O que o mata:** laser grande ou PPC no visor; um crítico no paiol do peito; quem descobre o Courser; e um buraco a 3 km que alguém precisa tapar em dez minutos.
 
+### 15.1 Em combate, por terreno [imagem; DEDUÇÃO quanto à regra]
+
+O comandante que quer continuar comandando dispara **uma** arma por turno (seção 6.1). Em quatro das cinco cenas é o que ele faz. Na neve, não.
+
+**Floresta: o canhão**
+
+![Um Cyclops avança com dois Churchill e a infantaria, atirando com o canhão](imagens/Cyclops_floresta.png)
+
+**A cena.** Um ataque ao amanhecer por uma mata de pinheiros. O Cyclops abre a trilha: derruba os troncos, e os dois Churchill e a infantaria passam pelo que ele abriu. O AC/10 atira por cima da mata, num alvo adiante. Na colina que ficou para trás, a munição de um tanque inimigo já batido ainda explode.
+
+**Na regra:** 10 de dano até 450 m. Andando, são 4 de calor contra 12 dissipadores: ele pode fazer isso o dia inteiro.
+
+**Rio, à noite: o canhão**
+
+![Um Cyclops no meio de um rio, atirando num abrigo na outra margem](imagens/Cyclops_rio.png)
+
+**A cena.** Uma travessia debaixo de chuva, na selva. O Cyclops entrou primeiro e parou no meio, com a água nas canelas, para servir de apoio e de alvo. Do lado dele, oito soldados atravessam em dois botes. O 105 mm acerta o abrigo da outra margem. Os dois Churchill esperam a vez, e os sinalizadores descem de paraquedas.
+
+**Na regra:** escuridão, +2 na dificuldade; chuva forte, +1 (`../../../Regras_de_Combate.md`, seção 2.15). A travessia é a hora em que uma brigada perde a voz: foi numa delas que *Polyphemus* caiu (seção 9.4).
+
+**Cidade: o SRM-4**
+
+![Um Cyclops numa avenida em ruínas, disparando os mísseis do peito](imagens/Cyclops_cidade.png)
+
+**A cena.** Luta de rua. O Cyclops desce o meio da avenida, com um Churchill de cada lado, um pouco atrás, e a infantaria colada às paredes. Três mísseis do peito já saíram; o quarto ainda está no tubo. A salva anterior acabou de abrir a barricada do fim da rua.
+
+**Na regra:** até 8 de dano, até 270 m. Na cidade ninguém está mais longe que isso, e cada salva gasta tira 8 pontos do paiol do peito (seção 3).
+
+**Neve: os dois lasers**
+
+![Um Cyclops na neve, com os dois lasers verdes acesos](imagens/Cyclops_neve.png)
+
+**A cena.** A defesa de um passo de montanha, numa nevasca, ao anoitecer. O Cyclops parou, ergueu os dois braços e acendeu os lasers num alvo da encosta oposta. O vapor sobe das costas dele. Seis soldados atiram de trás de um muro de neve; no fundo do vale, queima o tanque que um dos Churchill acertou.
+
+**Na regra:** dois feixes verdes, 5 de dano cada, até 270 m; 6 de calor, nenhum sobrando. São **duas** armas: nesse turno ele não comanda, luta. E o feixe brilha inteiro na neve que cai, como na chuva e na névoa: quem o vê sabe onde ele está (`../../../Regras_de_Combate.md`, seção 2.20).
+
+**Deserto: o LRM-10**
+
+![Um Cyclops nas dunas, disparando os dez mísseis longos](imagens/Cyclops_deserto.png)
+
+**A cena.** Batalha de longe, ao meio-dia. O Cyclops para e solta os dez mísseis: seis acabaram de sair do torso esquerdo, e quatro já descem sobre a linha de tanques inimiga, no horizonte. Dois Churchill avançam ao lado dele, e a infantaria se ajoelha na areia, à espera.
+
+**Na regra:** até 10 de dano, de 180 a 630 m; 4 de calor. É a arma de quem comanda: além de 540 m, nem um PPC responde.
+
 ---
 
 ## 16. Números de jogo
@@ -447,7 +504,7 @@ Todas as Casas têm alguns, da época da Liga Estelar [CÂNONE]. São Z e Q, sem
 | Queda, ferimento e joelho | Conjunto da R.B.W. completo | — | — | — |
 | Ejetar | +1 na dificuldade; ferimento se falhar | igual | igual | igual |
 | Ataque físico | Chute, 18; soco, 9 por braço | igual | igual | igual |
-| BV | [a definir] | 1.317 | 1.584 | 1.113 |
+| BV | **1.440** [DEDUÇÃO] | 1.317 | 1.584 | 1.113 |
 
 ---
 
@@ -468,6 +525,8 @@ Projetistas de Caph em Kestrel, numa fábrica da R.B.W. aberta em 2781, com auge
 | Stormvanger, Caph, destruição em 2774; HV-7, Hermes 360, Olmstead 840 de feixe estreito; armas e munição; 10 t de blindagem; B-2000 até uma brigada, menos de 10% funcionando, nenhuma cópia antes dos Clãs; abrigo em 15 minutos, em menos da metade dos que têm o B-2000; cabeça fraca; protetores de cabeça e o estudo do NAIS | https://cfw.sarna.net/wiki/Cyclops |
 | Hermes 360 feito em Caph até 2774 | https://www.sarna.net/wiki/360_Fusion_Engine |
 | Perdas maiores que as de outros de assalto, sem o computador; lança de comando com guarda | https://www.sarna.net/news/bad-mechs-cyclops/ |
+| Carapaça: 3 pontos a mais na cabeça contra tiro de lado e de trás, nada de frente | https://sarna.net/wiki/Cowl |
+| Mara: da Federação em 3007 e em 3014; vizinha de Elbar | https://www.sarna.net/wiki/Vasquez |
 | Computador de batalha: +2 na iniciativa. Cabeça fraca (2): dois pontos a menos | *BattleMech Manual*, citado em https://pdfcoffee.com/battletech-battlemech-manual-pdf-free.html |
 | Waco Rangers: dois Cyclops em 3025, do Captain Jorge Delphinus e do Sergeant Lenny Markbright | https://www.sarna.net/wiki/Waco_Rangers |
 
@@ -479,9 +538,20 @@ Divisão da blindagem, lugar da munição e atuadores da Z, da Q e da HQ: MegaMe
 
 - A história e a indústria de Kestrel no cânone: a busca não achou a página do mundo.
 
+### BV do D [DEDUÇÃO]
+
+Conta da regra oficial (BV 2). A mesma conta, feita com a Z, a Q e a HQ, dá 1.317, 1.584 e 1.113, iguais aos do MUL.
+
+| Parcela | Conta | Valor |
+|---|---|---|
+| Defesa | (224 × 2,5 + 138 × 1,5 + 45 − 4 t de munição × 15) × 1,2 | 902,4 |
+| Ataque | (AC/10 123 + LRM-10 90 + SRM-4 39 + dois lasers 92 + munição 46 + 90 t) × 1,12 | 537,6 |
+| **BV** | | **1.440** |
+
+### Imagens (25/12/2026)
+
+Sete, do jogador: hangar, floresta, rio, cidade, neve, deserto e lança. O hangar é o modelo padrão. Montagem do narrador: rio, cidade e neve foram espelhadas, para o canhão ficar no torso direito; na cidade e na neve, o canhão entrou no lugar de um segundo lançador; na neve, saiu o laser que um Churchill disparava; no deserto, tanques e soldados foram reduzidos à escala; na lança, o letreiro do Enforcer foi corrigido.
+
 ### A definir
 
-- A aparência e as imagens.
-- Os dois mundos perdidos em 3009 e retomados em 3011.
-- A escala de níveis dos MechWarriors, que confirma os dos dois pilotos.
-- O BV do D.
+- A escala de níveis dos MechWarriors, que confirma os dos dois pilotos. Sai com a ficha dos MechWarriors da AFFS.

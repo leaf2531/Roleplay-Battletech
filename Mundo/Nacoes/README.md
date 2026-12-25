@@ -16,7 +16,7 @@ As imagens ficam em `imagens`, ao lado da ficha que as usa. Subpasta sem ficha n
 
 | Nação | Doutrina | Regras | BattleMechs | Veículos | Armas | Naves | Empresas |
 |---|---|---|---|---|---|---|---|
-| [Federação dos Sóis](Federated_Suns/README.md) | 4 | 1 | 3 | 16 | 13 | 5 | 10 |
+| [Federação dos Sóis](Federated_Suns/README.md) | 4 | 1 | 4 | 16 | 13 | 5 | 10 |
 | [Comunidade de Lyran](Lyran_Commonwealth/README.md) | 1 | 1 | — | 3 | — | — | 3 |
 | [Combine Draconis](Draconis_Combine/README.md) | 1 | 1 | — | 1 | — | — | 3 |
 | [Confederação Capelana](Capellan_Confederation/README.md) | 1 | 1 | — | 3 | — | — | 3 |

@@ -54,7 +54,7 @@ A porcentagem é a fatia do modelo **dentro da classe de peso dele, naquela Casa
 2. Para 3026, tomei a média entre os dois anos, mais perto de 3028, e uma mistura de tropa: 10% de elite, 25% de primeira linha, 30% de linha, 20% de segunda e 15% de milícia.
 3. Somei tudo dentro de cada classe de peso e tirei a porcentagem.
 4. **Na Federação, a produção definida pelo jogador passa por cima** (`Nacoes/Federated_Suns/Empresas/Royal_BattleMech_Works.md`, seção 5.1). Os dez modelos encomendados pelas AFFS ganharam peso conforme a encomenda: o Enforcer, com 72 por ano, conta em triplo; o Dervish, com 36, em dobro; o Atlas, com 6, quase não muda.
-5. **Onde a ficha aprofundada já diz quantos existem, vale a ficha** [JOGADOR]: 900 Stingers em 2.700 leves e 1.100 Enforcers em 3.600 médios. Os 200 JagerMechs saíram da fatia de 11% dos 1.800 pesados [DEDUÇÃO]. Os outros da mesma classe dividem o resto.
+5. **Onde a ficha aprofundada já diz quantos existem, vale a ficha** [JOGADOR]: 900 Stingers em 2.700 leves e 1.100 Enforcers em 3.600 médios. Os 200 JagerMechs saíram da fatia de 11% dos 1.800 pesados [DEDUÇÃO]. São 200 os Cyclops em 900 de assalto, o segundo depois do Victor, que continua com 243 [JOGADOR, 25/12/2026]. Os outros da mesma classe dividem o resto.
 
 ### 2.3 Quanto cada Casa tem de cada classe [BASE; DEDUÇÃO quanto às porcentagens]
 
@@ -185,19 +185,19 @@ A coluna da ComStar é **segredo do narrador:** quase ninguém em 3026 sabe que 
 
 | Modelo | Base | t | Ano | Var. | MUL | Fed. | Comb. | Lyran | Liga | Conf. | Com. | Merc. | Per. | Casa |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **Stalker** | STK-3F | 85 | 2594 | 6 | 3035 | MC 23 | MC 23 | MC 17 | MC 21 | MC 28 | MC 13 | MC 20 | MC 19 | Federação |
-| **BattleMaster** | BLR-1G | 85 | 2633 | 10 | 283 | MC 17 | MC 14 | MC 17 | C 7 | C 8 | MC 11 | MC 11 | MC 13 | Lyran |
-| **Longbow** | LGB-7Q | 85 | 2610 | 5 | 1936 | C 8 | MC 12 | C 6 | MC 12 | MC 13 | C 6 | MC 12 | C 9 | Confederação |
+| **Stalker** | STK-3F | 85 | 2594 | 6 | 3035 | MC 17 | MC 23 | MC 17 | MC 21 | MC 28 | MC 13 | MC 20 | MC 19 | Federação |
+| **BattleMaster** | BLR-1G | 85 | 2633 | 10 | 283 | MC 12 | MC 14 | MC 17 | C 7 | C 8 | MC 11 | MC 11 | MC 13 | Lyran |
+| **Longbow** | LGB-7Q | 85 | 2610 | 5 | 1936 | C 6 | MC 12 | C 6 | MC 12 | MC 13 | C 6 | MC 12 | C 9 | Confederação |
 | **Victor** | VTR-9B | 80 | 2510 | 6 | 3409 | MC 27 | I 4 | I 3 | I 3 | I 4 | I 4 | I 4 | I 4 | Federação |
-| **Atlas** | AS7-D | 100 | 2755 | 5 | 140 | C 8 | MC 11 | MC 11 | I 4 | I 4 | C 8 | C 8 | C 6 | Lyran |
-| **Banshee** | BNC-3E | 95 | 2475 | 6 | 240 | C 6 | I 4 | MC 12 | C 8 | C 6 | I 2 | MC 14 | MC 22 | Liga |
-| **Awesome** | AWS-8Q | 80 | 2665 | 4 | 174 | I 3 | I 4 | I 2 | MC 20 | C 6 | C 5 | C 6 | C 6 | Liga |
+| **Atlas** | AS7-D | 100 | 2755 | 5 | 140 | C 6 | MC 11 | MC 11 | I 4 | I 4 | C 8 | C 8 | C 6 | Lyran |
+| **Banshee** | BNC-3E | 95 | 2475 | 6 | 240 | I 4 | I 4 | MC 12 | C 8 | C 6 | I 2 | MC 14 | MC 22 | Liga |
+| **Awesome** | AWS-8Q | 80 | 2665 | 4 | 174 | I 2 | I 4 | I 2 | MC 20 | C 6 | C 5 | C 6 | C 6 | Liga |
 | **Charger** | CGR-1A1 | 80 | 2665 | 5 | 559 | — | MC 13 | I 4 | I 4 | C 9 | — | MC 10 | C 8 | Combine |
 | **Striker** | STC-2C | 80 | 2571 | 2 | 3094 | — | — | C 7 | — | MC 15 | — | — | — | Confederação |
-| **Zeus** | ZEU-6S | 80 | 2898 | 6 | 3642 | I 4 | — | MC 12 | — | — | — | I 4 | I 3 | Lyran |
+| **Zeus** | ZEU-6S | 80 | 2898 | 6 | 3642 | I 3 | — | MC 12 | — | — | — | I 4 | I 3 | Lyran |
 | **Goliath** | GOL-1H | 80 | 2652 | 2 | 1229 | — | — | I 4 | MC 12 | — | I 2 | C 9 | C 9 | Liga |
 | **King Crab** | KGC-0000 | 100 | 2815 | 4 | 1771 | R 1 | I 4 | R 1 | I 3 | R 1 | C 7 | — | — | Combine |
-| **Cyclops** | CP-10-Z | 90 | 2710 | 3 | 772 | I 3 | R 1 | R 1 | I 3 | R 1 | I 4 | R 1 | R 1 | Federação |
+| **Cyclops** | CP-10-Z | 90 | 2710 | 3 | 772 | MC 22 | R 1 | R 1 | I 3 | R 1 | I 4 | R 1 | R 1 | Federação |
 | **Thug** | THG-10E | 80 | 2835 | 4 | 3204 | — | I 4 | — | I 3 | — | MC 14 | — | — | Combine |
 | **Crockett** | CRK-5003-0 | 85 | 2881 | 4 | 724 | MR | I 3 | MR | MR | R 1 | C 7 | — | — | Combine |
 | **Highlander** | HGN-732 | 90 | 2592 | 6 | 1514 | — | R 1 | R 1 | — | R 1 | I 2 | — | — | Confederação |
@@ -249,7 +249,7 @@ Setenta e cinco modelos: quatro leves, quatro médios, quatro pesados e três de
 | **Liga** | Hermes, Spider, Flea*, Ostscout* | Hermes II, Trebuchet, Wyvern, Assassin | Orion, Quickdraw, Guillotine, Exterminator | Awesome, Banshee, Goliath |
 | **Confederação** | Raven*, Wasp, UrbanMech, Firebee* | Vindicator, Hunchback, Scorpion, Clint* | Catapult, Cataphract, Grasshopper, Ostsol | Longbow, Striker, Highlander* |
 
-**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`), Enforcer (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`) e JagerMech (`Nacoes/Federated_Suns/BattleMechs/JagerMech_JM6-S.md`). O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788.
+**Já escritas:** Stinger (`Nacoes/Federated_Suns/BattleMechs/Stinger_STG-3D.md`), Enforcer (`Nacoes/Federated_Suns/BattleMechs/Enforcer_ENF-4D.md`), JagerMech (`Nacoes/Federated_Suns/BattleMechs/JagerMech_JM6-S.md`) e Cyclops (`Nacoes/Federated_Suns/BattleMechs/Cyclops_CP-10-D.md`). O Cyclops da Federação é quase todo CP-10-D, de Kestrel; a linha da seção 3 é a do original. O STG-3R da seção 3.1 é o corpo antigo; o das Casas é o de 2788.
 
 **Em uso e só com ficha resumida:** Black Knight, Bombardier, Chameleon, Champion, Cicada, Crab, Hammerhands, King Crab, Kintaro, Koschei, Phoenix Hawk LAM, Stinger LAM, SuburbanMech, Viper, Wasp LAM.
 

@@ -6,6 +6,18 @@
 >
 > Relacionados: `../Armas/Congreve_e_Hale.md` (os lançadores e toda a munição deles), `../../../Armas_de_Veiculos_e_Aeronaves.md` (seções 2.3, 2.12, 4.4, 4.5, 8 e 10), `../Doutrina/Doutrina_da_AFFS.md` (peças RK e ML), `../Empresas/Royal_Ordnance.md` (fabricante), `Bradley_BRD-2D.md` e `Churchill_CHL-1D.md`.
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Montgomery com o Hale parado no campo, com a guarnição reunida na proa](imagens/Montgomery_MTG-1D_Hale_foto.png)
+
+**A cena.** Um MTG-1D-H, o do Hale, para num campo aberto de capim seco. Os quatro da guarnição estão junto à proa, em volta de uma prancheta eletrônica: o de abafador aponta no mapa o lugar da próxima posição. O lançador está erguido, com os oito mísseis fechados nas caixas e o sensor acima deles; para atirar, os quatro voltam à cabine do casco (seção 3.2). A lâmina ainda está levantada. No fundo, outro MTG-1D-H muda de posição e deixa um rastro de poeira.
+
+**Pintura:** verde e bege, em manchas; sol creme e "AFFS" em preto na saia, perto da traseira.
+
+**Falta a foto do Congreve.** Até lá, vale o desenho dele.
+
+**Versão desenhada,** a anterior:
+
 | Com o Congreve | Com o Hale |
 |---|---|
 | ![Montgomery com o Congreve](imagens/Montgomery_MTG-1D_Congreve.png) | ![Montgomery com o Hale](imagens/Montgomery_MTG-1D_Hale.png) |

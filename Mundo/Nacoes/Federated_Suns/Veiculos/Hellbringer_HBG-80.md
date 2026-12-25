@@ -6,6 +6,16 @@
 >
 > Relacionados: `Catalogo_de_Veiculos_Federated_Suns.md` (entradas ART-11 e ART-03), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Regras_de_Combate.md`, `../../../Economia_3026.md` e `../../../Estrutura_Militar_das_Grandes_Casas.md`.
 
+**Versão fotorrealista: a que vale para a aparência** [JOGADOR, 25/12/2026; imagem]
+
+![Um Hellbringer parado na estrada, com os três tripulantes tomando café](imagens/Hellbringer_HBG-80_foto.png)
+
+**A cena.** Uma pausa na estrada, em marcha. Os três tripulantes, o chefe de peça, o atirador e o motorista, tomam café em canecas de metal na frente do caminhão. O tubo está deitado sobre a cabine, em posição de viagem, e as pás estão recolhidas: assim ele não atira. Por isso podem parar; a regra dos três minutos só vale depois do primeiro tiro (seção 3.1). Mais adiante, na curva da estrada de cascalho, dois caminhões da bateria descansam embaixo de uma rede de camuflagem.
+
+**Pintura:** verde e bege da AFFS, em manchas; sol creme e "AFFS" em preto na porta. O cinza do desenho é só o da prancha.
+
+**Versão desenhada,** a anterior:
+
 ![Hellbringer HBG-80](imagens/Hellbringer_HBG-80.png)
 
 ---

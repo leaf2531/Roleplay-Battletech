@@ -12,7 +12,7 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Destróier de apoio à invasão; depois, cruzador de linha e fragata espacial; nave de abordagem; caça batedor furtivo e caça pesado | 224 das 500 naves não têm modelo |
+| **Agora** | Destróier de apoio à invasão; depois, cruzador de linha; caça batedor furtivo, caça pesado e nave de abordagem | 44 das 500 naves não têm modelo. O batedor é obrigatório em toda fragata e precisa caber em 17 × 10 m |
 | 2 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
 | 3 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
 | 4 | Navios | A doutrina pede 700; o catálogo não bate com ela |
@@ -102,14 +102,14 @@ O padrão de aparência passou a ser a foto [JOGADOR, 25/12/2026]. O desenho ant
 
 | Item | Na frota | Situação |
 |---|---|---|
-| Fragata | 180 | Falta |
+| Fragata | 180 | **Feito:** Halberdier HBD-01 (`../Naves/Halberdier_HBD-01.md`) |
 | Destróier de uso geral | 40 | **Feito:** Poleaxe PLX-01 (`../Naves/Poleaxe_PLX-01.md`) |
 | Destróier porta-caças | 20 | **Feito:** Austringer AUS-01 (`../Naves/Austringer_AUS-01.md`) |
 | Destróier de apoio à invasão | 15 | Falta |
 | Cruzador de comando | 21 | **Feito:** Bannerman BNM-01 (`../Naves/Bannerman_BNM-01.md`) |
 | Cruzador de linha | 29 | Falta |
 | Nave-mãe e NT-Ship | — | Falta |
-| Nave de abordagem | — | Falta. A Poleaxe tem dois berços à espera dela: até 200 t e 48 lugares |
+| Nave de abordagem | — | Falta. A Poleaxe tem dois berços à espera dela, e a versão *Thieftaker* da Halberdier, um: até 200 t e 48 lugares |
 | DropShips de tropa e de tanques, e JumpShips | — | Sem ficha |
 | Satélites de vigia e de comunicação | — | Falta |
 

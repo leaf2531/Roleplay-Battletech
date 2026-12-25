@@ -174,6 +174,8 @@ Três frotas: **uma ataca, uma segura, uma fica fora.** É a regra do terço da 
 - **Custo de operar,** em paz: 10,7 bilhões por ano, sem contar naves-mãe, estações e construção [DEDUÇÃO].
 - **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de apoio à invasão. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de apoio à invasão. A tabela da seção 3.1 usa a média da subclasse, 12 cubículos por destróier, até os três terem ficha. O de uso geral leva 8, e o porta-caças, 30: dois do primeiro e um do segundo já somam 46 dos 48 cubículos que a tabela dá aos quatro destróieres da frota.
 - **O comando da frota fica num cruzador** [JOGADOR, 24/12/2026]: 21 dos 50 são de comando, um por frota, um em cada esquadra da reserva geral e dois em doca. Os outros 29 são de linha: 15 nas frotas, 12 nos mundos-chave e 2 em doca [DEDUÇÃO]. O de comando leva 16 cubículos, e não os 30 da tabela da seção 3.1.
+- **As 180 fragatas são de uma classe só** [JOGADOR, 25/12/2026]. Ela leva 2 cubículos, 90 tripulantes e 12 Marines, e não os 6, 110 e 24 da tabela da seção 3.1, que continua com a média da subclasse. Numa frota de duas esquadras, são 8 cubículos, 40 tripulantes e 24 Marines a menos.
+- **As forças-tarefa das Marcas têm JumpShips próprias,** uma para cada três fragatas: 28 para as 82 [JOGADOR, 25/12/2026].
 - **O destróier é o gargalo.** Cada esquadra leva dois, e só sobram sete fora das frotas e da reserva. É ele, e não o cruzador, que decide quantas frotas a Federação tem.
 - **As corvetas dos governos planetários** não entram na conta.
 

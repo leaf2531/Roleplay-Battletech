@@ -129,6 +129,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 |---|---|---|---|
 | **Magnatar MAG-01** e variantes (*Kamaitachi*, *Tianma*, *Narwhal*, *Horst*, *Pilgrim*) | Corveta | Aerospace Heavy Works (A.H.W.), Federação dos Sóis | `Nacoes/Federated_Suns/Naves/Magnatar_MAG-01.md` |
 | **ESC-22** (*Buckler*, *Schildwache*, *Izuna*, *Longgui*, *Scudiero*) | Corveta de escolta: defesa de ponto da frota | Projeto da Hegemonia; uma linha por Casa: A.H.W., Tessmann-Nordgren Schwerwerften, Chatham Kaigun Kōshō, Rashpur-Owens, Andurien AeroTech e Ionus | `Nacoes/Independentes/Naves/ESC-22.md` |
+| **Halberdier HBD-01** (*Doorward*, *Thieftaker*) | Fragata padrão | Aerospace Heavy Works (A.H.W.); as AFFS e os governos planetários da Federação | `Nacoes/Federated_Suns/Naves/Halberdier_HBD-01.md` |
 | **Poleaxe PLX-01** | Destróier de uso geral | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md` |
 | **Austringer AUS-01** | Destróier porta-caças | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md` |
 | **Bannerman BNM-01** | Cruzador de comando | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md` |

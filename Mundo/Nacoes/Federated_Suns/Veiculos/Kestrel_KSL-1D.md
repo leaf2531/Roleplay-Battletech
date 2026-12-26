@@ -1,14 +1,16 @@
 # Kestrel KSL-1D — caça batedor furtivo da Federação dos Sóis
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[imagem]** tirado das fotos do jogador.
 >
 > As decisões são das cinco rodadas de perguntas de 25/12/2026. Os números que o jogador não deu são do narrador e trazem a marca.
 >
 > Relacionados: `Starscream_SCR-1.md` (o caça que nasceu do mesmo pedido), `../Naves/Halberdier_HBD-01.md`, `../Naves/Poleaxe_PLX-01.md`, `../Naves/Austringer_AUS-01.md` e `../Naves/Bannerman_BNM-01.md` (quem o leva), `../Empresas/Royal_Aircraft_Works.md` (a IA Chaplain), `../Empresas/Corbeau_Systems.md` (a antena), `../../../Armas_de_Veiculos_e_Aeronaves.md`, `../../../Regras_de_Combate_Espacial.md` e `Catalogo_de_Veiculos_Federated_Suns.md` (AE-13).
 
-![Kestrel KSL-1D, cinco vistas](imagens/Kestrel_KSL-1D_vistas.png)
+![Um Kestrel em silêncio, à deriva sobre um planeta](imagens/Kestrel_KSL-1D_orbita.png)
 
-A foto ainda não existe. As pranchas mostram a forma e as medidas; a pele de verdade é preta.
+**A cena** [imagem]. Um Kestrel em silêncio, à deriva sobre um mundo de mares e nuvens. Os dois bocais estão apagados, o trem recolhido, e a capa preta já correu sobre o canopi: o piloto está lá dentro, no escuro, olhando pela câmera do nariz. Acima do horizonte há um ponto claro, a popa acesa de um cruzador inimigo. O Kestrel o ouve e conta. O cruzador não sabe que ele existe.
+
+**O que vale** [JOGADOR, 25/12/2026]: as quatro fotos desta ficha mandam na pele, no acabamento e no tamanho perto das pessoas. A forma e as medidas são as das pranchas: nas fotos, as asas saem menos inclinadas para a frente, e em três delas os canards ficam escondidos ou faltam.
 
 ---
 
@@ -84,6 +86,10 @@ Todo Kestrel em serviço está no Bloco 3. As células antigas foram refeitas em
 
 ### 3.1 Medidas
 
+![Kestrel KSL-1D, cinco vistas](imagens/Kestrel_KSL-1D_vistas.png)
+
+A pele de verdade é preta; a prancha usa cinza para mostrar as formas.
+
 | Medida | Valor | Marca |
 |---|---|---|
 | Comprimento | 15 m | [JOGADOR] |
@@ -117,6 +123,7 @@ As asas saem do meio do corpo e apontam para a frente, com 35° de inclinação 
 
 - **Por que para a frente:** as duas bordas olham para o mesmo ponto, à frente do caça, e a distância entre elas dá a direção do som com precisão. Numa asa comum, cada borda olharia para fora, para um lado diferente.
 - **O preço no ar:** a asa em flecha para a frente torce sob carga. Acima de Mach 2, a borda empena e a antena perde a medida.
+- **Na ponta de cada asa,** um tubo fino com a boca para a frente: mais um jato frio, como os dos canards [imagem quanto ao tubo; INVENÇÃO quanto ao uso].
 - **Regra** [INVENÇÃO]: passar de Mach 2 na atmosfera, ou levar um acerto na asa, tira 10 hexágonos do alcance à frente até a oficina recalibrar, em 6 horas.
 
 ### 3.4 Os canards [JOGADOR]
@@ -183,6 +190,13 @@ Os bocais não giram. Para pousar, abrem-se tampas na barriga e descem quatro pr
 - Pousa na vertical em mundos de até 1,4 G. Acima disso, só em convés ou em órbita.
 - **Um propulsor quebrado:** ainda pousa, com +2 no teste. **Dois:** só numa nave, com o convés sem gravidade.
 
+### 4.4 As tomadas de ar [imagem; INVENÇÃO quanto à regra]
+
+Embaixo de cada raiz de asa há uma boca larga, por baixo da arma. Só trabalha na atmosfera: o ar entra, passa pelo reator e sai pelos bocais no lugar de parte do hidrogênio.
+
+- **No ar, com as bocas abertas,** o motor gasta metade do hidrogênio da seção 7.
+- **No espaço e no modo furtivo,** uma chapa preta as fecha, rente à fuselagem.
+
 ---
 
 ## 5. O modo furtivo
@@ -229,7 +243,7 @@ Uma tonelada e meia de fluoreto de lítio, que derrete a 848 °C. Derretendo, en
 
 ### 5.4 Os jatos frios [JOGADOR quanto a 0,1 G; INVENÇÃO quanto à garrafa]
 
-Uma garrafa de meia tonelada guarda hidrogênio sob pressão para os jatos das pontas dos canards e para os quatro da barriga, que saem pelas frestas das tampas.
+Uma garrafa de meia tonelada guarda hidrogênio sob pressão para os jatos das pontas dos canards e das asas e para os quatro da barriga, que saem pelas frestas das tampas.
 
 - **0,1 G.** Cinco turnos de jato mudam a velocidade em 1 hexágono por turno [DEDUÇÃO].
 - **A garrafa cheia dá 10 turnos:** o bastante para começar a andar e parar uma vez, sem acender nada.
@@ -426,6 +440,10 @@ Não invade sistemas alheios, não dá bônus de computador de mira e não passa
 
 ### 10.3 O que fazer quando se é visto [INVENÇÃO]
 
+![Um Kestrel em combate sobre uma lua, com as duas armas disparando](imagens/Kestrel_KSL-1D_combate.png)
+
+**A cena** [imagem]. Acima de uma lua cinzenta, alguém ficou no caminho. O Kestrel está com os dois bocais acesos, de vidro à mostra, e bate com os dois *Paradiddle*: traços vermelhos curtos, em sequência, que já abriram a asa e a raiz de um caça vermelho sem marcas. No casulo de estibordo, duas tampas estão abertas. Uma das iscas saiu dali: é o balão prateado ao fundo, inflado na forma do Kestrel, e o míssil inimigo foi atrás dela.
+
 1. Acende o reator e solta duas iscas: 1 turno.
 2. Vira o nariz para longe e queima a 6 G, com mais duas iscas.
 3. Não atira. Os *Paradiddle* são para o caça que ficou no caminho.
@@ -482,6 +500,10 @@ Nem pilone, nem míssil, nem bomba. Qualquer coisa pendurada na asa taparia a an
 
 ### 12.1 Partida [INVENÇÃO]
 
+![Um Kestrel no hangar, com o piloto subindo e dois técnicos sob a asa](imagens/Kestrel_KSL-1D_hangar.png)
+
+**A cena** [imagem]. O hangar de uma fragata, uma hora antes do lançamento. O piloto sobe a escada de bombordo com o capacete debaixo do braço. Sob a asa, um técnico liga as mangueiras do hidrogênio e o outro acompanha do estrado. A geada já aparece na borda de bronze: a antena está gelando. As luzes das pontas das asas estão acesas porque ele ainda está em casa. Lá fora, ficam apagadas.
+
 1. O piloto entra pela escada de bombordo, liga o traje ao assento e fecha o canopi.
 2. Chave em **HANGAR**: a nave alimenta o caça. A Chaplain acorda e cumprimenta pelo nome.
 3. Ela lê a missão do cartucho, confere as oito iscas, a garrafa e o sal vazio, e fala em voz alta o que não estiver certo.
@@ -516,6 +538,10 @@ Em geral, ele volta à nave e conta. O relato em pessoa traz a gravação inteir
 **Regra** [INVENÇÃO]: pelo laser passam números e posições. A gravação completa, só na volta: ela dá +1 na rolagem de inteligência da frota no dia em que chega (`../Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 6.1).
 
 ### 12.5 Recolhimento e pouso
+
+![Um Kestrel pousado numa planície, ao anoitecer, com o piloto ao lado](imagens/Kestrel_KSL-1D_pouso.png)
+
+**A cena** [imagem]. Uma planície de cascalho vermelho, ao anoitecer, num mundo de duas luas. O Kestrel acabou de descer na vertical: a poeira ainda corre sob a barriga e as tampas dos propulsores continuam abertas. O ar toca as bordas geladas das asas e escorre em fumaça branca até o chão. O piloto desceu e olha o horizonte, sem se aproximar das asas. Está sozinho, e tem dez dias para continuar assim.
 
 - **Na nave:** entra calado, com os jatos frios, e as sapatas magnéticas o prendem. Um caça por turno por porta.
 - **Num mundo:** desce a menos de Mach 2, abre os propulsores a 300 m de altura e pousa na vertical. Fica parado, em silêncio, por até 10 dias. No ar, o calor do pouso se vê a olho nu [INVENÇÃO].
@@ -772,6 +798,7 @@ Os quatro casos são escolha do jogador [JOGADOR]. Nomes, datas e lugares são [
 - **Números:** 30 t; 8/12; 40, 15 e 5 hexágonos; 8 e 100; 48 e 8 horas; brasa de 1% e 1 turno; ouvido a 1, 2 e 15; 4 t de combustível e 40 kg por dia; 10 dias; oito iscas; telescópio de 12; laser de 40; 30 pontos; +2 com 6 de empuxo; 400 em serviço, desde 2871, 20 por ano, 12 perdidos.
 - **A IA:** aprende com o piloto, faz companhia, aconselha, reconhece traumas e riscos, é revisada para o dossiê, volta sozinha.
 - **As armas:** projéteis de energia de alta cadência, pouco dano, pouco calor, de uma família de caça espacial.
+- **As quatro fotos:** à deriva, em combate, no hangar e pousado, com a ordem de fechar a ficha.
 - **Os quatro casos** da seção 15 e as três versões da seção 16. Sem exportação.
 
 ### RETCON
@@ -785,7 +812,7 @@ Preços, custos, medidas que não são 15 e 10 m, consumo por hora, física do s
 
 ### INVENÇÃO
 
-A designação KSL-1D e as das versões; os nomes *Paradiddle*, *Lapwing*, *Oreillard* e Chaplain; os três blocos; a garrafa de gás frio; as regras da escuta, da trava pelo telescópio, da solidão, do conselho e da cabine; os nomes, as datas e os lugares do histórico; a partida e os serviços de oficina.
+A designação KSL-1D e as das versões; os nomes *Paradiddle*, *Lapwing*, *Oreillard* e Chaplain; os três blocos; a garrafa de gás frio; o uso das tomadas de ar; as regras da escuta, da trava pelo telescópio, da solidão, do conselho e da cabine; os nomes, as datas e os lugares do histórico; a partida e os serviços de oficina.
 
 ### NÃO VERIFICADO
 
@@ -793,7 +820,6 @@ A fórmula da classificação do motor, o peso do reator 180, a integridade estr
 
 ### [a definir]
 
-- A foto.
 - O batedor das outras Casas; o boato capelense fica como boato até o jogador decidir.
 - Quantos Kestrels levam o cruzador de linha e o destróier de apoio à invasão.
 

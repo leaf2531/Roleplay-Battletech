@@ -48,6 +48,7 @@
 | AE-01 | Sparrowhawk SPR-H5 | Caça aeroespacial | Principal | — |
 | AE-02 | Corsair CSR-V12 | Caça aeroespacial | Principal | — |
 | AE-12 | Starscream SCR-1 | Caça aeroespacial | — | `Starscream_SCR-1.md` |
+| AE-13 | Kestrel KSL-1D | Caça aeroespacial batedor | Principal | `Kestrel_KSL-1D.md` |
 
 O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o que ela não cita.
 
@@ -332,3 +333,10 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Aparência:* pequeno, estreito e facetado, de asas curtas em flecha, canopi longo, duas naceles grandes e duas derivas inclinadas; os berços de quatro mísseis de pontas vermelhas giram para dentro das asas.
 *Função e história:* primeiro caça de célula compacta, dois por cubículo (seção 2.13 de `../../../Regras_de_Combate.md`): dobra a ala aeroespacial de qualquer nave, ao preço de lançar o par pela mesma porta, um por turno. Nasceu de um requisito de batedor leve de frota da AFFS, de 2843, ficou pesado demais, deu melhor como generalista e nunca é empregado como batedor: vê menos longe que as naves que o lançam. Comum: cada Casa tem a sua versão, o Starscream SCR-1 original na Federação, o Schreiadler SRA-2S na Comunidade, o Hototogisu HTG-1K no Combine, o Mingdi MGD-3L na Confederação e o Rondone RND-4M na Liga; variantes de treino, interceptador e caça-naves.
 *Ficha completa:* `Starscream_SCR-1.md`.
+
+**AE-13 · Kestrel KSL-1D** [JOGADOR] · caça aeroespacial batedor, furtivo · 30 t · Jalastar Aerospace, Panpour · 2871 · 5.470.000 C-bills
+*Motor e armas:* fusão 180 com dois bocais redondos e fixos; empuxo de 8/12; um tripulante e a IA Chaplain; dois *Pulse Repeaters* leves M-4E *Paradiddle*, que só atiram com o motor aceso; oito iscas *Lapwing*; blindagem de grau de 'Mech, 30 pontos; sem radar; laser de 40 hexágonos; telescópio de 12.
+*Aparência:* fino e todo preto, sem insígnia; asas para a frente, em V; dois canards ao lado de um canopi longo e escuro; quatro superfícies em X na cauda; um casulo sob cada asa.
+*Função e história:* o olho da frota. Ouve uma nave de motor aceso a 40 hexágonos e, em silêncio, só é ouvido a 1, por 48 horas. Fica dez dias fora. Se o piloto morre, a IA traz o caça de volta. Um em toda fragata, dois nos destróieres e nos cruzadores; 400 em serviço. Não se exporta.
+*Variantes:* **KSL-1D-T**, escola; **KSL-1D-W**, caça-radares; **KSL-1D-P**, fotógrafo de planetas.
+*Ficha completa:* `Kestrel_KSL-1D.md`.

@@ -33,7 +33,7 @@
 | Giroscópio, cockpit e atuadores da R.B.W. | Este | 6 |
 | Regras próprias de cada veículo, arma e nave | As fichas | Índice na seção 7 |
 | Foguetes *Congreve* e lançador *Hale* | `../Armas/Congreve_e_Hale.md` | Todas |
-| IAs de bordo: Huntress, Chatelaine e Falconer | `../Empresas/Royal_Aircraft_Works.md` | 5.2 |
+| IAs de bordo: Huntress, Chatelaine, Falconer e Chaplain | `../Empresas/Royal_Aircraft_Works.md` | 5.2 |
 | Motores e transmissões Beaumont, por geração | `../Empresas/Beaumont_Propulsion.md` | 6 |
 | Sensores, miras, guerra eletrônica e drones da Corbeau | `../Empresas/Corbeau_Systems.md` | 5.2 a 5.5 |
 | Armas próprias da Du Val's | `../Empresas/Du_Vals_Division.md` | 8 |
@@ -126,6 +126,14 @@ Os números da família estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`; a
 | Designação (média) | Fabricante | Nome | Traço |
 |---|---|---|---|
 | M-10E | Delacroix Armaments | Stormcall | Mínimo de 2 hexágonos |
+
+### 3.9.1 Pulse Repeater [JOGADOR quanto à família; INVENÇÃO quanto ao nome]
+
+| Designação (leve) | Fabricante | Nome | Traço |
+|---|---|---|---|
+| M-4E | Delacroix Armaments | Paradiddle | Nenhum: os números da classe (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.13) |
+
+*Paradiddle* é um toque de caixa militar de quatro batidas iguais: um disparo são quatro projéteis.
 
 ### 3.10 O que está dentro das famílias
 
@@ -251,6 +259,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Mammoth_MTH-1D.md` | 3, classe superpesada; 4.3, varandas e galerias; 5.2, reator em combate; 6.3, chão; 7, Relais; 8.2, reboques; 10.3, ataque de 'Mechs; 11, quem recebe; 16, números de jogo |
 | `../Veiculos/Percheron_PRC-18D.md` | 3.3, queda; 4.2 e 4.3, motor que dorme e motor morto; 5.2, transmissão; 7, carga, alcance e gravidade; 9, desembarque; 10, poeira; 12, kits; 13.2, zona de pouso; 17, números de jogo |
 | `../Veiculos/Hunter_HNT-1D.md` | 3.4, queda; 4.2 e 4.3, temperatura e um motor só; 8.5, Huntress; 9.1, radar do mastro; 10.1, defesas; 11.3 e 11.4, Quiver e suportes articulados; 17, números de jogo |
+| `../Veiculos/Kestrel_KSL-1D.md` | 3, asa-antena, cauda e pele; 4, brasa e pouso; 5, modo furtivo, sal e jatos frios; 6, escuta, telescópio e trava calada; 9, Chaplain, solidão e dossiê; 10, iscas, velocidade e cabine destacável; 12, partida e aproximação; 16, variantes; 17, números de jogo |
 | `../Veiculos/Starscream_SCR-1.md` | 7, mobilidade; 8, armamento. A célula compacta está em `../../../Regras_de_Combate.md`, seção 2.13, porque serve a todas as Casas |
 
 ### 7.2 Armas de infantaria e lançadores

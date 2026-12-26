@@ -39,6 +39,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [Courser CRS-6D](Veiculos/Courser_CRS-6D.md) | Veículo tático leve |
 | [Hellbringer HBG-80](Veiculos/Hellbringer_HBG-80.md) | Obuseiro autopropulsado sobre rodas |
 | [Hunter HNT-1D](Veiculos/Hunter_HNT-1D.md) | Helicóptero de ataque |
+| [Kestrel KSL-1D](Veiculos/Kestrel_KSL-1D.md) | Caça batedor furtivo |
 | [M-203 "Last Argument"](Veiculos/M-203_Last_Argument.md) | Obus rebocado de 203 mm |
 | [Mammoth (MTH-1D)](Veiculos/Mammoth_MTH-1D.md) | Posto de comando móvel superpesado |
 | [Montgomery (MTG-1D)](Veiculos/Montgomery_MTG-1D.md) | Carro lançador de foguetes e de mísseis |

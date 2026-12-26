@@ -437,7 +437,7 @@ Com a sala própria e o centro de inteligência ao lado, o conselho leva de **2 
 |---|---|---|
 | 12 | 24 de célula compacta, dois por cubículo; hoje, o Starscream SCR-1 | Escolta da frota e do almirante |
 | 2 | 2 pesados, com dois torpedos de bombardeiro cada [modelo a definir] | Golpe |
-| 2 | 2 batedores furtivos [modelo a definir pelo jogador] | Olhos do centro de inteligência |
+| 2 | 2 batedores Kestrel KSL-1D (`../Veiculos/Kestrel_KSL-1D.md`), um por cubículo | Olhos do centro de inteligência |
 
 - **Quatro portas por flanco** [imagem], com dois cubículos atrás de cada uma.
 - **Lança 8 caças por turno,** quatro por lado: a ala inteira em 4 turnos. Recolhe 6.
@@ -616,7 +616,7 @@ Só com o espaço ganho (`../Doutrina/Doutrina_Espacial_da_AFFS.md`, seção 9).
 
 Sem caças, tropa, DropShip, munição nem tripulação. **Construção:** 4 anos, num berço de Assault Ship.
 
-**A ala:** 24 Starscream a 3,54 milhões e 2 pesados a cerca de 5: 95 milhões, sem os batedores [ESTIMATIVA].
+**A ala:** 24 Starscream a 3,54 milhões, 2 pesados a cerca de 5 e 2 Kestrel a 5,47: 105,9 milhões [ESTIMATIVA].
 
 ### 14.2 A carga completa de munição da nave [ESTIMATIVA]
 
@@ -643,11 +643,12 @@ Sem caças, tropa, DropShip, munição nem tripulação. **Construção:** 4 ano
 | Pilotos e técnicos | 5.520.480 | 7.176.624 |
 | Pessoal de convés | 960.000 | 1.248.000 |
 | Marines | 9.510.000 | 12.363.000 |
-| Manutenção de 26 caças, sem os batedores | 8.246.400 | 24.739.200 |
+| Manutenção de 26 caças | 8.246.400 | 24.739.200 |
+| Manutenção de dois Kestrels | 984.600 | 2.953.800 |
 | Combustível da nave: 60 e 200 dias; em paz, também o treino | 2.825.000 | 2.750.000 |
 | Munição de três batalhas, meia carga cada | — | 39.510.000 |
 | Hidrogênio da ala, nove surtidas | — | 624.000 |
-| **Total** | **116.376.880** | **321.063.824** |
+| **Total** | **117.361.480** | **324.017.624** |
 
 Os 'Mechs, os blindados, a infantaria e a DropShip correm por conta do Exército. Um cruzador comum custa 86,6 milhões em paz e 250,6 em guerra.
 
@@ -804,4 +805,4 @@ A história antes de 3004 e as duas perdas; os oito motores; os nomes *Hoba*, *C
 
 ### A definir
 
-O caça pesado e o caça batedor furtivo; os nomes já usados; o cruzador de linha; o destróier de apoio à invasão; os 24 cubículos que faltam à frota.
+O caça pesado; os nomes já usados; o cruzador de linha; o destróier de apoio à invasão; os 24 cubículos que faltam à frota.

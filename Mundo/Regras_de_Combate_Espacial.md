@@ -156,7 +156,7 @@ O AMS de nave sobreviveu à Queda e nunca foi reproduzido em versão de solo [JO
 | **Radar de longo alcance** | Toda Line Ship | Detecta e trava até a faixa extrema (25 hexágonos). Ligado, denuncia a nave aos sensores passivos inimigos a até 50 hexágonos |
 | **Sensores passivos** | Toda Line Ship | Detectam: nave com radar ou interferência ligados, a 50 hexágonos; nave com motor em queima, a 15; nave de motor frio, a 4 |
 | **Interferência de nave** | Depende do modelo; 30 t | Raio de 6 hexágonos: travas de radar dentro dele levam +2, a munição de radar leva +2 para acertar, e os enlaces de dados são cortados. Ligada, denuncia a nave como um radar |
-| **Caças batedores** | Caças próprios | Levam sensores à frente da frota; as naves não usam drones nem sondas, que são coisa de unidades em terra |
+| **Caças batedores** | Caças próprios, de cada Casa | Levam sensores à frente da frota; as naves não usam drones nem sondas, que são coisa de unidades em terra. O da Federação é o Kestrel: ouve motores a 40 hexágonos e é ouvido a 1 (`Nacoes/Federated_Suns/Veiculos/Kestrel_KSL-1D.md`, seções 5 e 6) |
 
 ---
 

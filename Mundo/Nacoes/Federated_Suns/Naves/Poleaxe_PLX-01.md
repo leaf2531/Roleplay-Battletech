@@ -444,7 +444,7 @@ A nave fecha as persianas dos cinco radiadores e guarda o calor em tanques de sa
 |---|---|---|
 | 4 | 8 de célula compacta, dois por cubículo; hoje, o Starscream SCR-1 | Superioridade e defesa das naves |
 | 2 | 2 pesados, com dois torpedos de bombardeiro cada [modelo a definir] | Golpe |
-| 2 | 2 batedores furtivos [modelo a definir pelo jogador] | O grupo precursor e a trava além de 25 hexágonos |
+| 2 | 2 batedores Kestrel KSL-1D (`../Veiculos/Kestrel_KSL-1D.md`), um por cubículo | O grupo precursor e a trava além de 25 hexágonos |
 
 ![O hangar de um dos flancos, com a porta aberta para o vão](imagens/Poleaxe_PLX-01_hangar.png)
 
@@ -587,10 +587,11 @@ Mísseis de radar semiativo, a guiagem de base.
 | Pilotos e técnicos | 2.365.920 | 3.075.696 |
 | Pessoal de convés | 480.000 | 624.000 |
 | Marines | 6.340.000 | 8.242.000 |
-| Manutenção de dez caças, sem os batedores | 3.148.800 | 9.446.400 |
+| Manutenção de dez caças | 3.148.800 | 9.446.400 |
+| Manutenção de dois Kestrels | 984.600 | 2.953.800 |
 | Combustível: 60 e 200 dias de queima; em paz, também a munição de treino | 777.500 | 925.000 |
 | Munição de três batalhas, meia carga cada | — | 23.707.500 |
-| **Total** | **40.242.220** | **117.210.596** |
+| **Total** | **41.226.820** | **120.164.396** |
 
 O destróier típico custa 33,7 milhões em paz e 92,9 em guerra. A Poleaxe custa mais porque leva o dobro de Marines e quase tudo o que uma nave pode levar.
 
@@ -771,4 +772,4 @@ A história antes de 2998 e os números de produção; a pintura; os nomes das a
 
 ### A definir
 
-O caça batedor furtivo, o caça pesado e a nave de abordagem; os nomes já usados; o destróier de apoio à invasão.
+O caça pesado e a nave de abordagem; os nomes já usados; o destróier de apoio à invasão.

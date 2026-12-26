@@ -191,6 +191,17 @@ O jogador estabeleceu que bombardeiros e aparelhos mais pesados dependem de outr
 
 A exceção à regra dos blindados: equipa só a variante antiaérea do Churchill, o CHL-1D-F. Liga o veículo às aeronaves aliadas a até 50 km e ordena as ameaças. 0,1 t; 220.000 C-bills. Efeitos: `../Veiculos/Churchill_CHL-1D.md`, seção 18.2.
 
+**Chaplain AR/AI-34** [JOGADOR quanto às funções; INVENÇÃO quanto ao nome e aos números]
+
+A IA do caça batedor Kestrel, e a **exceção** à regra geral: decide quando o piloto não pode. Aprende com ele, faz companhia em missões de dez dias, aconselha, reconhece trauma e risco, e o que ela viu vira um dossiê para os superiores depois de cada voo. Se o piloto morre ou desmaia, traz o caça de volta. Não abre fogo.
+
+| Campo | Valor |
+|---|---|
+| Uso | Só no Kestrel KSL-1D (`../Veiculos/Kestrel_KSL-1D.md`, seção 9) |
+| Peso | 0,5 t |
+| Preço em 3026 | 600.000 C-bills, mais 20.000 por ano de suporte |
+| Produção | 20 por ano |
+
 ### 5.3 Famílias e modelos
 
 | Família | Linha de massa | Linha de elite | Instalação | Marca |
@@ -204,7 +215,7 @@ A exceção à regra dos blindados: equipa só a variante antiaérea do Churchil
 | Radares de vigilância e controle aéreo | Fixos, a projetar; o móvel é o do Saker | — | Albion | [JOGADOR] |
 | Veículos de pista | Reabastecimento, rebocadores, carregadores de armas, combate a incêndio | — | Galax | [JOGADOR] |
 | Blindados de vácuo | Defesa de bases em luas e asteroides; transporte pressurizado de tropas; reparo e recuperação; antiaéreo e antinave. Todos a projetar | — | Malabar | [JOGADOR] |
-| IAs de bordo | Huntress | Chatelaine | Galax | [JOGADOR; INVENÇÃO] |
+| IAs de bordo | Huntress | Chatelaine; Chaplain, do batedor espacial | Galax | [JOGADOR; INVENÇÃO] |
 | Civil | Controle aéreo e radares de porto espacial | — | Albion | [INVENÇÃO] |
 
 Os blindados de vácuo precisam de motor que não dependa do ar: fusão ou células de combustível com oxidante a bordo. Os motores vêm da Beaumont Propulsion: fusão Alnitak ou célula de combustível da Cartago Electric (`Beaumont_Propulsion.md`, seção 5) [DEDUÇÃO].

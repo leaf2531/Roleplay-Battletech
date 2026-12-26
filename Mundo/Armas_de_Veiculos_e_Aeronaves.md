@@ -721,7 +721,7 @@ No vácuo, a família nova usa estas faixas do mapa espacial (`Regras_de_Combate
 | Air-to-Air Missile médio; Heavy Attack Missile | Média |
 | Air-to-Air Missile pesado; Antiship Missile; Antiradiation Missile | Longa |
 
-### 6.13 Pulse Repeater — projéteis de energia, só em caças aeroespaciais [JOGADOR, 25/12/2026, quanto à família e à classe leve; INVENÇÃO quanto às outras duas; ESTIMATIVA quanto aos números]
+### 6.13 Pulse Repeater — projéteis de energia, só em caças aeroespaciais [JOGADOR, 25/12/2026, quanto à família, à classe leve e ao uso da média; INVENÇÃO quanto à pesada; ESTIMATIVA quanto aos números]
 
 A parente pequena da Pulse Battery das naves (`Regras_de_Combate_Espacial.md`, seção 4). Dispara projéteis curtos de energia em alta cadência. Pouco dano, pouco peso, pouco calor e nenhuma munição.
 
@@ -737,7 +737,7 @@ A parente pequena da Pulse Battery das naves (`Regras_de_Combate_Espacial.md`, s
 - **Só em caças aeroespaciais de fusão.** O tubo é resfriado pelo hidrogênio do tanque, a caminho do motor. 'Mechs e veículos não têm esse frio, e a arma derrete na terceira rajada [INVENÇÃO].
 - **Não é o laser de pulso do cânone,** extinto na Esfera Interna de 2950 a 3037: não é um feixe, faz menos dano e não serve a 'Mechs.
 - **Cores** das classes de laser (`Regras_de_Combate.md`, seção 2.20). No vácuo, veem-se os projéteis: quatro traços curtos.
-- **Modelo da Federação:** o leve M-4E *Paradiddle*, da Delacroix Armaments, no caça batedor Kestrel (`Nacoes/Federated_Suns/Veiculos/Kestrel_KSL-1D.md`, seção 11). As classes média e pesada ainda não têm modelo.
+- **Modelo da Federação:** o leve M-4E *Paradiddle*, da Delacroix Armaments, no caça batedor Kestrel (`Nacoes/Federated_Suns/Veiculos/Kestrel_KSL-1D.md`, seção 11), e o médio M-8E *Flam*, da mesma fábrica, nas torres do bombardeiro Incubus (`Nacoes/Federated_Suns/Veiculos/Incubus_INC-1D.md`, seção 7.2). A classe pesada ainda não tem modelo.
 
 ---
 

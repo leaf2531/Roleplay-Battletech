@@ -129,11 +129,12 @@ Os números da família estão em `../../../Armas_de_Veiculos_e_Aeronaves.md`; a
 
 ### 3.9.1 Pulse Repeater [JOGADOR quanto à família; INVENÇÃO quanto ao nome]
 
-| Designação (leve) | Fabricante | Nome | Traço |
+| Designação | Fabricante | Nome | Traço |
 |---|---|---|---|
-| M-4E | Delacroix Armaments | Paradiddle | Nenhum: os números da classe (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.13) |
+| M-4E, leve | Delacroix Armaments | Paradiddle | Nenhum: os números da classe (`../../../Armas_de_Veiculos_e_Aeronaves.md`, seção 6.13) |
+| M-8E, médio | Delacroix Armaments | Flam | Em torre, derruba um míssil por turno com 9 ou mais em 2D6 (`../Veiculos/Incubus_INC-1D.md`, seção 7.2) |
 
-*Paradiddle* é um toque de caixa militar de quatro batidas iguais: um disparo são quatro projéteis.
+*Paradiddle* é um toque de caixa militar de quatro batidas iguais: um disparo são quatro projéteis. *Flam* é o toque em que duas baquetas batem quase juntas e soam como uma só, mais grossa: cada projétil faz 2.
 
 ### 3.10 O que está dentro das famílias
 
@@ -259,6 +260,7 @@ O número é o da seção, dentro da ficha.
 | `../Veiculos/Mammoth_MTH-1D.md` | 3, classe superpesada; 4.3, varandas e galerias; 5.2, reator em combate; 6.3, chão; 7, Relais; 8.2, reboques; 10.3, ataque de 'Mechs; 11, quem recebe; 16, números de jogo |
 | `../Veiculos/Percheron_PRC-18D.md` | 3.3, queda; 4.2 e 4.3, motor que dorme e motor morto; 5.2, transmissão; 7, carga, alcance e gravidade; 9, desembarque; 10, poeira; 12, kits; 13.2, zona de pouso; 17, números de jogo |
 | `../Veiculos/Hunter_HNT-1D.md` | 3.4, queda; 4.2 e 4.3, temperatura e um motor só; 8.5, Huntress; 9.1, radar do mastro; 10.1, defesas; 11.3 e 11.4, Quiver e suportes articulados; 17, números de jogo |
+| `../Veiculos/Incubus_INC-1D.md` | 3.4, barriga como quinto local; 4, motor morto, tomadas e giro; 6, tambores, cargas e baia aberta; 7, canhão móvel e torres; 8.3, cabine destacável; 10, alto e rasante; 11, ataque a naves; 12, catapulta e pouso com bomba; 16, torpedeiro; 17, números de jogo |
 | `../Veiculos/Kestrel_KSL-1D.md` | 3, asa-antena, cauda e pele; 4, brasa e pouso; 5, modo furtivo, sal e jatos frios; 6, escuta, telescópio e trava calada; 9, Chaplain, solidão e dossiê; 10, iscas, velocidade e cabine destacável; 12, partida e aproximação; 16, variantes; 17, números de jogo |
 | `../Veiculos/Starscream_SCR-1.md` | 7, mobilidade; 8, armamento. A célula compacta está em `../../../Regras_de_Combate.md`, seção 2.13, porque serve a todas as Casas |
 

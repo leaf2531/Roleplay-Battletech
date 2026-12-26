@@ -86,7 +86,7 @@
 | Avião de carga, avião-tanque e treinador | Falta |
 | Caça de massa e helicóptero de ataque barato, para as milícias | Falta |
 | Batedor furtivo espacial | **Feito:** Kestrel (`../Veiculos/Kestrel_KSL-1D.md`) |
-| Bombardeiro aeroespacial | **Em projeto,** o próximo: até 100 t e 20 × 20 m com as asas dobradas, para o convés da Rattlesnake (seção 9) |
+| Bombardeiro aeroespacial | **Feito:** Incubus (`../Veiculos/Incubus_INC-1D.md`). Falta a foto |
 
 ## 6.1 Imagens dos veículos em foto
 
@@ -105,7 +105,7 @@ O padrão de aparência passou a ser a foto [JOGADOR, 25/12/2026]. O desenho ant
 | Fragata | 180 | **Feito:** Halberdier HBD-01 (`../Naves/Halberdier_HBD-01.md`) |
 | Destróier de uso geral | 40 | **Feito:** Poleaxe PLX-01 (`../Naves/Poleaxe_PLX-01.md`) |
 | Destróier porta-caças | 20 | **Feito:** Austringer AUS-01 (`../Naves/Austringer_AUS-01.md`) |
-| Destróier de apoio à invasão | 15 | **Em projeto:** Rattlesnake, seção 9. Espera o bombardeiro aeroespacial |
+| Destróier de apoio à invasão | 15 | **Em projeto:** Rattlesnake, seção 9. É a próxima ficha |
 | Cruzador de comando | 21 | **Feito:** Bannerman BNM-01 (`../Naves/Bannerman_BNM-01.md`) |
 | Cruzador de linha | 29 | Falta |
 | Nave-mãe e NT-Ship | — | Falta |
@@ -147,7 +147,7 @@ O padrão de aparência passou a ser a foto [JOGADOR, 25/12/2026]. O desenho ant
 
 ## 9. Em projeto: o destróier de apoio à invasão Rattlesnake
 
-Decisões do jogador em cinco rodadas, em 25/12/2026. A ficha completa espera o bombardeiro, por ordem dele. Sem marca, a decisão é do jogador; o resto traz a marca.
+Decisões do jogador em cinco rodadas, em 25/12/2026. A ficha completa esperou o bombardeiro, por ordem dele; é a próxima. Sem marca, a decisão é do jogador; o resto traz a marca.
 
 **O que é.** Uma Line Ship, Assault Ship, que salta sozinha e também pousa: leva uma companhia reforçada inteira ao chão, com o Mammoth montado. É mais larga que comprida. *Rattlesnake*, a cascavel: avisa antes de atacar e abre a boca mais do que parece possível, como a porta única da frente [INVENÇÃO quanto à leitura].
 
@@ -178,7 +178,7 @@ Decisões do jogador em cinco rodadas, em 25/12/2026. A ficha completa espera o 
 | Comando | Centro próprio, 90 t, para o desembarque |
 | Gente | Tripulação de destróier, 48 Marines; sem anel de gravidade, 60 dias |
 | Defeito da classe | A porta: fechada, dois terços da blindagem da frente; aberta, um acerto entra no salão e pega 1D6 máquinas |
-| Aeronaves | 1 bombardeiro pesado aeroespacial, 1 caça de atmosfera, 1 Hunter e 1 Percheron |
+| Aeronaves | 1 Incubus (`../Veiculos/Incubus_INC-1D.md`), 1 caça de atmosfera, 1 Hunter e 1 Percheron |
 | Convés | No dorso da popa, 60 × 40 m, com elevador, catapulta curta e gancho; pousada ou até velocidade 3 |
 | Fábrica e serviço | A.H.W., em Galax; desde 3014; 18 construídas, 3 perdidas, 15 em serviço |
 | Versões | Nenhuma |

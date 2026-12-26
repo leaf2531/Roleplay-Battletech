@@ -210,6 +210,7 @@ A IA do caça batedor Kestrel, e a **exceção** à regra geral: decide quando o
 | Ataque ao solo e bombardeio de mergulho | Vengeance VGN-2D (com versão naval) | — | Galax | [INVENÇÃO sobre o catálogo] |
 | Bombardeiro tático | Boeing Jump Bomber | — | Galax | [CÂNONE quanto ao avião; RETCON quanto ao fabricante] |
 | Bombardeiro pesado | — | Halberd HLB-6D | Galax | [INVENÇÃO, já no catálogo] |
+| Bombardeiro aeroespacial | — | Incubus INC-1D: só as baias e a IA; a célula é da Jalastar (`../Veiculos/Incubus_INC-1D.md`) | Galax | [JOGADOR] |
 | Aviões dos porta-aviões | Versões navais dos modelos acima | — | Galax | [JOGADOR] |
 | Defesa antiaérea de área | A bateria rebocada, dos mundos | **Saker SKR-1D** (`../Veiculos/Saker_SKR-1D.md`), das AFFS | Albion; casco da Royal Ordnance, em Kathil | [JOGADOR] |
 | Radares de vigilância e controle aéreo | Fixos, a projetar; o móvel é o do Saker | — | Albion | [JOGADOR] |

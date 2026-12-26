@@ -140,6 +140,7 @@ Ficha do helicóptero: `../Veiculos/Hunter_HNT-1D.md`. A Huntress funde os senso
 | FS/AAQ-35 | **Ninoxe** (coruja-gavião do sul) | Câmera térmica fixa de nariz, do Percheron | Vê o terreno a 5 km e um veículo quente a 3; ignora o +2 da noite e o +1 da névoa para voar (`../Veiculos/Percheron_PRC-18D.md`, seção 10) | 0,06 t | 60.000 |
 | FS/APN-62 | **Pétrel** (a ave que anuncia a tempestade) | Radar de tempo e altímetro de radar | Vê a tempestade a 60 km e uma serra a 30; em pouso na poeira, só há batida com 2 em 2D6 | 0,07 t | 70.000 |
 | FS/APQ-70 | **Busard** (gavião que caça rente ao capim) | Radar que segue o terreno, do Percheron de forças especiais | Voo a 30 m do chão no escuro; o teste de voo rente só falha com 2; denuncia a 10 km | 0,08 t | 250.000 |
+| FS/ALR-66 | **Oreillard** (o morcego-orelhudo, que caça só de ouvido) | Antena passiva das asas do caça batedor Kestrel, feita em Panpour, desde 3006 | Nave de motor aceso a 40 hexágonos espaciais à frente, 15 nos lados e 5 atrás (`../Veiculos/Kestrel_KSL-1D.md`, seção 6.1) | 3 t | 600.000 |
 | FS/ALQ-36 | **Frouée** (a caça em que se imita o pio da coruja para atrair as aves) | Interferidor aéreo de radar e de infravermelho | Ligado, +1 para acertar a aeronave com armas guiadas por radar ou por infravermelho; denuncia-a à goniometria a 20 km | 0,08 t | 90.000 |
 
 ### 5.3 Sensores e controle de tiro de veículos e de navios

@@ -12,7 +12,7 @@
 
 | Ordem | O quê | Por quê |
 |---|---|---|
-| **Agora** | Destróier de apoio à invasão; depois, cruzador de linha; caça batedor furtivo, caça pesado e nave de abordagem | 44 das 500 naves não têm modelo. O batedor é obrigatório em toda fragata e precisa caber em 17 × 10 m |
+| **Agora** | Destróier de apoio à invasão; depois, cruzador de linha; caça pesado e nave de abordagem | 44 das 500 naves não têm modelo. Levam 88 batedores que a frota não tem: 400 em serviço, 342 já a bordo |
 | 2 | Avião de carga, avião-tanque e alerta antecipado | O paraquedas do Courser, o reabastecimento do Percheron e o radar que voa dependem deles |
 | 3 | Helicóptero caçador de submarinos | Dedicado, por decisão do jogador |
 | 4 | Navios | A doutrina pede 700; o catálogo não bate com ela |
@@ -85,7 +85,7 @@
 | Avião de alerta antecipado | Falta |
 | Avião de carga, avião-tanque e treinador | Falta |
 | Caça de massa e helicóptero de ataque barato, para as milícias | Falta |
-| Batedor furtivo espacial | Falta: o jogador vai criar |
+| Batedor furtivo espacial | **Feito:** Kestrel (`../Veiculos/Kestrel_KSL-1D.md`). Falta a foto |
 | Bombardeiro aeroespacial | Falta |
 
 ## 6.1 Imagens dos veículos em foto

@@ -107,7 +107,7 @@ Nas provas de 2849, no sistema de Robinson, o SCR-1 fez as duas coisas que a fro
 1. **Como batedor, falhou.** Mandado à frente de um cruzador para achar uma força simulada, voltou depois que o cruzador já tinha visto o alvo pelo radar. Os sensores que sobraram viam menos longe que a nave que deveriam servir (ver 3.6).
 2. **Como caça, sobrou.** Nos combates simulados contra os caças leves da ala aeroespacial de Robinson, venceu quase todos os duelos: tinha empuxo de caça leve, um canhão que feria de verdade a blindagem de outro caça aeroespacial, mísseis e blindagem suficiente para aguentar o primeiro erro do piloto.
 
-O comando de frota adotou o SCR-1 como caça multifunção no mesmo ano e reabriu a concorrência do batedor. O batedor de frota que a AFFS queria veio de outro projeto, anos depois [INVENÇÃO].
+O comando de frota adotou o SCR-1 como caça multifunção no mesmo ano e reabriu a concorrência do batedor. O batedor de frota que a AFFS queria veio de outro projeto, em 2871: o Kestrel KSL-1D, da Jalastar (`Kestrel_KSL-1D.md`) [JOGADOR].
 
 ### 2.4 O que sobrou do batedor
 

@@ -242,7 +242,7 @@ A guerra de espionagem existe para isto, e as Convenções a permitem [CÂNONE].
 ### 6.2 O grupo precursor [JOGADOR quanto ao grupo; DEDUÇÃO quanto ao resto]
 
 - **Duas ou três naves saltam de 3 a 10 dias antes,** de motor frio, e soltam os batedores furtivos. Quase sempre são destróieres, que saltam sem JumpShip.
-- **Os batedores** voam em par, com os motores frios, só com sensores passivos. O modelo do batedor e o sistema furtivo dele ficam [a definir]: o jogador vai criá-los.
+- **Os batedores** voam em par, com os motores frios, só com sensores passivos. Um cala por 48 horas, depois solta o calor por 8, atrás de uma lua ou para o lado vazio; o par alterna, para que sempre haja um calado.
 - **O precursor não consegue voltar para avisar.** O motor leve leva de 11 a 13 dias para recarregar. A frota salta na hora marcada, aconteça o que acontecer, e recebe a estimativa por laser quando chega.
 - **Se for descoberto,** recua para longe do ponto de chegada da frota e liga o radar, para que olhem para ele.
 
@@ -457,7 +457,7 @@ O que decidiu não foi a salva. Foi tirar o defensor de perto da estação.
 
 | Função | O que precisa ter |
 |---|---|
-| **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar. Modelo e sistema [a definir] |
+| **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar, IA que o traga de volta. Dois por destróier e por cruzador, um por fragata |
 | **Cruzador de comando** | Salto próprio, sala de conselho, estado-maior, enlace que a interferência não corte, centro de inteligência, faróis falsos e tropa para tomar um porto. Um por frota, longe da linha |
 | **Cruzador de linha** | Comando de ala e bateria principal; assume o comando se o outro cair [ficha a definir] |
 | **Destróier de uso geral** | Salto próprio, porões para o grupo precursor, silêncio e sensores de precursor, defesa que cubra as vizinhas, Marines para abordar sem ficar vazio |
@@ -507,6 +507,5 @@ O nome e o ano do manual, os postos de Commander e Leftenant Commander, os nomes
 
 ### [a definir]
 
-- O caça batedor e o sistema furtivo dele: o jogador vai criá-los.
 - As doutrinas espaciais das outras Casas.
 - A escolha de cada comandante de Marca (10.2), se for diferente.

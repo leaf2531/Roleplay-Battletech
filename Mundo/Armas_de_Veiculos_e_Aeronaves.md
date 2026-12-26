@@ -51,6 +51,7 @@
   - A maioria dos tanques tem motor a combustão.
   - Exceções caras, como o Dreadnought, têm motor de fusão.
   - Só esses podem levar a única arma de energia da família: o canhão de partículas anti-'Mech, o Arc Cannon (seção 3).
+  - **Exceção nos caças aeroespaciais** [JOGADOR, 25/12/2026]: o *Pulse Repeater*, de projéteis curtos de energia (seção 6.13).
 - **Munição vagante:** fica fora da artilharia de veículo. Os lançadores múltiplos de foguetes, que também ficavam, entraram em 23/12/2026 [JOGADOR]: seção 4.5.
 - **Drones armados:** proibidos (seção 11).
 
@@ -714,9 +715,29 @@ No vácuo, a família nova usa estas faixas do mapa espacial (`Regras_de_Combate
 | Arma | Faixa no vácuo |
 |---|---|
 | Canhões (padrão e Tankbuster), foguetes | Curta |
+| Pulse Repeater leve e médio | Curta |
+| Pulse Repeater pesado | Média |
 | Air-to-Air Missile leve | Curta |
 | Air-to-Air Missile médio; Heavy Attack Missile | Média |
 | Air-to-Air Missile pesado; Antiship Missile; Antiradiation Missile | Longa |
+
+### 6.13 Pulse Repeater — projéteis de energia, só em caças aeroespaciais [JOGADOR, 25/12/2026, quanto à família e à classe leve; INVENÇÃO quanto às outras duas; ESTIMATIVA quanto aos números]
+
+A parente pequena da Pulse Battery das naves (`Regras_de_Combate_Espacial.md`, seção 4). Dispara projéteis curtos de energia em alta cadência. Pouco dano, pouco peso, pouco calor e nenhuma munição.
+
+| Classe | Cor | Disparo | Alcance (hex) | Alcance (m) | Calor | Peso | Preço |
+|---|---|---|---|---|---|---|---|
+| Leve | Vermelho | 4 projéteis de 1 | 3 / 6 / 9 | 90 / 180 / 270 | 1 | 1 t | 35.000 |
+| Média | Verde | 4 projéteis de 2 | 3 / 6 / 9 | 90 / 180 / 270 | 4 | 3 t | 95.000 |
+| Pesada | Azul | 4 projéteis de 3 | 4 / 8 / 12 | 120 / 240 / 360 | 9 | 8 t | 240.000 |
+
+- **Para acertar:** −1. A tabela de salvas de 4 diz quantos pegam, e cada um rola o próprio local.
+- **Dano cheio** contra qualquer blindagem, inclusive a de grau de 'Mech.
+- **Só com o motor aceso.** A energia vem direto do reator de empuxo. Em marcha lenta, a arma não dispara.
+- **Só em caças aeroespaciais de fusão.** O tubo é resfriado pelo hidrogênio do tanque, a caminho do motor. 'Mechs e veículos não têm esse frio, e a arma derrete na terceira rajada [INVENÇÃO].
+- **Não é o laser de pulso do cânone,** extinto na Esfera Interna de 2950 a 3037: não é um feixe, faz menos dano e não serve a 'Mechs.
+- **Cores** das classes de laser (`Regras_de_Combate.md`, seção 2.20). No vácuo, veem-se os projéteis: quatro traços curtos.
+- **Modelo da Federação:** o leve M-4E *Paradiddle*, da Delacroix Armaments, no caça batedor Kestrel (`Nacoes/Federated_Suns/Veiculos/Kestrel_KSL-1D.md`, seção 11). As classes média e pesada ainda não têm modelo.
 
 ---
 
@@ -1133,7 +1154,7 @@ O jogador decidiu a ordem: primeiro este documento, depois as perguntas da infan
   - Munição anti-'Mech só nas anti-'Mech.
   - Alcance realista nas padrão e de 'Mech nas anti-'Mech.
 - **Energia:**
-  - Nada de energia nos veículos, salvo o canhão de partículas anti-'Mech, só nos de fusão.
+  - Nada de energia nos veículos, salvo o canhão de partículas anti-'Mech, só nos de fusão. Desde 25/12/2026, também o Pulse Repeater, só nos caças aeroespaciais.
   - A maioria dos tanques a combustão.
 - **Escopo:**
   - Caças aeroespaciais com a família de aeronave, no vácuo e na atmosfera.

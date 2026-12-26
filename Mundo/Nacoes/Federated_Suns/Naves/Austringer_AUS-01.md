@@ -368,7 +368,7 @@ Uma sala de 20 m de largura por 14 de fundo e 5 de altura, no andar do meio da i
 |---|---|---|
 | 24 | 48 de célula compacta, dois por cubículo; hoje, o Starscream SCR-1 | Superioridade |
 | 4 | 4 pesados, com dois torpedos de bombardeiro cada [modelo a definir] | Golpe: uma onda de 8 torpedos |
-| 2 | 2 batedores furtivos [modelo a definir pelo jogador] | Achar o inimigo antes dele |
+| 2 | 2 batedores Kestrel KSL-1D (`../Veiculos/Kestrel_KSL-1D.md`), um por cubículo | Achar o inimigo antes dele |
 
 Os números mantêm a proporção que o jogador escolheu para 24 cubículos (36, 4 e 2), arredondada em favor dos compactos.
 
@@ -482,7 +482,7 @@ Dois botes ***Lure*,** de 20 t, no ventre. *Lure* é o chamariz de penas que o f
 
 Sem caças, munição nem tripulação. **Construção:** 4 anos, num berço de Assault Ship.
 
-**A ala:** 48 Starscream a 3,54 milhões e 4 pesados a cerca de 5: 189,9 milhões, sem os batedores [ESTIMATIVA].
+**A ala:** 48 Starscream a 3,54 milhões, 4 pesados a cerca de 5 e 2 Kestrel a 5,47: 200,9 milhões [ESTIMATIVA].
 
 **Peças em comum com a Poleaxe:** o crítico de sistema custa 15% do preço do sistema, e não 20% [JOGADOR].
 
@@ -507,11 +507,12 @@ Sem caças, munição nem tripulação. **Construção:** 4 anos, num berço de 
 | Pilotos e técnicos | 10.646.640 | 13.840.632 |
 | Pessoal de convés | 1.440.000 | 1.872.000 |
 | Marines | 3.170.000 | 4.121.000 |
-| Manutenção de 52 caças, sem os batedores | 16.492.800 | 49.478.400 |
+| Manutenção de 52 caças | 16.492.800 | 49.478.400 |
+| Manutenção de dois Kestrels | 984.600 | 2.953.800 |
 | Combustível da nave: 60 e 200 dias; em paz, também o treino | 1.375.000 | 1.250.000 |
 | Munição de três batalhas, meia carga cada | — | 4.860.000 |
 | Hidrogênio da ala, nove surtidas | — | 1.170.000 |
-| **Total** | **65.074.440** | **159.692.032** |
+| **Total** | **66.059.040** | **162.645.832** |
 
 Não entram a munição da ala, as perdas e o reparo. Mais da metade do custo em guerra que não é da nave é dos caças: ela é barata de atirar e cara de voar.
 
@@ -641,4 +642,4 @@ A história antes de 3006 e a frase do almirante; a pintura; os dez blocos como 
 
 ### A definir
 
-O caça pesado e o caça batedor furtivo; os nomes já usados; o destróier de apoio à invasão; as outras imagens.
+O caça pesado; os nomes já usados; o destróier de apoio à invasão; as outras imagens.

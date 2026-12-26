@@ -472,13 +472,13 @@ A sala tem 12 m por 6 na parte mais larga e 2,6 m de altura: **o tamanho de um c
 | Raia de estibordo | O batedor, sozinho, e a oficina atrás dele: sai sem esperar ninguém |
 | Raia de bombordo | Um caça comum, ou dois compactos em fila |
 
-**Tamanho do caça:** até 17 m de comprimento e 10 m de largura, com as asas dobradas se for preciso. Maior que isso, não gira na plataforma. É o limite da célula compacta (`../../../Regras_de_Combate.md`, seção 2.13), e o batedor que o jogador vai criar precisa caber nele.
+**Tamanho do caça:** até 17 m de comprimento e 10 m de largura, com as asas dobradas se for preciso. Maior que isso, não gira na plataforma. É o limite da célula compacta (`../../../Regras_de_Combate.md`, seção 2.13), e o batedor da frota, de 15 m por 10, cabe nele de asas abertas.
 
 ### 10.2 A ala [JOGADOR]
 
 | Cubículo | Caça | Para quê |
 |---|---|---|
-| 1, obrigatório | Um batedor [modelo a definir pelo jogador] | Achar o inimigo antes do radar |
+| 1, obrigatório | Um batedor Kestrel KSL-1D (`../Veiculos/Kestrel_KSL-1D.md`), sozinho | Achar o inimigo antes do radar |
 | 1, livre | Um caça comum, ou dois compactos; hoje, quase sempre dois Starscreams SCR-1 | Defesa da nave |
 
 - **Lançamento:** um caça a cada 2 turnos. Dois levam 4 turnos; três, 6.
@@ -572,12 +572,13 @@ Sem caças, munição nem tripulação. **Construção:** 20 meses, num berço d
 | Pilotos e técnicos | 591.480 | 768.924 |
 | Pessoal de convés | 120.000 | 156.000 |
 | Marines | 792.500 | 1.030.250 |
-| Manutenção de dois compactos, sem o batedor | 628.200 | 1.884.600 |
+| Manutenção de dois compactos | 628.200 | 1.884.600 |
+| Manutenção do Kestrel | 492.300 | 1.476.900 |
 | Combustível: 60 e 200 dias de queima; em paz, também a munição de treino | 230.000 | 350.000 |
 | Munição de três batalhas, meia carga cada | — | 7.477.500 |
-| **Total** | **11.962.180** | **35.877.274** |
+| **Total** | **12.454.480** | **37.354.174** |
 
-A fragata típica custa 14,4 milhões em paz e 36,9 em guerra. As 180 custam 2,15 bilhões por ano em paz.
+A fragata típica custa 14,4 milhões em paz e 36,9 em guerra. As 180 custam 2,24 bilhões por ano em paz.
 
 ---
 
@@ -756,4 +757,4 @@ As datas, os lugares e os nomes dos quatro episódios; as cinco regras de desenh
 
 ### A definir
 
-O caça batedor, que precisa caber em 17 × 10 m; a nave de abordagem; o critério dos nomes das naves, se o jogador quiser outro.
+A nave de abordagem; o critério dos nomes das naves, se o jogador quiser outro.

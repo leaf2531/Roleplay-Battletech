@@ -86,7 +86,7 @@
 | Avião de carga, avião-tanque e treinador | Falta |
 | Caça de massa e helicóptero de ataque barato, para as milícias | Falta |
 | Batedor furtivo espacial | **Feito:** Kestrel (`../Veiculos/Kestrel_KSL-1D.md`) |
-| Bombardeiro aeroespacial | **Feito:** Incubus (`../Veiculos/Incubus_INC-1D.md`). Falta a foto |
+| Bombardeiro aeroespacial | **Feito:** Incubus (`../Veiculos/Incubus_INC-1D.md`) |
 
 ## 6.1 Imagens dos veículos em foto
 
@@ -94,7 +94,7 @@ O padrão de aparência passou a ser a foto [JOGADOR, 25/12/2026]. O desenho ant
 
 | Situação | Veículos |
 |---|---|
-| **Feito** | Churchill, Bradley, Slim (de frente), Montgomery com o Hale, Hellbringer, M-203, Hunter; já nasceram em foto: Courser, Percheron, Scania, Page, Armiger, Saker, Selkie, Kestrel |
+| **Feito** | Churchill, Bradley, Slim (de frente), Montgomery com o Hale, Hellbringer, M-203, Hunter; já nasceram em foto: Courser, Percheron, Scania, Page, Armiger, Saker, Selkie, Kestrel, Incubus |
 | Falta, na Federação | Montgomery com o Congreve, Mammoth, Starscream |
 | Falta, nas outras nações | Sixiang, Tiedun, Aegis, Lilith, Dreadnought, Mörder, Centrella, Courier |
 

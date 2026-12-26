@@ -1,14 +1,16 @@
 # Incubus INC-1D — bombardeiro pesado aeroespacial da Federação dos Sóis
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado como cânone no repositório; **[RETCON]** regra da casa aprovada pelo jogador; **[JOGADOR]** decisão do jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** consequência de dados já estabelecidos; **[NÃO VERIFICADO]** dado canônico usado sem conferência; **[imagem]** tirado da foto do jogador.
 >
 > As decisões são das três rodadas de perguntas de 25/12/2026. Os números que o jogador não deu são do narrador e trazem a marca.
 >
 > Relacionados: `Kestrel_KSL-1D.md` (a família *Pulse Repeater*), `Starscream_SCR-1.md` (o caça que o escolta), `../Empresas/Royal_Aircraft_Works.md` (a IA Chatelaine), `../Empresas/Corbeau_Systems.md` (sensores e interferidor), `../../../Armas_de_Veiculos_e_Aeronaves.md` (bombas, seção 6.8), `../../../Regras_de_Combate_Espacial.md` (torpedo, seção 9), `../Doutrina/Doutrina_Espacial_da_AFFS.md` e `Catalogo_de_Veiculos_Federated_Suns.md` (AE-14).
 
-![Incubus INC-1D, vistas](imagens/Incubus_INC-1D_vistas.png)
+![Um Incubus na pista, ao amanhecer, com os armeiros sob a barriga](imagens/Incubus_INC-1D_foto.png)
 
-A foto ainda não existe. As pranchas mandam na forma e nas medidas.
+**A cena** [imagem]. Uma base das AFFS, ao amanhecer, com a pista ainda molhada. As baias estão abertas. Três armeiros empurram o carrinho amarelo com uma penetradora de 2 t para baixo da boca da baia, e um deles segura a ponta com as duas mãos para que ela não gire. O piloto e o bombardeador chegam a pé, de capacete na mão. O operador de defesa já está lá dentro, testando a torre do dorso. Falta uma hora para o sol esquentar o concreto, e o avião já vai estar longe.
+
+**O que vale** [JOGADOR, 25/12/2026]: a foto manda na aparência, no acabamento e no tamanho perto das pessoas. As medidas são as das pranchas: na foto, as asas saem mais curtas que os 24 m, e a dobra não aparece.
 
 ---
 
@@ -73,11 +75,14 @@ A Jalastar batiza os aviões dela com nomes de aves, e tinha um pronto. Os pilot
 
 ### 3.1 Medidas
 
+![Incubus INC-1D, vistas](imagens/Incubus_INC-1D_vistas.png)
+
 | Medida | Valor | Marca |
 |---|---|---|
 | Envergadura | 24 m; 16 m dobrado | [JOGADOR] |
 | Comprimento | 20 m; 22 com os canos | [JOGADOR; ESTIMATIVA quanto aos canos] |
-| Altura no chão | 6,7 m na cauda; 8,2 m com as pontas dobradas | [ESTIMATIVA] |
+| Altura no chão | 7,1 m na cauda; 8,6 m com as pontas dobradas | [ESTIMATIVA] |
+| Altura da barriga | 2 m: um armeiro trabalha de pé embaixo dela. A prancha a mostra 35 cm mais baixa | [imagem] |
 | Largura do corpo | 4,4 m | [ESTIMATIVA] |
 | Baias | Duas, de 6,2 × 1,5 × 1,8 m | [ESTIMATIVA] |
 | Vaga que ocupa | Um cubículo; no convés, 20 × 20 m | [JOGADOR] |
@@ -136,7 +141,9 @@ Um reator General Motors 300 alimenta quatro motores: os dois grandes, ao lado d
 
 ### 4.2 As tomadas de ar [JOGADOR]
 
-As caixas grandes têm a boca aberta na frente, com aletas. Na atmosfera, o ar entra no lugar de parte do hidrogênio, e o gasto cai pela **metade**. No vácuo, as aletas se fecham.
+As caixas grandes têm a boca aberta na frente, com aletas. Na atmosfera, o ar entra no lugar de parte do hidrogênio, e o gasto cai pela **metade**. No vácuo, as aletas se fecham. Os motores da cauda têm a mesma boca, menor [imagem].
+
+**As duas bocas do dorso,** dos lados da torre, só respiram na atmosfera: passam ar pelos dissipadores, que rendem **12 em vez de 10** enquanto ele voa [imagem; INVENÇÃO quanto à regra].
 
 ### 4.3 O giro [JOGADOR quanto aos quatro e ao 6 ou mais; INVENÇÃO quanto ao resto]
 
@@ -495,7 +502,7 @@ O Torpedeiro é da frota e nunca desce. Leva 16 t de torpedos, e as 4 t que sobr
 | Tonelagem | 100 t | [JOGADOR] |
 | Empuxo | 5 seguro, 8 máximo | [JOGADOR] |
 | Integridade estrutural | 8 | [NÃO VERIFICADO] |
-| Dissipadores | 10 | [NÃO VERIFICADO] |
+| Dissipadores | 10; 12 em voo na atmosfera | [NÃO VERIFICADO quanto aos 10; INVENÇÃO] |
 | Blindagem | Grau de 'Mech, 240: nariz 56, asas 52 e 52, cauda 48, barriga 32 | [JOGADOR quanto ao total] |
 | Queixo | Tankbuster leve: 5, ou 5 projéteis de 2; 6 / 12 / 18; 40 disparos; duas rajadas por passagem | [JOGADOR] |
 | Torres | Dois M-8E *Flam*: 4 projéteis de 2, −1, calor 4, faixa curta | [JOGADOR] |
@@ -599,7 +606,7 @@ O peso do reator 300, a fórmula da classificação, a integridade estrutural e 
 
 ### [a definir]
 
-- A foto.
+- A imagem da cabine.
 - Se as alas de golpe ocupam as vagas de caça pesado das outras naves.
 
 ### Inspiração real (fora do universo)

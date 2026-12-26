@@ -1,14 +1,18 @@
 # Rattlesnake RTS-01 — destróier de apoio à invasão das AFFS
 
-> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
+> Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[imagem]** o que se vê nas imagens aprovadas; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
 >
 > A Rattlesnake não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3), e é a única da classe dela que pousa. É o terceiro dos três destróieres da Federação, depois da Poleaxe (`Poleaxe_PLX-01.md`) e da Austringer (`Austringer_AUS-01.md`). O jogador definiu a função, o porte, a carga, a porta, o trem, as armas, a proteção, a gente, a frota, a história e o nome em cinco rodadas de perguntas, e escolheu a forma entre nove cascos, em 25/12/2026. Todo equipamento tem efeito de regra.
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Regras_de_Combate_Naval.md` (a escala de 1 km), `../../../Armas_Atmosfericas_de_Nave.md` (a Super-Siege, a Sky Battery e a Sweeper), `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../Veiculos/Incubus_INC-1D.md`, `../Veiculos/Mammoth_MTH-1D.md` e `../Doutrina/Doutrina_da_AFFS.md`, seção 13.
 
-![Maquete da Rattlesnake no chão, com a porta aberta e a companhia saindo](imagens/Rattlesnake_RTS-01_desembarque.png)
+![Uma Rattlesnake pousada numa planície seca, com a companhia saindo pela porta](imagens/Rattlesnake_RTS-01_foto.png)
 
-**A cena.** Maquete em escala, no quinto minuto de um desembarque. Quatro 'Mechs já estão em terra e dois descem a rampa. O Mammoth saiu montado. Os blindados abrem para os lados, e a infantaria se junta nas pontas da rampa. No teto, um Incubus vazio acaba de voltar. À direita, sob o ombro de bombordo, a Super-Siege. É um desenho técnico: a fotografia oficial ainda falta (seção 20).
+**A aparência oficial** [JOGADOR, 26/12/2026; imagem].
+
+**A cena.** Um desembarque de exercício, numa planície seca, de manhã. Não há inimigo, e as três filas saem juntas: ninguém espera a vez, como esperaria em combate (seção 7.5). Cinco 'Mechs já passaram da soleira, e mais três esperam nas baias, ao fundo do salão aceso. O Mammoth acabou de deixar a rampa, montado, com a antena erguida. Cinco tanques abrem em leque, e a infantaria se junta em grupos ao lado deles. À direita, um homem de colete amarelo guia o 'Mech que vem na frente. No teto, um Incubus vazio espera no elevador, atrás da ponte. O pó que o pouso levantou ainda corre por baixo das asas.
+
+Os homens ao lado das rodas dão o tamanho: cada pneu tem 5 m.
 
 ---
 
@@ -317,6 +321,10 @@ Sem anel de gravidade. **Depois de 60 dias sem peso, tripulação e tropa levam 
 Só abre pousada: em voo, a trava não solta [JOGADOR].
 
 ### 7.5 Trinta minutos [JOGADOR quanto aos 12 minutos de saída; doutrina quanto aos 30; ESTIMATIVA quanto à divisão]
+
+![Maquete da Rattlesnake no chão, com a porta aberta e a companhia saindo](imagens/Rattlesnake_RTS-01_desembarque.png)
+
+**Na maquete:** a ordem de combate, com os 'Mechs na frente e o resto atrás. A prancha seguinte mostra o arco do canhão e a linha do tempo.
 
 ![O arco do canhão, o alcance, o dano e a linha do tempo do desembarque](imagens/Rattlesnake_RTS-01_canhao.png)
 
@@ -810,7 +818,7 @@ As Poleaxe têm nomes de príncipes; as Austringer, de mundos com duque; os Bann
 
 ## 20. Notas para as imagens [INVENÇÃO sobre o JOGADOR]
 
-1. **A forma é a das pranchas:** arraia de asas retas, quase três vezes mais larga que comprida, dorso liso, uma porta só.
+1. **A foto oficial manda.** Para uma vista nova, use-a como referência, com uma imagem limpa do modelo quando o ângulo mudar. **A forma:** arraia de asas retas, quase três vezes mais larga que comprida, dorso liso, uma porta só.
 2. **Tamanhos:** um 'Mech de 12 m chega a três quartos da altura da porta; cada roda tem quase três vezes a altura de uma pessoa; a ponte, de lado a lado, mede o mesmo que um ônibus de ponta a ponta.
 3. **Pequenos sempre:** ponte, torres, janelas, aeronaves e gente.
 4. **A ponte** tem vidro na frente e nos dois lados.
@@ -819,6 +827,8 @@ As Poleaxe têm nomes de príncipes; as Austringer, de mundos com duque; os Bann
 7. **Fotorrealismo** para a aparência. As pranchas com medidas continuam em desenho.
 
 As duas imagens de referência do jogador serviram só para a proporção e para o centro da nave. O desenho é próprio, e elas não estão no repositório.
+
+**O que a foto tem de diferente da ficha:** os 'Mechs são quase todos do mesmo modelo; uma companhia de verdade é misturada.
 
 ---
 
@@ -858,11 +868,11 @@ As duas imagens de referência do jogador serviram só para a proporção e para
 
 **Nomes conferidos por busca:** nenhuma nave canônica *Rattlesnake* encontrada. *Chicxulub* não aparecia no repositório. Os nomes da seção 19.2 ficam [NÃO VERIFICADO] no Sarna.
 
-### JOGADOR (25/12/2026)
+### JOGADOR (25 e 26/12/2026)
 
 Destróier que também serve de DropShip para 'Mechs e veículos pesados, inclusive o Mammoth montado; mais larga que comprida, com asas grossas e instalações nelas; 200 m; 25.000 t; 3/5; um salão só, que é centro logístico e oficina, com um porão em cada asa; uma porta única na frente, que só abre pousada; quatro pernas de seis grupos de quatro rodas e a perna central com sapata; a descida em mergulho ou planada; as tomadas de ar; a Super-Siege Battery, com todos os números da seção 9.2 marcados; as armas da zona de pouso e as de vácuo; 2.800 pontos; interferência, sem silêncio; o centro de comando; 48 Marines; 60 dias, sem anel; o defeito da porta; as quatro aeronaves; a A.H.W. em Galax; desde 3014; 18, 3 e 15; nenhuma versão; os dois episódios; o nome.
 
-**A forma.** Seis cascos, de A a F; o jogador ficou entre a B, pela curva, e a C, pelas asas retas, e achou todos compridos demais por causa da pista. Das três sínteses de 70 m, escolheu a H: a curva da B com asas retas, sem convés, com um elevador no teto. **Mudou com ela:** o comprimento, de 95 para 70 m; o salão, girado, de 50 × 65 para 65 × 50 m; a planada, de 30 para 40 minutos; e a catapulta e o gancho, que saíram.
+**A forma.** Seis cascos, de A a F; o jogador ficou entre a B, pela curva, e a C, pelas asas retas, e achou todos compridos demais por causa da pista. Das três sínteses de 70 m, escolheu a H: a curva da B com asas retas, sem convés, com um elevador no teto. **Mudou com ela:** o comprimento, de 95 para 70 m; o salão, girado, de 50 × 65 para 65 × 50 m; a planada, de 30 para 40 minutos; e a catapulta e o gancho, que saíram. **A foto oficial** é de 26/12/2026.
 
 ### RETCON
 
@@ -882,4 +892,4 @@ Os alojamentos e o hospital nas asas; subir em 30 minutos, ou ficar com o céu g
 
 ### A definir
 
-A fotografia oficial; o critério dos nomes das naves, se o jogador quiser outro.
+As fotos do salão, da ponte e do voo; o critério dos nomes das naves, se o jogador quiser outro.

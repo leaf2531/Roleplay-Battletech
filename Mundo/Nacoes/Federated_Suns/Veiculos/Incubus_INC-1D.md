@@ -10,7 +10,7 @@
 
 **A cena** [imagem]. Uma base das AFFS, ao amanhecer, com a pista ainda molhada. As baias estão abertas. Três armeiros empurram o carrinho amarelo com uma penetradora de 2 t para baixo da boca da baia, e um deles segura a ponta com as duas mãos para que ela não gire. O piloto e o bombardeador chegam a pé, de capacete na mão. O operador de defesa já está lá dentro, testando a torre do dorso. Falta uma hora para o sol esquentar o concreto, e o avião já vai estar longe.
 
-**O que vale** [JOGADOR, 25/12/2026]: a foto manda na aparência, no acabamento e no tamanho perto das pessoas. As medidas são as das pranchas: na foto, as asas saem mais curtas que os 24 m, e a dobra não aparece.
+**O que vale** [JOGADOR, 25/12/2026]: as duas fotos mandam na aparência, no acabamento e no tamanho perto das pessoas. As medidas são as das pranchas: na foto, as asas saem mais curtas que os 24 m, e a dobra não aparece.
 
 ---
 
@@ -259,6 +259,10 @@ O primeiro *Pulse Repeater* **médio** da Federação, da Delacroix Armaments. *
 
 ### 8.1 Três lugares [JOGADOR quanto aos três; INVENÇÃO quanto ao arranjo]
 
+![A cabine em voo rasante, vista do banco do operador de defesa](imagens/Incubus_INC-1D_cabine.png)
+
+**A cena** [imagem]. O operador de defesa olha para a frente, com as duas mãos nas alavancas das torres e a tela da cauda vazia entre elas. Ninguém atrás, por enquanto. O avião corre a 60 m do chão, com o sol nascendo à esquerda e a neblina ainda nos vales. À esquerda, o piloto. À direita, o bombardeador já tem a fortaleza na cruz da tela. No para-brisa, ela ainda cabe entre dois dedos. Faltam quarenta segundos.
+
 | Posto | Onde | Faz |
 |---|---|---|
 | **Piloto** | Na frente, à esquerda | Voa, atira com o canhão |
@@ -267,7 +271,7 @@ O primeiro *Pulse Repeater* **médio** da Federação, da Delacroix Armaments. *
 
 Cada um age no próprio turno, sem penalidade: é o trabalho da Chatelaine juntar tudo num quadro só. Sem ela, quem fizer duas coisas no mesmo turno leva +1 em uma delas.
 
-Entre os assentos há uma maca de lona, uma garrafa de café presa na parede e um tubo para urinar. As saídas longas são de doze horas.
+A cabine tem 3,5 m de comprimento e a largura de dois bancos. Na parede de bombordo há uma maca de lona dobrada; ao lado do bombardeador, uma garrafa de café e, atrás dela, um tubo para urinar. As duas alças amarelas e pretas do teto soltam a cabine (seção 8.3). As saídas longas são de doze horas.
 
 ### 8.2 Chatelaine AH/AI-31 [JOGADOR; ficha em `../Empresas/Royal_Aircraft_Works.md`, seção 5.2]
 
@@ -606,7 +610,6 @@ O peso do reator 300, a fórmula da classificação, a integridade estrutural e 
 
 ### [a definir]
 
-- A imagem da cabine.
 - Se as alas de golpe ocupam as vagas de caça pesado das outras naves.
 
 ### Inspiração real (fora do universo)

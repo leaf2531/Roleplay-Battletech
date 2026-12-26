@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
 >
-> A Poleaxe não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o primeiro dos três destróieres da Federação, o de uso geral; o segundo é o porta-caças, a Austringer (`Austringer_AUS-01.md`), e falta o de apoio à invasão. O jogador definiu a função, a forma, as armas, a proteção, a ala, a gente, a frota e o nome em cinco rodadas de perguntas, em 24/12/2026. Todo equipamento tem efeito de regra.
+> A Poleaxe não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o primeiro dos três destróieres da Federação, o de uso geral; o segundo é o porta-caças, a Austringer (`Austringer_AUS-01.md`), e o terceiro, o de apoio à invasão, a Rattlesnake (`Rattlesnake_RTS-01.md`). O jogador definiu a função, a forma, as armas, a proteção, a ala, a gente, a frota e o nome em cinco rodadas de perguntas, em 24/12/2026. Todo equipamento tem efeito de regra.
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `../../Independentes/Naves/ESC-22.md` (a torreta *Picket*), `Magnatar_MAG-01.md` (a família de armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
@@ -631,7 +631,7 @@ Outras limitações vêm da forma: o canhão só atira para a frente; por baixo,
 
 ### 16.1 Onde estão [JOGADOR quanto à divisão dos 75; DEDUÇÃO quanto ao resto]
 
-| Emprego | Poleaxe | Porta-caças (Austringer) | De apoio à invasão [a definir] | Total |
+| Emprego | Poleaxe | Porta-caças (Austringer) | De apoio à invasão (Rattlesnake) | Total |
 |---|---|---|---|---|
 | Quinze frotas | 30, duas por frota | 15, um por frota | 15, um por frota | 60 |
 | Reserva geral, quatro esquadras | 5 | 3 | — | 8 |
@@ -772,4 +772,4 @@ A história antes de 2998 e os números de produção; a pintura; os nomes das a
 
 ### A definir
 
-O caça pesado e a nave de abordagem; os nomes já usados; o destróier de apoio à invasão.
+O caça pesado e a nave de abordagem; os nomes já usados.

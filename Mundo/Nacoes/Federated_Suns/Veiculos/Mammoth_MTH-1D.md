@@ -481,6 +481,8 @@ Chega em 1 a 3 meses, com a guarda e uma equipe de Kathil. **A Royal Ordnance n�
 
 Nenhuma vaga de veículo leva 400 t. O Mammoth nasce desmontável.
 
+**A exceção é a Rattlesnake,** o destróier de apoio à invasão: leva um inteiro, montado e calibrado, e o põe no chão 8 minutos depois de tocar a terra (`../Naves/Rattlesnake_RTS-01.md`). São 15 naves, uma por frota. Todos os outros viajam como abaixo [JOGADOR, 25/12/2026].
+
 | Bloco | O que é | Peso |
 |---|---|---|
 | 1 | Proa: ponte e alojamento | 70 t |

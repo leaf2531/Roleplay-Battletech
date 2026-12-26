@@ -79,6 +79,7 @@ Tudo o que é só da Federação dos Sóis fica aqui. O que serve a mais de uma 
 | [Halberdier HBD-01](Naves/Halberdier_HBD-01.md) | Fragata padrão das AFFS |
 | [Magnatar MAG-01](Naves/Magnatar_MAG-01.md) | Corveta de uso geral da Aerospace Heavy Works |
 | [Poleaxe PLX-01](Naves/Poleaxe_PLX-01.md) | Destróier de uso geral das AFFS |
+| [Rattlesnake RTS-01](Naves/Rattlesnake_RTS-01.md) | Destróier de apoio à invasão das AFFS |
 
 ## Empresas
 

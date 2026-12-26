@@ -60,7 +60,7 @@ A Marinha Espacial queria um torpedeiro. A doutrina dela contava com bombardeiro
 | 3008 | O Intendente devolve os dois com uma linha: *one airframe*, uma célula só |
 | 3010 | A Jalastar vence com o corpo e os motores; a Royal Aircraft Works, com as baias. Nenhuma das duas queria sócia |
 | 3012 | O primeiro protótipo solta 10 t de um lado só, por defeito num tambor, e rola três vezes antes de o piloto segurar. As baias vão para o centro do corpo, uma encostada na outra |
-| 3014 | A Rattlesnake entra em serviço com a vaga dele medida no convés |
+| 3014 | A Rattlesnake entra em serviço com a vaga dele medida no elevador |
 | 3015 | O INC-1D entra em serviço [JOGADOR quanto ao ano] |
 
 ### 2.2 O nome [JOGADOR]
@@ -330,7 +330,7 @@ A 60 m do chão e 900 km/h, com o Busard ligado. Um radar no chão só o vê a c
 
 ### 10.3 Abrir uma fortaleza [DEDUÇÃO]
 
-Dez penetradoras em três turnos fazem 400 de dano em estrutura enterrada. A Super-Siege da Rattlesnake levaria seis turnos para fazer o mesmo, a 90 km. Os dois juntos são o plano do manual: a nave bate primeiro, na porta; o Incubus, depois, no teto.
+Dez penetradoras em três turnos fazem 400 de dano em estrutura enterrada. A Super-Siege da Rattlesnake levaria seis turnos para fazer o mesmo, a 90 km. Os dois juntos são o plano do manual: a nave bate na porta; o Incubus, no teto.
 
 ---
 
@@ -369,6 +369,7 @@ Um destróier tem cerca de 3.200 pontos. O golpe não o afunda: nove torpedos es
 ### 12.2 Decolagem
 
 - **Da catapulta:** 60 m, de zero a 220 km/h em 2 segundos. A nave voa até velocidade 3 ou está pousada. Um a cada 2 turnos.
+- **Da Rattlesnake,** que não tem catapulta: pelo elevador do teto, um a cada 4 turnos. Sobe cheio em órbita, com a nave em voo a velocidade 2 ou 3, ou pousada em mundo de até 0,8 G. Fora disso, em 1 G, só com 5 t de bombas e meio tanque (`../Naves/Rattlesnake_RTS-01.md`, seção 12).
 - **De pista:** 900 m cheio; 400 vazio.
 - **De um cubículo, no espaço:** pela porta de caça, em 1 turno, já cheio. As pontas abrem do lado de fora.
 

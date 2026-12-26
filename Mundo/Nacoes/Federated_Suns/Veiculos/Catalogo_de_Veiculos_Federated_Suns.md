@@ -49,6 +49,7 @@
 | AE-02 | Corsair CSR-V12 | Caça aeroespacial | Principal | — |
 | AE-12 | Starscream SCR-1 | Caça aeroespacial | — | `Starscream_SCR-1.md` |
 | AE-13 | Kestrel KSL-1D | Caça aeroespacial batedor | Principal | `Kestrel_KSL-1D.md` |
+| AE-14 | Incubus INC-1D | Bombardeiro aeroespacial | Principal | `Incubus_INC-1D.md` |
 
 O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o que ela não cita.
 
@@ -340,3 +341,10 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Função e história:* o olho da frota. Ouve uma nave de motor aceso a 40 hexágonos e, em silêncio, só é ouvido a 1, por 48 horas. Fica dez dias fora. Se o piloto morre, a IA traz o caça de volta. Um em toda fragata, dois nos destróieres e nos cruzadores; 400 em serviço. Não se exporta.
 *Variantes:* **KSL-1D-T**, escola; **KSL-1D-W**, caça-radares; **KSL-1D-P**, fotógrafo de planetas.
 *Ficha completa:* `Kestrel_KSL-1D.md`.
+
+**AE-14 · Incubus INC-1D** [JOGADOR] · bombardeiro pesado aeroespacial · 100 t · Jalastar Aerospace, Panpour, com a Royal Aircraft Works · 3015 · 7.900.000 C-bills
+*Motor e armas:* fusão 300, quatro motores que giram; empuxo de 5/8; três tripulantes e a IA Chatelaine; 20 t de bombas ou 6 torpedos, em dois tambores internos; Tankbuster leve móvel no queixo; dois *Pulse Repeaters* médios M-8E *Flam*, em torres no dorso e na cauda; blindagem de grau de 'Mech, 240 pontos; interferidor, alertas e radar de terreno.
+*Aparência:* corpo grosso de nariz envidraçado, uma caixa de motor de cada lado, asa reta de 24 m com as pontas que dobram, cauda comprida com dois motores menores e duas derivas; cinza, com amarelo nas bocas dos motores e nas pontas.
+*Função e história:* sai de uma nave em órbita, abre uma fortaleza e volta. No espaço, ataca naves por trás. O ponto fraco é a barriga, sem blindagem quando as baias abrem. Um em cada destróier de apoio à invasão; 120 em serviço.
+*Variantes:* **INC-1D-N**, torpedeiro da frota, com 8 torpedos.
+*Ficha completa:* `Incubus_INC-1D.md`.

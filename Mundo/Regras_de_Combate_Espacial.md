@@ -208,7 +208,7 @@ Rola-se crítico quando um acerto faz, sozinho, 10% ou mais da blindagem origina
 | Recurso | Efeito | Marca |
 |---|---|---|
 | **Munições espaciais Kiri e Gimlet** | O dano maior contra DropShips e naves auxiliares vale também contra Line Ships, naves-mãe e NT-Ships | [RETCON] |
-| **Torpedo de bombardeiro** | De pilone: 2 t, 2 pontos de carga externa; velocidade 6, alcance 15; 30 de dano num só local; derrubado como um torpedo; 120.000 C-bills | [ESTIMATIVA] |
+| **Torpedo de bombardeiro** | De pilone: 2 t, 2 pontos de carga externa; velocidade 6, alcance 15; 30 de dano num só local; derrubado como um torpedo; 120.000 C-bills. O Incubus, da Federação, leva seis por dentro, sem usar pontos de carga (`Nacoes/Federated_Suns/Veiculos/Incubus_INC-1D.md`, seção 11) | [ESTIMATIVA] |
 | **Ataque a sistemas** | O caça escolhe um sistema de uma seção (arma, defesa de ponto, sensor, hangar, motor): +3 para acertar (+2 com a mira de sistemas, `Regras_de_Combate.md`, seção 2.10); se acertar, aplica o crítico daquele sistema direto, sem rolar | [RETCON] |
 | **Line Gun de caça** | 75 mm, 8 t, 12 de dano, faixa curta, 10 salvas por tonelada, munição perfurante ou alto explosivo; só em caças de 60 t ou mais e em bombardeiros | [ESTIMATIVA] |
 

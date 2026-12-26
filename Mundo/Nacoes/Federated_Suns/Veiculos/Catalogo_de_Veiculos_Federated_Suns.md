@@ -258,7 +258,7 @@ O uso vem da tabela por Casa do catálogo geral, seção 14; o traço marca o qu
 *Armas:* dois AC/2 e pilones para foguetes e bombas.
 *Aparência:* monomotor de asa enflechada, tomada de ar sob o nariz.
 *Função:* superioridade aérea nas Marcas da Federação.
-*Variantes:* **TMP-4D-R**, de reconhecimento fotográfico.
+*Variantes:* **TMP-4D-R**, de reconhecimento fotográfico; **TMP-4DV**, de bocais orientáveis (`../../../Regras_de_Combate.md`, seção 2.10), para o teto da Rattlesnake, 950.000 C-bills, 15 em serviço.
 
 ---
 

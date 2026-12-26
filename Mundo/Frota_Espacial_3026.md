@@ -80,6 +80,7 @@ O motor que sobreviveu à Queda recebe, dentro do mundo, o nome que a Liga Estel
 - **Exceção, o destróier Poleaxe** [JOGADOR, 24/12/2026]: quatro dos oito canhões de defesa de ponto dele são torretas *Picket*, as da ESC-22, e cobrem também as naves vizinhas; leva ainda um AMS de nave (`Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md`).
 - **Exceção, o destróier porta-caças Austringer** [JOGADOR, 24/12/2026]: leva 30 cubículos, e não 12, e quatro baterias leves; em troca, abre mão da bateria pesada, das duas de energia e dos tubos de torpedo. Leva também um AMS de nave (`Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md`).
 - **Exceção, o cruzador de comando Bannerman** [JOGADOR, 24/12/2026]: leva duas baterias principais, e não uma; quatro das dez defesas de ponto são *Picket*, e há um AMS de nave a mais. Em troca, leva 16 cubículos, e não 30 (`Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md`).
+- **Exceção, o destróier de apoio à invasão Rattlesnake** [JOGADOR, 25/12/2026]: abre mão da bateria pesada, dos tubos de torpedo e de dez dos doze cubículos. Em troca, pousa, leva uma companhia reforçada com o Mammoth montado e tem 348 t de armas atmosféricas, entre elas a única Super-Siege Battery. É mais larga que comprida, com 200 m de envergadura e 70 de comprimento, e entra na subclasse pela massa (`Nacoes/Federated_Suns/Naves/Rattlesnake_RTS-01.md`).
 - Nada de pilhas de torres: um cruzador tem no máximo uma bateria principal [JOGADOR]. A única exceção é o Bannerman, com duas.
 - A coluna de caças conta cubículos. Caças de célula compacta, como o Starscream SCR-1, vão dois por cubículo (`Regras_de_Combate.md`, seção 2.13) [RETCON].
 - As armas de nave só funcionam no vácuo. Uma nave que dá fogo de apoio às tropas precisa de armas atmosféricas de nave embaixo do casco, fora desses limites, pagando a massa (`Armas_Atmosfericas_de_Nave.md`) [JOGADOR].
@@ -132,6 +133,7 @@ A Esfera Interna tem mais de 3.000 sistemas conhecidos, e a Periferia também te
 | **Halberdier HBD-01** (*Doorward*, *Thieftaker*) | Fragata padrão | Aerospace Heavy Works (A.H.W.); as AFFS e os governos planetários da Federação | `Nacoes/Federated_Suns/Naves/Halberdier_HBD-01.md` |
 | **Poleaxe PLX-01** | Destróier de uso geral | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Poleaxe_PLX-01.md` |
 | **Austringer AUS-01** | Destróier porta-caças | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Austringer_AUS-01.md` |
+| **Rattlesnake RTS-01** | Destróier de apoio à invasão; pousa | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Rattlesnake_RTS-01.md` |
 | **Bannerman BNM-01** | Cruzador de comando | Aerospace Heavy Works (A.H.W.); só para as AFFS | `Nacoes/Federated_Suns/Naves/Bannerman_BNM-01.md` |
 | **Evelyn Kerensky EVK C-001** (*Evelyn Kerensky*, *Kōtei-ryū*, *Steinadler* e outras cinco) | Cruzador de comando, com Lostech da ComStar | Aerospace Heavy Works (A.H.W.), Federação dos Sóis; vendida só à ComStar | `Nacoes/Federated_Suns/Naves/Evelyn_Kerensky_EVK_C-001.md` |
 

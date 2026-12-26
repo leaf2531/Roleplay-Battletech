@@ -670,7 +670,7 @@ Os 'Mechs, os blindados, a infantaria e a DropShip correm por conta do Exército
 | **Reserva** | A ala dele é a última a sair |
 | **Farol, golpe e abordagem** | Só se não houver mais ninguém |
 
-**Na frota** [DEDUÇÃO]: com um Bannerman (16 cubículos) e um cruzador de linha (30), a frota tem 100 cubículos, já com 2 em cada fragata (`Halberdier_HBD-01.md`), mais os do destróier de apoio à invasão. A doutrina conta 124: faltam 24.
+**Na frota** [DEDUÇÃO]: com um Bannerman (16 cubículos) e um cruzador de linha (30), a frota tem 102 cubículos, já com 2 em cada fragata (`Halberdier_HBD-01.md`) e 2 no destróier de apoio à invasão (`Rattlesnake_RTS-01.md`). A doutrina conta 124: faltam 22.
 
 ---
 
@@ -805,4 +805,4 @@ A história antes de 3004 e as duas perdas; os oito motores; os nomes *Hoba*, *C
 
 ### A definir
 
-O caça pesado; os nomes já usados; o cruzador de linha; o destróier de apoio à invasão; os 24 cubículos que faltam à frota.
+O caça pesado; os nomes já usados; o cruzador de linha; os 22 cubículos que faltam à frota.

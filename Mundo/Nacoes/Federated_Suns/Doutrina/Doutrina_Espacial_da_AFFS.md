@@ -172,7 +172,7 @@ Três frotas: **uma ataca, uma segura, uma fica fora.** É a regra do terço da 
 | **Total** | **50** | **75** | **180** | **125** | **70** | **500** |
 
 - **Custo de operar,** em paz: 10,7 bilhões por ano, sem contar naves-mãe, estações e construção [DEDUÇÃO].
-- **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de apoio à invasão. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de apoio à invasão. A tabela da seção 3.1 usa a média da subclasse, 12 cubículos por destróier, até os três terem ficha. O de uso geral leva 8, e o porta-caças, 30: dois do primeiro e um do segundo já somam 46 dos 48 cubículos que a tabela dá aos quatro destróieres da frota.
+- **Os destróieres são de três tipos** [JOGADOR, 24/12/2026]: 40 de uso geral, 20 porta-caças e 15 de apoio à invasão. Cada frota leva dois, um e um: numa esquadra, o de uso geral vai com o porta-caças; na outra, com o de apoio à invasão. A tabela da seção 3.1 usa a média da subclasse, 12 cubículos por destróier. O de uso geral leva 8, o porta-caças, 30, e o de apoio à invasão, 2: os quatro destróieres da frota somam os 48 da tabela.
 - **O comando da frota fica num cruzador** [JOGADOR, 24/12/2026]: 21 dos 50 são de comando, um por frota, um em cada esquadra da reserva geral e dois em doca. Os outros 29 são de linha: 15 nas frotas, 12 nos mundos-chave e 2 em doca [DEDUÇÃO]. O de comando leva 16 cubículos, e não os 30 da tabela da seção 3.1.
 - **As 180 fragatas são de uma classe só** [JOGADOR, 25/12/2026]. Ela leva 2 cubículos, 90 tripulantes e 12 Marines, e não os 6, 110 e 24 da tabela da seção 3.1, que continua com a média da subclasse. Numa frota de duas esquadras, são 8 cubículos, 40 tripulantes e 24 Marines a menos.
 - **As forças-tarefa das Marcas têm JumpShips próprias,** uma para cada três fragatas: 28 para as 82 [JOGADOR, 25/12/2026].
@@ -457,12 +457,12 @@ O que decidiu não foi a salva. Foi tirar o defensor de perto da estação.
 
 | Função | O que precisa ter |
 |---|---|
-| **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar, IA que o traga de volta. Dois por destróier e por cruzador, um por fragata |
+| **Batedor furtivo** | Dias de motor frio, sensores passivos de longo alcance, laser para falar, IA que o traga de volta. Dois por destróier e por cruzador, um por fragata; nenhum no de apoio à invasão |
 | **Cruzador de comando** | Salto próprio, sala de conselho, estado-maior, enlace que a interferência não corte, centro de inteligência, faróis falsos e tropa para tomar um porto. Um por frota, longe da linha |
 | **Cruzador de linha** | Comando de ala e bateria principal; assume o comando se o outro cair [ficha a definir] |
 | **Destróier de uso geral** | Salto próprio, porões para o grupo precursor, silêncio e sensores de precursor, defesa que cubra as vizinhas, Marines para abordar sem ficar vazio |
 | **Destróier porta-caças** | Salto próprio, 30 cubículos, radar que guie a ala e resgate de pilotos. Um por frota, sempre atrás da linha e com escolta |
-| **Destróier de apoio à invasão** | Salto próprio e apoio ao desembarque. Um por frota [a definir] |
+| **Destróier de apoio à invasão** | Salto próprio; pousa com uma companhia reforçada, os blindados e o posto de comando já montados, por uma porta só; artilharia de atmosfera; centro de comando do desembarque. Um por frota, no meio da formação até o céu ser nosso. Não leva batedor |
 | **Fragata** | Barata, com quatro lançadores; o corpo das forças-tarefa |
 | **Corveta** | Autonomia longa e assinatura fria para o piquete |
 | **Corveta de escolta** | Uma por esquadra, duas por nave-mãe |

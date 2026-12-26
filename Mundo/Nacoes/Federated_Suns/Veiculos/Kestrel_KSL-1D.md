@@ -566,7 +566,7 @@ Em geral, ele volta à nave e conta. O relato em pessoa traz a gravação inteir
 
 **O cubículo.** Cabem dois Kestrels em cada um. As naves grandes dão um cubículo a cada caça, para que a antena seja calibrada sem a asa do vizinho por cima e para que nenhum espere o outro sair. Num aperto, os dois dividem um, e sobra lugar para mais um caça ou dois compactos [INVENÇÃO].
 
-**Vai faltar.** O cruzador de linha e o destróier de apoio à invasão ainda não têm modelo. Se as 44 naves levarem dois cada uma, são 88 Kestrels que não existem: mais de quatro anos de produção sem perder nenhum [DEDUÇÃO].
+**Vai faltar.** O cruzador de linha ainda não tem modelo. Se os 29 levarem dois cada um, são 58 Kestrels que não existem: quase três anos de produção sem perder nenhum [DEDUÇÃO]. O destróier de apoio à invasão, a Rattlesnake, não leva batedor.
 
 ### 13.2 Como se voa [INVENÇÃO]
 
@@ -821,7 +821,7 @@ A fórmula da classificação do motor, o peso do reator 180, a integridade estr
 ### [a definir]
 
 - O batedor das outras Casas; o boato capelense fica como boato até o jogador decidir.
-- Quantos Kestrels levam o cruzador de linha e o destróier de apoio à invasão.
+- Quantos Kestrels leva o cruzador de linha.
 
 ### Inspiração real (fora do universo)
 

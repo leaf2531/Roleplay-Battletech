@@ -480,7 +480,7 @@ Decisão do jogador, 23/12/2026: existe uma classe acima do limite canônico de 
 | **Pontes** | Só as feitas para a massa dele; nenhuma das catalogadas serve |
 | **Chão mole** | Areia ou terra úmida: 1 PM a mais, e atola com 3 ou menos em 2D6 a cada 5 hexágonos. Lama ou plantação molhada: 6 ou menos, a cada hexágono; com esteiras de aço estendidas por engenheiros, 3 ou menos |
 | **Desatolar** | 2 horas com os guinchos próprios e três veículos de recuperação; 1 hora com um 'Mech de 50 t ou mais |
-| **Transporte espacial** | Desmontado, em blocos de até 100 t, um por vaga de veículo pesado |
+| **Transporte espacial** | Desmontado, em blocos de até 100 t, um por vaga de veículo pesado; montado, só no destróier Rattlesnake (`Nacoes/Federated_Suns/Naves/Rattlesnake_RTS-01.md`) |
 
 ### 2.18 Ataque físico e variantes de miômero [CÂNONE quanto aos modificadores de acerto; RETCON quanto às variantes]
 

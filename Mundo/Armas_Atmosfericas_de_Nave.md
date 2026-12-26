@@ -28,7 +28,7 @@
 
 ---
 
-## 2. As dez famílias
+## 2. As onze famílias
 
 ### 2.1 Hull Laser — laser de casco
 
@@ -134,6 +134,23 @@ Tiro curvo: alcança quem se esconde atrás de prédios e cristas; a cobertura n
 
 Não fere ninguém. É o que cobre a tropa que desce pela rampa.
 
+### 2.11 Super-Siege Battery — artilharia de casco de nave que voa [JOGADOR, 25/12/2026, quanto ao calibre, ao alcance, ao peso, ao arco, à cadência, ao dano e ao preço da salva; ESTIMATIVA quanto ao resto]
+
+| Calibre | Alcance | No hexágono / vizinhos / a dois | Cadência | Salvas por tonelada | Peso | Preço | Salva |
+|---|---|---|---|---|---|---|---|
+| 350 mm | 90 km | 90 / 60 / 30 | 1 a cada 2 turnos da nave | 1 | 110 t | 2.600.000 | 45.000 |
+
+O dobro do alcance da Siege Battery pesada, com um calibre parecido: o cano é duas vezes mais longo, e a nave, mais alta que qualquer morro.
+
+- **Só para a frente.** Não há torre que gire 110 t: a nave inteira aponta. Sobe 60° e desce 120°, 30° além da vertical.
+- **O lugar dela é o ar.** Atira com a nave pairando, pousada ou até velocidade 3. Pousada, só para a frente e para cima.
+- **Os dois turnos** são o tempo de a nave voltar à posição depois do coice. Nave de menos de 15.000 t não a leva [ESTIMATIVA].
+- **Fogo indireto,** com observador, de 1 a 90 km; direto, até 30 hexágonos de solo (900 m).
+- **Duas munições.** Explosiva, a da tabela. **Perfurante de casamata:** 150 contra estrutura enterrada, num ponto só, e 45 contra o resto, sem área; 90.000 C-bills. Não usa as da seção 3.
+- **Quem está a pé a menos de 40 m da boca** morre com o sopro.
+
+A primeira é a SSB 350-F *Chicxulub*, da A.H.W., na Rattlesnake (`Nacoes/Federated_Suns/Naves/Rattlesnake_RTS-01.md`, seção 9.2). Em 3026, nenhuma outra Casa tem uma [INVENÇÃO].
+
 ---
 
 ## 3. Munições [JOGADOR quanto aos tipos; ESTIMATIVA quanto aos números]
@@ -153,7 +170,7 @@ Os Sky Battery usam espoleta de proximidade; os mísseis, as ogivas das tabelas.
 
 ## 4. O que isso faz com a guerra [INVENÇÃO]
 
-- Uma Union pousada com artilharia de casco atinge qualquer coisa a 45 km. Um batalhão que se aproxima a pé morre antes de ver a nave.
+- Uma Union pousada com artilharia de casco atinge qualquer coisa a 45 km. Uma nave que paira com uma Super-Siege atinge a Union a 90, e ela não responde. Um batalhão que se aproxima a pé morre antes de ver a nave.
 - O atacante precisa de armas combinadas: caças contra as baterias antiaéreas, artilharia própria contra a artilharia de casco, infantaria mecanizada que chega perto entre as nuvens de fumaça, e Line Ships que descem para duelar com a DropShip.
 - Os 'Mechs continuam reis do campo de batalha aberto; diante de uma DropShip pousada, são mais uma peça do assalto.
 
@@ -169,7 +186,7 @@ Alcances da Siege Battery e do Siege Mortar subiram para valores realistas, com 
 
 ### ESTIMATIVA
 
-Todos os números das dez famílias e das munições.
+Todos os números das onze famílias e das munições, fora os da Super-Siege que a seção 2.11 marca como do jogador.
 
 ### INVENÇÃO
 

@@ -2,7 +2,7 @@
 
 > Ficha técnica avançada. Marcas: **[CÂNONE]** conferido no Sarna.net nesta sessão ou já registrado no repositório; **[JOGADOR]** decisão do jogador; **[RETCON]** regra da casa aprovada pelo jogador; **[INVENÇÃO]** criação do roleplay; **[ESTIMATIVA]** número calculado ou proposto pelo narrador; **[DEDUÇÃO]** conta feita com dados já estabelecidos; **[NÃO VERIFICADO]** dado sem conferência; **[a definir]** fica para o jogador ou para outra ficha.
 >
-> A Austringer não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o segundo dos três destróieres da Federação; o primeiro é a Poleaxe, de uso geral (`Poleaxe_PLX-01.md`), e falta o de apoio à invasão. O jogador definiu a função, o porte, o hangar, a forma, as armas, a proteção, a ala, a gente, o nome e a frota em quatro rodadas de perguntas, em 24/12/2026, e no mesmo dia trocou as duas galerias por um túnel único e o bloco chato pelo casco da imagem. Todo equipamento tem efeito de regra.
+> A Austringer não existe no cânone. É uma Line Ship da subclasse destróier, uma Assault Ship, que salta sozinha (`../../../Frota_Espacial_3026.md`, seção 3). É o segundo dos três destróieres da Federação; o primeiro é a Poleaxe, de uso geral (`Poleaxe_PLX-01.md`), e o terceiro, a Rattlesnake, de apoio à invasão (`Rattlesnake_RTS-01.md`). O jogador definiu a função, o porte, o hangar, a forma, as armas, a proteção, a ala, a gente, o nome e a frota em quatro rodadas de perguntas, em 24/12/2026, e no mesmo dia trocou as duas galerias por um túnel único e o bloco chato pelo casco da imagem. Todo equipamento tem efeito de regra.
 >
 > Relacionados: `../../../Frota_Espacial_3026.md`, `../../../Regras_de_Combate_Espacial.md`, `../../../Regras_de_Combate.md` (caças e célula compacta), `../../../Economia_das_Frotas_3026.md`, `../../../Combustivel_e_Propulsao_3026.md`, `../../../Marines_3026.md`, `Magnatar_MAG-01.md` (as armas da A.H.W. e a retração) e `../Doutrina/Doutrina_Espacial_da_AFFS.md`.
 
@@ -541,7 +541,7 @@ Não entram a munição da ala, as perdas e o reparo. Mais da metade do custo em
 - **Os batedores** saem primeiro e voltam por último.
 - **Se o inimigo se aproxima,** ela recua cedo. Virar custa o dobro, e a decisão tem que vir antes do perigo.
 
-**Na frota** [DEDUÇÃO]: duas Poleaxe e uma Austringer somam 46 cubículos. A doutrina conta 48 para os quatro destróieres; os dois que faltam cabem ao de apoio à invasão.
+**Na frota** [DEDUÇÃO]: duas Poleaxe e uma Austringer somam 46 cubículos. A doutrina conta 48 para os quatro destróieres; os dois que faltam são os da Rattlesnake (`Rattlesnake_RTS-01.md`).
 
 ---
 
@@ -642,4 +642,4 @@ A história antes de 3006 e a frase do almirante; a pintura; os dez blocos como 
 
 ### A definir
 
-O caça pesado; os nomes já usados; o destróier de apoio à invasão; as outras imagens.
+O caça pesado; os nomes já usados; as outras imagens.
